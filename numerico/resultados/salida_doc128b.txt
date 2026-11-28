@@ -1,0 +1,31 @@
+KA aritmetica de fronteras (primos permitidos >= 5):
+  min q1^3 = 1331 | min q1*q2*q3^3 = 9625 en (11, 7, 5) | con q2^2>q3^3: min = 27625 en (17, 13, 5)
+  min q5^2*Q5 (omega>=5) = 2127125 en (17, 13, 11, 7, 5)
+  385: q2^2 = 49 < 125 = q3^3 (viola Lema 5: True) | phi(385) = 240 | phi(1105) = 768
+  L/r > 1331 alcanzable en capa solo si z >= 127 (z^3 > B^2 exacto)
+  L/r > 9625 alcanzable en capa solo si z >= 457 (z^3 > B^2 exacto)
+  L/r > 27625 alcanzable en capa solo si z >= 919 (z^3 > B^2 exacto)
+  => PASS
+KB nitidez: instancia abstracta (19, 1105, 524876):
+    (d',r)=1: True
+    r*d' < L: True
+    r*q1^3 < L: True
+    r*q3^2*Q3 = 524875 < L (margen 1): True
+    fallo fusionado en m=3 con j=2: (3, 13, 709631): True
+    m=1 no falla: 19^3 < L: True
+    r en V+(L) [in_Vplus serie]: True
+    r*d' no en V+(L) [in_Vplus serie]: True
+    d' en V+(27626) [in_Vplus serie]: True
+    d' no en V+(27625) [in_Vplus serie]: True
+  L/r = 27625 + 1/19 = 27625.0526 | contribucion de d' a E_Rem: +1/768
+  => PASS
+KC caza dirigida (marcos A, z=127..151, niveles de la serie):
+  z=127 (60 niveles): objetivo L/r>1331: 127 instancias (45 con Rem) | control: 344 (97 con Rem) | E_Rem>0: obj 0, ctl 0 | omega=3 en Vhat(obj): 0, en Rem: 0 | max omega Rem: 2 | formas Rem: {35: 97, 55: 15, 77: 45} | 0.8 s
+  z=131 (60 niveles): objetivo L/r>1331: 238 instancias (78 con Rem) | control: 349 (101 con Rem) | E_Rem>0: obj 0, ctl 0 | omega=3 en Vhat(obj): 0, en Rem: 0 | max omega Rem: 2 | formas Rem: {35: 101, 55: 16, 77: 78} | 1.0 s
+  z=137 (60 niveles): objetivo L/r>1331: 425 instancias (130 con Rem) | control: 372 (111 con Rem) | E_Rem>0: obj 0, ctl 0 | omega=3 en Vhat(obj): 0, en Rem: 0 | max omega Rem: 2 | formas Rem: {35: 111, 55: 17, 77: 129} | 1.0 s
+  z=139 (60 niveles): objetivo L/r>1331: 512 instancias (159 con Rem) | control: 374 (112 con Rem) | E_Rem>0: obj 0, ctl 0 | omega=3 en Vhat(obj): 0, en Rem: 0 | max omega Rem: 2 | formas Rem: {35: 112, 55: 16, 77: 158} | 1.2 s
+  z=149 (60 niveles): objetivo L/r>1331: 887 instancias (214 con Rem) | control: 399 (118 con Rem) | E_Rem>0: obj 0, ctl 0 | omega=3 en Vhat(obj): 0, en Rem: 0 | max omega Rem: 2 | formas Rem: {35: 118, 55: 13, 77: 214} | 1.5 s
+  z=151 (60 niveles): objetivo L/r>1331: 1021 instancias (261 con Rem) | control: 404 (121 con Rem) | E_Rem>0: obj 0, ctl 0 | omega=3 en Vhat(obj): 0, en Rem: 0 | max omega Rem: 2 | formas Rem: {35: 121, 55: 15, 77: 260} | 1.4 s
+  => PASS
+Tiempo total: 12.9 s
+PASS
