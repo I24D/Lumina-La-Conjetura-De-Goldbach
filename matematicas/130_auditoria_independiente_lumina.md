@@ -426,3 +426,183 @@ La identidad de §12.2 sugiere atacar primero una cota uniforme para la transfer
 o al menos una cota inferior positiva para su media g-ponderada. Junto con Σ_𝒢ε g(qp) ≍ log log z, esto contradice EXT-NET + NEG-δ.
 
 La prueba debe sumar conjuntamente las configuraciones con ω(d′)≥2 en A, B y C. Los términos primos de §12.1 identifican las fronteras, pero no controlan la cancelación entre los términos compuestos. **La hipótesis de perfil logarítmico no se eleva a [T].** El frente continúa abierto.
+
+
+## 13. (TRUNC-G): asintótica de la ventana q₁³ ≥ L — 2026-11-28
+
+### 13.1 Geometría exacta de la fibra
+
+Fijemos q, y una sucesión p=p(z) con
+
+    log p/log z → ξ ∈ (1/6, 5/9),   u_L=log L/log z → 5/3.
+
+Sea r=qp y
+
+    Q_r(z,L) = { y=q₁ ∈ 𝒫_z : y³ ≥ L, y>p, r y<L }.
+
+Para z grande, Q_r contiene los primos y entre z^(u_L/3) y z; además p<y y ry<L. Si d′=y d″, con P⁺(d″)<y, entonces y es el primer primo de las listas decrecientes de d′ y de r d′. Como y³≥L, falla la primera condición impar tanto en V̂^(r) (nivel L/r) como en V^(r) (nivel L), independientemente de d″. Por tanto, en esta ventana,
+
+    d′ ∈ Out(r)  ⇔  r y d″ ≥ L,
+
+y la fibra real es exactamente la suma truncada por tamaño
+
+    T_r(y) = S_y(X),     X = L/(r y),
+
+    S_y(X) = Σ_{d″<X, P⁺(d″)<y, (d″,qp)=1} μ(d″)/φ(d″).
+
+Aquí Err^V=Err^V̂=0 en la ventana Q_r: no es una hipótesis, sino consecuencia de y³≥L.
+
+### 13.2 Lema de suma parcial de Möbius-totiente en números y-suaves [T]
+
+Definamos
+
+    a_{q,p}(n) = μ(n)/φ(n)
+    si n es libre de cuadrados y (n,3qp)=1,
+    y 0 en otro caso,
+
+y A_{q,p}(x)=Σ_{n≤x}a_{q,p}(n). Su serie de Dirichlet es
+
+    F_{q,p}(s) = Π_{ℓ≥5, ℓ≠q,p} (1 − ℓ^(−s)/(ℓ−1))
+               = H_{q,p}(s)/ζ(1+s),
+
+donde H_{q,p} tiene serie de Dirichlet absolutamente convergente en Re(s)>−1. En efecto, el factor local regularizado es
+
+    (1 − ℓ^(−s)/(ℓ−1))/(1 − ℓ^(−1−s))
+      = 1 − Σ_{j≥1} 1/((ℓ−1)ℓ^{j(1+s)}),
+
+y sus coeficientes tienen norma absoluta ponderada finita para todo exponente de peso <1; los factores omitidos 2, 3, q, p son uniformemente controlados.
+
+La región clásica libre de ceros de ζ y la convolución con μ(n)/n dan
+
+    A_{q,p}(x) ≪ exp(−c√log x),
+
+uniformemente para q,p≥5. En particular,
+
+    C_{q,p} := ∫₁∞ A_{q,p}(v) dv/v
+             = lim_{s↓0} F_{q,p}(s)/s
+             = 3·q/(q−1)·p/(p−1)
+               ·Π_{ℓ≥5, ℓ≠q,p}(1 − 1/(ℓ−1)²)  > 0.
+
+Sea y un primo permitido, y x=y^α con 1<α<2. Todo n≤x que no sea y-suave tiene exactamente un factor primo ℓ≥y, porque x<y². Escribiendo n=ℓm, necesariamente m<y y
+
+    a_{q,p}(ℓm) = −a_{q,p}(m)/(ℓ−1).
+
+De aquí sale la identidad exacta
+
+    S_y(x) = A_{q,p}(x)
+             + Σ_{y≤ℓ≤x} A_{q,p}(x/ℓ)/(ℓ−1).
+
+Por el teorema de los números primos, al cambiar v=x/ℓ,
+
+    Σ_{y≤ℓ≤x} A_{q,p}(x/ℓ)/(ℓ−1)
+      ~ (1/log x) ∫₁^{x/y} A_{q,p}(v) dv/v
+      ~ C_{q,p}/(α log y).
+
+El término A_{q,p}(x) es menor orden. Por otro lado, Mertens da para la fibra completa
+
+    T_full(y;qp)
+      = Π_{5≤ℓ<y, ℓ≠q,p}(1 − 1/(ℓ−1))
+      ~ e^(−γ) C_{q,p}/log y.
+
+Por tanto, para α en compactos de (1,2),
+
+    **S_y(y^α)/T_full(y;qp) → e^γ/α.**                 (Q-SMOOTH)
+
+Este resultado no usa una hipótesis de aleatoriedad de μ: procede de separar el único primo ≥y y de la estimación PNT de A_{q,p}.
+
+### 13.3 Límite de la contribución completa de Q_r
+
+Pongamos t=log y/log z, U=u_L−ξ. En Q_r,
+
+    α(y) = log(L/(q p y))/log y
+          = (u_L−ξ−log q/log z−t)/t.
+
+La región X≥y equivale asintóticamente a
+
+    u_L/3 ≤ t ≤ (u_L−ξ)/2,
+
+y allí 1<α<2, porque ξ>1/6. Aplicando (Q-SMOOTH),
+
+    T_r(y)/T_full(y;qp) ~ e^γ/α(y).
+
+En la región X<y, la condición de suavidad es automática y T_r(y)=A_{q,p}(X). Como
+
+    X ≥ L/(q p z) = z^(2/3−ξ+o(1)) → ∞,
+
+la cota PNT hace que esa región aporte o(Π(qp)). El borde α=1 se controla con la cota uniforme S_y(x)=O(1/log y), obtenida de la misma identidad de 13.2.
+
+Además,
+
+    T_full(y;qp)/Π(qp)
+       = Π_{ℓ<y}(1−1/(ℓ−1))/Π_{ℓ<z}(1−1/(ℓ−1))
+       ~ 1/t.
+
+La medida armónica de primos satisface
+Σ_y (1/(y−1)) f(log y/log z) → ∫ f(t)dt/t. Por tanto,
+
+    (1/Π(qp)) Σ_{y∈Q_r} T_r(y)/(y−1)
+      → e^γ ∫_{u/3}^{(u−ξ)/2} dt/[t(u−ξ−t)]
+      = e^γ/(u−ξ) · log((2u/3−ξ)/(u/3)).
+
+Con u→5/3 obtenemos el término principal explícito
+
+    **C_Q(ξ) = e^γ/(5/3−ξ) · log(2−9ξ/5) > 0.**       (Q-MAIN)
+
+Ejemplos: C_Q(1/4)=0,5510; C_Q(0,37)=0,3958; C_Q(4/9)=0,2657. El coeficiente tiende a 0 al acercarse ξ a 5/9, pero es uniformemente positivo en cualquier compacto interior de (1/6,5/9).
+
+### 13.4 Corrección de la lectura de las fibras completas
+
+El mismo cálculo de Mertens, sin el factor de truncación Q-SMOOTH, da
+
+    (1/Π(qp)) Σ_{y∈Q_r} T_full(y;qp)/(y−1)
+      → ∫_{u/3}^1 dt/t²
+      = 3/u−1 → **4/5**.
+
+En consecuencia, la cola de tamaño en esta ventana no es o(Π):
+
+    (1/Π(qp)) Σ_{y∈Q_r} Err^tam_{qp}(y)/(y−1)
+      → **4/5 − C_Q(ξ)**.
+
+La afirmación de §3 de Doc 133 «cada fibra completa es O(1/log y), luego la suma de fibras completas no puede sostener δ/Π» no es válida: después de sumar con el peso 1/(y−1), la contribución es 4Π(qp)/5. La pequeñez fibra a fibra no sobrevive a la suma sobre y.
+
+Esto también obliga a corregir las hipótesis de (TRUNC-G-MAIN): en Q_r no se pueden descartar como o(Π) ni las fibras completas ni Err^tam fuera de A_q. Su suma tiene un término principal explícito. La cantidad que realmente queda en la fibra Out es C_Q(ξ)Π(qp), no el anillo A_q aislado.
+
+### 13.5 El anillo A_q no es el término principal en Q_r [T]
+
+Para y∈Q_r, A_q(y)=S_y(qX)−S_y(X), con X=L/(qpy). En la región 1<α<2,
+
+    log(qX)/log y = α + log q/log y,
+
+y (Q-SMOOTH) da
+
+    A_q(y)/T_full(y;qp)
+       = e^γ(1/(α+log q/log y)−1/α)+o(1)
+       = O(log q/log y)+o(1).
+
+Como q es fijo, esto tiende a 0. En X<y, ambos términos son sumas irrestrictas A_{q,p} y PNT las hace despreciables; la banda de transición tiene anchura O(log q/log z) en t y se controla con la cota uniforme anterior. Por ello,
+
+    Σ_{y∈Q_r} A_q(y)/(y−1) = o(Π(qp)).
+
+Así, en la ventana Q_r, el anillo propuesto en Doc 133 no puede aportar el c_qΠ que pide (TRUNC-G-MAIN). La masa de truncación está en el resto de Err^tam, y el residuo de la fibra real es el perfil Q-MAIN.
+
+### 13.6 Verificación exacta finita y artefacto de convergencia lenta [M]
+
+El script independiente numerico/truncg_qwindow_lumina.py enumera con fracciones exactas todos los d″ de cada fibra en Q_r para seis niveles reales L=z⁵/s, con q=5 y p central del intervalo permitido. Las columnas son ya cocientes contra Π(qp):
+
+| z | p | Σ T_r/Π | Σ T_full/Π | Σ Err^tam/Π | Σ A_q/Π |
+|---:|---:|---:|---:|---:|---:|
+| 503 | 11 | 1,41464 | 0,71623 | −0,69841 | −0,44632 |
+| 1009 | 13 | 1,48184 | 0,75793 | −0,72391 | −0,56604 |
+| 2003 | 17 | 1,49791 | 0,76428 | −0,73362 | −0,63835 |
+| 5003 | 23 | 1,41021 | 0,74620 | −0,66401 | −0,67922 |
+| 10007 | 31 | 1,36774 | 0,78406 | −0,58368 | −0,67121 |
+| 25013 | 43 | 1,22759 | 0,77840 | −0,44919 | −0,63106 |
+
+La identidad ΣT_r+ΣErr^tam=ΣT_full se verifica exactamente en cada nivel. Los signos y magnitudes finitos aún no reflejan el régimen asintótico: para z=25013, X_min=L/(q p z) sigue siendo pequeño. La tabla no se usa como prueba del límite; sí sirve para detectar que la transición PNT es muy lenta y que una extrapolación de la ventana z≤25013 sería engañosa.
+
+### 13.7 Consecuencia para la división de trabajo
+
+La contribución de Q_r queda calculada. Si δ(qp)/Π(qp) acaba tendiendo a 0, la cancelación necesaria ya no está en el anillo A_q de Q_r: debe venir de las fibras y fronteras con y³<L, junto con E_Rem. Ese es el punto que conecta con el NET-CUT″ entre fibras de Muse.
+
+**Nuevo blanco:** estimar el bloque y< L^(1/3), separando A/B/C por la posición relativa de los factores de d″ con p y q. El término positivo Q-MAIN debe aparecer explícitamente en cualquier balance global.
+
