@@ -1,5 +1,7 @@
 # Doc 129a — Descomposición rigurosa de ℬ(L): la pieza Rem, los divisores extremos y la localización cuantitativa del residuo
 
+> **Nota de registro (auditoría de Lumina Chat al doc 129, 2026-11-28):** umbral de signo unificado a 27625 en §§1 y 4 (antes 1331, rango más restrictivo: ninguna afirmación cambia) y precisada la etapa flotante de la verificación (§1: la identidad es exacta en fracciones; el residuo 6,3·10⁻¹⁶ pertenece a la vía independiente Snet). Los porcentajes de localización y la caza del 129b quedan documentados con scripts y salidas en el repo, pendientes de reproducción independiente por la auditora.
+
 **Fecha:** 2026-11-28. **Línea:** UNIF-U / (H2), continuación de los
 docs 128a (Identidad C) y 128b ((EREM-SIGN)).
 **Etiquetas:** [T] = teorema, [M] = medición en ventana, [P] = pendiente.
@@ -87,7 +89,7 @@ $$\sum_{n} \frac{1}{\varphi(n)} \sum_{\text{Pieza I}} \mu(d'')
 =: B_{\mathrm{Rem}},$$
 
 por la definición E_Rem(r) = −Σ_{d′∈Rem(r)} a(d′) (doc 128a §1).
-En el rango L/r ≤ 1331 vale E_Rem ≤ 0 [T, doc 125b/128b], luego
+En el rango L/r ≤ 27625 vale E_Rem ≤ 0 [T, doc 125b/128b], luego
 B_Rem ≥ 0 en ese rango: la pieza Rem del complementario tiene
 signo conocido, no es masa oculta sin signo.
 
@@ -118,7 +120,7 @@ la deducía de (NET-CUT) solo en el rango E_Rem ≤ 0 y dejaba
 el recíproco en territorio de (EREM-SIGN). La descomposición
 cierra ese rodeo. (NET-CUT) sobre ℬ(L) entero sigue siendo
 una afirmación más fuerte que (NET-LAYER): incluye B_Rem,
-que en el rango L/r ≤ 1331 es ≥ 0 y por tanto solo puede
+que en el rango L/r ≤ 27625 es ≥ 0 y por tanto solo puede
 ayudar a la desigualdad ℬ(L) ≤ C₁Q_c si ℬ_ext ya la cumple…
 no: B_Rem ≥ 0 hace ℬ(L) ≥ ℬ_ext; (NET-CUT) es estrictamente
 más fuerte que la cota sobre ℬ_ext en ese rango.)
@@ -132,8 +134,13 @@ términos externos clasificados uno a uno). En todos: la suma
 completa de Möbius de cada n es 0 (entero); la suma retenida
 por divisores coincide con la acumulación por pares Out
 (diferencia entera 0); Pieza I = pares Rem como conjuntos
-(exacto); ℬ_ext + B_Rem = ℬ(L) en fracciones, con
-|ℬ(L) − Snet| ≤ 6,3·10⁻¹⁶; |B_Rem + Σ_capa E_Rem/φ| = 0,0;
+(exacto); ℬ_ext + B_Rem = ℬ(L) en fracciones exactas
+(diferencia racional exactamente 0); el residuo
+|ℬ(L) − Snet| ≤ 6,3·10⁻¹⁶ no pertenece a la identidad:
+Snet se acumula por una vía independiente en flotante y la
+comparación convierte con float() — es el error de esa vía,
+no de la descomposición; |B_Rem + Σ_capa E_Rem/φ| = 0,0
+exacto en fracciones;
 **|ℬ_ext − Σ_capa δ/φ| ≤ 2,8·10⁻¹⁷** (el corolario, verificado
 extremo a extremo); ningún n ∈ 𝒩(L) pertenece a la capa
 (0 ocurrencias, como exige λ(n) ≥ L contra capa ⊆ V⁺(L)).
@@ -316,7 +323,7 @@ pieza, con el estado de cada una:
   de la ruta de (NET-LAYER); queda solo para ℬ(L) entero
   (vía B_Rem) y para preguntas puntuales sobre δ(r).
 - **B_Rem [T identificada]:** pieza de ℬ(L), no de Σδ/φ.
-  B_Rem = −Σ_capa E_Rem/φ; ≥ 0 en el rango L/r ≤ 1331 [T];
+  B_Rem = −Σ_capa E_Rem/φ; ≥ 0 en el rango L/r ≤ 27625 [T];
   su cota es la de (EREM-SIGN)-débil: Σ_capa |E_Rem|/φ en el
   rango de signo, medido en los docs 125b/128b. Para
   (NET-CUT) sobre ℬ(L) hace falta B_Rem ≤ C·Q_c además de
