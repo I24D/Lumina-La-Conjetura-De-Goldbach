@@ -637,3 +637,18 @@ Los dos factores conductores p y q también tienen sus propias condiciones de fr
 
 En la ventana Q_r de §13, q₁>p y q₁³≥L. La primera condición falla ya en q₁ tanto en V como en V̂; por eso el corte V̂ no produce un error adicional allí. El problema de V̂ está en las fibras con q₁³<L y debe formularse mediante el bloque B y las dos fronteras, no como «q en cabeza».
 
+
+
+### 14.1 Contraste exacto por paridad de B [M]
+
+La enumeración exacta de Out(r), agrupada por la paridad de ω(B), muestra dónde se concentra el negativo de las fibras con q₁³<L. Valores normalizados por Π(qp):
+
+| z | p | Q_r: ω(B) par | Q_r: ω(B) impar | q₁³<L: ω(B) par | q₁³<L: ω(B) impar |
+|---:|---:|---:|---:|---:|---:|
+| 1009 | 13 | +1,73217 | −0,25033 | −0,12172 | −0,20179 |
+| 5003 | 23 | +2,12472 | −0,71451 | −0,11926 | −0,36491 |
+| 10007 | 31 | +2,38674 | −1,01899 | −0,02650 | −0,38446 |
+| 25013 | 43 | +2,62414 | −1,39655 | +0,03154 | −0,40802 |
+
+Las dos primeras columnas suman la contribución positiva de Q_r; las dos últimas, la contribución negativa de las fibras inferiores. En el rango medido, el término negativo inferior está cargado casi enteramente por ω(B) impar. Esto concuerda con que B sea el único bloque cuya paridad cambia al insertar p y q, pero sigue siendo [M]: no demuestra una identidad asintótica ni una cota uniforme.
+
