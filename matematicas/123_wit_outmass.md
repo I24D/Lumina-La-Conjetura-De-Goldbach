@@ -1,5 +1,7 @@
 # Doc 123 — (WIT) refutado con contraejemplos y reemplazado por la familia (POS); (OUT-MASS) reducida: la parte con signo es una identidad y el término dominante es una suma exacta sobre primos
 
+**Errata integrada (doc 131, 2026-11-28): ver 131_pnear_negdelta.md.**
+
 **Fecha:** 2026-11-28. **Línea:** UNIF-U / (H2).
 **Documentos de prueba (este doc es la síntesis):** `123a_wit.md` (script PASS, K0–K3, 10,4 s), `123b_outmass.md` (script PASS, K0–K4, 91,1 s).
 **Etiquetas:** [T] = teorema, [M] = medición/verificación numérica, [P] = pendiente.
@@ -33,7 +35,7 @@ Inventario de (H2) tras este doc: **(FC-2), (NET-LAYER) + (P-MASS)** [los dos re
 
 M_near = Σ_{q ∈ 𝒬(p₀)} 1/(q−1), con 𝒬(p₀) = {q primo: q > p₀, q³ ≥ L, p₀·q < L},
 
-reproducida sin discrepancias (p. ej. 0,4159 = la suma sobre los 7 primos de 𝒬 en el marco (37, 1286, 7)). La constante global C(z) oscila en [0,196; 0,315] para 37 ≤ z ≤ 71, sin tendencia de crecimiento, con máximos siempre en niveles u_L ≈ 2.
+reproducida sin discrepancias (p. ej. 0,4159 = la suma sobre los 7 primos de 𝒬 en el marco (37, 1286, 7)). La constante global C(z) oscila en [0,196; 0,315] para 37 ≤ z ≤ 71, sin tendencia de crecimiento, con máximos siempre en niveles u_L ≈ 2. Precisión de alcance (doc 131): esto describe los niveles medidos (los 4 capados cercanos a u_L = 2 más el nivel grande); en el marco completo el neto alcanza 0,27–0,39·Q_c y SM/Q_c crece hasta 1,22 a z = 151.
 
 **Los residuos mínimos, por ruta** [P]. Ruta puntual: la cota M(r) ≤ (B_r − Π(r))/2 es [T] pero insuficiente, y deja **(LAYER-COUNT)**. Ruta exacta: deja **(PRIME-WINDOW)** — acotar la suma sobre capas de las sumas de ventana Σ_{q ∈ 𝒬(p₀)} 1/(q−1) — más tres restos menores (R1–R3). Los tres caminos terminan en sumas de Mertens sobre conjuntos delgados: ese es el obstáculo exacto de (OUT-MASS), ya sin niebla alrededor.
 

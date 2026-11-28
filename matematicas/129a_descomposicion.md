@@ -1,5 +1,7 @@
 # Doc 129a — Descomposición rigurosa de ℬ(L): la pieza Rem, los divisores extremos y la localización cuantitativa del residuo
 
+**Errata integrada (doc 131, 2026-11-28): ver 131_pnear_negdelta.md.**
+
 > **Nota de registro (auditoría de Lumina Chat al doc 129, 2026-11-28):** umbral de signo unificado a 27625 en §§1 y 4 (antes 1331, rango más restrictivo: ninguna afirmación cambia) y precisada la etapa flotante de la verificación (§1: la identidad es exacta en fracciones; el residuo 6,3·10⁻¹⁶ pertenece a la vía independiente Snet). Los porcentajes de localización y la caza del 129b quedan documentados con scripts y salidas en el repo, pendientes de reproducción independiente por la auditora.
 
 **Fecha:** 2026-11-28. **Línea:** UNIF-U / (H2), continuación de los
@@ -146,7 +148,11 @@ extremo a extremo); ningún n ∈ 𝒩(L) pertenece a la capa
 (0 ocurrencias, como exige λ(n) ≥ L contra capa ⊆ V⁺(L)).
 
 Valores por nivel (en unidades de Q_c): ℬ = ℬ_ext coincide
-con el neto del doc 128a (0,0376–0,0933 en niveles capados);
+con el neto del doc 128a (0,0376–0,0933 en niveles capados
+— precisión de alcance, doc 131: máximo sobre los niveles
+capados medidos; en el marco completo el neto alcanza
+0,27–0,39·Q_c; la misma precisión aplica a la cifra 0,093
+citada más abajo);
 B_Rem/Q_c = 0 en todos los niveles salvo z = 61, L = 3926 y
 L = 4214, donde vale 0,0102 — exactamente los niveles donde
 Rem ≠ ∅ (cf. el contraejemplo Rem(11) = {35} del doc 127 a

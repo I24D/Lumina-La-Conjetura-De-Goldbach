@@ -1,6 +1,7 @@
 # Doc 128a — La ruta con signo: identidad exacta de M − P por familias, los dos cortes de la cancelación de Möbius, y medición del neto
 
 **Errata integrada (doc 129, 2026-11-28): ver 129b_errata128.md.**
+**Errata integrada (doc 131, 2026-11-28): ver 131_pnear_negdelta.md.**
 
 **Fecha:** 2026-11-28. **Línea:** UNIF-U / (H2), continuación de los
 docs 122a, 123b, 125 y 127.
@@ -40,7 +41,10 @@ obstáculo exacto que queda, reformulado como **(NET-CUT)**
 descomposición]. En ventana extendida (z ≤ 83) el neto vale
 ≤ 0,093·Q_c en su peor nivel, estable mientras el absoluto
 crece (0,3342 en z = 83): apoyo [M] para (NET-LAYER) con
-C₁ ~ 0,1, sin demostración.
+C₁ ~ 0,1, sin demostración. Precisión de alcance (doc 131):
+el 0,093 — y el 0,0670 de z = 83 en la §4 — es el máximo
+sobre los niveles capados medidos; en el marco completo el
+neto alcanza 0,27–0,39·Q_c (doc 131).
 
 ## 1. Identidades exactas a nivel de conductor [T]
 
@@ -95,7 +99,9 @@ suma sobre primos individuales; P no tiene pieza ω = 1
 conductores primos es una doble suma sobre pares
 q₁q₂ ∈ Near de 1/((q₁−1)(q₂−1)) sobre la región de
 Nathanson λ(q₁q₂) ≥ L/p₀, λ(p₀q₁q₂) ≥ L, p₀q₁q₂ < L [T como
-caracterización]. No existe biyección ni emparejamiento
+caracterización]. Precisión (doc 131): esta caracterización
+por pares vale mientras L/p₀ < 5005, es decir z ≤ 292 en
+la capa; para z mayores entran cuádruples en P_near. No existe biyección ni emparejamiento
 término a término entre 𝒬(p₀) y esa región de pares: la
 cancelación del término dominante, si ocurre, es agregada,
 no por parejas. La identidad exacta existe (A y B); el
