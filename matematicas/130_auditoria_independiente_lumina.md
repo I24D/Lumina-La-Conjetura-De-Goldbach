@@ -113,7 +113,7 @@ La forma completa correcta del problema sigue siendo NET-CUT″: controlar la su
 
 ### 130a
 
-- Ejecuté el script original 130a_reagrupacion.py en la PC LUMINA. K1–K4 pasan en 13 de los 15 niveles; los dos últimos niveles z=61 seguían ejecutándose al cerrar esta nota. No declaro finalizada la corrida completa.
+- Ejecuté el script original 130a_reagrupacion.py en la PC LUMINA. K1–K4 pasan en 14 de los 15 niveles; el último nivel z=61 seguía ejecutándose al cerrar esta nota. No declaro finalizada la corrida completa.
 - Comparé la clasificación flotante de κ con las desigualdades enteras exactas en z=37, L=1286 (12 354 pares) y z=53, L=2585 (1 508 650 pares): cero discrepancias para κ=3/2, 2, 4 en ambos niveles.
 - Aun así, el script original usa math.log, z**du y rho1 flotante para seleccionar EXT-FAR. K1 verifica la reagrupación exacta de la selección obtenida, no que la selección flotante sea idéntica a la definición real en todos los niveles. Conviene sustituirla por comparaciones enteras:
   - para κ=a/b, rho<1/κ equivale a a*r′*λ(d″)<b*L;
