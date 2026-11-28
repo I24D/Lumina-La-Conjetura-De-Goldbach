@@ -343,3 +343,86 @@ El blanco preciso es demostrar o refutar una de estas dos alternativas:
 2. **Escape:** esa media tiende a cero, con tasa suficiente — la cota derivada exige O(1/log log z) —, lo que deja viva la pareja.
 
 La medición actual no decide entre ambas. El resultado más útil hasta ahora es que, en la rebanada q=5, δ/Π permanece positivo y E cancela una fracción grande del exceso del modelo. La generalización uniforme cuando q crece con z sigue sin prueba. **EXT-NET y NEG-δ permanecen [P]; Goldbach sigue abierta.**
+
+
+## 12. Estructura exacta de un conductor q·p y perfil experimental — 2026-11-28
+
+### 12.1 Lema de los términos d′ primos [T]
+
+En la subfamilia 𝒢_ε de §11.2, escribamos
+a = log(q)/log(z), b = log(p)/log(z), con a≤1/6 y 1/6+ε < b < 4/9, y u_L→5/3. Para todo primo permitido t distinto de q,p,
+
+    q p t ∈ V⁺(L)  ⇔  t³ < L.
+
+**Prueba.** Si t>p, la factorización de qpt es (t,p,q); sus únicas condiciones impares son t³<L y t p q³<L. La segunda es automática porque
+u_L/3 + b + 3a ≤ 5/9 + 4/9 + 1/2 = 3/2 < 5/3.
+Si q<t<p, la factorización es (p,t,q); p³<L y p t q³<L son automáticas porque 2b+3a ≤ 8/9+1/2 < 5/3.
+Si t<q, la factorización es (p,q,t); p³<L y p q t³<L son automáticas porque b+4a ≤ 4/9+2/3 < 5/3.
+En los tres casos el tamaño qpt<L. Si t³≥L, necesariamente t>p (p<z^(4/9)<L^(1/3)) y falla la primera condición. ∎
+
+Para el soporte modelo, λ(t)=t³, luego
+
+    t ∈ Vhat^(qp) ⇔ qp t³ < L ⇔ t < (L/(qp))^(1/3) = z^(u_r/3).
+
+Por tanto, el término de un primo t:
+- pertenece a Add = V^(qp)\\Vhat^(qp) exactamente cuando z^(u_r/3) ≤ t < z^(u_L/3);
+- pertenece a Out = (V^(qp) ∪ Vhat^(qp))ᶜ exactamente cuando z^(u_L/3) ≤ t < z.
+
+Con a(t)=−1/(t−1), sus contribuciones son
+
+    E_Add^(1)(qp) = −Σ_{z^(u_r/3)≤t<z^(u_L/3)} 1/(t−1)
+                  = −log(u_L/u_r) + o(1),
+
+    M_Out^(1)(qp) =  Σ_{z^(u_L/3)≤t<z} 1/(t−1)
+                  =  log(3/u_L) + o(1),
+
+por Mertens. Son piezas exactas de E_Add y M, respectivamente; **no son por sí solas δ/Π**, porque las contribuciones con ω(d′)≥2 y la normalización por Π siguen interviniendo.
+
+### 12.2 Reagrupación exacta por tres intervalos de primos [T]
+
+Para cualquier d′ coprimo con qp, factorícese de forma única
+
+    d′ = A B C,
+    A: primos ℓ>p;  B: q<ℓ<p;  C: ℓ<q.
+
+La factorización decreciente de qp d′ queda ordenada por bloques:
+
+    A↓, p, B↓, q, C↓.
+
+Esto da la descripción exacta de la diferencia entre V^(qp) y Vhat^(qp):
+
+- **Bloque A:** posiciones y productos parciales coinciden con los de d′; el modelo usa nivel L/(pq), mientras el soporte real usa L. Las condiciones reales son más débiles por el factor pq.
+- **Bloque B:** insertar p desplaza las posiciones una unidad; insertar q queda después de B. La paridad de las condiciones se invierte y, cuando la condición real está activa, su producto parcial gana p pero no q: la diferencia de umbral es el factor q.
+- **Bloque C:** insertar p y q desplaza las posiciones dos unidades y multiplica el producto parcial por pq. La paridad se conserva y la condición real coincide exactamente con la condición del modelo a nivel L/(pq).
+- **p y q:** introducen dos condiciones de frontera cuya activación depende de ω(A) y ω(A)+ω(B).
+
+La condición de tamaño qpABC<L coincide exactamente con ABC<L/(pq) del modelo. Por tanto, el único bloque con inversión de paridad es B=(q,p); A y C conservan la paridad, aunque A cambia de umbral. La suma δ(qp) queda reducida a un problema de transferencia de paridad a través de B, con dos fronteras. Esta es una reindexación exacta; todavía no es una evaluación asintótica.
+
+### 12.3 Perfil experimental de la rebanada q=5 [M]
+
+Para p con 1/6 < x_p < 4/9, el filtro de PC produce:
+
+| z | Número de p | Media g-ponderada δ/Π | Media del perfil log((5/9)/x_p) |
+|---:|---:|---:|---:|
+| 1009 | 5 | 0,52319 (exacta) | 0,49517 |
+| 10007 | 14 | 0,67278 (flotante) | 0,64473 |
+| 25013 | 21 | 0,72316 (flotante) | 0,68766 |
+
+El promedio continuo que predice Mertens para ese perfil es
+
+    ½·(log²(10/3) − log²(5/4)) / log(8/3) = 0,71356.
+
+En z=25013, la media medida 0,72316 está cerca de 0,71356. Para la misma subfamilia, el mínimo medido δ/Π es 0,2842. El ajuste puntual δ/Π ≈ log((5/9)/x_p) es solo una **conjetura de perfil**: hay desviaciones individuales y no se ha demostrado uniformidad.
+
+Como contraste, sobre todos los conductores con exactamente dos factores primos y x_p∈(1/6,5/9), la media g-ponderada medida es 0,61835 (7 conductores) en z=1009, 0,66939 (51) en z=10007 y 0,71936 (107) en z=25013. El crecimiento es evidencia [M], no límite.
+
+### 12.4 El siguiente lema que merece el esfuerzo
+
+La identidad de §12.2 sugiere atacar primero una cota uniforme para la transferencia de paridad en B=(q,p), no una cota global de E para todo r. Un objetivo suficiente sería demostrar, para algún c_ε>0,
+
+    δ(qp)/Π(qp) ≥ c_ε
+    para q≤z^(1/6), z^(1/6+ε)<p<z^(4/9),
+
+o al menos una cota inferior positiva para su media g-ponderada. Junto con Σ_𝒢ε g(qp) ≍ log log z, esto contradice EXT-NET + NEG-δ.
+
+La prueba debe sumar conjuntamente las configuraciones con ω(d′)≥2 en A, B y C. Los términos primos de §12.1 identifican las fronteras, pero no controlan la cancelación entre los términos compuestos. **La hipótesis de perfil logarítmico no se eleva a [T].** El frente continúa abierto.
