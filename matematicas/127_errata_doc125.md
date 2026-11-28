@@ -5,10 +5,11 @@
 **Estado:** errata verificada; no es una demostración de Goldbach.
 **Base:** doc 125 (125a_prime_window.md, 125b_erem_pos.md y sus
 scripts) y doc 126 (auditoría adversarial de LUMINA Chat,
-126_auditoria_lumina.md). Cada corrección se verificó contra el
+126_auditoria_adversarial_doc125.md). Cada corrección se verificó contra el
 texto del 126 y contra los docs/scripts 125 antes de aceptarla.
 **Reproducibilidad:** script `127_reparaciones.py`, salida
-`salida_doc127_local.txt`: chequeos R1–R5.
+`salida_doc127_local.txt` (en el repo:
+`numerico/resultados/salida_doc127.txt`): chequeos R1–R5.
 
 Etiquetas: [T] = analítico; [M] = medición/enumeración;
 [P] = pendiente.
@@ -334,3 +335,5 @@ doc 115, (DIST-𝒟) + (H2) ⇒ UNIF-U-COND, no se toca.
 **Goldbach sigue abierto.** Este doc corrige la escritura y
 la reproducibilidad del 125; no demuestra ningún residuo
 nuevo ni la conjetura.
+
+Addendum (2026-11-28): erratas integradas en los archivos originales (125a, 125b y su script) a petición de la auditoría; referencias documentales corregidas.

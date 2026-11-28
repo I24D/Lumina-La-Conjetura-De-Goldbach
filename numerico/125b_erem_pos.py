@@ -265,6 +265,8 @@ def check_K3():
           % (sup_bad[:3], eq == [11], not mono_bad))
     ok &= not sup_bad and eq == [11] and not mono_bad
     # barrido de candidatos c: libres de cuadrados, primos >= 5
+    # (reparado segun doc 127: el `break` conjunto mataba la
+    # recursion en p=2 y el barrido era vacuo)
     def sqfree_cs(B):
         out = []
 
@@ -272,14 +274,18 @@ def check_K3():
             if cur >= 5:
                 out.append(cur)
             for p in pr:
-                if p < start or cur * p >= B:
+                if p < start:
+                    continue
+                if cur * p >= B:
                     break
-                if p >= 5:
-                    rec(p + 1, cur * p)
+                rec(p + 1, cur * p)
         rec(5, 1)
         return out
+    cands = sqfree_cs(125)
+    print("  barrido reparado: %d candidatos c<125 libres de"
+          " cuadrados con primos >= 5" % len(cands))
     alive = []
-    for c in sqfree_cs(125):
+    for c in cands:
         if c in (1, 5, 7):
             continue
         fac = [p for p in pr if p <= c and c % p == 0]

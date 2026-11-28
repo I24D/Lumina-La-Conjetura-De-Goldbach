@@ -1,5 +1,7 @@
 # Doc 125a — (PRIME-WINDOW): la doble suma de Mertens tiene término principal constante y Q_c decae — refutación asintótica en el régimen u_L ≈ 2
 
+**ERRATA INTEGRADA (doc 127, 2026-11-28): dominio de la fórmula PW restringido a 3/2 < u_L < 9/4; constante de Mertens M′ corregida en +2/3; signo de ε_Π corregido en §3. Veredictos sin cambios.**
+
 **Fecha:** 2026-11-28. **Línea:** UNIF-U / (H2), continuación de los docs 122a/123b.
 **Documento hermano:** 125b (línea paralela); esta sección es autocontenida.
 **Etiquetas:** [T] = teorema, [M] = medición en ventana, [P] = pendiente.
@@ -83,12 +85,13 @@ conjunto permitido, que es el extremo que manda (L/p₀ ≥ z
 siempre en la capa).
 
 **Mertens.** S(x) = log log x + M′ + E(x) con E(x) → 0, donde
-M′ = M − 3/2 + Σ_{q ≥ 5} 1/(q(q−1)): en efecto,
+M′ = M − 5/6 + Σ_{p ≥ 5} 1/(p(p−1)): en efecto,
 Σ_{p < x} 1/p = log log x + M + O(1/log x) (Mertens II; el error
 O(1/log x) se sigue de Σ_{p≤x} (log p)/p = log x + O(1), fuerza
 Chebyshev, por sumación parcial), 1/(q−1) = 1/q + 1/(q(q−1))
 con Σ 1/(q(q−1)) absolutamente convergente (cola
-O(1/(x log x))), y quitar los primos 2 y 3 resta 1 + 1/2.
+O(1/(x log x))), y quitar los primos 2 y 3 de Σ 1/p resta
+1/2 + 1/3 = 5/6.
 Basta esta forma clásica — de hecho basta E(x) = o(1) — para
 todo lo que sigue; ninguna forma fuerte de Mertens hace falta.
 Con ella:
@@ -108,13 +111,13 @@ Lo que decide el veredicto no es ΔE sino el término principal.
 **La suma externa también es Mertens [T].** Los p₀ de capa₁(L)
 son los primos permitidos en (L z^{−3/2}, min(L^{1/3}, L z^{−1})]
 que además cumplen Π(p₀) < 1/2 y no degeneración. Para
-u_L ∈ (3/2, 3) el extremo superior es L^{1/3} y
+3/2 < u_L < 9/4 el extremo superior es L^{1/3} y
 
 $$\sum_{p_0 \in \mathrm{capa}_1(L)} \frac{1}{p_0-1}
 \;=\; S\!\left(L^{1/3}\right) - S\!\left(L z^{-3/2}\right)
-\;+\; \varepsilon_\Pi
+\;-\; \varepsilon_\Pi
 \;=\; \log\frac{u_L/3}{\,u_L - 3/2\,} \;+\; \Delta E'
-\;+\; \varepsilon_\Pi,$$
+\;-\; \varepsilon_\Pi,$$
 
 donde ε_Π ≥ 0 es la masa de los primos excluidos solo por
 Π(p₀) ≥ 1/2 o degeneración: ε_Π = 0 en toda la ventana medida
@@ -124,7 +127,7 @@ tamaño de Π]. Como M_near⁽¹⁾ no depende de p₀ (§2):
 
 $$PW(L) \;=\; \log\frac{3}{u_L}\;\cdot\;
 \log\frac{u_L/3}{\,u_L-3/2\,} \;+\; O\!\left(\tfrac{1}{\log z}\right)
-\qquad [T],\quad u_L \in (3/2,\,3)\ \text{fijo}.$$
+\qquad [T],\quad u_L \in (3/2,\,9/4)\ \text{fijo}.$$
 
 En el régimen de los marcos, u_L ≈ 2: PW → log(3/2)·log(4/3)
 = 0,4055 · 0,2877 = **0,1167**, una constante positiva. Los p₀
@@ -142,7 +145,7 @@ absolutamente sumable y Σ_{p<z} 1/(p−1) = log log z + M₁ + o(1).
 Luego **Q_c(z) ~ c_Q/log z** con c_Q > 0 (la §4 mide
 Q_c(z)·log z → c_Q ≈ 1,7 en ventana).
 
-**Conclusión [T].** En cualquier nivel con u_L ∈ (3/2, 3)
+**Conclusión [T].** En cualquier nivel con 3/2 < u_L < 9/4
 fijo — en particular los niveles u_L ≈ 2 que los marcos de la
 serie incluyen para todo z y donde se alcanzan los máximos
 medidos de SM/Q_c (doc 123b §3) —
@@ -174,8 +177,9 @@ doc 123b §2 — queda intacta, así como la ruta puntual
 medido tampoco crecía: 0,45–0,82; su comparación es contra
 Q_c con la cota puntual B_r/2, y su estatus tras este doc es
 el de siguiente frente, no el de corolario). Fuera del régimen
-u_L ∈ (3/2, 3): si u_L → 3 el factor log(3/u_L) → 0 y el
-análisis cambia; los marcos no viven ahí.
+3/2 < u_L < 9/4: para u_L ≥ 9/4 el intervalo de primos de la
+suma externa es vacío — no hay capa₁ con las dos condiciones
+y no hay fórmula que extender; los marcos no viven ahí.
 
 ## 4. Medición de control [M]
 

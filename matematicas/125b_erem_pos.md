@@ -1,5 +1,7 @@
 # Doc 125b — E_Rem = 0: demostración parcial (sub-rango L/r ≤ 343) y el residuo exacto; cierre del estrato 5 vía (POS); errata del doc 123
 
+**ERRATA INTEGRADA (doc 127, 2026-11-28): el chequeo K3 original era vacuo; reparado y re-ejecutado (37 candidatos, sin violaciones). E_Rem: veredicto y rescate de signo sin cambios.**
+
 **Fecha:** 2026-11-28. **Línea:** UNIF-U / (H2), continuación de los
 docs 120a/122a (E_Rem), 123a ((POS)) y 123b (concentración).
 **Script:** `125b_erem_pos.py` (stdlib; importa la maquinaria de
