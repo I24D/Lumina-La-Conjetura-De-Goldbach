@@ -71,7 +71,7 @@ def check(z, L, s):
     assert independent == prefix_value/qc
     print(f"z={z} L={L} s={s} V={nv} capa={nc} "
           f"prefixes={prefixes} active={active} "
-          f"ratio={float(independent):.12f} exact={independent} PASS",
+          f"ratio={float(independent):.12f} exact_fraction_equality=PASS",
           flush=True)
 
 
