@@ -73,6 +73,23 @@ como n = r·d′ con r ∈ capa(L), d′ ∈ lados(r), gcd(r, d′) = 1;
   EXT-EXT = Σ_{r ∈ capa} (2/φ(r)) · W(r),
   W(r) := Σ_{d′ ∈ lados(r), μ(d′) = μ(r), λ(r·d′) ≥ L} 1/φ(d′).
 
+**Corrección integrada (doc 132, 2026-11-28).** La
+igualdad anterior, tal como está impresa, es FALSA
+(auditoría de Lumina Chat, verificada al dígito): la
+generación n = r·d′ no es única — lados(r) contiene todo
+d′ coprimo con r — y un n con varios divisores de capa
+admisibles se cuenta varias veces (en z = 53, L = 2585:
+suma por W(r) = 0,6304313·Q_c contra EXT-EXT =
+0,5985623·Q_c por n únicos; sobreconteo 0,0318690·Q_c).
+La factorización correcta [T] usa la fibra corregida
+W̃(r) := Σ_{d′ ∈ lados(r), μ(d′) = μ(r), λ(r·d′) ≥ L}
+(1/m(r·d′))·(1/φ(d′)), con m(n) = número de divisores de
+capa admisibles de n: EXT-EXT = Σ_r (2/φ(r))·W̃(r),
+verificada exacta en ese nivel (doc 132 §3). W̃(r) ≤ W(r).
+El punto resistente (i) de la §4 se lee con W̃(r). Las
+mediciones de este doc no usan la factorización y no se
+ven afectadas.
+
 **El mayorante de conteo no cierra.** Quitar la condición
 de signo (y conservar λ ≥ L) da el mayorante FULL :=
 Σ_{n ∈ 𝒩(L)} 2/φ(n) ≥ EXT-EXT, computable por nivel.
@@ -105,9 +122,9 @@ la cota del defecto ES probar la cancelación conjunta —
 es decir, (EXT-NET) — y la única ruta visible pasa por la
 reagrupación por d″ (doc 130a, en paralelo), no por cotas
 pieza a pieza. Sin asumirla, el veredicto de esta sección
-es cota parcial: formas cerradas y factorización [T],
-mayorante de conteo refutado como ruta [M], y el término
-resistente F(L) identificado.
+es cota parcial: formas cerradas y factorización [T]
+(corregida, doc 132), mayorante de conteo refutado como
+ruta [M], y el término resistente F(L) identificado.
 
 ## 3. Caza de contraejemplos [M]
 
@@ -162,7 +179,8 @@ da 0,0096. No hay nivel patológico en el rango corrido.
   la masa vive en ω ≤ 4 [M, z = 97].
 - El término exacto que se resiste es doble y está
   nombrado en la §2: (i) la estimación de Mertens
-  uniforme en r de la fibra signada W(r) sobre lados(r);
+  uniforme en r de la fibra signada corregida W̃(r)
+  sobre lados(r) (§2, corrección del doc 132);
   (ii) la suma con signo F(L) de la pieza lejana de
   ℬ_ext^{ne} (lado de conductores grandes, d″ pequeños),
   cuya cancelación contra los extremos es el contenido

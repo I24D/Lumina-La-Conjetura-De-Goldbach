@@ -23,10 +23,11 @@ veredictos y el estado de (NET-CUT′) tras ambos.
 | 5 | La fibra d″ = 1 aísla G₁ = Σ_{𝒩(L)} 1/φ(n), el 60–78 % de la pieza extrema, sin socio dual | [T]+[M] (130a) |
 | 6 | La rama inicial del teorema de soporte es vacía en ventana; el soporte real es d″ pequeño como entero con λ(d″) grande | [M] (130a) |
 | 7 | Escalado exhaustivo hasta z = 97: defecto 0,0096/0,0351; máximo de la línea 0,093·Q_c en 17 niveles; sin contraejemplo | [M] (130b) |
-| 8 | EXT-EXT/Q_c = 0,6799 sin decaer (z = 97); cota uniforme en el límite del marco A: EXT-EXT ≤ (π²/6)(1+o(1))·Q_c; G₁ → (K/2)(1+o(1)) ≈ 0,7413·Q_c | [T] límite / [M] (130b) |
+| 8 | EXT-EXT/Q_c = 0,6799 sin decaer (z = 97) | [M] (130b) |
+| 8b | Expectativa asintótica: EXT-EXT ≤ (π²/6)(1+o(1))·Q_c y G₁ → (K/2)(1+o(1)) ≈ 0,7413·Q_c en el límite del marco A — SIN demostración en la serie, hipótesis por explicitar, K no definida en esta línea; compatible con las mediciones (corrección del doc 132: la etiqueta «[T] límite» queda retirada; (EXT-EXT) sigue [P], como dice el 130b §4) | [P] |
 | 9 | Concentración: el 82 % de EXT-EXT lo cargan 64 valores de n con ω(n) = 2; el 99,7 % vive en ω ≤ 4 ⇒ (EXT-EXT) = (EXT-2) + (EXT-4) + cola despreciable | [M] (130b) |
 | 10 | El mayorante de conteo está refutado como ruta: FULL/Q_c > 1 (1,21–1,23 a z = 97) | [M] (130b) |
-| 11 | Término resistente: (EXT-NET) — la suma con signo F(L) de la pieza lejana de ℬ_ext^{ne} contra los extremos, más la estimación de Mertens uniforme en r de la fibra signada W(r) | abierto (130b) |
+| 11 | Término resistente: (EXT-NET) — la cancelación de ℬ_ext^{ne} entero (= F(L) + ℬ^resto, doc 132) contra los extremos, más la estimación de Mertens uniforme en r de la fibra signada corregida W̃(r) (doc 132) | abierto (130b) |
 | 12 | Cobertura: z ≥ 103 no computable en esta celda (OOM verificado en z = 103); el escalado mayor queda para el cómputo en el PC | declarado (130b) |
 
 **Veredicto global:** la reagrupación pedida EXISTE como
@@ -74,7 +75,12 @@ entre fibras distintas.
 G₁ = Σ_{n ∈ 𝒩(L)} 1/φ(n), que carga el 60–78 % de la
 pieza extrema según el nivel. Es una suma positiva pura,
 sin socio dual en la agrupación por d″: ningún término de
-EXT-FAR vive «contra» ella en su fibra.
+EXT-FAR vive «contra» ella en su fibra. La identidad
+completa de la pieza extrema es **ℬ_ext^{ext} = G₁ + R₁**
+[T], con **R₁ := Σ_{n ∈ 𝒩(L)} μ(n)/φ(n)** — los términos
+r′ = 1, que viven en las fibras d″ = n; R₁ es una suma
+con signo sobre todo 𝒩(L) (nombre explícito integrado
+por el doc 132).
 
 **Soporte real [M].** La rama «ρ₁ bajo» del teorema de
 soporte inicial de la §3 del 130a es VACÍA en ventana
@@ -102,17 +108,17 @@ de toda la línea (17 niveles exhaustivos, z ≤ 97) es
 0,03–0,09 sin crecer. **Sin contraejemplo**: ningún nivel
 examinado contradice una cota uniforme del defecto.
 
-**Los extremos no decaen [M], y su cota es explícita.**
+**Los extremos no decaen [M].**
 EXT-EXT/Q_c = 0,6799 a z = 97, sin decaimiento en
-ventana. En el límite del marco A la cota uniforme de la
-pieza extrema sí cierra:
-
-  EXT-EXT ≤ (π²/6)(1 + o(1)) · Q_c,
-
-con la subpieza dominante G₁ → (K/2)(1 + o(1)) ≈
-0,7413·Q_c. Los extremos solos están, por tanto,
-acotados uniformemente — el problema nunca fueron ellos
-por separado.
+ventana. (Corrección del doc 132: una versión anterior
+de esta síntesis afirmaba aquí, con etiqueta [T], la
+cota EXT-EXT ≤ (π²/6)(1+o(1))·Q_c y el límite G₁ →
+(K/2)(1+o(1)) ≈ 0,7413·Q_c en el límite del marco A.
+Esa afirmación no está en el 130b ni tiene demostración
+en la serie; K no está definida en esta línea. Queda
+reclasificada como expectativa asintótica [P],
+compatible con las mediciones pero no demostrada:
+(EXT-EXT) sigue [P], como establece el propio 130b §4.)
 
 **Concentración [M] y refinamiento.** El 82 % de
 EXT-EXT lo cargan solo 64 valores de n, todos con
@@ -133,11 +139,17 @@ venir del signo.
 
 **El término resistente: (EXT-NET).** Lo que falta es
 exactamente la cancelación conjunta: la suma con signo
-F(L) de la pieza lejana de ℬ_ext^{ne} contra los
-extremos — en la forma de la §1, la suma entre fibras
-Σ_{d″} μ(d″)F(d″) — junto con la estimación de Mertens
-uniforme en r de la fibra signada W(r). Ninguna pieza
-por separado la sustituye (§§2 y 4 del 130b).
+de ℬ_ext^{ne} contra los extremos — en la forma de la
+§1, la suma entre fibras Σ_{d″} μ(d″)F(d″) — junto con
+la estimación de Mertens uniforme en r de la fibra
+signada corregida W̃(r) (doc 132). Ojo a la
+descomposición completa (doc 132): ℬ_ext^{ne} = F(L) +
+ℬ^resto, donde F(L) cubre solo los externos no extremos
+con u(r′) < 1 y ℬ^resto los de u(r′) ≥ 1 (pieza que se
+vuelve positiva, hasta +0,22·Q_c, en las mediciones a
+z = 137–151); (NET-CUT″) se enuncia sobre la pieza
+entera, no sobre F(L) solo. Ninguna pieza por separado
+la sustituye (§§2 y 4 del 130b).
 
 **Cobertura, honesta.** z ≥ 103 no es computable en
 esta celda: el constructor de niveles agota la memoria
@@ -159,8 +171,9 @@ junto con las familias extremas ya explícitas (EXT-2),
 ganancia uniforme que la medición muestra (defecto ≤
 0,093·Q_c en 17 niveles) y que ninguna ruta por piezas
 separadas ni por conteo puede dar. La estimación de
-Mertens uniforme en r de la fibra signada W(r) es el
-ingrediente analítico que falta, nombrado en (EXT-NET).
+Mertens uniforme en r de la fibra signada corregida
+W̃(r) (doc 132) es el ingrediente analítico que falta,
+nombrado en (EXT-NET).
 
 **Inventario (H2) actualizado:**
 
