@@ -189,7 +189,7 @@ Aplicando Mertens a las tres ventanas y haciendo ε→0 después de z→∞ se o
     Σ_capa P_near/φ ≥
     log(4/3) log(3/2) (log log z + O(1)).
 
-Como Qc(z) ~ cQ/log z, P-NEAR/Qc→∞. La fórmula general de doc 131 debe entenderse con la condición q₂∤p₀; en la subfamilia anterior q₂<p₀, así que la coprimalidad queda automática. La refutación asintótica no depende de la omisión notacional de esa condición.
+Como Qc(z) ~ cQ/log z, P-NEAR/Qc→∞. La fórmula general de doc 131 debe entenderse con la condición q₂∤p₀; en la subfamilia anterior q₂<p₀, así que la coprimalidad queda automática. La refutación asintótica no depende de la omisión notacional de esa condición. Comprobación finita independiente en z=53, L=1756, p₀=5, q₁=13: d″=7 y 11 producen d′=91 y 143, con p₀d′=455 y 715 menores que L, λ(d′), λ(p₀d′)≥13³=2197 y μ(d′)=+1; la masa exacta es 1/72+1/120=1/45. Como control Far, q₁=29, q₂=23 da p₀q₁q₂=3335≥L y μ(q₁q₂)=+1.
 
 Para P-FAR, si p₀ está en la capa prima, p₀<L/z^(3/2) y p₀<z^(2/3+o(1)). Los pares q₁>q₂>z^(3/4), ambos menores que z, cumplen q₁,q₂>p₀, μ(q₁q₂)=+1 y p₀q₁q₂>L. Por tanto están en Far(p₀), y
 
