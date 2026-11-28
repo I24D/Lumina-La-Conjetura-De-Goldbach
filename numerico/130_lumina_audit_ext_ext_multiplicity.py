@@ -19,19 +19,20 @@ def audit(z, L, example=None):
     ctx = d.build_level(z, L)
     N, capas = ctx["N"], ctx["capas"]
     phi_n, npf = ctx["phin"], ctx["npf"]
+    pf_map = {n: pf for n, pf, mu, phi in ctx["lv"].enum}
     qc = F(1)
     for p in ctx["lv"].allow:
         qc *= F(p*p - 3*p + 3, (p-1)*(p-1))
 
     unique = F(0)
     proposed = F(0)
+    excess = F(0)
     hist = Counter()
     example_data = None
 
     for n in N:
         pf = npf[n]
-        mu_n = (-1) ** len(pf)
-        if mu_n != 1:
+        if (-1) ** len(pf) != 1:
             continue
         layer_divs = []
         for rp, dp, mu_d, dpf in d.gen_divs(pf):
@@ -41,28 +42,22 @@ def audit(z, L, example=None):
         hist[m] += 1
         unique += F(2, phi_n[n])
         proposed += F(2*m, phi_n[n])
-
+        excess += F(2*(m-1), phi_n[n])
         if example == n:
             example_data = (pf, phi_n[n], layer_divs)
 
+    assert proposed - unique == excess
     assert proposed >= unique
-    assert proposed - unique == sum(
-        F(2*(m-1), phi_n[n])
-        for n in N
-        if (-1) ** len(npf[n]) == 1
-        for m in [sum(1 for rp, dp, mu_d, dpf
-                      in d.gen_divs(npf[n]) if rp in capas)]
-    )
 
     print(f"z={z} L={L} |N|={len(N)}")
     print("multiplicity histogram for mu(n)=+1:", dict(sorted(hist.items())))
     print("n with m(n)>1:", sum(v for m, v in hist.items() if m > 1))
     print("EXT-EXT unique exact:", unique)
     print("sum over r exact:", proposed)
-    print("overcount exact:", proposed - unique)
+    print("overcount exact:", excess)
     print("unique/Qc:", float(unique/qc))
     print("sum_r/Qc:", float(proposed/qc))
-    print("overcount/Qc:", float((proposed-unique)/qc))
+    print("overcount/Qc:", float(excess/qc))
 
     if example_data:
         pf, ph, rows = example_data
@@ -74,9 +69,11 @@ def audit(z, L, example=None):
         for rp, dp, mu_d, dpf in rows:
             ld = d.lados(ctx["lv"], rp)
             assert dp in ld
-            assert mu_d == (-1)**len(capas[rp] if isinstance(capas[rp], tuple) else d.enum if False else dpf)
-            print("  r=", rp, "d'=", dp, "mu(d')=", mu_d,
-                  "phi(r)*phi(d')=", capas[rp]*(ld[dp][3]))
+            mu_r = (-1) ** len(pf_map[rp])
+            assert mu_d == mu_r
+            assert capas[rp] * ld[dp][3] == ph
+            print("  r=", rp, "d'=", dp, "mu(r)=mu(d')=", mu_r,
+                  "phi(r)*phi(d')=", capas[rp] * ld[dp][3])
     return unique, proposed
 
 
