@@ -134,7 +134,7 @@ Ejecuté run_level del script original sobre ambos niveles z=97. Reproduje:
 
 También calculé B_ext de forma independiente por reagrupación exacta de primeros prefijos infractores, sin usar level_sums; los cocientes exactos fueron 0.009566541051 y 0.035088480198, coincidentes con la tabla a la precisión mostrada.
 
-El ok de run_level no valida el defecto: valida la suma de buckets de EXT-EXT y el recorrido de N. sd/defecto procede de level_sums en flotante. La identidad B_ext=Sd es algebraica en el 129a, pero para una auditoría computacional completa el script debe comparar Sd con una segunda evaluación independiente de B_ext en esos niveles. La reproducción independiente por prefijos anterior sí cubre ese punto para los dos niveles z=97.
+El ok de run_level no valida el defecto: valida la suma de buckets de EXT-EXT y el recorrido de N. sd/defecto procede de level_sums en flotante. Asimismo, FULL/Qc>1.21 solo muestra que ese mayorante absoluto no puede probar una meta C₁≤1 en esos niveles; no refuta una cota uniforme con C₁>1.21 ni demuestra que FULL/Qc sea no acotado. La expresión «ruta refutada» debe indicar explícitamente cuál es la constante objetivo. La identidad B_ext=Sd es algebraica en el 129a, pero para una auditoría computacional completa el script debe comparar Sd con una segunda evaluación independiente de B_ext en esos niveles. La reproducción independiente por prefijos anterior sí cubre ese punto para los dos niveles z=97.
 
 Nota de portabilidad: 130b_uniforme.py importa resource incondicionalmente; el módulo no existe en Python nativo de Windows. Funciona en Linux/WSL, o debe protegerse ese import si se pretende ejecutar desde Windows.
 
