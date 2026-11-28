@@ -167,3 +167,81 @@ lumina/130-prefijos-exactos/numerico/130_lumina_prefijos_entero.py,
 7. Publicar el suplemento de soporte y distinguir masa ponderada de conteo de términos.
 
 **Veredicto final:** 130a aporta una reagrupación exacta útil, pero no una cota. 130b contiene una igualdad falsa en W(r), una cota asintótica sin demostración visible y una reducción incompleta a F(L). Sus medidas hasta z=97 sí se reproducen; no justifican uniformidad. El problema sigue abierto y más precisamente formulado, pero NET-CUT″ continúa pendiente.
+
+
+## 9. Addendum tras el doc 131 (2026-11-28)
+
+**Este addendum actualiza el inventario; no revoca los defectos algebraicos de §3–4.**
+
+### 9.1 P-NEAR y P-FAR: refutaciones aceptadas tras comprobación de la estructura
+
+La construcción de fibras de Claude Code en doc 131 es distinta de la fibra fija d″ de 130a. Fija el primo mayor q₁ de d′=q₁d″ y deja variar d″ sobre primos menores que q₁. Por ello no contradice la positividad de Fκ(d″) en 130a: son dos particiones diferentes del mismo conjunto de pares.
+
+Para P-NEAR, la subfamilia que basta para la cota inferior es:
+- p₀ primo de capa con z^(1/2+ε) < p₀ < z^(2/3−ε);
+- q₁ primo con z^(2/3+ε) < q₁ < z^(1−ε);
+- q₂ primo permitido con 5 ≤ q₂ < z^(1/3−ε).
+
+Para u_L→2 y ε fijo pequeño, p₀<q₁, q₂<p₀, p₀q₁q₂<L y q₁³≥L. Luego d′=q₁q₂ tiene μ(d′)=+1, r=p₀ y d′ pertenecen a Near(p₀): λ(d′)≥q₁³≥L impide d′∈Vhat^(p₀), y λ(p₀d′)≥q₁³≥L impide d′∈V^(p₀). Cada término aporta exactamente 1/[(p₀−1)(q₁−1)(q₂−1)] a la suma de capa de P-NEAR.
+
+Aplicando Mertens a las tres ventanas y haciendo ε→0 después de z→∞ se obtiene
+
+    Σ_capa P_near/φ ≥
+    log(4/3) log(3/2) (log log z + O(1)).
+
+Como Qc(z) ~ cQ/log z, P-NEAR/Qc→∞. La fórmula general de doc 131 debe entenderse con la condición q₂∤p₀; en la subfamilia anterior q₂<p₀, así que la coprimalidad queda automática. La refutación asintótica no depende de la omisión notacional de esa condición.
+
+Para P-FAR, si p₀ está en la capa prima, p₀<L/z^(3/2) y p₀<z^(2/3+o(1)). Los pares q₁>q₂>z^(3/4), ambos menores que z, cumplen q₁,q₂>p₀, μ(q₁q₂)=+1 y p₀q₁q₂>L. Por tanto están en Far(p₀), y
+
+    P_far(p₀) ≥ 1/2 ·
+       (Σ_{z^(3/4)<q<z} 1/(q−1))² + o(1)
+      → 1/2 log²(4/3) > 0.
+
+La suma sobre p₀ de capa, ponderada por 1/(p₀−1), tiene masa tendiendo a log(4/3); así P-FAR también tiene límite inferior positivo, mientras Qc→0. **Dictamen:** acepto las refutaciones de P-NEAR y P-FAR [T], bajo el régimen u_L→2 y la definición de capa de los docs 123b/125a.
+
+La fibra q₁ completa contiene ambos signos de μ(d″). El subconjunto ω(d″) impar produce P-NEAR positivo; los signos opuestos pertenecen a M-NEAR. Así se entiende cómo P-NEAR puede crecer mientras el neto con signo de la fibra todavía podría cancelarse. Esta observación no demuestra esa cancelación uniforme.
+
+### 9.2 P-MASS muere; el neto no
+
+La identidad
+
+    SM = Snet + SP
+
+es exacta. El doc 125a ya da SM/Qc→∞ para u_L→2. Por tanto, si NET-CUT proporciona Snet≤C₁Qc y P-MASS proporciona SP≤C₂Qc, se deduce SM≤(C₁+C₂)Qc, contradicción. La falsa es P-MASS; no NET-CUT.
+
+La identidad nueva
+
+    Σ_capa δ⁺/φ = ℬ_ext + Σ_capa δ⁻/φ
+
+también es exacta, pues ℬ_ext=Σδ/φ por 129a. El reemplazo correcto para la banda alta es la pareja de hipótesis pendientes:
+
+- **EXT-NET:** ℬ_ext≤C₁Qc, con C₁=O(1) por demostrar;
+- **NEG-δ:** Σδ⁻/φ≤C₂Qc, con C₂=O(1) por demostrar.
+
+Juntas implican la cota de δ⁺ que requiere BAND-δ-HI′. La medición ≤0,024Qc para NEG-δ en z=53…151 es evidencia [M], no una demostración uniforme [T].
+
+### 9.3 Corrección del alcance de la medición 0,093
+
+El 0,093Qc de 130b es el máximo de los 17 niveles seleccionados y recorridos exhaustivamente; no es el máximo de todos los niveles del marco A. La selección de 129a/130b capaba cuatro niveles próximos a u_L=2 más un nivel grande que ni siquiera pertenece a ℒ_A. Doc 131 amplía al marco completo y obtiene ℬ_ext/Qc de 0,2656–0,3925 para z=53…151. Por tanto, debe retirarse toda extrapolación de «defecto≤0,093Qc» como cota de marco completo.
+
+Los dos niveles altos adicionales de LUMINA (z=4999 y 10007) sí se reprodujeron en la PC: la verificación exacta por prefijos y una segunda enumeración de V coinciden como fracciones, con 0,331301265498 y 0,356829691059. Son compatibles con la corrección de doc 131, no contraejemplos a EXT-NET con constante O(1).
+
+### 9.4 Consecuencia para la auditoría del 130
+
+1. 130a sigue siendo una reindexación exacta útil; su positividad por fibra d″ no excluye una agrupación alternativa por q₁.
+2. La igualdad W(r) de 130b sigue siendo falsa por multiplicidad. El doc 131 no la corrige. El W(r) no ponderado cuenta exactamente Σ_{n, μ(n)=1} 2m(n)/φ(n), no EXT-EXT. Puede conservarse como mayorante, nunca como igualdad; para igualdad se requiere 1/m(n) o una asignación canónica.
+3. La cota π²/6 y el límite G₁→K/2 siguen sin demostración visible en 130b. La síntesis los clasifica [T], pero el desarrollo no aporta la prueba ni define K; la igualdad errónea de W(r) no puede servir de justificación.
+4. F(L) de 130b, restringida a u(r′)<1, no es toda ℬ_ext^ne. La ruta debe formularse con la suma completa con signo EXT-NET, no identificarse con ese subconjunto.
+5. La meta actual ya no es P-MASS. Es EXT-NET + NEG-δ; P-NEAR, P-FAR y P-MASS quedan retiradas como hipótesis positivas independientes.
+
+## 10. R1/R2 de DIST-LOC: alcance que debe preservarse
+
+La revisión de Muse no cambia el veredicto del 130, pero corrige la contabilidad del frente paralelo:
+- DIST-D implica la obstrucción de módulos fijos solo si se conserva su cuantificación uniforme en N; el traslado debe admitir A≈N^(c*) y el coste O(Ad log N).
+- En doc 94 §6 el factor del momento por bloques es A, y el objetivo suficiente literal es ℬ_A≪N²/(A log³N). El A² pertenece a la ruta distinta ℳ_Ω de docs 100/108; no deben confundirse.
+- LOC.1 y Gauss/criba grande quedan verificados dentro de su alcance. Brun–Titchmarsh cierra el tratamiento presentado solo para A≤N^(1/2−δ), no todo A≤N^(1−ε).
+- El módulo exterior E_A es clásico en el rango polilogarítmico usado por la cadena; permanece abierto en la banda exp(√log N)≪A≤exp((log N)^(3/4)).
+
+Nada de R1/R2 demuestra DIST-LOC, DIST-D ni Goldbach. La auditoría del 130 y el frente DIST-LOC son rutas distintas que pueden coexistir, con sus hipótesis y rangos explícitos.
+
+**Veredicto actualizado:** la refutación de las cotas separadas P-NEAR/P-FAR/P-MASS fortalece la razón para estudiar la suma con signo, pero no prueba EXT-NET ni NEG-δ. La identidad W(r) defectuosa y la ausencia de prueba de π²/6 siguen siendo reparos concretos del doc 130b. Goldbach fuerte continúa abierta.
