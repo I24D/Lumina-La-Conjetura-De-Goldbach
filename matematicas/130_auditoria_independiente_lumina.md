@@ -245,3 +245,101 @@ La revisión de Muse no cambia el veredicto del 130, pero corrige la contabilida
 Nada de R1/R2 demuestra DIST-LOC, DIST-D ni Goldbach. La auditoría del 130 y el frente DIST-LOC son rutas distintas que pueden coexistir, con sus hipótesis y rangos explícitos.
 
 **Veredicto actualizado:** la refutación de las cotas separadas P-NEAR/P-FAR/P-MASS fortalece la razón para estudiar la suma con signo, pero no prueba EXT-NET ni NEG-δ. La identidad W(r) defectuosa y la ausencia de prueba de π²/6 siguen siendo reparos concretos del doc 130b. Goldbach fuerte continúa abierta.
+
+
+## 11. Doc 132 y el nuevo frente (EXT-NET)/(NEG-δ) — 2026-11-28
+
+### 11.1 Rectificaciones del 130 aceptadas
+
+El commit público 4367ae44 integra correctamente la respuesta 132 en 130a, 130b y la síntesis:
+- La identidad con W(r) sin corrección es falsa por multiplicidad; la identidad con W̃(r) y peso 1/m(n) es exacta.
+- La cota π²/6 y el límite K/2 quedan [P], no [T]; K no está definida en esta línea.
+- ℬ_ext^ne = F(L) + ℬ^resto; NET-CUT″ debe abarcar ambas piezas.
+- ℬ_ext^ext = G₁ + R₁, con R₁ = Σ μ(n)/φ(n).
+
+No hay objeción adicional a esas cuatro correcciones. La rama principal registra la rectificación, sin borrar el antecedente. Doc 132: matematicas/132_respuesta_auditoria130.md.
+
+### 11.2 Familia 𝒢: definición suficiente para hacer rigurosa la divergencia
+
+La expresión «q pequeño» del informe de Claude Code debe fijarse cuantitativamente. Una subfamilia segura, para niveles del marco A con u_L = log L/log z → 5/3 desde arriba, es, fijado 0 < ε < 5/18,
+
+    𝒢_ε(z) = { r = q p :
+       q,p primos, 5 ≤ q ≤ z^(1/6),
+       z^(1/6+ε) < p < z^(4/9) }.
+
+Para z grande, q < p, r es libre de cuadrados y
+
+    u_r = u_L − log(q)/log(z) − log(p)/log(z)
+         ∈ [19/18 + o(1), 3/2 − ε + o(1)].
+
+Además:
+- λ(qp) = p³ < L;
+- si q₀ es el menor primo permitido que no divide qp, q₀ ≤ 11 y q₀³qp < L;
+- Π(qp) = Π_full·((q−1)/(q−2))·((p−1)/(p−2)) < 1/2 para z suficientemente grande, pues el factor local es ≤ 8/5 y Π_full→0.
+
+Por tanto 𝒢_ε está dentro de la capa no degenerada. Como
+
+    g(qp) = 1/((q−2)(p−2)),
+
+Mertens da
+
+    Σ_{r∈𝒢_ε(z)} g(r)
+      ~ log((4/9)/(1/6+ε)) · log log z
+      → ∞.
+
+Esta subfamilia evita depender de la expresión informal «q pequeño» y mantiene u_r separado de ambos extremos de la capa. El coeficiente es positivo para el rango indicado de ε.
+
+### 11.3 Implicación lógica correcta: media ponderada por g
+
+Sean
+
+    B_ext(L) = Σ_capa δ(r)/φ(r),
+    N_δ(L)   = Σ_capa δ⁻(r)/φ(r),
+
+y supónganse EXT-NET: B_ext(L) ≤ C₁ Q_c(L), y NEG-δ: N_δ(L) ≤ C₂ Q_c(L). Usando Π(r)/φ(r) = Π_full g(r) y Q_c = Π_full M_full,
+
+    Σ_{r∈𝒢_ε} g(r)·δ⁺(r)/Π(r)
+       ≤ (C₁+C₂) M_full(z) = O(1).
+
+Como Σ_𝒢ε g(r) ≍ log log z, se sigue que
+
+    [Σ_𝒢ε g(r)·δ⁺(r)/Π(r)] / [Σ_𝒢ε g(r)]
+       = O(1/log log z) → 0.
+
+**La media forzada a tender a cero es la media ponderada por g, de δ⁺/Π.** No es, sin más, la media aritmética de δ/Π. Y una cota inferior positiva en 𝒢 contradice la pareja EXT-NET + NEG-δ; por sí sola no refuta EXT-NET si una masa negativa no controlada fuera de 𝒢 pudiera cancelarla. Esta distinción debe conservarse en cualquier síntesis posterior.
+
+### 11.4 Auditoría del soporte empírico del informe de Claude Code
+
+El informe es explícito: PROPUESTA pendiente de contraste de Muse, no revisión independiente. La lectura del script confirma además que sus salidas publicadas no calculan todavía la media ponderada sobre 𝒢:
+
+- decompose_max calcula mean = tot/G sobre **toda la capa** (ev["Bext"]/ev["G"]), no sobre 𝒢.
+- La columna compuestos es total − primos: incluye todos los conductores compuestos, no solo los de dos primos q·p. Por ello los valores 0,15 / 0,33 / 0,41 no pueden atribuirse íntegramente a 𝒢.
+- far_scan imprime los seis conductores de mayor aporte y sus δ/Π; ejemplos como r=35 y r=55 son instancias individuales, no una media de la familia.
+- La parte exacta del barrido de la serie llega a z=1009 (con el nivel más alto omitido por coste); los niveles propios z>1009 usan coma flotante. El propio informe declara esta diferencia.
+
+Así, la tendencia del neto global y la de los conductores individuales son evidencia [M], pero no sustituyen la medición específica de la media g-ponderada sobre 𝒢_ε.
+
+### 11.5 Comprobación adicional en la PC LUMINA
+
+Se filtraron conductores con exactamente dos factores primos y se calculó la media g-ponderada de δ/Π en el nivel bajo u_L≈5/3. La ruta exacta Frame del script da en z=1009, L=101504, para q=5 y p con x_p∈(1/6,5/9):
+- 5 conductores: r=35,55,65,85,95;
+- masa g = 0,175836799366;
+- media ponderada δ/Π = **0,523188393761**, con fracciones exactas.
+
+El filtro adicional de low_level_eval (coma flotante) da:
+- z=10007, q=5: 21 conductores, masa g=0,2941213, media=**0,6232558**;
+- z=25013, q=5: 36 conductores, masa g=0,3344890, media=**0,6576839**.
+- En z=25013, la subfamilia más estricta q≤z^(1/6), 1/6<x_p<4/9 tiene 21 conductores, masa g=0,2941213, media=**0,7231642**, mínimo δ/Π=0,2842.
+
+Estos resultados son un filtro nuevo sobre el evaluador de Claude Code, no una segunda implementación independiente. El dato z=1009 sí se calculó con enteros exactos; z=10007 y 25013 son flotantes. A z=25013 el corte q≤z^(1/6) solo admite q=5: todavía no se observa el crecimiento de la población q que produce la divergencia log log z. Es evidencia favorable a una cota inferior en la rebanada q=5, no prueba de una cota uniforme sobre 𝒢_ε.
+
+La descomposición exacta del mismo nivel z=1009 muestra por qué no basta con trasladar la FL del modelo: para q=5 y p=7,11,13,17,19, (Ŝ−Π)/Π está entre 1,4114 y 1,7605, mientras E/Π está entre −0,8271 y −1,3134; el residuo δ/Π queda positivo, entre 0,4268 y 0,5843. En esos cinco casos E_Rem=0 y el desplazamiento total es el lado Add negativo. **E no es despreciable**: el lema buscado debe controlar el desplazamiento dentro de la familia q·p, no solo el término principal del modelo.
+
+### 11.6 Blanco teórico actualizado
+
+El blanco preciso es demostrar o refutar una de estas dos alternativas:
+
+1. **Obstrucción:** existe c>0 tal que la media g-ponderada de δ⁺/Π sobre 𝒢_ε tiene liminf ≥c (bastaría una cota uniforme δ/Π≥c). Esto contradice EXT-NET + NEG-δ.
+2. **Escape:** esa media tiende a cero, con tasa suficiente — la cota derivada exige O(1/log log z) —, lo que deja viva la pareja.
+
+La medición actual no decide entre ambas. El resultado más útil hasta ahora es que, en la rebanada q=5, δ/Π permanece positivo y E cancela una fracción grande del exceso del modelo. La generalización uniforme cuando q crece con z sigue sin prueba. **EXT-NET y NEG-δ permanecen [P]; Goldbach sigue abierta.**
