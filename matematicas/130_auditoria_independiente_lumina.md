@@ -606,3 +606,34 @@ La contribución de Q_r queda calculada. Si δ(qp)/Π(qp) acaba tendiendo a 0, l
 
 **Nuevo blanco:** estimar el bloque y< L^(1/3), separando A/B/C por la posición relativa de los factores de d″ con p y q. El término positivo Q-MAIN debe aparecer explícitamente en cualquier balance global.
 
+
+
+## 14. Corrección de la posición de q y del corte V̂ — 2026-11-28
+
+En la familia definida en Doc 133, q es fijo y
+
+    log p/log z → ξ > 1/6.
+
+Por tanto p→∞ y p>q para z suficientemente grande. Con la convención de listas decrecientes de los docs 114 y 132, **q nunca ocupa la primera posición** de la lista fusionada de q p q₁ d″.
+
+La ordenación correcta se obtiene por los tres bloques de factores de d″:
+
+    A = {ℓ | d″ : ℓ>p},
+    B = {ℓ | d″ : q<ℓ<p},
+    C = {ℓ | d″ : ℓ<q}.
+
+Si q₁>p, la lista real es
+
+    A↓, p, B↓, q, C↓,
+
+y la lista modelo es A↓, B↓, C↓. Si q<q₁<p, p encabeza la lista real y q₁ pertenece al bloque B; si q₁<q, p y q preceden al bloque C. En ninguno de los casos q es el primer primo.
+
+La inserción de p y q tiene tres efectos distintos:
+- En A, ambos conductores quedan después del bloque: no hay desplazamiento de paridad, pero el producto parcial real aún no contiene pq.
+- En B, p queda antes y q después: hay exactamente un desplazamiento de posición, por lo que la paridad se invierte. **Este es el bloque de transferencia de paridad.**
+- En C, ambos quedan antes: el desplazamiento es de dos posiciones y la paridad se conserva; el factor pq del producto parcial corresponde al cambio de nivel L→L/(pq).
+
+Los dos factores conductores p y q también tienen sus propias condiciones de frontera, dependientes de las longitudes de A y B.
+
+En la ventana Q_r de §13, q₁>p y q₁³≥L. La primera condición falla ya en q₁ tanto en V como en V̂; por eso el corte V̂ no produce un error adicional allí. El problema de V̂ está en las fibras con q₁³<L y debe formularse mediante el bloque B y las dos fronteras, no como «q en cabeza».
+
