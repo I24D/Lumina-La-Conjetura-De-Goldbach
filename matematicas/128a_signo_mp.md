@@ -1,5 +1,7 @@
 # Doc 128a — La ruta con signo: identidad exacta de M − P por familias, los dos cortes de la cancelación de Möbius, y medición del neto
 
+**Errata integrada (doc 129, 2026-11-28): ver 129b_errata128.md.**
+
 **Fecha:** 2026-11-28. **Línea:** UNIF-U / (H2), continuación de los
 docs 122a, 123b, 125 y 127.
 **Etiquetas:** [T] = teorema, [M] = medición en ventana, [P] = pendiente.
@@ -11,7 +13,7 @@ docs 122a, 123b, 125 y 127.
 Tras los docs 125–127 la ruta absoluta murió [T]: (OUT-MASS)
 absoluta es falsa y la banda alta ES **(NET-LAYER) + (P-MASS)**:
 con δ(r) = E_Rem(r) + M(r) − P(r) [T, doc 122a] y E_Rem ≤ 0 [T]
-para L/r ≤ 1331, hay que acotar la suma CON SIGNO sobre la capa.
+para L/r ≤ 27625, hay que acotar la suma CON SIGNO sobre la capa.
 La cancelación M↔P medida en ventana era ~55,8 % (factor pooled
 ~2,26) [M, doc 122a] — medición, no demostración. Las tres
 preguntas de Lumina Chat (aceptación del doc 127):
@@ -211,6 +213,10 @@ gana [doc 123b]). Snet = Σ_capa (M−P)/φ por nivel.
 | 71 | 0,2598 | 0,2114 | 0,0719 (L=4707) | 0,759 | 0,241 |
 | 83 | 0,3342 | 0,2986 | 0,0670 (L=6081) | 0,840 | 0,160 |
 
+Precisión (errata, doc 129): la cifra 0,0670 de z = 83 es
+el máximo sobre los cuatro niveles capados, no una
+exploración global de los niveles del marco.
+
 **Lectura.**
 - El neto en su nivel peor vale 0,056–0,093 de Q_c en todo
   z medido, siempre positivo y **sin tendencia de
@@ -234,7 +240,9 @@ gana [doc 123b]). Snet = Σ_capa (M−P)/φ por nivel.
   Identidad C verificada en z = 37 (4 niveles) con las
   sumas de Möbius completas exactamente 0 en enteros, las
   sumas incluidas idénticas a la acumulación por pares
-  (diferencia 0) y |ℬ(L) − Snet| ≤ 4,2·10⁻¹⁷ (K1).
+  (diferencia 0) y |ℬ(L) − Snet| ≤ 4,2·10⁻¹⁷ (K1;
+  salvedad: las sumas ponderadas se comparan en flotante,
+  solo las sumas internas de Möbius son exactas en enteros).
 
 ## 5. Veredicto y enunciados reformulados
 
@@ -268,7 +276,7 @@ estructural.
 ℬ(L) ≤ C₁·Q_c(L) para todo L ∈ ℒ_A, con ℬ(L) la suma de
 frontera explícita de la §2. Se tiene ℬ(L) =
 Σ_capa (M−P)/φ exactamente [T]; (NET-LAYER) se sigue de
-(NET-CUT) en el rango E_Rem ≤ 0 [T, L/r ≤ 1331], y el
+(NET-CUT) en el rango E_Rem ≤ 0 [T, L/r ≤ 27625], y el
 recíproco exigiría una cota inferior de Σ_capa E_Rem/φ,
 que es territorio de (EREM-SIGN).
 

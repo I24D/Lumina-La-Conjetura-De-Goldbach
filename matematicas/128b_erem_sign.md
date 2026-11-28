@@ -1,5 +1,7 @@
 # Doc 128b — La zona (EREM-SIGN): la frontera real del signo de E_Rem es 27625, no 1331
 
+**Errata integrada (doc 129, 2026-11-28): ver 129b_errata128.md.**
+
 **Fecha:** 2026-11-28. **Línea:** UNIF-U / (H2), continuación del
 doc 125b §1 (lema de paridad, Lema 4, residuo (EREM-SIGN)).
 **Script:** `128b_erem_sign.py` (stdlib; importa la maquinaria
@@ -41,11 +43,15 @@ de los docs 109/120a sin tocarla). **Salida:**
    z ∈ {127, 131, 137, 139, 149, 151} (60 niveles de la
    serie por z), la rebanada L/r > 1331 — que el Lema 4
    no cubría y que solo existe para z > 121 — contiene
-   3210 instancias no degeneradas (887 con Rem ≠ ∅), y la
-   de control (343, 1331] otras 2242 (660 con Rem):
-   **E_Rem > 0 en ninguna de las 5452**; ningún d′ con
-   ω = 3 aparece en fibra alguna; los únicos elementos
-   de Rem realizados son 35, 55 y 77 (ω = 2).
+   3210 instancias no degeneradas (887 con Rem ≠ ∅). En
+   el experimento original, la región de control solo fue
+   chequeada en 2242 de 26995 instancias (8,3%; 660 con
+   Rem entre las chequeadas). La re-ejecución completa
+   del doc 129b cubre las 30205 instancias (3210 objetivo
+   y 26995 de control), **sin ningún E_Rem > 0 y sin
+   ningún ω = 3 en fibra alguna**; esa es la versión
+   válida. Los únicos elementos de Rem realizados son
+   35, 55 y 77 (ω = 2).
 
 Goldbach permanece abierto.
 
@@ -101,7 +107,7 @@ d′ ∈ Rem(r) con ω(d′) = 3 cumple L/r > q₁q₂q₃³ (Paso 2)
 con q₁ > q₂ > q₃ ≥ 5 primos distintos y q₂ > q₃^{3/2}
 (Lema 5). Minimizando: q₃ = 5 fuerza q₂ ≥ 13
 (5^{3/2} ≈ 11,18) y q₁ ≥ 17, cota 17·13·5³ = **27625**;
-q₃ = 7 fuerza q₂ ≥ 19, q₁ ≥ 23, cota 149899; q₃ ≥ 11 es
+q₃ = 7 fuerza q₂ ≥ 19, q₁ ≥ 23, cota 149891; q₃ ≥ 11 es
 peor. Luego **todo elemento de Rem con ω(d′) = 3 exige
 L/r > 27625**. Corolario inmediato: **385 = 5·7·11 ∉
 Rem(r) para ningún r ni ningún L** [T] — su terna
@@ -133,7 +139,7 @@ condición de Nathanson en la posición 3, que ya era parte
 de la definición de la fibra modelo. **La zona residual
 de (EREM-SIGN) es exactamente L/r > 27625.** Como la capa
 cumple L/r < z^{3/2}, la zona solo es alcanzable si
-z^{3/2} > 27625, i.e. z > 27625^{2/3} ≈ 914,24 — el primer
+z^{3/2} > 27625, i.e. z > 27625^{2/3} ≈ 913,83585 — el primer
 primo posible es z = 919. En la ventana computable actual
 (z ≤ 151, L/r < 1856) el signo es [T] con margen enorme.
 
@@ -167,7 +173,7 @@ contribución +1/768 a E_Rem.
 abstracta: no se afirma que L = 524876 ∈ ℒ_A en algún
 marco, ni que r = 19 sea conductor de capa de un marco
 real (la capa exigiría además u_r ∈ [1, 3/2), i.e.
-z ≤ L/r < z^{3/2} con z > 998). Lo que demuestra es que
+z ≤ L/r < z^{3/2} con z ≥ 919). Lo que demuestra es que
 **ninguna demostración de (EREM-SIGN) puede basarse solo
 en las desigualdades de Nathanson y la paridad**: cerrar
 la zona L/r > 27625 requiere explotar la estructura
@@ -198,14 +204,20 @@ degeneración (|V̂⁽ʳ⁾| ≥ 2).
 **Rebanada objetivo, L/r ∈ (1331, z^{3/2})** — territorio
 que el Lema 4 dejaba abierto y que nace en z = 127:
 3210 instancias no degeneradas, 887 con Rem ≠ ∅.
-**Control, L/r ∈ (343, 1331]:** 2242 instancias, 660 con
-Rem ≠ ∅. Resultados, uniformes en los seis z:
+**Control, L/r ∈ (343, 1331]:** en el experimento
+original solo se chequearon 2242 de 26995 instancias no
+degeneradas (8,3%), con 660 con Rem ≠ ∅ entre las
+chequeadas. La re-ejecución completa del doc 129b
+chequeó las 26995 (678 con Rem ≠ ∅) y, junto con las
+3210 objetivo, suma 30205 instancias sin hallazgos;
+esa es la versión válida. Resultados, uniformes en los
+seis z:
 
-- **E_Rem(r) > 0: ninguna, en las 5452 instancias.**
+- **E_Rem(r) > 0: ninguna, en las 30205 instancias.**
   Todo E_Rem realizado es ≤ 0, como el Teorema de la §1
   manda (la caza vive en L/r < 1856 ≪ 27625).
 - **Ningún d′ con ω(d′) = 3 aparece en ninguna fibra
-  V̂⁽ʳ⁾ de la rebanada objetivo** — confirmación empírica
+  V̂⁽ʳ⁾ de ninguna de las dos rebanadas** — confirmación empírica
   del Paso 2 (la membresía ω = 3 exige L/r > 9625, y la
   caza llega a L/r < 151^{3/2} ≈ 1856). Máximo ω en Rem:
   2 en todos los z.
@@ -239,7 +251,8 @@ fuera del alcance de cualquier enumeración actual.
   marcos ℒ_A a z ≥ 919, no sobre Nathanson/paridad.
 - La caza de la §3 confirma el panorama en la primera
   ventana que el Lema 4 dejaba abierta (z = 127…151,
-  5452 instancias, 1547 con Rem ≠ ∅): E_Rem > 0 en
+  30205 instancias en la re-ejecución completa, 1565
+  con Rem ≠ ∅): E_Rem > 0 en
   ninguna, ω máximo en Rem = 2, y los únicos elementos
   realizados son 35, 55, 77.
 
