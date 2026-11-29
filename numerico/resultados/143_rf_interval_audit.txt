@@ -1,22 +1,20 @@
 DOC 143 — RF interval audit
 Date: 2026-11-29
 Audit script: numerico/143_rf_interval_audit.py
+All displayed decimal interval endpoints below are rounded outward to 12 decimal places.
+
 K-infinity enclosure (P=50000, 5133 primes):
-  1.94359313248344712374948778573507098313410
-  <= K_inf <=
-  1.94363200512354959474138261338733872990870
-Logarithms enclosed by rational atanh series, 36 terms, explicit rational remainder.
-Qc computed as an exact finite Euler-product Fraction.
+  1.943593132483 <= K_inf <= 1.943632005124
+Logarithms: rational atanh series, 36 terms, explicit rational remainder.
+Qc: exact finite Euler-product Fraction.
 
 Level (z=53,L=2585):
   pairs=1508650; fibers=8187; short=10; lambda groups=4
   S_F=-1857644937680857/8528772936499200
   S_short=-38016176246033/185408107315200
   S_long=-15557261480477/1218396133785600
-  R0/Qc in [4.13741261345644010448154698344329008769879,
-            4.13750560091432280334240384158767843300668]
-  R1/Qc in [7.05643793385772079641349542966641846953189,
-            7.05658930298964500171831980613009766340570]
+  R0/Qc in [4.137412613456, 4.137505600915]
+  R1/Qc in [7.056437933857, 7.056589302990]
   direct pair sum = fiber sum; exact Fraction identity PASS
 
 Level (z=53,L=2745):
@@ -24,10 +22,8 @@ Level (z=53,L=2745):
   S_F=-18746804008337/152299516723200
   S_short=-279919228489/2407897497600
   S_long=-4167651225631/609198066892800
-  R0/Qc in [4.48698324107849353471801698032191220581606,
-            4.48707876814101011450696289476331338286274]
-  R1/Qc in [7.40600856147977186531975181662285438208703,
-            7.40616247021632995150543770056037150047738]
+  R0/Qc in [4.486983241078, 4.487078768142]
+  R1/Qc in [7.406008561479, 7.406162470217]
   direct pair sum = fiber sum; exact Fraction identity PASS
 
 Level (z=53,L=2922):
@@ -35,10 +31,8 @@ Level (z=53,L=2922):
   S_F=-18746804008337/152299516723200
   S_short=-279919228489/2407897497600
   S_long=-4167651225631/609198066892800
-  R0/Qc in [4.61910230529012393754870864965861746909784,
-            4.61920047478677343260401650517222682441336]
-  R1/Qc in [7.53812762569140226815044348595955964536881,
-            7.53828417686209326960249131096928494202799]
+  R0/Qc in [4.619102305290, 4.619200474787]
+  R1/Qc in [7.538127625691, 7.538284176863]
   direct pair sum = fiber sum; exact Fraction identity PASS
 
 Level (z=53,L=3122):
@@ -46,10 +40,8 @@ Level (z=53,L=3122):
   S_F=-18746804008337/152299516723200
   S_short=-279919228489/2407897497600
   S_long=-4167651225631/609198066892800
-  R0/Qc in [4.75908304523379855048574949092839290178036,
-            4.75918401440124033487910284816886218980318]
-  R1/Qc in [7.67810836563507688108748432722933507805133,
-            7.67826771647656017187757765396592030741782]
+  R0/Qc in [4.759083045233, 4.759184014402]
+  R1/Qc in [7.678108365635, 7.678267716477]
   direct pair sum = fiber sum; exact Fraction identity PASS
 
 Level (z=61,L=3450):
@@ -57,10 +49,8 @@ Level (z=61,L=3450):
   S_F=-4354232931967097/31678299478425600
   S_short=-32519125064507/250421339750400
   S_long=-481127222613923/63356598956851200
-  R0/Qc in [5.11818039365387981971305355575837381834918,
-            5.11828945755259580163798563879325067683660]
-  R1/Qc in [8.51631171708036375747061290136561291699995,
-            8.51648874496482798403919300854788486837532]
+  R0/Qc in [5.118180393653, 5.118289457553]
+  R1/Qc in [8.516311717080, 8.516488744965]
   direct pair sum = fiber sum; exact Fraction identity PASS
 
 Level (z=53,L=83639098=53^5//5):
@@ -69,10 +59,8 @@ Level (z=53,L=83639098=53^5//5):
   S_F=3495868452739/42643864682496000
   S_short=1152653705803/6091980668928000
   S_long=-762117914647/7107310780416000
-  R0/Qc in [32.4868978855755200547425016137440625521207,
-            32.4875476326750783042248603126643756267973]
-  R1/Qc in [32.4897220989950659069320219158789880546191,
-            32.4903719025800222552934019856327604969933]
+  R0/Qc in [32.486897885575, 32.487547632676]
+  R1/Qc in [32.489722098995, 32.490371902581]
   direct pair sum = fiber sum; exact Fraction identity PASS
 
 Small-level short set:
@@ -86,7 +74,8 @@ Large-level note:
   difference in the small z=53 levels.
 
 Reproducibility:
-  numerico/143_rf_interval_audit.py accepts z and L arguments.
-  numerico/142_residuo_RF.py now sets UTF-8 stdout/file encoding and
-  uses the elementary rigorous log-tail bound 1/P. It was rerun on
-  Windows with ordinary python (no -X utf8) and completed successfully.
+  numerico/143_rf_interval_audit.py accepts z and L arguments and checks
+  exact direct-pair reaggregation at every run.
+  numerico/142_residuo_RF.py now sets UTF-8 stdout/file encoding and uses
+  the elementary rigorous log-tail bound 1/P. It was rerun on Windows
+  with ordinary python (no -X utf8) and completed successfully.
