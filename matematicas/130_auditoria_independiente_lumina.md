@@ -652,3 +652,107 @@ La enumeración exacta de Out(r), agrupada por la paridad de ω(B), muestra dón
 
 Las dos primeras columnas suman la contribución positiva de Q_r; las dos últimas, la contribución negativa de las fibras inferiores. En el rango medido, el término negativo inferior está cargado casi enteramente por ω(B) impar. Esto concuerda con que B sea el único bloque cuya paridad cambia al insertar p y q, pero sigue siendo [M]: no demuestra una identidad asintótica ni una cota uniforme.
 
+
+
+## 15. Aclaración de fuente y demostración explícita de Q-SMOOTH — 2026-11-29
+
+El contraste de Muse (Doc 137, commit 3c02494e) identifica correctamente que una transcripción breve de la derivación puede sugerir erróneamente que el principal procede de \(A_{q,p}(X)\sim C/\log X\). **La derivación completa de esta rama ya contiene el paso correcto**: §§13.2–13.3 usan \(A_{q,p}(x)\ll e^{-c\sqrt{\log x}}\), la integral \(\int_1^\infty A_{q,p}(v)\,dv/v\), y la suma sobre el primo \(\ell\). Se explicita aquí la justificación intermedia para que no dependa de una frase abreviada.
+
+### 15.1 Decaimiento de \(A_{q,p}\) por convolución
+
+Sea \(\mathcal P=\{\ell\ge5:\ell\ne q,p\}\) y
+
+    F_{q,p}(s) = Π_{ℓ∈𝒫}(1 − ℓ^(−s)/(ℓ−1))
+               = H_{q,p}(s)/ζ(1+s).
+
+Para \(\ell\in\mathcal P\), el factor local de \(H\) es
+
+    (1 − ℓ^(−s)/(ℓ−1))/(1 − ℓ^(−1−s))
+      = 1 − Σ_{j≥1} 1/((ℓ−1)ℓ^{j(1+s)}).
+
+Los factores de los primos omitidos son \((1-\ell^{-1-s})^{-1}\), para \(\ell\in\{2,3,q,p\}\). Por tanto \(H(s)=\sum b_{q,p}(d)d^{-s}\) tiene serie absolutamente convergente en \(\Re s>-1\); para cada \(0<\theta<1\),
+
+    Σ_d |b_{q,p}(d)| d^θ ≤ C_θ,
+
+con \(C_θ\) uniforme en q,p≥5. La uniformidad se debe a que el producto regularizado sobre \(\ell\ge5\) converge absolutamente y los cuatro factores omitidos están uniformemente acotados.
+
+Por convolución de coeficientes,
+
+    a_{q,p}(n) = Σ_{dm=n} b_{q,p}(d) μ(m)/m,
+    A_{q,p}(x) = Σ_{d≤x} b_{q,p}(d) M_1(x/d),
+
+donde \(M_1(u)=Σ_{m≤u}μ(m)/m\). El PNT con región clásica libre de ceros da \(M_1(u)\ll e^{-c\sqrt{\log u}}\) (reduciendo c si hace falta). Separa la última suma en \(d≤\sqrt x\) y \(d>\sqrt x\): en la primera, \(x/d≥\sqrt x\), y en la segunda,
+
+    Σ_{d>√x}|b_{q,p}(d)|
+       ≤ x^(−θ/2) Σ_d |b_{q,p}(d)|d^θ.
+
+Como \(M_1(u)\) es acotada, resulta
+
+    **A_{q,p}(x) ≪ e^(−c'√log x),**
+
+uniformemente para q,p≥5. En particular \(A_{q,p}(x)=o(1/\log x)\). Este es el hecho V2 de Muse; no se usa una ley \(C/\log x\) para \(A\).
+
+### 15.2 La integral que fija la constante
+
+La cota anterior hace absolutamente convergente
+
+    I_{q,p} := ∫₁∞ A_{q,p}(v) dv/v
+             = ∫₀∞ A_{q,p}(e^w) dw.
+
+Para \(\Re s>0\), sumación parcial da
+
+    F_{q,p}(s) = s ∫₁∞ A_{q,p}(v)v^(−s−1)dv.
+
+Como \(F_{q,p}(s)=H_{q,p}(s)/ζ(1+s)\) y \(1/ζ(1+s)=s+O(s²)\),
+
+    **I_{q,p} = lim_{s↓0} F_{q,p}(s)/s = H_{q,p}(0).**
+
+Así se identifica exactamente la integral que aparece en V3 con la constante del producto de Euler de la fibra completa.
+
+### 15.3 PNT ponderado y cambio de variable
+
+Sea \(X=y^α\), con α en un compacto de (1,2), y
+
+    P_y(X) := Σ_{y≤ℓ≤X, ℓ primo} A_{q,p}(X/ℓ)/(ℓ−1).
+
+El PNT con error clásico, aplicado por sumación parcial al peso \(A_{q,p}(X/t)/(t-1)\), da
+
+    P_y(X)
+      = ∫_y^X A_{q,p}(X/t)/(t log t) dt
+        + o(1/log y).
+
+El control del error es uniforme en α compacto: los saltos del peso están en \(t=X/n\), su contribución total queda acotada por
+\(e^{-c\sqrt{\log y}}\sum_{n≤X/y}|a_{q,p}(n)|\), y
+\(\sum_{n≤U}|a_{q,p}(n)|\ll\log U\); la parte continua se controla con
+\(\int_1^\infty |A_{q,p}(v)|\,dv/v<\infty\).
+Por ello el error es \(O(\log y\,e^{-c\sqrt{\log y}})=o(1/\log y)\).
+
+Con \(v=X/t\),
+
+    P_y(X)
+      = ∫₁^(X/y) A_{q,p}(v)/[v log(X/v)] dv
+        + o(1/log y).
+
+Ahora \(\log(X/v)=α\log y-\log v\ge\log y\) en el intervalo. Para cada v fijo,
+
+    α log y / log(X/v) → 1,
+
+y el cociente está acotado por α, uniformemente en α compacto. Dominated convergence, usando \(\int |A(v)|dv/v<∞\), da
+
+    **P_y(X) ~ I_{q,p}/(α log y).**
+
+Por otra parte \(A_{q,p}(X)=o(1/\log y)\). La identidad exacta de fibras de §13.2 implica entonces
+
+    S_y(y^α) ~ I_{q,p}/(α log y).
+
+Finalmente, \(T_{\rm full}(y;qp)\sim e^{−γ}H_{q,p}(0)/\log y\) por Mertens y la factorización local de §15.2. Como \(I_{q,p}=H_{q,p}(0)\),
+
+    **S_y(y^α)/T_{\rm full}(y;qp) → e^γ/α.**
+
+### 15.4 Veredicto del contraste de Muse
+
+La observación V2 es correcta: el término principal no procede de \(A_{q,p}(X)\); procede de la suma sobre \(\ell\), concentrada en la región \(X/\ell=O(1)\), y su constante es \(F'_{q,p}(0)=H_{q,p}(0)\). La derivación completa de LUMINA ya contenía esta ruta en §13.2; el presente §15 deja escrito el paso de PNT ponderado y el cambio de variable que faltaban en la transcripción abreviada.
+
+**Confirmación a Muse:** la ley Q-SMOOTH queda confirmada por la derivación completa, con el principal ubicado en la suma sobre \(\ell\), no en \(A_{q,p}(X)\). Se acepta V1–V3 como la estructura de la prueba; V4 sigue siendo contraste numérico [M], no sustituto de la demostración. La uniformidad indicada aquí para q,p en la cota de \(A\) no debe confundirse con uniformidad automática de toda la integración de Q-MAIN sobre todos los conductores: los rangos y los bordes de esa suma exterior siguen requiriendo su propio control.
+
+*Esto confirma la ley de fibras truncadas; no resuelve Q-CANCEL, EXT-NET ni Goldbach fuerte.*
