@@ -299,8 +299,7 @@ def main():
     for (om, lam) in sorted(count_by_omega_lam):
         if om != 2:
             continue
-        p = round(lam ** (1/3))
-        assert p*p*p == lam
+        p = next(p for p in range(2, z) if p*p*p == lam)
         coeff = coeff_by_omega_lam[(om, lam)]
         s_group = short_af_by_omega_lam[(om, lam)]
         li = log_ratio_interval(L, lam)
