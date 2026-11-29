@@ -223,6 +223,11 @@ def main():
                     all_total - model1_interval[0])
     q1_interval = (dec_down(rf1_interval[0] / qc_exact),
                    dec_up(rf1_interval[1] / qc_exact))
+    edge_weight = interval_add_scaled(
+        (Fraction(0), Fraction(0)), -long_coeff, lnz_interval)
+    edge_interval = interval_mul(k_interval, edge_weight)
+    edge_q_interval = (dec_down(edge_interval[0] / qc_exact),
+                       dec_up(edge_interval[1] / qc_exact))
     print(f"\nExact Q_c={qc_exact}")
     print(f"Exact long coefficient sum C_long={long_coeff}")
     print("\nCertified residual interval ell_0 (absolute):")
@@ -239,6 +244,9 @@ def main():
     print(f"RF1/Qc lower={q1_interval[0]}")
     print(f"RF1/Qc upper={q1_interval[1]}")
     print(f"ell_1 positive sign certified: {rf1_interval[0] > 0}")
+    print("Certified boundary difference (R1-R0)/Q_c:")
+    print(f"edge/Qc lower={edge_q_interval[0]}")
+    print(f"edge/Qc upper={edge_q_interval[1]}")
     return 0
 
 
