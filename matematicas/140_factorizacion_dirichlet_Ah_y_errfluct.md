@@ -325,3 +325,21 @@ Las sumas oscilan y son mucho menores que las leyes −C_A/log²x y +C_h/log x p
 **Siguiente objetivo matemático:** obtener una cota o una ley para B_D(t)=Σ_{d≤D, λ(d)≤t} μ(d)h(d)/φ(d), y por separado estimar el residuo exacto R_F(d) y la cola d>D. Esto ataca directamente Err_fluct sin reintroducir las hipótesis COLA ya refutadas.
 
 *Goldbach fuerte sigue abierta.*
+
+
+### 6.1 Soporte de B_D(t) a partir de la definición operativa de λ
+
+La implementación de λ en el generador 129a toma, para d=p₁⋯p_k con p₁>⋯>p_k,
+
+    λ(d) = max(d, max_{1≤j≤k, j impar} p_j²·p₁⋯p_j).
+
+Por tanto, λ(d)≥d y, si k≥1, λ(d)≥p₁³. En consecuencia,
+
+    λ(d)≤t  ⇒  d≤t  y  P⁺(d)≤t^(1/3).
+
+Más exactamente, B_D(t) es la suma de a_h(d) sobre los d≤min(D,t) libres de cuadrados cuyos primos ordenados cumplen TODAS las restricciones de prefijo
+
+    p_j²·p₁⋯p_j ≤ t   para cada j impar ≤ ω(d).
+
+Así, B_D(t) es una suma de Möbius ponderada sobre una región de enteros t^(1/3)-suaves con restricciones adicionales de prefijo. El producto de Euler completo sobre p≤t^(1/3) solo describe la suma sin corte de tamaño ni restricciones de prefijo; no puede sustituirse por B_D(t). Esta es la versión concreta del problema de Mertens sesgado por λ.
+
