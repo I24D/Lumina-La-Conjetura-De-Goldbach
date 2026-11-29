@@ -123,8 +123,7 @@ int main(int argc, char** argv) {
     cout << setprecision(12);
     cout << "DOC 142 — lambda-truncated weighted Mertens probe\n";
     cout << "N=" << N
-         << "; squarefree=" << checked
-         << " checked in validation range [1," << check_n << "]"
+         << "; squarefree through N=" << (entries.size() + 1)
          << "; primes=" << primes.size() << "\n";
     cout << "lambda recurrence validation: "
          << checked << " squarefree checked; mismatches="
