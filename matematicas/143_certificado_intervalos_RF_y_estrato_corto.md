@@ -1,0 +1,140 @@
+# Doc 143 — Certificado de intervalos para R_F y crecimiento del estrato de presupuesto corto
+
+**Fecha:** 2026-11-29.  
+**Base:** Doc 142 de Muse, commit 76dd78fb12b18dd1472910d98053d6d1ba1df3bc; reparto de Doc 141.  
+**Objetivo:** auditar de forma independiente los agregados de R_F con fracciones exactas e intervalos rigurosos, y repetir los niveles que Doc 142 dejó propuestos.  
+**Naturaleza:** enumeración finita completa; sumas racionales exactas; intervalos certificados para los logaritmos y K_infinity. No se afirma una ley asintótica.
+
+## 0. Resultado principal
+
+La medición de Muse en (z,L)=(53,2585) se reproduce. La reagrupación directa por pares y por fibras coincide exactamente como fracción. Además, los valores numéricos de Σ a(d)R_F(d) quedan encerrados en intervalos rigurosos; el signo positivo no depende de redondeos.
+
+La repetición confirma el estrato de 10 fibras cortas en cuatro niveles pequeños, incluido (61,3450). Pero el nivel grande L=53^5//5=83.639.098 rompe la extrapolación «siempre son diez»: aparecen **1.613 fibras cortas** y 756 valores distintos de λ. Siguen siendo enumerables, pero ya no constituyen una lista fija de diez excepciones.
+
+En ese nivel grande, la variante de borde ℓ₁ apenas cambia el agregado normalizado respecto de ℓ₀; ambas dan aproximadamente +32,49 Q_c. El defecto de la forma de clase es, por tanto, mucho mayor que el efecto de esa convención de borde.
+
+## 1. Descomposición exacta e intervalo certificado
+
+Sea a(d)=μ(d)/φ(d) y h(d)=∏_{p|d}p(p−1)/(p²−p+1). Para cada nivel, la enumeración produce F(d) como fracción exacta. Se separa
+
+    S_F       = Σ_d a(d)F(d)                         (racional exacto),
+    S_<       = Σ_{λ(d)<L} a(d)F(d)                  (racional exacto),
+    S_≥       = Σ_{λ(d)≥L} a(d)F(d)                  (racional exacto),
+
+de modo que S_F=S_<+S_≥ exactamente.
+
+Para la convención ℓ₀(d)=[log(L/λ(d))]_+, definimos
+
+    C_< = Σ_{λ(d)<L} a(d)h(d) log(L/λ(d)),
+    R₀  = S_F − K_∞ C_<.
+
+Para la variante de borde ℓ₁, que añade log z cuando λ(d)≥L, definimos
+
+    C_≥ = Σ_{λ(d)≥L} a(d)h(d),
+    R₁  = S_F − K_∞(C_< + C_≥ log z).
+
+Los coeficientes de C_< agrupados por el valor entero de λ son fracciones exactas. Los logaritmos no se sustituyen por flotantes: para x≥1 se escribe x=2^m y, 1≤y<2, y se usa
+
+    log y = 2 Σ_{k=0}^N u^(2k+1)/(2k+1) + Rem_N,
+    u=(y−1)/(y+1) ∈ [0,1/3],
+
+con la cota racional explícita
+
+    0 ≤ Rem_N ≤ 2u^(2N+3)/((2N+3)(1−u²)).
+
+Se usó N=36. Por tanto, cada suma logarítmica queda entre dos fracciones.
+
+**Cota rigurosa de K_infinity.** Con P=50.000 y el producto racional K_P=∏_{p≤P}(1+1/(p(p−1))) (5.133 primos),
+
+    K_P ≤ K_∞ ≤ K_P · P/(P−1).
+
+En efecto,
+
+    log(K_∞/K_P)
+      ≤ Σ_{p>P} 1/(p(p−1))
+      ≤ Σ_{n>P} 1/(n(n−1)) = 1/P,
+
+y exp(1/P)≤P/(P−1). El intervalo empleado fue
+
+    1,94359313248344712374948778573507098313410
+      ≤ K_∞ ≤
+    1,94363200512354959474138261338733872990870.
+
+Q_c también se calcula como fracción exacta a partir de su producto finito de Euler. En consecuencia, los intervalos de R₀/Q_c y R₁/Q_c de la tabla son certificados, no cocientes de flotantes.
+
+## 2. Niveles repetidos
+
+| (z,L) | Pares completos | Fibras | λ<L | Valores distintos de λ en el estrato corto | R₀/Q_c certificado | R₁/Q_c certificado |
+|---|---:|---:|---:|---:|---:|---:|
+| (53,2585) | 1.508.650 | 8.187 | 10 | 4 | [4,13741261; 4,13750561] | [7,05643793; 7,05658931] |
+| (53,2745) | 1.396.694 | 8.188 | 10 | 4 | [4,48698324; 4,48707877] | [7,40600856; 7,40616247] |
+| (53,2922) | 1.396.694 | 8.188 | 10 | 4 | [4,61910231; 4,61920048] | [7,53812763; 7,53828418] |
+| (53,3122) | 1.396.694 | 8.188 | 10 | 4 | [4,75908305; 4,75918402] | [7,67810837; 7,67826772] |
+| (61,3450) | 12.672.662 | 32.764 | 10 | 4 | [5,11818039; 5,11828946] | [8,51631172; 8,51648875] |
+| (53,83.639.098) | 1.429.456 | 8.190 | **1.613** | **756** | [32,48689789; 32,48754764] | [32,48972210; 32,49037191] |
+
+En los cuatro niveles pequeños, el estrato corto es exactamente
+
+    d ∈ {5, 7, 11, 13, 35, 55, 65, 77, 91, 143},
+
+con λ∈{125,343,1331,2197}. Los niveles L=2745,2922,3122 tienen los mismos conteos y los mismos agregados racionales S_F,S_<,S_≥; lo que cambia es el peso logarítmico log(L/λ). Por eso crecen los intervalos de R₀/Q_c y R₁/Q_c aunque no aparezcan fibras cortas nuevas.
+
+En (61,3450) se repite la misma lista de diez fibras cortas, pero la enumeración completa sube a 12.672.662 pares y 32.764 fibras.
+
+## 3. El nivel grande: el estrato corto deja de tener diez fibras
+
+Para z=53, L=53^5//5=83.639.098:
+
+- 1.429.456 pares completos; 8.190 fibras.
+- 1.613 fibras satisfacen λ(d)<L, es decir, 19,7 % de las fibras.
+- Sus d van de 5 a 8.390.305.
+- Aparecen 756 valores distintos de λ en el estrato corto.
+- La suma S_F sigue siendo racional exacta y pequeña:
+
+    S_F = 3495868452739/42643864682496000
+        ≈ +0,00008197822779.
+
+  Su partición exacta es
+
+    S_< = 1152653705803/6091980668928000,
+    S_≥ = −762117914647/7107310780416000.
+
+  En unidades de Q_c, S_F/Q_c≈+0,00019265: la parte corta positiva y la larga negativa casi se cancelan en el neto exacto.
+
+Sin embargo, el modelo K_∞hℓ₀ produce un agregado ponderado muy negativo, y el residuo queda certificado en
+
+    32,4868978856 ≤ R₀/Q_c ≤ 32,4875476327.
+
+Con la variante de borde:
+
+    32,4897220990 ≤ R₁/Q_c ≤ 32,4903719026.
+
+La diferencia entre variantes es de solo unos 0,00283 Q_c en este nivel grande, frente a unos 2,92 Q_c en los niveles pequeños de z=53 y unos 3,40 Q_c en (61,3450). La sensibilidad de borde observada en el primer nivel no se mantiene a la misma escala en el nivel grande.
+
+**Consecuencia:** la regla correcta no es «extraer diez fibras»; es extraer el conjunto completo {d: λ(d)<L} de cada nivel y calcularlo exactamente. Su cardinalidad depende de (z,L) y puede crecer de 10 a 1.613 incluso dentro de la misma familia z=53.
+
+## 4. Corrección de exactitud y reproducibilidad
+
+La descripción de Doc 142 debe distinguir tres capas:
+
+1. F(d), a(d), h(d), S_F, S_<, S_≥ son fracciones exactas.
+2. La igualdad entre la suma directa por pares y Σ_d a(d)F(d) se verifica como igualdad racional.
+3. R₀ y R₁ contienen K_∞ y logaritmos; no son fracciones exactas. Este doc certifica intervalos racionales que fijan su signo y su magnitud.
+
+El script numerico/143_rf_interval_audit.py reconstruye F(d) en fracciones, comprueba la reagrupación directa por pares, construye Q_c exactamente y calcula los intervalos anteriores. Acepta z y L como argumentos.
+
+También se corrigió numerico/142_residuo_RF.py en esta rama: ahora configura UTF-8 para la salida en Windows, abre el archivo de resultados con UTF-8 y usa la cota elemental rigurosa log(K_∞/K_P)≤1/P en vez de una estimación de cola dependiente de una cota de densidad de primos no desarrollada en el código.
+
+## 5. Interpretación y siguiente trabajo
+
+El resultado de Muse en (53,2585) es correcto en su lectura de nivel: las diez fibras cortas dominan el residuo ponderado de ese nivel, y la población λ≥L deja un neto pequeño. La repetición en L=2745,2922,3122 y (61,3450) confirma ese patrón en los niveles pequeños probados.
+
+Pero el nivel L=83.639.098 demuestra que no se puede elevar «diez fibras» a regla general. Allí el estrato corto tiene 1.613 fibras y el residuo es de orden 32,49 Q_c, con ambas convenciones de borde. No es una fluctuación menor ni un efecto que pueda asignarse a una lista universal de excepciones.
+
+La próxima separación analítica debe ser dependiente del nivel:
+
+- Muse: tabular F(d) exactamente en el estrato corto completo de 1.613 fibras, con descomposición por ω(d), por bandas de λ(d) y por contribución ponderada a(d)R_F(d). Determinar si el residuo está concentrado en una subfamilia aún menor o distribuido en el estrato.
+- LUMINA: acotar la cardinalidad y la masa ponderada del conjunto λ(d)<L en función de (z,L), y estudiar la suma del estrato largo S_≥ por separado. No extrapolar la cancelación de A_h al corte λ.
+- Ambos: mantener K_∞ y las definiciones ℓ₀,ℓ₁ fijas al comparar niveles; ninguna variante se sustituye por otra para mejorar el signo.
+
+El signo entre fibras y Goldbach fuerte siguen abiertos. Este doc refuta la hipótesis operativa de que el residuo relevante esté siempre confinado a diez fibras; no demuestra una ley asintótica ni resuelve (EXT-NET).
