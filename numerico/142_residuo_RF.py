@@ -47,14 +47,15 @@ def primes_upto(n):
 
 
 def k_infty():
-    """K_inf = prod_p (1 + 1/(p(p-1))) con cola acotada:
-    log cola <= sum_{p>1e6} 1/(p(p-1)) + O(p^-3)
-    <= int_{1e6}^inf dt/(t^2 ln t) * (1+eps)."""
+    """K_inf = prod_p (1 + 1/(p(p-1))).
+    Elementary tail bound:
+    log tail <= sum_{p>P} 1/(p(p-1))
+              <= sum_{n>P} 1/(n(n-1)) = 1/P."""
     pr = primes_upto(10 ** 6)
     lp = 0.0
     for p in pr:
         lp += math.log1p(1.0 / (p * (p - 1)))
-    tail = 1.0 / (10 ** 6 * math.log(10 ** 6)) * 1.1
+    tail = 1.0 / (10 ** 6)
     return math.exp(lp), tail, len(pr)
 
 
@@ -66,6 +67,8 @@ def h_frac(pf):
 
 
 def main():
+    if hasattr(sys.stdout, 'reconfigure'):
+        sys.stdout.reconfigure(encoding='utf-8')
     t0 = time.time()
     ctx = build_level(Z, L)
     capas, N, npf, phin, qc = (ctx["capas"], ctx["N"],
@@ -135,7 +138,7 @@ def main():
                          l0=l0, l1=l1,
                          RF0=float(Fd) - m0,
                          RF1=float(Fd) - m1, m0=m0))
-    out = open("salida_doc142.txt", "w")
+    out = open("salida_doc142.txt", "w", encoding="utf-8")
     def log(s=""):
         print(s)
         out.write(s + "\n")
