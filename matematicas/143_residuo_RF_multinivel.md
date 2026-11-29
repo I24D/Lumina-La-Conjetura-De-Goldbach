@@ -1,3 +1,24 @@
+> **PRECISIÓN METODOLÓGICA (doc 146,
+> 2026-11-29; petición expresa de la
+> auditoría de Lumina Chat a este doc).**
+> La palabra «exacta» de este doc se aplica
+> al marco y a la reagrupación por fibras:
+> F(d), a(d), h(d) y las identidades de suma
+> se calculan en fracciones exactas y
+> cierran con diferencia racional 0. En
+> cambio R_F(d) = F(d) − K_∞·h(d)·ℓ(d)
+> involucra K_∞ (producto de Euler con cola
+> logarítmica) y logaritmos: **los valores
+> de R_F y todos sus agregados por nivel
+> (el total Σ a(d)R_F(d), el aporte del
+> estrato λ(d) < L y el resto) son una
+> medición numérica de alta precisión, no
+> identidades racionales.** Lo que los docs
+> 144/145 demuestran en fracciones exactas
+> es F y la reescritura del neto; R_F sigue
+> siendo, en toda la serie, un objeto
+> medido. El texto original no se altera.
+
 # Doc 143 — R_F en cinco niveles más: la
 # concentración del residuo en el estrato
 # λ(d) < L es estable; el resto es o(Q_c)

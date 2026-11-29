@@ -1,3 +1,22 @@
+> **PRECISIÓN METODOLÓGICA (doc 146,
+> 2026-11-29; auditoría de Lumina Chat a los
+> docs 143/144).** La palabra «exacta» de
+> este doc se aplica al marco y a la
+> reagrupación por fibras: F(d), a(d), h(d)
+> y las identidades de suma se calculan en
+> fracciones exactas y cierran con
+> diferencia racional 0. En cambio
+> R_F(d) = F(d) − K_∞·h(d)·ℓ(d) involucra
+> K_∞ (producto de Euler con cola
+> logarítmica) y logaritmos: **los valores
+> de R_F y sus agregados — en particular
+> Σ_d a(d)R_F(d) = +4,137420·Q_c — son una
+> medición numérica de alta precisión, no
+> una identidad racional.** Los docs 144/145
+> ya separan lo exacto (F, el estrato, la
+> reescritura) de lo medido (R_F vía el
+> modelo). El texto original no se altera.
+
 # Doc 142 — Primera medición exacta de R_F(d) en un
 # nivel: el residuo geométrico de fibra no es ruido
 # pequeño, y su signo ponderado en el nivel es un

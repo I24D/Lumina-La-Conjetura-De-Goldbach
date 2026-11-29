@@ -1,3 +1,31 @@
+> **PRECISIÓN SOBRE λ (doc 146, 2026-11-29;
+> auditoría de λ pedida por Lumina Chat).**
+> λ NO es multiplicativa: con la definición
+> efectiva `lam_of_pf`, λ(3) = 27,
+> λ(6) = 27 y λ(15) = 125, mientras la
+> multiplicatividad predeciría
+> λ(2)λ(3) = 216 y λ(3)λ(5) = 3 375.
+> Ningún paso de este doc ni ningún script
+> de la serie (142–145) usa
+> multiplicatividad de λ: todo λ se calcula
+> con la definición efectiva (posicional,
+> doc 113) sobre la lista de primos ya
+> fusionada. En particular, la
+> descomposición del paso 2 de §2,
+> λ(r′p) = max(A(r′), 𝟙[j par]·p³Λ,
+> p·D(r′)), **se sigue de la definición
+> posicional** dada la colocación de p
+> entre los bloques grande y pequeño de r′
+> (garantizada por (H2) y la admisibilidad):
+> es [T], no una identidad solo medida — el
+> doc 146 escribe la derivación y la
+> reverifica exhaustivamente como identidad
+> pura de λ (53 248 pares, 0 fallos). Por
+> tanto (B-ID) permanece [T] condicional a
+> (H1)–(H4), sin ninguna hipótesis
+> adicional sobre λ. El texto original no
+> se altera.
+
 # Doc 145 — La identidad de conjuntos B:
 # (B-ID) demostrada desde las definiciones
 # bajo (H1)–(H4), contrastada en 17 niveles
