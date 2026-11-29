@@ -178,7 +178,7 @@ El Doc 140 dejó una condición suficiente:
 
     sup_t |B_D(t)| · Var(g_L) = o(Q_c).
 
-Si `Var(g_L)=O(log z)`, bastaría `sup_t|B_D(t)|=o((log z)^{-2})`. Esta condición sigue siendo solo suficiente y no está demostrada. Los datos de §4 no dan apoyo a asumirla; además, `A_h(D)` pequeño no implica que `B_D(t)` sea pequeño en los cortes intermedios.
+Si `Var(g_L)=O(log z)`, bastaría `sup_t|B_D(t)|=o((log z)^{-2})`. Esta condición sigue siendo solo suficiente y no está demostrada. Los datos de §§4–4.1 no dan apoyo a asumirla; además, `A_h(D)` pequeño no implica que `B_D(t)` sea pequeño en los cortes intermedios.
 
 La siguiente tarea analítica no es volver a factorizar `D_h(s)`. Es obtener estimaciones uniformes para las sumas interiores de (3.2),
 
