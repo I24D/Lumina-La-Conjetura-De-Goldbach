@@ -172,6 +172,45 @@ Archivos reproducibles:
 - `numerico/resultados/142b_bd_fixed_D_601sq.txt`
 - `numerico/resultados/142b_bd_fixed_D_1e6.txt`
 
+### 4.2 La monotonicidad de la longitud de ventana debe fijarse [T / P-cond]
+
+La implementación de in_Vhat en numerico/117b_banda_delta.py prueba exactamente la condición
+
+    d' ∈ Vhat^(r')  ⇔  r'·λ(d') < L.
+
+Por tanto, la condición complementaria de (C3),
+
+    r'·λ(d'') ≥ L,
+
+impone el corte inferior
+
+    r' ≥ L/λ(d'').
+
+Si el marco fija además un extremo superior R_max(L,z) independiente de d'', la longitud logarítmica de la ventana antes de los recortes geométricos es
+
+    g_L(λ) = [log(R_max(L,z)·λ/L)]_+,
+
+con los recortes adicionales del borde inferior/superior. Como función del presupuesto t=L/λ, la misma expresión es [log(R_max/t)]_+, decreciente en t; como función de λ, es creciente.
+
+En la subbanda 1≤u(r')<U_0 usada en los docs 117b/118b1, con u(r')=log(L/r')/log z y U_0=3/2, los extremos son
+
+    L/z^(3/2) < r' ≤ L/z.
+
+Al intersectar esta banda con r'≥L/λ(d''), la longitud candidata es
+
+    g_z(λ) = min((1/2)log z, max(0, log(λ/z))).       (4.2)
+
+**Alcance:** (4.2) es la longitud de la intersección de esos intervalos, no una fórmula ya demostrada para F(d''). Los recortes (C2), la condición de divisor en capa y la identidad exacta de λ(r'd'') siguen dentro de R_F. En particular, la abreviatura ℓ(d'')=log(L/λ(d'')) no debe identificarse con la longitud de ventana sin declarar el extremo superior: L/λ es el presupuesto/corte inferior; la longitud depende también de R_max y tiene la monotonicidad opuesta como función de λ.
+
+**Prueba de sensibilidad finita.** Para D=601², z=601 y L=z⁵, las dos lecturas candidatas dan signos opuestos:
+
+    Σ_{d≤D} a_h(d)·[log(L/λ(d))]_+ = +4,46966168,
+
+    Σ_{d≤D} a_h(d)·min((1/2)log z,
+                       [log(λ(d)/z)]_+) = −0,34413859.
+
+Son dos pesos de prueba distintos, no la suma exacta de F(d''). La diferencia de signo demuestra por qué no se puede evaluar Err_fluct — ni asignar signo a la correlación — hasta fijar el g_L exacto del marco y su soporte.
+
 ## 5. Consecuencia para Err_fluct y siguiente objetivo
 
 El Doc 140 dejó una condición suficiente:
