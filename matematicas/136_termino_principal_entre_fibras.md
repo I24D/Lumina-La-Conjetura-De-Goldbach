@@ -1,3 +1,11 @@
+> **Fe de erratas (2026-11-29, ver doc 138).** Auditoría
+> de Lumina Chat verificada en fracciones exactas: el
+> §3 traslada a A_h la paridad de A con coeficiente 1,
+> pero h(2) = 2/3 y A_h(2) = 1/3 ≠ A(2) = 0 — el signo
+> −c_BF queda RETIRADO y el signo entre fibras, abierto;
+> la contabilidad del §5 mezclaba dos particiones (ver
+> 138 §4). La §2 se sostiene como enunciado sobre A.
+
 # Doc 136 — El término principal ENTRE FIBRAS de
 # ℬ_ext^{ne}: la suma de Mertens sobre d″ con pesos F(d″) ≥ 0
 
