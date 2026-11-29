@@ -156,3 +156,18 @@ en la suma ponderada relevante, si no hay otras piezas de la descomposición que
 **Veredicto:** Q-MAIN tiene una forma integrada calculable y un posible coeficiente log log de 0,45162 bajo uniformidad en q creciente. Es un candidato serio al crecimiento asintótico, pero no explica por sí solo el exceso finito de 0,52 observado en z=15601. Q-CANCEL sigue abierto y ahora tiene una escala objetivo explícita.
 
 *Goldbach fuerte sigue abierta.*
+
+
+### 4.1 La degradación de A_q tampoco es uniforme en q [P-cond]
+
+La conclusión Σ_y A_q(y)/(y−1)=o(Π(qp)) de la ventana alta se obtuvo para q fijo. Si q=z^η con η>0, entonces
+
+    log(qX)/log y = α + η/t,
+
+y la misma ley da, cuando ambos exponentes permanecen en (1,2),
+
+    A_q(y)/T_full(y;qp)
+      ~ e^γ·[1/(α+η/t) − 1/α],
+
+que en general es de orden 1, no o(1). Por ello, no se debe extender la degradación de A_q uniformemente a conductores con q de tamaño polinómico sin un análisis nuevo. Para el coeficiente principal log log, la divergencia procede del rango η→0, donde esta diferencia sí tiende a cero; el rango η acotado lejos de cero puede modificar el término O(1), la distribución por rebanadas y el comportamiento preasintótico.
+
