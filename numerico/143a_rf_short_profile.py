@@ -126,7 +126,7 @@ def main():
     print(f"original ten fibers contribution/Q_c={named_sum/qcf:.9f}")
     print(f"ten smallest prime fibers contribution/Q_c={prime10_sum/qcf:.9f}")
     for k in (10, 25, 50, 100):
-        top = math.fsum(r[0] for r in rows[:k])
+        top = math.fsum(r[0] for r in positive[:k])
         print(f"top {k} positive midpoint contributions/Q_c={top/qcf:.9f}")
     print("Top 20 positive contributions:")
     for w, d, om, lam, rf, af in positive[:20]:
@@ -138,7 +138,7 @@ def main():
               f"aRF/Qc={w/qcf:.9f}; RF={rf:.9g}; aF={af:.9g}")
     print("Omega-group contribution/Q_c:")
     for om in sorted(omega_groups):
-        print(f"omega={om}: {math.fsum(omega_groups[om])/qcf:.9f}")
+        print(f"omega={om}: count={len(omega_groups[om])}; contribution/Q_c={math.fsum(omega_groups[om])/qcf:.9f}")
     return 0
 
 
