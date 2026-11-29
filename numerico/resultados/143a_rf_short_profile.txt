@@ -1,0 +1,49 @@
+DOC 143a — Exploratory per-fiber midpoint profile
+Method:
+  F(d), a(d), h(d), and pair reaggregation are exact Fractions.
+  Individual R_F(d) contributions use the midpoint of the certified
+  K_infinity enclosure and binary64 logarithms. This is a diagnostic
+  decomposition, not a per-fiber interval certificate.
+  Aggregate R_F intervals remain certified by 143_rf_interval_audit.py.
+
+Level (z=53,L=2585):
+  pairs=1508650; fibers=8187; short=10; long=8177
+  short weighted residual / Qc ~= +4.167466334
+  long exact S_>/Qc = -0.030007227
+  combined midpoint / Qc ~= +4.137459107
+  short signs: 6 positive, 4 negative
+  omega=1: 4 fibers; contribution/Qc ~= +4.502921188
+  omega=2: 6 fibers; contribution/Qc ~= -0.335454854
+  d=5: +3.182861320 Qc
+  d=7: +1.256414680 Qc
+  d=11: +0.139550148 Qc
+  d=13: -0.075904961 Qc
+  d=35: -0.312085556 Qc
+  Original ten-fiber aggregate ~= +4.167466334 Qc.
+
+Level (z=53,L=83639098=53^5//5):
+  pairs=1429456; fibers=8190; short=1613; long=6577
+  short weighted residual / Qc ~= +32.487474758
+  long exact S_>/Qc ~= -0.000251999
+  combined midpoint / Qc ~= +32.487222759
+  short signs: 729 positive, 884 negative
+  omega=1: 13 fibers; contribution/Qc ~= +45.485909158
+  omega=2: 78 fibers; contribution/Qc ~= -15.251976644
+  omega=3: 282 fibers; contribution/Qc ~= +2.498785032
+  omega=4: 678 fibers; contribution/Qc ~= -0.252828569
+  omega=5: 479 fibers; contribution/Qc ~= +0.007656067
+  omega=6: 83 fibers; contribution/Qc ~= -0.000070287
+  Original ten-fiber aggregate ~= +26.605805184 Qc.
+  Ten smallest prime fibers (5,7,11,13,17,19,23,29,31,37)
+  contribute ~= +43.255500448 Qc.
+  Top 10 positive midpoint contributions are exactly those ten primes;
+  top 25 ~= +46.387836548 Qc; top 50 ~= +47.042534249 Qc.
+
+Interpretation:
+  The large-level residual is not uniformly spread across 1613 fibers.
+  The 13 prime fibers alone contribute about +45.49 Qc, offset mainly by
+  the omega=2 stratum (-15.25 Qc), with smaller higher-omega corrections.
+  The ten fibers isolated at L=2585 are still important, but they are not
+  the whole short stratum at the large level.
+  This omega decomposition is exploratory binary64 evidence. It must not
+  be presented as a rigorous per-omega sign theorem.
