@@ -1,0 +1,15 @@
+== D. Malla del doc 147: barrido por ventanas ==
+  niveles generados = chequeados: 13508 = 13508
+  con capa no vacia: 10808 | solo primos: 7783 | con compuestos: 3025
+  fallos de convexidad de la parte prima: 0 []
+  violaciones de la region (H1) (compuesto con L < L*(z)): 0 []
+  primer compuesto en la malla por z: {53: 9630, 61: 9626, 71: 9626}
+  fallos literales de (H2) sin (H1): 349
+    z=71 L=9626 C=(17, 19, 77) primos ausentes entre min y max: (23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67)
+    z=71 L=9631 C=(17, 19, 77) primos ausentes entre min y max: (23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67)
+    z=71 L=9636 C=(17, 19, 77) primos ausentes entre min y max: (23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67)
+    z=71 L=9641 C=(17, 19, 77) primos ausentes entre min y max: (23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67)
+    z=71 L=9646 C=(17, 19, 77) primos ausentes entre min y max: (23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67)
+    z=71 L=9651 C=(17, 19, 77) primos ausentes entre min y max: (23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67)
+  minimo por (L, z): z=71 L=9626 C=(17, 19, 77) ausentes=(23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67)
+

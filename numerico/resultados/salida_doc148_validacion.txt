@@ -1,0 +1,28 @@
+== A. Monotonicidad de lambda: r | d => lam(r) <= lam(d) ==
+  z=43: pares (r,d), r|d generados = chequeados: 177147 = 177147 | violaciones: 0
+  z=53: pares (r,d), r|d generados = chequeados: 1594323 = 1594323 | violaciones: 0
+  z=61: pares (r,d), r|d generados = chequeados: 14348907 = 14348907 | violaciones: 0
+  z=71 (muestral, semilla 14871): pares generados = chequeados: 20000 = 20000 | violaciones: 0
+  => min{lam(d) : r | d} = lam(r) en lo chequeado;
+     visibilidad (C1) sii lam(r) < L.
+
+== B. Capa rapida vs maquinaria (build_level) y vs Frame-147 ==
+  z=53 L=2585: |C| maquinaria=3 rapida=3 identicos=True C=[7, 11, 13]
+  z=53 L=9625: |C| maquinaria=0 rapida=0 identicos=True C=[]
+  z=53 L=9626: |C| maquinaria=1 rapida=1 identicos=True C=[77]
+  z=53 L=10000: |C| maquinaria=1 rapida=1 identicos=True C=[77]
+  z=53 L=20000: |C| maquinaria=5 rapida=5 identicos=True C=[77, 91, 119, 133, 143]
+  z=43 L=14875: |C| maquinaria=0 rapida=0 identicos=True C=[]
+  z=43 L=14876: |C| maquinaria=1 rapida=1 identicos=True C=[119]
+  z=61 L=3450: |C| maquinaria=2 rapida=2 identicos=True C=[11, 13]
+  z=61 L=9000: |C| maquinaria=1 rapida=1 identicos=True C=[19]
+  z=71 L=10000: |C| maquinaria=3 rapida=3 identicos=True C=[17, 19, 77]
+  z=71 L=10001: |C| maquinaria=3 rapida=3 identicos=True C=[17, 19, 77]
+  z=53 L=1350: |C| maquinaria=1 rapida=1 identicos=True C=[7]
+  niveles generados = chequeados: 12 = 12, 0 discrepancias
+  z=43 L=2500: Frame-147 == rapida: True
+  z=53 L=2585: Frame-147 == rapida: True
+  z=53 L=10000: Frame-147 == rapida: True
+  z=61 L=3450: Frame-147 == rapida: True
+  z=61 L=9000: Frame-147 == rapida: True
+

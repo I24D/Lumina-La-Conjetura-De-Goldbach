@@ -1,0 +1,13 @@
+== E. (79, 10000): (H2) literal sin (H1), elemento a elemento ==
+  elementos de enum_79 menores que 17: [1, 5, 7, 11, 13] (sin compuestos: el menor es 5*7=35)
+  r=5: banda=False (L^2=100000000 vs z^3 r^2=12325975) => fuera de C
+  r=7: banda=False (L^2=100000000 vs z^3 r^2=24158911) => fuera de C
+  r=11: banda=False (L^2=100000000 vs z^3 r^2=59657719) => fuera de C
+  r=13: banda=False (L^2=100000000 vs z^3 r^2=83323591) => fuera de C
+  r=17: minlam=4913 visible=True predicado completo=True
+  r=19: minlam=6859 visible=True predicado completo=True
+  r=23: minlam=12167 visible=False predicado completo=False
+  r=77: minlam=1331 visible=True predicado completo=True
+  => min C(79,10000) = 17, 23 permitido con 17 < 23 < 77 en C y 23 fuera de C:
+     (H2) literal es FALSA sin (H1) en (79, 10000).
+
