@@ -2,8 +2,12 @@ DOC 140 — Dirichlet factorization finite checks
 N=1000000; primes=78498
 K2=0.6601618605898382
 Kh=0.7717652045695478
-2e^(-gamma) K2 log 2=0.5138357404887647
-2e^(-gamma) Kh / 3=0.2888765954616732
+local s=0 rational checks (including p=2)=PASS
+H0(0)=0 (p=2 zero)
+H0'(0)=2 log(2) K2=0.9151786647621080
+Hh(0)=(2/3) Kh=0.5145101363796986
+e^(-gamma) H0'(0)=0.5138357404887647
+e^(-gamma) Hh(0)=0.2888765954616732
 max local expansion error (first 100 primes)=2.220e-16
 x,A(x),A_h(x),A(x)*log(x)^2,A_h(x)*log(x)
 10,-1.6666666667e-01,-5.1679586563e-02,-8.8364968508e-01,-1.1899664563e-01
