@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
-"""Certified per-fiber profile of the short-budget R_F contribution."""
+"""Exploratory per-fiber profile; aggregate certification is in 143_rf_interval_audit.py.
+
+F(d), a(d), h(d), and the pair reaggregation are exact Fractions.
+Only the per-fiber ranking uses the midpoint of the certified K_infinity
+interval and binary64 logarithms; do not use this profile as a proof.
+"""
 import importlib.util
+import math
 import sys
 from collections import defaultdict
-from decimal import Decimal, localcontext, ROUND_FLOOR, ROUND_CEILING
 from fractions import Fraction
 from math import isqrt
 
@@ -39,43 +44,6 @@ def primes_upto(n):
     return [p for p in range(2, n + 1) if s[p]]
 
 
-def log_series_interval(z, terms=36):
-    if z == 0:
-        return Fraction(0), Fraction(0)
-    part = 2 * sum((z ** (2*k + 1) / (2*k + 1)
-                    for k in range(terms + 1)), Fraction(0))
-    rem = 2 * z ** (2*terms + 3) / (
-        (2*terms + 3) * (1 - z*z))
-    return part, part + rem
-
-
-def log_ratio_interval(num, den):
-    m = 0
-    while num >= den * (1 << (m + 1)):
-        m += 1
-    yden = den * (1 << m)
-    zy = Fraction(num - yden, num + yden)
-    ly = log_series_interval(zy)
-    l2 = log_series_interval(Fraction(1, 3))
-    return m*l2[0] + ly[0], m*l2[1] + ly[1]
-
-
-def mul_interval(x, y):
-    vals = (x[0]*y[0], x[0]*y[1], x[1]*y[0], x[1]*y[1])
-    return min(vals), max(vals)
-
-
-def add_interval(x, y):
-    return x[0] + y[0], x[1] + y[1]
-
-
-def dec(q, rounding, digits=18):
-    with localcontext() as ctx:
-        ctx.prec = digits
-        ctx.rounding = rounding
-        return Decimal(q.numerator) / Decimal(q.denominator)
-
-
 def main():
     z = int(sys.argv[1]) if len(sys.argv) > 1 else 53
     L = int(sys.argv[2]) if len(sys.argv) > 2 else 83639098
@@ -88,6 +56,16 @@ def main():
         if p == 2 or 3 % p == 0:
             continue
         qc *= Fraction(p*p - 3*p + 3, (p - 1)**2)
+
+    P = 50000
+    kn = kd = 1
+    for p in primes_upto(P):
+        kn *= p*p - p + 1
+        kd *= p*(p - 1)
+    kp = Fraction(kn, kd)
+    k_hi = kp * Fraction(P, P - 1)
+    k_mid = float((kp + k_hi) / 2)
+    qcf = float(qc)
 
     F = defaultdict(Fraction)
     pf_of_d = {}
@@ -107,7 +85,7 @@ def main():
     short_F = Fraction(0)
     long_F = Fraction(0)
     rows = []
-    groups = defaultdict(lambda: [Fraction(0), Fraction(0)])
+    omega_groups = defaultdict(list)
     for d, fd in F.items():
         pf = pf_of_d[d]
         a = Fraction((-1)**len(pf), phi_of_pf(pf))
@@ -117,81 +95,50 @@ def main():
         total += af
         if lam < L:
             short_F += af
-            rows.append((d, len(pf), lam, a, h, fd))
+            rf = float(fd) - k_mid * float(h) * math.log(L / lam)
+            w = float(a) * rf
+            row = (w, d, len(pf), lam, rf, float(af))
+            rows.append(row)
+            omega_groups[len(pf)].append(w)
         else:
             long_F += af
+
     assert total == direct
     assert short_F + long_F == total
-
-    P = 50000
-    kp_num = kp_den = 1
-    for p in primes_upto(P):
-        kp_num *= p*p - p + 1
-        kp_den *= p*(p - 1)
-    kp = Fraction(kp_num, kp_den)
-    kint = (kp, kp * Fraction(P, P - 1))
-
-    weighted = []
-    for d, omega, lam, a, h, fd in rows:
-        li = log_ratio_interval(L, lam)
-        model = (h*li[0], h*li[1])
-        model = mul_interval(kint, model)
-        rf = (fd - model[1], fd - model[0])
-        aw = mul_interval((a, a), rf)
-        mid = (aw[0] + aw[1]) / 2
-        weighted.append((mid, aw, d, omega, lam))
-        groups[omega][0] += aw[0]
-        groups[omega][1] += aw[1]
-
-    weighted.sort(reverse=True)
-    positive = sum(1 for _, w, *_ in weighted if w[0] > 0)
-    negative = sum(1 for _, w, *_ in weighted if w[1] < 0)
-    uncertain = len(weighted) - positive - negative
-
-    def sum_interval(items):
-        lo = sum((w[0] for w in items), Fraction(0))
-        hi = sum((w[1] for w in items), Fraction(0))
-        return lo, hi
-
-    top10 = sum_interval(weighted[:10])
-    top25 = sum_interval(weighted[:25])
-    top50 = sum_interval(weighted[:50])
-    allshort = sum_interval(weighted)
-
-    # The ten fibers identified at L=2585.
-    named = sum_interval([x for x in weighted if x[2] in
-                          (5, 7, 11, 13, 35, 55, 65, 77, 91, 143)])
-    primes10 = sum_interval([x for x in weighted if x[2] in
-                             (5, 7, 11, 13, 17, 19, 23, 29, 31, 37)])
+    rows.sort(reverse=True)
+    short_sum = math.fsum(row[0] for row in rows)
+    positive = [r for r in rows if r[0] > 0]
+    negative = [r for r in rows if r[0] < 0]
+    named = {5, 7, 11, 13, 35, 55, 65, 77, 91, 143}
+    named_sum = math.fsum(r[0] for r in rows if r[1] in named)
+    prime10 = {5, 7, 11, 13, 17, 19, 23, 29, 31, 37}
+    prime10_sum = math.fsum(r[0] for r in rows if r[1] in prime10)
 
     print(f"DOC 143a - short-fiber profile z={z}, L={L}")
     print(f"pairs={pairs}; fibers={len(F)}; short={len(rows)}; "
           f"long={len(F)-len(rows)}; exact reaggregation PASS")
-    print(f"short weighted residual sign counts: positive={positive}; "
-          f"negative={negative}; unresolved={uncertain}")
-    print(f"short exact sum aF={short_F}")
-    print(f"long exact sum aF={long_F}")
-    print("Weighted a(d)R_F(d)/Q_c intervals (outward rounded):")
-    for name, interval in (("top10", top10), ("top25", top25),
-                           ("top50", top50), ("all_short", allshort),
-                           ("ten_original", named), ("ten_small_primes", primes10)):
-        print(f"{name}: [{dec(interval[0]/qc, ROUND_FLOOR)}, "
-              f"{dec(interval[1]/qc, ROUND_CEILING)}]")
-    print("Top 20 positive midpoint contributions, in units Q_c:")
-    shown = 0
-    for mid, interval, d, omega, lam in weighted:
-        if interval[0] <= 0:
-            continue
-        print(f"d={d}; omega={omega}; lambda={lam}; "
-              f"aRF/Qc~{dec(mid/qc, ROUND_FLOOR)}")
-        shown += 1
-        if shown == 20:
-            break
-    print("Omega-group intervals aRF/Q_c:")
-    for omega in sorted(groups):
-        lo, hi = groups[omega]
-        print(f"omega={omega}: [{dec(lo/qc, ROUND_FLOOR)}, "
-              f"{dec(hi/qc, ROUND_CEILING)}]")
+    print(f"K_mid={k_mid:.14f}; Q_c={qcf:.14f}")
+    print(f"short a(d)R_F(d)/Q_c approx={short_sum/qcf:.9f}")
+    print(f"long exact S_>/Q_c={float(long_F)/qcf:.9f}")
+    print(f"combined R_F/Q_c approx={(short_sum+float(long_F))/qcf:.9f}")
+    print(f"short weighted signs: positive={len(positive)}, "
+          f"negative={len(negative)}")
+    print(f"original ten fibers contribution/Q_c={named_sum/qcf:.9f}")
+    print(f"ten smallest prime fibers contribution/Q_c={prime10_sum/qcf:.9f}")
+    for k in (10, 25, 50, 100):
+        top = math.fsum(r[0] for r in rows[:k])
+        print(f"top {k} positive midpoint contributions/Q_c={top/qcf:.9f}")
+    print("Top 20 positive contributions:")
+    for w, d, om, lam, rf, af in positive[:20]:
+        print(f"d={d}; omega={om}; lambda={lam}; "
+              f"aRF/Qc={w/qcf:.9f}; RF={rf:.9g}; aF={af:.9g}")
+    print("Top 12 negative contributions:")
+    for w, d, om, lam, rf, af in sorted(negative)[:12]:
+        print(f"d={d}; omega={om}; lambda={lam}; "
+              f"aRF/Qc={w/qcf:.9f}; RF={rf:.9g}; aF={af:.9g}")
+    print("Omega-group contribution/Q_c:")
+    for om in sorted(omega_groups):
+        print(f"omega={om}: {math.fsum(omega_groups[om])/qcf:.9f}")
     return 0
 
 
