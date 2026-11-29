@@ -53,6 +53,7 @@ int main(int argc, char** argv) {
     vector<Entry> entries;
     entries.reserve(static_cast<size_t>(D * 0.608));
     double Ah = 1.0;
+    double Sbudget = 0.0, Swindow = 0.0;
 
     for (int n = 2; n <= D; ++n) {
         if (spf[n] == 0) {
@@ -110,8 +111,21 @@ int main(int argc, char** argv) {
         D3 / 10, D3 / 2, D3
     };
     const uint64_t z = llround(sqrt((long double)D));
-    if (z * z == (uint64_t)D)
-        queries.push_back(D2 * z); // z^5 when D=z^2.
+    if (z * z == (uint64_t)D) {
+        const u128 L = D2 * z; // z^5 when D=z^2.
+        const long double logz = log((long double)z);
+        const long double cap = 0.5L * logz;
+        Sbudget = double(log((long double)L)); // d=1, omitted from entries.
+        for (const Entry& e : entries) {
+            const long double lv = (long double)e.lambda;
+            if (e.lambda < L)
+                Sbudget += e.weight * double(log((long double)L / lv));
+            const long double gw =
+                min(cap, max(0.0L, log(lv / (long double)z)));
+            Swindow += e.weight * double(gw);
+        }
+        queries.push_back(L);
+    }
     sort(queries.begin(), queries.end());
     queries.erase(unique(queries.begin(), queries.end()),
                   queries.end());
@@ -143,6 +157,10 @@ int main(int argc, char** argv) {
          << "; A_h(D)=" << Ah
          << "; max_lambda=" << u128str(entries.back().lambda)
          << "\n";
+    if (z * z == (uint64_t)D)
+        cout << "z=" << z << " L=z^5=" << u128str(D2 * z)
+             << " S_budget_log(L/lambda)_plus=" << Sbudget
+             << " S_window_band=" << Swindow << "\n";
     cout << "jump groups positive=" << positive_jumps
          << " negative=" << negative_jumps
          << " first_positive=" << u128str(first_positive)
