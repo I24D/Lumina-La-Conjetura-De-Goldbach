@@ -137,15 +137,16 @@ También se corrigió numerico/142_residuo_RF.py en esta rama: ahora configura U
 
 ## 5. Interpretación y siguiente trabajo
 
-El resultado de Muse en (53,2585) es correcto en su lectura de nivel: las diez fibras cortas dominan el residuo ponderado de ese nivel, y la población λ≥L deja un neto pequeño. La repetición en L=2745,2922,3122 y (61,3450) confirma ese patrón en los niveles pequeños probados.
+El resultado de Muse en (53,2585) se reproduce: diez fibras cortas, con bloque primo positivo y bloque de productos de dos primos negativo. La repetición en L=2745,2922,3122 y (61,3450) confirma esa estructura en los niveles pequeños probados.
 
-Pero el nivel L=83.639.098 demuestra que no se puede elevar «diez fibras» a regla general. Allí el estrato corto tiene 1.613 fibras y el residuo es de orden 32,49 Q_c, con ambas convenciones de borde. No es una fluctuación menor ni un efecto que pueda asignarse a una lista universal de excepciones.
+El nivel L=83.639.098 demuestra que «diez fibras» no es una regla general: el estrato corto crece a 1.613 fibras. Sin embargo, el certificado por ω y por primo máximo revela una organización fuerte: el bloque de 13 fibras primas aporta aproximadamente +45,49 Q_c; los 78 productos de dos primos aportan aproximadamente −15,25 Q_c, y los bloques ω≥3 devuelven una corrección positiva menor. El signo de cada bloque omega y de cada uno de los 12 grupos de productos pq está certificado en este nivel.
 
-La próxima separación analítica debe ser dependiente del nivel:
+La siguiente separación analítica debe ser dependiente del nivel:
 
-- Muse: tabular F(d) exactamente en el estrato corto completo de 1.613 fibras, con descomposición por ω(d), por bandas de λ(d) y por contribución ponderada a(d)R_F(d). Determinar si el residuo está concentrado en una subfamilia aún menor o distribuido en el estrato.
-- LUMINA: acotar la cardinalidad y la masa ponderada del conjunto λ(d)<L en función de (z,L), y estudiar la suma del estrato largo S_≥ por separado. No extrapolar la cancelación de A_h al corte λ.
+- Muse: estudiar la fórmula exacta de F(pq) dentro de los 12 grupos por primo máximo; explicar el cambio de signo del grupo p=13 entre L=2585 y L=83.639.098, y comprobar si la negatividad de todos los grupos omega=2 se mantiene en otros niveles.
+- LUMINA: derivar cotas para los bloques ω≥3 y para la cardinalidad/masa del conjunto λ(d)<L en función de (z,L); estudiar por separado la cola λ≥L. No extrapolar la cancelación de A_h al corte λ.
 - Ambos: mantener K_∞ y las definiciones ℓ₀,ℓ₁ fijas al comparar niveles; ninguna variante se sustituye por otra para mejorar el signo.
+
 
 ### 5.1 Perfil preliminar por ω(d): las fibras primas dominan el nivel grande [M-float]
 
