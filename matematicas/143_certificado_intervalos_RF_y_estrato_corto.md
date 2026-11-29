@@ -147,4 +147,43 @@ La próxima separación analítica debe ser dependiente del nivel:
 - LUMINA: acotar la cardinalidad y la masa ponderada del conjunto λ(d)<L en función de (z,L), y estudiar la suma del estrato largo S_≥ por separado. No extrapolar la cancelación de A_h al corte λ.
 - Ambos: mantener K_∞ y las definiciones ℓ₀,ℓ₁ fijas al comparar niveles; ninguna variante se sustituye por otra para mejorar el signo.
 
+### 5.1 Perfil preliminar por ω(d): las fibras primas dominan el nivel grande [M-float]
+
+El script numerico/143a_rf_short_profile.py usa el punto medio del intervalo certificado de K_infinity y logaritmos binary64 para ordenar contribuciones individuales. La reagrupación F y el neto directo siguen siendo fracciones exactas; **la descomposición por ω de esta sección es diagnóstica, no un certificado de signo por estrato**.
+
+En (53,2585), el estrato corto se reparte aproximadamente como
+
+    ω=1: 4 fibras, +4,502921 Q_c,
+    ω=2: 6 fibras, −0,335455 Q_c,
+    total:          +4,167466 Q_c.
+
+En (53,83.639.098), las 1.613 fibras cortas se reparten así:
+
+| ω(d) | Fibras cortas | Contribución midpoint de Σa(d)R_F(d)/Q_c |
+|---:|---:|---:|
+| 1 | 13 | +45,485909 |
+| 2 | 78 | −15,251977 |
+| 3 | 282 | +2,498785 |
+| 4 | 678 | −0,252829 |
+| 5 | 479 | +0,007656 |
+| 6 | 83 | −0,000070 |
+
+La suma de esos estratos es aproximadamente +32,487475 Q_c, compatible con el intervalo agregado certificado de §3. Las 13 fibras primas aportan por sí solas +45,49 Q_c; la cancelación principal procede de ω=2. Las diez fibras originales aportan +26,61 Q_c, pero no agotan el estrato corto. Las diez primas más pequeñas (5 a 37) aportan +43,26 Q_c.
+
+**Identidad exacta para la fibra prima.** Si p<z y p³<L, entonces λ(p)=p³ y
+
+    a(p) = −1/(p−1),
+    h(p) = p(p−1)/(p²−p+1),
+    a(p)h(p) = −p/(p²−p+1).
+
+Por tanto, bajo ℓ₀,
+
+    a(p)R_F(p)
+      = a(p)F(p)
+        + K_∞ · p/(p²−p+1) · log(L/p³).             (5.1)
+
+La segunda parte de (5.1) es positiva y crece con log L para cada primo fijo. Esto explica la dominancia creciente de las fibras primas en el sondeo grande. No demuestra por sí solo una asintótica, porque el estrato compuesto aporta una cancelación sustancial.
+
+**Siguiente partición de Muse:** separar exactamente las 13 fibras primas; después estudiar las 78 fibras de ω=2 como bloque propio; dejar ω≥3 como tercer bloque. La primera y segunda partición son mucho más informativas que tratar las 1.613 fibras cortas como una masa homogénea. La tabla por ω es todavía evidencia midpoint y debe reemplazarse por intervalos si se usa para una afirmación de signo.
+
 El signo entre fibras y Goldbach fuerte siguen abiertos. Este doc refuta la hipótesis operativa de que el residuo relevante esté siempre confinado a diez fibras; no demuestra una ley asintótica ni resuelve (EXT-NET).
