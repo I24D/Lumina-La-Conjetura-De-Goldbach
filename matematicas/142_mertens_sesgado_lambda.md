@@ -172,44 +172,43 @@ Archivos reproducibles:
 - `numerico/resultados/142b_bd_fixed_D_601sq.txt`
 - `numerico/resultados/142b_bd_fixed_D_1e6.txt`
 
-### 4.2 La monotonicidad de la longitud de ventana debe fijarse [T / P-cond]
+### 4.2 El presupuesto L/λ no es una identidad de C3 [T / P-cond]
 
-La implementación de in_Vhat en numerico/117b_banda_delta.py prueba exactamente la condición
+La implementación de in_Vhat en numerico/117b_banda_delta.py define el predicado auxiliar
 
     d' ∈ Vhat^(r')  ⇔  r'·λ(d') < L.
 
-Por tanto, la condición complementaria de (C3),
+Su complemento usa el presupuesto r'·λ(d')≥L. Pero **no debe identificarse automáticamente con C3**, que en Doc 136 exige la condición sobre el producto completo λ(r'd'')≥L. La función λ_o no es multiplicativa en los dos factores. Ejemplos exactos:
 
-    r'·λ(d'') ≥ L,
+    λ_o(3)=27,   λ_o(2·3)=27 ≠ 2·27,
+    λ_o(3)=27,   λ_o(5·3)=125 ≠ 5·27.
 
-impone el corte inferior
+Por tanto, r'≥L/λ(d'') es el corte del predicado auxiliar r'λ(d'')≥L, no una reformulación exacta de λ(r'd'')≥L. La diferencia pertenece precisamente a la geometría exacta que Muse separó en R_F. No se usa el presupuesto como identidad de C3.
 
-    r' ≥ L/λ(d'').
+**Modelo condicional de longitud.** Si en una aproximación de clase se reemplaza C3 por el presupuesto r'≥L/λ(d'') y el marco fija un extremo superior R_max(L,z) independiente de d'', la longitud logarítmica de la ventana sería
 
-Si el marco fija además un extremo superior R_max(L,z) independiente de d'', la longitud logarítmica de la ventana antes de los recortes geométricos es
+    g_L(λ) = [log(R_max(L,z)·λ/L)]_+.
 
-    g_L(λ) = [log(R_max(L,z)·λ/L)]_+,
-
-con los recortes adicionales del borde inferior/superior. Como función del presupuesto t=L/λ, la misma expresión es [log(R_max/t)]_+, decreciente en t; como función de λ, es creciente.
+Como función del presupuesto t=L/λ, sería [log(R_max/t)]_+, decreciente en t y creciente en λ.
 
 En la subbanda 1≤u(r')<U_0 usada en los docs 117b/118b1, con u(r')=log(L/r')/log z y U_0=3/2, los extremos son
 
     L/z^(3/2) < r' ≤ L/z.
 
-Al intersectar esta banda con r'≥L/λ(d''), la longitud candidata es
+Al intersectar esta banda con el presupuesto auxiliar r'≥L/λ, la longitud candidata es
 
     g_z(λ) = min((1/2)log z, max(0, log(λ/z))).       (4.2)
 
-**Alcance:** (4.2) es la longitud de la intersección de esos intervalos, no una fórmula ya demostrada para F(d''). Los recortes (C2), la condición de divisor en capa y la identidad exacta de λ(r'd'') siguen dentro de R_F. En particular, la abreviatura ℓ(d'')=log(L/λ(d'')) no debe identificarse con la longitud de ventana sin declarar el extremo superior: L/λ es el presupuesto/corte inferior; la longitud depende también de R_max y tiene la monotonicidad opuesta como función de λ.
+**Alcance:** (4.2) es la longitud de esa intersección bajo el presupuesto auxiliar; no es una fórmula ya demostrada para F(d''). Los recortes (C2), la condición de divisor en capa y, sobre todo, la diferencia entre λ(r'd'') y r'λ(d'') siguen dentro de R_F.
 
-**Prueba de sensibilidad finita.** Para D=601², z=601 y L=z⁵, las dos lecturas candidatas dan signos opuestos:
+**Prueba de sensibilidad finita.** Para D=601², z=601 y L=z⁵, dos pesos de prueba dan signos opuestos:
 
     Σ_{d≤D} a_h(d)·[log(L/λ(d))]_+ = +4,46966168,
 
     Σ_{d≤D} a_h(d)·min((1/2)log z,
                        [log(λ(d)/z)]_+) = −0,34413859.
 
-Son dos pesos de prueba distintos, no la suma exacta de F(d''). La diferencia de signo demuestra por qué no se puede evaluar Err_fluct — ni asignar signo a la correlación — hasta fijar el g_L exacto del marco y su soporte.
+No son sumas exactas de F(d''). La diferencia de signo demuestra que no se puede evaluar Err_fluct — ni asignar signo a la correlación — hasta fijar el peso de clase y medir por separado el defecto exacto R_F.
 
 ## 5. Consecuencia para Err_fluct y siguiente objetivo
 
