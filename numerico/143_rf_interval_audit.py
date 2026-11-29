@@ -10,6 +10,7 @@ import importlib.util
 from collections import defaultdict
 from decimal import Decimal, localcontext, ROUND_FLOOR, ROUND_CEILING
 from fractions import Fraction
+from functools import lru_cache
 from math import isqrt
 import sys
 
@@ -59,6 +60,7 @@ def atanh_log_interval(z, terms=36):
     return partial, partial + rem
 
 
+@lru_cache(maxsize=None)
 def log_ratio_interval(num, den, terms=36):
     """Rational interval for ln(num/den), with num>den>0."""
     m = 0
@@ -133,11 +135,16 @@ def main():
     long_F = Fraction(0)
     long_coeff = Fraction(0)
     coeff_by_lam = defaultdict(Fraction)
+    coeff_by_omega_lam = defaultdict(Fraction)
+    short_by_omega = defaultdict(Fraction)
+    long_by_omega = defaultdict(Fraction)
+    short_count_by_omega = defaultdict(int)
     short_rows = []
     all_total = Fraction(0)
     for d in sorted(F):
         pf = pf_of_d[d]
-        mu = (-1) ** len(pf)
+        omega = len(pf)
+        mu = (-1) ** omega
         a = Fraction(mu, phi_of_pf(pf))
         h = h_of_pf(pf)
         lam = lam_of_pf(pf)
@@ -145,11 +152,15 @@ def main():
         all_total += af
         if lam < L:
             short_F += af
+            short_by_omega[omega] += af
+            short_count_by_omega[omega] += 1
             coeff_by_lam[lam] += a * h
+            coeff_by_omega_lam[(omega, lam)] += a * h
             short_rows.append((d, lam, a, h, F[d], af, a * h))
         else:
             long_F += af
             long_coeff += a * h
+            long_by_omega[omega] += af
 
     assert short_F + long_F == all_total
     assert all_total == direct_sum
@@ -228,6 +239,26 @@ def main():
     edge_interval = interval_mul(k_interval, edge_weight)
     edge_q_interval = (dec_down(edge_interval[0] / qc_exact),
                        dec_up(edge_interval[1] / qc_exact))
+
+    # Certified short-budget residual grouped by omega(d).
+    omega_residuals = {}
+    for omega, s_omega in short_by_omega.items():
+        c_omega = (Fraction(0), Fraction(0))
+        for (om, lam), coeff in coeff_by_omega_lam.items():
+            if om == omega:
+                c_omega = interval_add_scaled(
+                    c_omega, coeff, log_ratio_interval(L, lam))
+        m_omega = interval_mul(k_interval, c_omega)
+        r_omega = (s_omega - m_omega[1], s_omega - m_omega[0])
+        omega_residuals[omega] = r_omega
+
+    prime_residual = omega_residuals.get(1, (Fraction(0), Fraction(0)))
+    composite_residual = (
+        sum((v[0] for om, v in omega_residuals.items() if om >= 2), Fraction(0)),
+        sum((v[1] for om, v in omega_residuals.items() if om >= 2), Fraction(0)))
+    short_residual = (rf_interval[0] - long_F,
+                      rf_interval[1] - long_F)
+
     print(f"\nExact Q_c={qc_exact}")
     print(f"Exact long coefficient sum C_long={long_coeff}")
     print("\nCertified residual interval ell_0 (absolute):")
@@ -247,6 +278,19 @@ def main():
     print("Certified boundary difference (R1-R0)/Q_c:")
     print(f"edge/Qc lower={edge_q_interval[0]}")
     print(f"edge/Qc upper={edge_q_interval[1]}")
+    print("Certified short residual by omega(d):")
+    for omega in sorted(omega_residuals):
+        iv = omega_residuals[omega]
+        print(f"omega={omega}; count={short_count_by_omega[omega]}; "
+              f"Rshort/Qc=[{dec_down(iv[0]/qc_exact)}, "
+              f"{dec_up(iv[1]/qc_exact)}]")
+    print("Certified prime block Rshort/Qc:")
+    print(f"[{dec_down(prime_residual[0]/qc_exact)}, "
+          f"{dec_up(prime_residual[1]/qc_exact)}]")
+    print("Certified composite short block Rshort/Qc:")
+    print(f"[{dec_down(composite_residual[0]/qc_exact)}, "
+          f"{dec_up(composite_residual[1]/qc_exact)}]")
+    print(f"cached logarithm intervals={log_ratio_interval.cache_info().currsize}")
     return 0
 
 
