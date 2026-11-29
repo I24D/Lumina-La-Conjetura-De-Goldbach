@@ -1,0 +1,8 @@
+DOC 142a — exact parity-dual recursion checks
+t=10: B_o direct=1/3; recursion=1/3; lambda recurrences=PASS; B_o identity=PASS
+t=30: B_o direct=4/21; recursion=4/21; lambda recurrences=PASS; B_o identity=PASS
+t=100: B_o direct=4/21; recursion=4/21; lambda recurrences=PASS; B_o identity=PASS
+t=300: B_o direct=64/441; recursion=64/441; lambda recurrences=PASS; B_o identity=PASS
+t=1000: B_o direct=256/2107; recursion=256/2107; lambda recurrences=PASS; B_o identity=PASS
+t=3000: B_o direct=34195831/330468201; recursion=34195831/330468201; lambda recurrences=PASS; B_o identity=PASS
+PASS
