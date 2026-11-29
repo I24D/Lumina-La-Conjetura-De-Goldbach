@@ -1,0 +1,61 @@
+== NIVEL z=53 L=7000 == |capa|=1 |enum|=8192
+(H1) capa subset primos: True (primos en capa: [19])
+(H2) sin primos permitidos entre 19 y 19 fuera de capa: True
+(H3) primer primo > maxC: 23, su cubo >= L: True
+(H4) r' pequenos generados = chequeados: 31 | con D en [L/19, L/19): 0 []
+identidad lam(r'p)=max(A,pD,[j par]p^3Lam): chequeos=4095 fallos=0
+primos de capa: en estrato [19] | fuera []
+  p=19 (capa): |B|=4090 F_B=164329226263/267544166400 (~0.614213) testigos={'s=1': 4090}
+  p=5 (fuera): |B|=0 F_B=0 (~0.000000) testigos={}
+  p=7 (fuera): |B|=0 F_B=0 (~0.000000) testigos={}
+(B-ID) en estrato: primos generados = chequeados = 1 | conjuntos iguales: True | F_B comun: True
+Tiempo nivel: 0.3 s
+== NIVEL z=53 L=8000 == |capa|=0 |enum|=8192
+(H1) capa subset primos: True (primos en capa: [])
+== NIVEL z=53 L=8000 == |capa|=0 |enum|=8192
+(H1) capa subset primos: True (primos en capa: [])
+capa sin primos (vacia o gruesa sin primos): no hay (B-ID) que contrastar
+Tiempo nivel: 0.1 s
+== NIVEL z=53 L=9000 == |capa|=0 |enum|=8192
+(H1) capa subset primos: True (primos en capa: [])
+capa sin primos (vacia o gruesa sin primos): no hay (B-ID) que contrastar
+Tiempo nivel: 0.1 s
+== NIVEL z=61 L=5000 == |capa|=3 |enum|=32768
+(H1) capa subset primos: True (primos en capa: [11, 13, 17])
+(H2) sin primos permitidos entre 11 y 17 fuera de capa: True
+(H3) primer primo > maxC: 19, su cubo >= L: True
+(H4) r' pequenos generados = chequeados: 3 | con D en [L/17, L/11): 0 []
+identidad lam(r'p)=max(A,pD,[j par]p^3Lam): chequeos=12285 fallos=0
+primos de capa: en estrato [11, 13, 17] | fuera []
+  p=11 (capa): |B|=4093 F_B=1581705441931/2869411184640 (~0.551230) testigos={'s=1': 4093}
+  p=13 (capa): |B|=4093 F_B=1581705441931/2869411184640 (~0.551230) testigos={'s=1': 4093}
+  p=17 (capa): |B|=4093 F_B=1581705441931/2869411184640 (~0.551230) testigos={'s=1': 4093}
+  p=5 (fuera): |B|=0 F_B=0 (~0.000000) testigos={}
+  p=7 (fuera): |B|=0 F_B=0 (~0.000000) testigos={}
+(B-ID) en estrato: primos generados = chequeados = 3 | conjuntos iguales: True | F_B comun: True
+Tiempo nivel: 1.1 s
+== NIVEL z=61 L=7000 == |capa|=2 |enum|=32768
+(H1) capa subset primos: True (primos en capa: [17, 19])
+(H2) sin primos permitidos entre 17 y 19 fuera de capa: True
+(H3) primer primo > maxC: 23, su cubo >= L: True
+(H4) r' pequenos generados = chequeados: 15 | con D en [L/19, L/17): 0 []
+identidad lam(r'p)=max(A,pD,[j par]p^3Lam): chequeos=16382 fallos=0
+primos de capa: en estrato [17, 19] | fuera []
+  p=17 (capa): |B|=8187 F_B=83159646889/133772083200 (~0.621652) testigos={'s=1': 8187}
+  p=19 (capa): |B|=8187 F_B=83159646889/133772083200 (~0.621652) testigos={'s=1': 8187}
+  p=5 (fuera): |B|=0 F_B=0 (~0.000000) testigos={}
+  p=7 (fuera): |B|=0 F_B=0 (~0.000000) testigos={}
+(B-ID) en estrato: primos generados = chequeados = 2 | conjuntos iguales: True | F_B comun: True
+Tiempo nivel: 1.3 s
+== NIVEL z=61 L=9000 == |capa|=1 |enum|=32768
+(H1) capa subset primos: True (primos en capa: [19])
+(H2) sin primos permitidos entre 19 y 19 fuera de capa: True
+(H3) primer primo > maxC: 23, su cubo >= L: True
+(H4) r' pequenos generados = chequeados: 31 | con D en [L/19, L/19): 0 []
+identidad lam(r'p)=max(A,pD,[j par]p^3Lam): chequeos=16383 fallos=0
+primos de capa: en estrato [19] | fuera []
+  p=19 (capa): |B|=16378 F_B=1493977247033/2140353331200 (~0.698005) testigos={'s=1': 16378}
+  p=5 (fuera): |B|=0 F_B=0 (~0.000000) testigos={}
+  p=7 (fuera): |B|=0 F_B=0 (~0.000000) testigos={}
+(B-ID) en estrato: primos generados = chequeados = 1 | conjuntos iguales: True | F_B comun: True
+Tiempo nivel: 1.6 s
