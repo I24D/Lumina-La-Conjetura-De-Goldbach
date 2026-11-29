@@ -15,6 +15,7 @@ Level (z=53,L=2585):
   S_long=-15557261480477/1218396133785600
   R0/Qc in [4.137412613456, 4.137505600915]
   R1/Qc in [7.056437933857, 7.056589302990]
+  (R1-R0)/Qc in [2.919025320401, 2.919083702076]
   direct pair sum = fiber sum; exact Fraction identity PASS
 
 Level (z=53,L=2745):
@@ -24,6 +25,7 @@ Level (z=53,L=2745):
   S_long=-4167651225631/609198066892800
   R0/Qc in [4.486983241078, 4.487078768142]
   R1/Qc in [7.406008561479, 7.406162470217]
+  (R1-R0)/Qc in [2.919025320401, 2.919083702076]
   direct pair sum = fiber sum; exact Fraction identity PASS
 
 Level (z=53,L=2922):
@@ -33,6 +35,7 @@ Level (z=53,L=2922):
   S_long=-4167651225631/609198066892800
   R0/Qc in [4.619102305290, 4.619200474787]
   R1/Qc in [7.538127625691, 7.538284176863]
+  (R1-R0)/Qc in [2.919025320401, 2.919083702076]
   direct pair sum = fiber sum; exact Fraction identity PASS
 
 Level (z=53,L=3122):
@@ -42,6 +45,7 @@ Level (z=53,L=3122):
   S_long=-4167651225631/609198066892800
   R0/Qc in [4.759083045233, 4.759184014402]
   R1/Qc in [7.678108365635, 7.678267716477]
+  (R1-R0)/Qc in [2.919025320401, 2.919083702076]
   direct pair sum = fiber sum; exact Fraction identity PASS
 
 Level (z=61,L=3450):
@@ -51,6 +55,7 @@ Level (z=61,L=3450):
   S_long=-481127222613923/63356598956851200
   R0/Qc in [5.118180393653, 5.118289457553]
   R1/Qc in [8.516311717080, 8.516488744965]
+  (R1-R0)/Qc in [3.398131323426, 3.398199287413]
   direct pair sum = fiber sum; exact Fraction identity PASS
 
 Level (z=53,L=83639098=53^5//5):
@@ -61,6 +66,7 @@ Level (z=53,L=83639098=53^5//5):
   S_long=-762117914647/7107310780416000
   R0/Qc in [32.486897885575, 32.487547632676]
   R1/Qc in [32.489722098995, 32.490371902581]
+  (R1-R0)/Qc in [0.002824213419, 0.002824269905]
   direct pair sum = fiber sum; exact Fraction identity PASS
 
 Small-level short set:
