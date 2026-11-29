@@ -67,11 +67,11 @@ Q_c también se calcula como fracción exacta a partir de su producto finito de 
 | (z,L) | Pares completos | Fibras | λ<L | Valores distintos de λ en el estrato corto | R₀/Q_c certificado | R₁/Q_c certificado |
 |---|---:|---:|---:|---:|---:|---:|
 | (53,2585) | 1.508.650 | 8.187 | 10 | 4 | [4,13741261; 4,13750561] | [7,05643793; 7,05658931] |
-| (53,2745) | 1.396.694 | 8.188 | 10 | 4 | [4,48698324; 4,48707877] | [7,40600856; 7,40616247] |
-| (53,2922) | 1.396.694 | 8.188 | 10 | 4 | [4,61910231; 4,61920048] | [7,53812763; 7,53828418] |
-| (53,3122) | 1.396.694 | 8.188 | 10 | 4 | [4,75908305; 4,75918402] | [7,67810837; 7,67826772] |
+| (53,2745) | 1.396.694 | 8.188 | 10 | 4 | [4,48698324; 4,48707877] | [7,40600856; 7,40616248] |
+| (53,2922) | 1.396.694 | 8.188 | 10 | 4 | [4,61910230; 4,61920048] | [7,53812762; 7,53828418] |
+| (53,3122) | 1.396.694 | 8.188 | 10 | 4 | [4,75908304; 4,75918402] | [7,67810836; 7,67826772] |
 | (61,3450) | 12.672.662 | 32.764 | 10 | 4 | [5,11818039; 5,11828946] | [8,51631172; 8,51648875] |
-| (53,83.639.098) | 1.429.456 | 8.190 | **1.613** | **756** | [32,48689789; 32,48754764] | [32,48972210; 32,49037191] |
+| (53,83.639.098) | 1.429.456 | 8.190 | **1.613** | **756** | [32,48689788; 32,48754764] | [32,48972209; 32,49037191] |
 
 En los cuatro niveles pequeños, el estrato corto es exactamente
 
@@ -103,11 +103,11 @@ Para z=53, L=53^5//5=83.639.098:
 
 Sin embargo, el modelo K_∞hℓ₀ produce un agregado ponderado muy negativo, y el residuo queda certificado en
 
-    32,4868978856 ≤ R₀/Q_c ≤ 32,4875476327.
+    32,486897885575 ≤ R₀/Q_c ≤ 32,487547632676.
 
 Con la variante de borde:
 
-    32,4897220990 ≤ R₁/Q_c ≤ 32,4903719026.
+    32,489722098995 ≤ R₁/Q_c ≤ 32,490371902581.
 
 La diferencia entre variantes es de solo unos 0,00283 Q_c en este nivel grande, frente a unos 2,92 Q_c en los niveles pequeños de z=53 y unos 3,40 Q_c en (61,3450). La sensibilidad de borde observada en el primer nivel no se mantiene a la misma escala en el nivel grande.
 
