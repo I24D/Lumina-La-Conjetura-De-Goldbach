@@ -8,7 +8,7 @@ enclosed by the atanh series with an explicit rational remainder.
 """
 import importlib.util
 from collections import defaultdict
-from decimal import Decimal, localcontext
+from decimal import Decimal, localcontext, ROUND_FLOOR, ROUND_CEILING
 from fractions import Fraction
 from math import isqrt
 import sys
@@ -85,10 +85,20 @@ def interval_mul(a, b):
     return min(vals), max(vals)
 
 
-def dec(q, digits=42):
+def dec(q, digits=42, rounding=None):
     with localcontext() as ctx:
         ctx.prec = digits
+        if rounding is not None:
+            ctx.rounding = rounding
         return Decimal(q.numerator) / Decimal(q.denominator)
+
+
+def dec_down(q, digits=42):
+    return dec(q, digits, ROUND_FLOOR)
+
+
+def dec_up(q, digits=42):
+    return dec(q, digits, ROUND_CEILING)
 
 
 def main():
@@ -180,8 +190,8 @@ def main():
         clog = interval_add_scaled(
             clog, coeff, log_ratio_interval(L, lam))
     print("\nCertified log-sum interval:")
-    print(f"C_log lower={dec(clog[0])}")
-    print(f"C_log upper={dec(clog[1])}")
+    print(f"C_log lower={dec_down(clog[0])}")
+    print(f"C_log upper={dec_up(clog[1])}")
 
     # K_P <= K_infinity <= K_P * P/(P-1):
     # log tail <= sum_{p>P}1/(p(p-1))
@@ -196,14 +206,14 @@ def main():
     kp = Fraction(num, den)
     k_interval = (kp, kp * Fraction(P, P - 1))
     print(f"\nK_infinity interval, P={P}, primes={len(ps)}")
-    print(f"K lower={dec(k_interval[0])}")
-    print(f"K upper={dec(k_interval[1])}")
+    print(f"K lower={dec_down(k_interval[0])}")
+    print(f"K upper={dec_up(k_interval[1])}")
 
     model_interval = interval_mul(k_interval, clog)
     rf_interval = (all_total - model_interval[1],
                    all_total - model_interval[0])
-    q_interval = (dec(rf_interval[0] / qc_exact),
-                  dec(rf_interval[1] / qc_exact))
+    q_interval = (dec_down(rf_interval[0] / qc_exact),
+                  dec_up(rf_interval[1] / qc_exact))
 
     # Boundary variant ell_1: add ln(z) to every lambda >= L.
     lnz_interval = log_ratio_interval(z, 1)
@@ -211,20 +221,20 @@ def main():
     model1_interval = interval_mul(k_interval, clog1)
     rf1_interval = (all_total - model1_interval[1],
                     all_total - model1_interval[0])
-    q1_interval = (dec(rf1_interval[0] / qc_exact),
-                   dec(rf1_interval[1] / qc_exact))
+    q1_interval = (dec_down(rf1_interval[0] / qc_exact),
+                   dec_up(rf1_interval[1] / qc_exact))
     print(f"\nExact Q_c={qc_exact}")
     print(f"Exact long coefficient sum C_long={long_coeff}")
     print("\nCertified residual interval ell_0 (absolute):")
-    print(f"RF lower={dec(rf_interval[0])}")
-    print(f"RF upper={dec(rf_interval[1])}")
+    print(f"RF lower={dec_down(rf_interval[0])}")
+    print(f"RF upper={dec_up(rf_interval[1])}")
     print("Certified residual interval / exact Q_c:")
     print(f"RF/Qc lower={q_interval[0]}")
     print(f"RF/Qc upper={q_interval[1]}")
     print(f"ell_0 positive sign certified: {rf_interval[0] > 0}")
     print("\nCertified residual interval ell_1 (absolute):")
-    print(f"RF1 lower={dec(rf1_interval[0])}")
-    print(f"RF1 upper={dec(rf1_interval[1])}")
+    print(f"RF1 lower={dec_down(rf1_interval[0])}")
+    print(f"RF1 upper={dec_up(rf1_interval[1])}")
     print("Certified residual interval ell_1 / exact Q_c:")
     print(f"RF1/Qc lower={q1_interval[0]}")
     print(f"RF1/Qc upper={q1_interval[1]}")
