@@ -234,5 +234,3 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
-
-[executed on device: Lumina (ca86dd42-fac0-475b-a852-76c025056133)]
