@@ -109,7 +109,17 @@ Con la variante de borde:
 
     32,489722098995 ≤ R₁/Q_c ≤ 32,490371902581.
 
-La diferencia entre variantes es de solo unos 0,00283 Q_c en este nivel grande, frente a unos 2,92 Q_c en los niveles pequeños de z=53 y unos 3,40 Q_c en (61,3450). La sensibilidad de borde observada en el primer nivel no se mantiene a la misma escala en el nivel grande.
+La diferencia se certifica directamente mediante la identidad
+
+    R₁ − R₀ = −K_∞ C_≥ log z.
+
+Los intervalos normalizados son:
+- (53,2585): [2,919025320401; 2,919083702076] Q_c.
+- (53,2745), (53,2922), (53,3122): [2,919025320401; 2,919083702076] Q_c.
+- (61,3450): [3,398131323426; 3,398199287413] Q_c.
+- (53,83.639.098): [0,002824213419; 0,002824269905] Q_c.
+
+La sensibilidad de borde observada en los niveles pequeños no se mantiene a la misma escala en el nivel grande.
 
 **Consecuencia:** la regla correcta no es «extraer diez fibras»; es extraer el conjunto completo {d: λ(d)<L} de cada nivel y calcularlo exactamente. Su cardinalidad depende de (z,L) y puede crecer de 10 a 1.613 incluso dentro de la misma familia z=53.
 
