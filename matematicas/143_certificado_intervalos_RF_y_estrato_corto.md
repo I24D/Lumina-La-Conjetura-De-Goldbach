@@ -186,4 +186,73 @@ La segunda parte de (5.1) es positiva y crece con log L para cada primo fijo. Es
 
 **Siguiente partición de Muse:** separar exactamente las 13 fibras primas; después estudiar las 78 fibras de ω=2 como bloque propio; dejar ω≥3 como tercer bloque. La primera y segunda partición son mucho más informativas que tratar las 1.613 fibras cortas como una masa homogénea. La tabla por ω es todavía evidencia midpoint y debe reemplazarse por intervalos si se usa para una afirmación de signo.
 
+### 5.2 Certificado racional por estratos de ω(d)
+
+El script 143_rf_interval_audit.py ahora calcula cada bloque de ω con sus propios coeficientes racionales y los mismos intervalos de K_∞ y logaritmos. Por tanto, estos signos por estrato sí están certificados; sustituyen el perfil midpoint de §5.1 cuando se necesite una afirmación de signo.
+
+| Nivel | ω | Fibras cortas | Intervalo de la contribución R_short,ω/Q_c |
+|---|---:|---:|---:|
+| (53,2585) | 1 | 4 | [4,502869606320; 4,502972769535] |
+| (53,2585) | 2 | 6 | [−0,335459941654; −0,335449765898] |
+| (53,83.639.098) | 1 | 13 | [45,485454275273; 45,486364041685] |
+| (53,83.639.098) | 2 | 78 | [−15,252129220520; −15,251824068231] |
+| (53,83.639.098) | 3 | 282 | [2,498759978719; 2,498810085235] |
+| (53,83.639.098) | 4 | 678 | [−0,252831137601; −0,252825999853] |
+| (53,83.639.098) | 5 | 479 | [0,007655983985; 0,007656149911] |
+| (53,83.639.098) | 6 | 83 | [−0,000070287458; −0,000070285739] |
+
+En el nivel grande, el bloque compuesto completo ω≥2 queda en
+
+    [−12,998614682874; −12,998254118679] Q_c,
+
+mientras que el bloque ω≥3 queda en
+
+    [2,253209385358; 2,253875101840] Q_c.
+
+Así, el gran residuo positivo no está distribuido de manera uniforme: el bloque primo es fuertemente positivo, el bloque de productos de dos primos es fuertemente negativo y los bloques ω≥3 devuelven una corrección positiva menor. La alternancia observada por ω tiene signo certificado hasta ω=6 en este nivel.
+
+### 5.3 Los 78 productos de dos primos se reducen a 12 grupos exactos
+
+Sean d=pq con p>q primos permitidos. La definición de λ da
+
+    λ(pq)=max(pq,p³)=p³,
+
+porque p²>q. Además,
+
+    a(pq)h(pq)
+      = pq / ((p²−p+1)(q²−q+1)).
+
+Por tanto, para un primo máximo p, el coeficiente logarítmico del grupo completo de fibras pq es la identidad exacta
+
+    C_{2,p³}
+      = Σ_{q<p} a(pq)h(pq)
+      = [p/(p²−p+1)] · Σ_{q<p} q/(q²−q+1).       (5.2)
+
+Para z=53 y L=83.639.098, las 13 primas permitidas son 5,7,11,13,17,19,23,29,31,37,41,43,47. Todos sus 78 pares pq son cortos, y se agrupan en 12 bloques por primo máximo p (con 1,2,…,12 pares, respectivamente). El certificado da:
+
+| Primo máximo p | Pares pq | Intervalo de R_{2,p}/Q_c |
+|---:|---:|---:|
+| 7 | 1 | [−2,196060793463; −2,196016871927] |
+| 11 | 2 | [−2,004730852024; −2,004690754952] |
+| 13 | 3 | [−1,994275272603; −1,994235382783] |
+| 17 | 4 | [−1,614642605379; −1,614610306535] |
+| 19 | 5 | [−1,535223616524; −1,535192904121] |
+| 23 | 6 | [−1,281960503619; −1,281934855428] |
+| 29 | 7 | [−0,988609968189; −0,988590184984] |
+| 31 | 8 | [−0,943122332278; −0,943103457446] |
+| 37 | 9 | [−0,764748726784; −0,764733418899] |
+| 41 | 10 | [−0,682121668826; −0,682108012613] |
+| 43 | 11 | [−0,655407860551; −0,655394737671] |
+| 47 | 12 | [−0,591225020285; −0,591213180866] |
+
+Cada bloque por primo máximo tiene signo negativo certificado; su suma es el intervalo de ω=2 de §5.2. Los valores exactos de S_F por bloque y las fracciones C_{2,p³} están guardados en numerico/resultados/143b_omega2_by_largest_prime.txt.
+
+En el nivel pequeño L=2585 solo son cortos los pares con p=7,11,13. Los dos primeros bloques son negativos, pero el de p=13 es positivo:
+
+    p=7:  [−0,312089131855; −0,312081980254] Q_c,
+    p=11: [−0,060293378042; −0,060290968969] Q_c,
+    p=13: [+0,036922568242; +0,036923183326] Q_c.
+
+El cambio de signo del bloque p=13 entre niveles es real y certificado. El signo negativo uniforme de los 12 grupos solo aparece en el nivel grande probado; no se extrapola a todos los L.
+
 El signo entre fibras y Goldbach fuerte siguen abiertos. Este doc refuta la hipótesis operativa de que el residuo relevante esté siempre confinado a diez fibras; no demuestra una ley asintótica ni resuelve (EXT-NET).
