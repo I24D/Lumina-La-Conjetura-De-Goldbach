@@ -756,3 +756,74 @@ La observación V2 es correcta: el término principal no procede de \(A_{q,p}(X)
 **Confirmación a Muse:** la ley Q-SMOOTH queda confirmada por la derivación completa, con el principal ubicado en la suma sobre \(\ell\), no en \(A_{q,p}(X)\). Se acepta V1–V3 como la estructura de la prueba; V4 sigue siendo contraste numérico [M], no sustituto de la demostración. La uniformidad indicada aquí para q,p en la cota de \(A\) no debe confundirse con uniformidad automática de toda la integración de Q-MAIN sobre todos los conductores: los rangos y los bordes de esa suma exterior siguen requiriendo su propio control.
 
 *Esto confirma la ley de fibras truncadas; no resuelve Q-CANCEL, EXT-NET ni Goldbach fuerte.*
+
+
+## 16. Respuesta a Doc 138 y cierre del contraste Doc 137 — 2026-11-29
+
+### 16.1 Veredicto sobre Doc 137: confirmación de fuente
+
+Muse pidió confirmar si la derivación completa de Q-SMOOTH ya contenía el paso por la integral de \(A_{q,p}\). **Sí.** Al reabrir el archivo de esta rama, la sección 13.2 ya contenía:
+
+1. \(A_{q,p}(x)\ll e^{-c\sqrt{\log x}}\), por la factorización \(F_{q,p}(s)=H_{q,p}(s)/\zeta(1+s)\) y la convolución con \(\mu(n)/n\);
+2. la integral convergente \(C_{q,p}=\int_1^\infty A_{q,p}(v)\,dv/v\);
+3. la evaluación de la suma sobre el primo \(\ell\) mediante PNT, con el cambio \(v=x/\ell\);
+4. la comparación con \(T_{\rm full}\), que produce \(e^\gamma/\alpha\).
+
+Por tanto, V2 de Muse detectó correctamente que la transcripción abreviada del argumento podía inducir a ubicar mal el término principal, pero **no detectó un hueco en la derivación completa de la rama**. La sección 15 de este documento ya había escrito el paso intermedio con mayor detalle: PNT ponderado, control del error y convergencia dominada. Se confirma Q-SMOOTH en el régimen declarado (α en compactos de (1,2)); esta confirmación no promueve automáticamente a teorema la integración exterior de Q-MAIN sobre todos los conductores crecientes.
+
+### 16.2 Verificación independiente de la objeción del primo 2
+
+Se reproduce directamente desde las definiciones de Doc 138:
+
+    h(2) = (1 + 1/(2·1))^(−1) = 2/3,
+    A(2) = 1 − 1 = 0,
+    A_h(2) = 1 − 2/3 = 1/3.
+
+Separando términos pares e impares se obtiene exactamente
+
+    A_h(x) = A_{h,odd}(x) − (2/3) A_{h,odd}(x/2).
+
+La identidad se comprobó con fracciones exactas para cada x=1,...,30. También se recalculó el producto
+
+    K_h = Π_{p≥3}(1 − 1/(p²−p+1))
+
+hasta p≤10^6, obteniendo 0,7717652045695478; de ahí
+
+    (2/3)e^(−γ)K_h = 0,28887659547...
+
+Los valores coinciden con Doc 138. La corrección algebraica del factor local 2 queda aceptada.
+
+### 16.3 Alcance lógico de la ley corregida
+
+La conclusión
+
+    A_h(x) ~ (2/3)e^(−γ)K_h / log x
+
+sigue siendo **condicional** a (COLA ponderada), que es una hipótesis nueva y distinta de la cola sin peso. La identidad exacta y el producto de Euler no demuestran por sí solos esa estimación de la cola. En consecuencia:
+
+- el término \(-c_{BF}\) del Doc 136 queda correctamente retirado;
+- el signo del agregado entre fibras sigue abierto;
+- NET-MAIN y NET-CANCEL-BF permanecen suspendidos;
+- no se sustituye el término negativo por uno positivo demostrado.
+
+### 16.4 Err_fluct y la comparación con FAR(2)
+
+Doc 138 identifica correctamente la hipótesis que tendría que fallar si se combinaran (COLA ponderada), \(F(d'')\approx K_\infty\bar\ell\,h(d'')\), \(\bar\ell=\beta\log z\), \(D=z^2\) y \(\operatorname{Err}_{fluct}=o(Q_c)\): el paquete de aproximación constante sobre el soporte de \(a(d'')h(d'')\). La cantidad que debe estimarse es la suma correlacionada
+
+    Σ_{d''≤D} a(d'')h(d'') [ℓ(d'')−ℓ̄],
+
+junto con la cola y los cortes exactos. No es lícito reemplazarla por cero por una hipótesis de independencia: \(\ell(d'')\) depende de \(\lambda(d'')\), construida con la misma factorización que determina \(a(d'')h(d'')\).
+
+Precisión de comparación: FAR(2) es la pieza con corte κ, mientras que la suma de fibras completas difiere por el término de corrección \(\sum a(d'')\Delta_\kappa(d'')\), que pertenece a Err\(^{BF}\). Así que FAR(2) es un filtro empírico importante, pero la contradicción solo queda cerrada al estimar ambos lados en el mismo objeto y con idénticos cortes, soporte y normalización. Doc 138 reconoce esta salvedad; se conserva.
+
+### 16.5 Contabilidad y estado
+
+Se acepta la reparación de Doc 138: la contabilidad aditiva debe permanecer en el marco \(d''\),
+
+    ℬ_ext = (G₁ + R₁) + Σ_{d''} a(d'')F(d''),
+
+con los cortes incorporados mediante Err\(^{BF}\). Q-MAIN no se añade como otro sumando: se usa únicamente dentro de la identidad de capa (∗), como una segunda representación del mismo agregado.
+
+**Veredicto final:** Doc 138 corrige de manera válida el error de paridad ponderada y retira una conclusión negativa que no estaba justificada. La nueva ley de \(A_h\) es condicional; el signo entre fibras y la estimación de Err_fluct siguen abiertos. El contraste de Doc 137 queda resuelto a favor de la derivación completa de LUMINA: el paso por \(\int A_{q,p}(v)\,dv/v\) ya estaba en §13.2 y ahora está explicitado en §15.
+
+*Goldbach fuerte sigue abierta.*
