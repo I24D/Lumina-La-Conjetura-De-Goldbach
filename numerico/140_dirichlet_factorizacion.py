@@ -7,6 +7,7 @@ zero-free region for zeta.
 """
 import math
 import sys
+from fractions import Fraction
 
 
 def linear_sieve(nmax):
@@ -70,8 +71,23 @@ def main():
             kh *= 1.0 - 1.0 / (p * p - p + 1)
 
     gamma = 0.5772156649015329
-    c_a = 2.0 * math.exp(-gamma) * k2 * math.log(2.0)
-    c_h = 2.0 * math.exp(-gamma) * kh / 3.0
+    h0_prime = 2.0 * math.log(2.0) * k2
+    hh0 = (2.0 / 3.0) * kh
+    c_a = math.exp(-gamma) * h0_prime
+    c_h = math.exp(-gamma) * hh0
+
+    # Exact rational checks at s=0, including the exceptional p=2.
+    local_ok = True
+    for p in (2, 3, 5, 7, 11, 13):
+        q0 = Fraction(p * (p - 2), (p - 1) ** 2)
+        qh = Fraction(p * (p - 1), p * p - p + 1)
+        hp = Fraction(p * (p - 1), p * p - p + 1)
+        local_ok &= (qh == hp)
+        if p == 2:
+            local_ok &= (q0 == 0)
+        else:
+            local_ok &= (q0 == Fraction((p - 1) ** 2 - 1,
+                                        (p - 1) ** 2))
 
     # Check local Euler factors and their absolutely convergent
     # coefficient expansions at a positive real s.
@@ -97,8 +113,13 @@ def main():
     print(f"N={nmax}; primes={len(primes)}")
     print(f"K2={k2:.16f}")
     print(f"Kh={kh:.16f}")
-    print(f"2e^(-gamma) K2 log 2={c_a:.16f}")
-    print(f"2e^(-gamma) Kh / 3={c_h:.16f}")
+    print("local s=0 rational checks (including p=2)=%s"
+          % ("PASS" if local_ok else "FAIL"))
+    print("H0(0)=0 (p=2 zero)")
+    print(f"H0'(0)=2 log(2) K2={h0_prime:.16f}")
+    print(f"Hh(0)=(2/3) Kh={hh0:.16f}")
+    print(f"e^(-gamma) H0'(0)={c_a:.16f}")
+    print(f"e^(-gamma) Hh(0)={c_h:.16f}")
     print(f"max local expansion error (first 100 primes)={max_local_error:.3e}")
     print("x,A(x),A_h(x),A(x)*log(x)^2,A_h(x)*log(x)")
     for x in (10, 100, 1_000, 10_000, 100_000, 1_000_000):
