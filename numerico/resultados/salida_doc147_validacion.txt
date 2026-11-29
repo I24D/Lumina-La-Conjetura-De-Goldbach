@@ -1,0 +1,38 @@
+== A. Validacion del predicado contra build_level (conjuntos de capa) ==
+  z=53 L=1500: |C| real=2 predicado=2 identicos=True 
+  z=53 L=1800: |C| real=3 predicado=3 identicos=True 
+  z=53 L=2000: |C| real=2 predicado=2 identicos=True 
+  z=53 L=2200: |C| real=3 predicado=3 identicos=True 
+  z=53 L=2585: |C| real=3 predicado=3 identicos=True 
+  z=53 L=2745: |C| real=2 predicado=2 identicos=True 
+  z=53 L=2922: |C| real=2 predicado=2 identicos=True 
+  z=53 L=3122: |C| real=2 predicado=2 identicos=True 
+  z=53 L=4000: |C| real=2 predicado=2 identicos=True 
+  z=53 L=6000: |C| real=1 predicado=1 identicos=True 
+  z=53 L=7000: |C| real=1 predicado=1 identicos=True 
+  z=43 L=2500: |C| real=2 predicado=2 identicos=True 
+  z=61 L=2745: |C| real=3 predicado=3 identicos=True 
+  z=61 L=3450: |C| real=2 predicado=2 identicos=True 
+  z=61 L=5000: |C| real=3 predicado=3 identicos=True 
+  z=61 L=7000: |C| real=2 predicado=2 identicos=True 
+  z=61 L=9000: |C| real=1 predicado=1 identicos=True 
+  z=53 L=1332: |C| real=1 predicado=1 identicos=True 
+  z=53 L=1350: |C| real=1 predicado=1 identicos=True 
+  z=53 L=1375: |C| real=1 predicado=1 identicos=True 
+  z=53 L=1376: |C| real=2 predicado=2 identicos=True 
+  z=53 L=1400: |C| real=2 predicado=2 identicos=True 
+  z=53 L=10000: |C| real=1 predicado=1 identicos=True 
+  z=53 L=20000: |C| real=5 predicado=5 identicos=True 
+  niveles generados = chequeados: 24 = 24, 0 discrepancias
+
+== B. Hechos [T]: V={lam<L}; minlam(p)=p^3; lema nhat ==
+  z=53 L=2585: V(maquinaria) == {lam<L}: True (|V|=11)
+    minlam_mult(p) == p^3 para todo primo permitido: True (13 primos)
+    nhat: bruta vs lema en 10 visibles: acuerdo 10
+  z=61 L=3450: V(maquinaria) == {lam<L}: True (|V|=11)
+    minlam_mult(p) == p^3 para todo primo permitido: True (15 primos)
+    nhat: bruta vs lema en 10 visibles: acuerdo 10
+  z=53 L=1350: V(maquinaria) == {lam<L}: True (|V|=7)
+    minlam_mult(p) == p^3 para todo primo permitido: True (13 primos)
+    nhat: bruta vs lema en 6 visibles: acuerdo 6
+

@@ -1,0 +1,11 @@
+== C. Caza densa de fallos (H3)/(H4) en capas (H1) no vacias ==
+  niveles (z,L) generados = chequeados: 13508 | con capa (H1) no vacia: 7783
+  primos de capa fuera del estrato (p^3>=L): 0 []
+  fallos (H3) [capa prima fina, q+^3 < L]: 176
+    z=43 C=(7,) q+=11: 44 niveles, L en [1332, 1375]
+    z=53 C=(7,) q+=11: 44 niveles, L en [1332, 1375]
+    z=61 C=(7,) q+=11: 44 niveles, L en [1332, 1375]
+    z=71 C=(7,) q+=11: 44 niveles, L en [1332, 1375]
+  fallos (H3) con |C|>=2: 0
+  fallos (H4): 0 []
+
