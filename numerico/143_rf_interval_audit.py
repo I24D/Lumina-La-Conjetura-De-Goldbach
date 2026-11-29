@@ -136,6 +136,8 @@ def main():
     long_coeff = Fraction(0)
     coeff_by_lam = defaultdict(Fraction)
     coeff_by_omega_lam = defaultdict(Fraction)
+    short_af_by_omega_lam = defaultdict(Fraction)
+    count_by_omega_lam = defaultdict(int)
     short_by_omega = defaultdict(Fraction)
     long_by_omega = defaultdict(Fraction)
     short_count_by_omega = defaultdict(int)
@@ -156,6 +158,8 @@ def main():
             short_count_by_omega[omega] += 1
             coeff_by_lam[lam] += a * h
             coeff_by_omega_lam[(omega, lam)] += a * h
+            short_af_by_omega_lam[(omega, lam)] += af
+            count_by_omega_lam[(omega, lam)] += 1
             short_rows.append((d, lam, a, h, F[d], af, a * h))
         else:
             long_F += af
@@ -291,6 +295,21 @@ def main():
     print(f"[{dec_down(composite_residual[0]/qc_exact)}, "
           f"{dec_up(composite_residual[1]/qc_exact)}]")
     print(f"cached logarithm intervals={log_ratio_interval.cache_info().currsize}")
+    print("Exact omega=2 groups (lambda=p^3):")
+    for (om, lam) in sorted(count_by_omega_lam):
+        if om != 2:
+            continue
+        p = round(lam ** (1/3))
+        assert p*p*p == lam
+        coeff = coeff_by_omega_lam[(om, lam)]
+        s_group = short_af_by_omega_lam[(om, lam)]
+        li = log_ratio_interval(L, lam)
+        mg = interval_mul(k_interval, (coeff*li[0], coeff*li[1]))
+        rg = (s_group - mg[1], s_group - mg[0])
+        print(f"p={p}; pairs={count_by_omega_lam[(om, lam)]}; "
+              f"S_F={s_group}; C_2,p3={coeff}; "
+              f"R_group/Qc=[{dec_down(rg[0]/qc_exact)}, "
+              f"{dec_up(rg[1]/qc_exact)}]")
     return 0
 
 
