@@ -143,10 +143,10 @@ Para `D=N` y `t≤D`, la tabla da `B_D(t)`. `A_h(t)` es la suma parcial sin rest
 
 **Lectura estrictamente finita.**
 
-- `B_D(t)` cambia de signo por incrementos al variar `t`; no es monótona.
+- Los incrementos `B_D(t₂)−B_D(t₁)` pueden ser positivos o negativos; `B_D(t)` no es monótona.
 - A `t=10^7`, `B_D(t)=0,03361` mientras `A_h(t)=0,0001359`. La restricción λ impide trasladar a `B_D` la cancelación PNT de la suma sin corte.
 - `B_D(t)` no coincide con el producto `Π_h(t^{1/3})`: la razón observada pasa de 1,0652 a 0,6313 y vuelve a 1,0238 en la ventana. El producto de Euler completo sobre primos pequeños es una referencia, no una identidad para el ideal truncado.
-- Los valores de `B_D(t)(log t)^2` están entre 5,80 y 15,18 en los puntos medidos. Esto no demuestra ni refuta una ley asintótica; sí impide tratar como evidencia a favor la cota uniforme `o((log t)^{-2})` que sería suficiente en el escenario `Var(g_L)=O(log z)`.
+- Los valores de `B_D(t)(log t)^2` están entre 5,80 y 15,18 en los puntos medidos. Esto no demuestra ni refuta una ley asintótica; en esta ventana los valores no muestran tendencia a cero. La cota uniforme `o((log t)^{-2})`, suficiente en el escenario `Var(g_L)=O(log z)`, sigue abierta y no puede asumirse.
 
 El cálculo es un diagnóstico reproducible, no una prueba de una ley para `B_D(t)`.
 
