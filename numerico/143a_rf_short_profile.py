@@ -85,6 +85,7 @@ def main():
     short_F = Fraction(0)
     long_F = Fraction(0)
     rows = []
+    prime_exact_rows = []
     omega_groups = defaultdict(list)
     for d, fd in F.items():
         pf = pf_of_d[d]
@@ -100,6 +101,8 @@ def main():
             row = (w, d, len(pf), lam, rf, float(af))
             rows.append(row)
             omega_groups[len(pf)].append(w)
+            if len(pf) == 1:
+                prime_exact_rows.append((d, lam, fd, a, af))
         else:
             long_F += af
 
@@ -136,6 +139,9 @@ def main():
     for w, d, om, lam, rf, af in sorted(negative)[:12]:
         print(f"d={d}; omega={om}; lambda={lam}; "
               f"aRF/Qc={w/qcf:.9f}; RF={rf:.9g}; aF={af:.9g}")
+    print("Exact prime-fiber rational data (d, lambda, F(d), a(d), a(d)F(d)):")
+    for d, lam, fd, a, af in sorted(prime_exact_rows):
+        print(f"d={d}; lambda={lam}; F={fd}; a={a}; aF={af}")
     print("Omega-group contribution/Q_c:")
     for om in sorted(omega_groups):
         print(f"omega={om}: count={len(omega_groups[om])}; contribution/Q_c={math.fsum(omega_groups[om])/qcf:.9f}")
