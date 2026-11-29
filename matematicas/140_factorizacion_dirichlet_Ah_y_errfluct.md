@@ -84,6 +84,52 @@ se obtiene
 
 Para p=2, el primer coeficiente local es −1/6 en 2^(−s), no cero. Esto es compatible con h(2)=2/3: la paridad se ha tratado dentro del factor local completo, sin imponer una falsa cancelación par-impar.
 
+### 1.3 Especialización en s=0: el cero de p=2
+
+**Precisión añadida tras el contraste independiente del Doc 141.** Los dos cocientes locales no tienen el mismo valor en s=0.
+
+Para D_0, si p≥3,
+
+    H_{0,p}(0)
+      = (1 − 1/(p−1))/(1 − 1/p)
+      = p(p−2)/(p−1)^2
+      = 1 − 1/(p−1)^2.
+
+Pero para p=2,
+
+    H_{0,2}(s) = (1 − 2^(−s))/(1 − 2^(−1−s))
+    H_{0,2}(0) = 0,
+    H'_{0,2}(0) = 2 log 2.
+
+Por tanto,
+
+    **H_0(0)=0,**
+    **H'_0(0)=2 log 2 · K_2,**
+    K_2 = Π_{p≥3}(1 − 1/(p−1)^2).
+
+La constante K_2 NO es H_0(0): aparece en la derivada, porque el factor local de p=2 tiene un cero simple.
+
+Para D_h, en cambio, el cociente local en s=0 es
+
+    H_{h,p}(0)
+      = (1 − p/(p²−p+1))/(1 − 1/p)
+      = p(p−1)/(p²−p+1)
+      = h(p)
+
+para todo primo, incluido p=2. Así,
+
+    **H_h(0)=Π_p h(p)=(2/3)K_h,**
+    K_h = Π_{p≥3}(1 − 1/(p²−p+1)).
+
+De aquí se recuperan las constantes de las diferencias de colas:
+
+    C_A = e^(−γ) H'_0(0)
+        = 2e^(−γ)K_2 log 2,
+    C_h = e^(−γ) H_h(0)
+        = 2e^(−γ)K_h/3.
+
+Además, 1/ζ(1+s) tiene un cero simple en s=0. Por ello D_0(s)=H_0(s)/ζ(1+s) tiene un cero de orden dos, mientras D_h(s) tiene un cero de orden uno. Esta observación explica la diferencia local de órdenes, pero **no sustituye** la demostración de §3: el decaimiento de las sumas parciales sigue procediendo de la convolución con μ(n)/n y del PNT.
+
 ## 2. Absoluta convergencia de los coeficientes de H
 
 Escribamos
