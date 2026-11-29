@@ -2,15 +2,18 @@
 // Build: g++ -O3 -march=native 142_bd_lambda.cpp -o 142_bd_lambda
 // Run:   ./142_bd_lambda 30000000
 // Numerical evidence only; no asymptotic conclusion is inferred.
+// Lambda values are saturated at N+1: for primes p near N, p^3
+// exceeds 64-bit signed range even though the query threshold is <=N.
 #include <bits/stdc++.h>
 using namespace std;
 
 struct Entry {
-    long long lambda;
+    unsigned int lambda;
     double weight;
 };
 
-static long long lambda_odd_direct(int n, const vector<int>& spf) {
+static unsigned int lambda_odd_direct(
+        int n, const vector<int>& spf, unsigned int cap) {
     vector<int> primes_desc;
     int x = n;
     while (x > 1) {
@@ -19,22 +22,26 @@ static long long lambda_odd_direct(int n, const vector<int>& spf) {
         while (x % p == 0) x /= p;
     }
     reverse(primes_desc.begin(), primes_desc.end());
-    long long product = 1, best = 1;
+
+    __uint128_t product = 1, best = 1;
     for (size_t j = 0; j < primes_desc.size(); ++j) {
         int p = primes_desc[j];
         product *= p;
         if ((j + 1) % 2 == 1)
-            best = max(best, product * 1LL * p * p);
+            best = max(best, product * (__uint128_t)p * p);
     }
-    return max(best, product);
+    __uint128_t value = max(best, product);
+    return value > cap ? cap : (unsigned int)value;
 }
 
 int main(int argc, char** argv) {
     const int N = argc > 1 ? atoi(argv[1]) : 30000000;
+    const unsigned int LAMBDA_CAP = (unsigned int)N + 1;
+
     vector<int> spf(N + 1), phi(N + 1), mu(N + 1);
     vector<unsigned char> omega(N + 1);
     vector<double> h(N + 1, 1.0);
-    vector<long long> lambda_odd(N + 1, 0);
+    vector<unsigned int> lambda_odd(N + 1, 0);
     vector<int> primes;
     primes.reserve(N / 10);
 
@@ -54,8 +61,6 @@ int main(int argc, char** argv) {
     double ah_sum = 1.0;
     size_t qi = 0;
 
-    // Linear sieve for mu, phi, h and omega; lambda is appended
-    // at the final (smallest-prime) position of the descending list.
     for (int n = 2; n <= N; ++n) {
         if (spf[n] == 0) {
             spf[n] = n;
@@ -91,9 +96,16 @@ int main(int argc, char** argv) {
 
             const int p = spf[n];
             const int m = n / p;
-            long long value = max(lambda_odd[m], 1LL * n);
-            if (omega[m] % 2 == 0)
-                value = max(value, 1LL * n * p * p);
+            unsigned int value = max(lambda_odd[m],
+                                     (unsigned int)n);
+            if (omega[m] % 2 == 0) {
+                const __uint128_t candidate =
+                    (__uint128_t)n * p * p;
+                const unsigned int capped =
+                    candidate > N ? LAMBDA_CAP
+                                  : (unsigned int)candidate;
+                value = max(value, capped);
+            }
             lambda_odd[n] = value;
             entries.push_back({value, a_h});
         }
@@ -104,14 +116,13 @@ int main(int argc, char** argv) {
         }
     }
 
-    // Validate the recurrence against the literal definition
-    // lambda(d)=max(d, p_j^2 p_1...p_j for odd j).
     const int check_n = min(N, 200000);
     int checked = 0, mismatches = 0;
     for (int n = 1; n <= check_n; ++n) {
         if (mu[n] == 0) continue;
         ++checked;
-        if (lambda_odd[n] != lambda_odd_direct(n, spf))
+        if (lambda_odd[n] !=
+            lambda_odd_direct(n, spf, LAMBDA_CAP))
             ++mismatches;
     }
 
@@ -157,6 +168,5 @@ int main(int argc, char** argv) {
              << (i + 1) << "\n";
     }
 
-    if (mismatches != 0) return 1;
-    return 0;
+    return mismatches == 0 ? 0 : 1;
 }
