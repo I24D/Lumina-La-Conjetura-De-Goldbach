@@ -118,6 +118,8 @@ En particular,
 
 Estas fórmulas son exactas; no se ha aproximado `a_h(p)` por `−1/p` ni se ha aplicado PNT a las sumas interiores. La recursión no cierra sobre `B_o` sola: necesita las sumas de estado par con corte estricto de primo. Ese es el obstáculo analítico concreto.
 
+El script `numerico/142a_validacion_recursion.py` verifica ambas identidades de (3.1) y la recurrencia de `B_o) en fracciones exactas para `t=10,30,100,300,1000,3000`; en los seis casos, la suma directa y el lado recursivo coinciden exactamente. Salida: `numerico/resultados/142a_validacion_recursion.txt`.
+
 ## 4. Cálculo finito y validación [M]
 
 Para calcular `λ_o(n)` en el tamiz, se retira el menor primo `p=spf(n)` y se escribe `m=n/p`. Al añadir `p` al final de la lista decreciente, el nuevo prefijo tiene longitud impar exactamente cuando `ω(m)` es par. Para `n` libre de cuadrados:
