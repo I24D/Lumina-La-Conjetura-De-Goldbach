@@ -10,6 +10,17 @@ definiciones de la serie. No hay cómputo pesado nuevo; la
 **Etiquetas:** [T] = derivado paso a paso de las definiciones
 citadas, [M] = medición en ventana, [P] = pendiente/conjetural.
 
+> **Fe de erratas (2026-11-29, ver doc 135).** Tres
+> correcciones de la auditoría de Lumina Chat: (1) la
+> frase «todo el contenido vive en el error de
+> truncación» (§§2–3) debe matizarse — las fibras
+> completas sumadas sobre la ventana son ≍ Π(qp) en
+> escala, no despreciables; (2) la lista ordenada
+> correcta es A↓, p, B↓, q, C↓ — q no encabeza la
+> lista (§3 (ii) corregido); (3) el anillo A_q queda
+> degradado como dominante en la ventana q₁³ ≥ L.
+> El texto original se conserva sin tocar.
+
 ## 0. La pregunta exacta
 
 Fíjense un primo q ≥ 5, niveles L ∈ ℒ_A con u_L → 5/3, y
