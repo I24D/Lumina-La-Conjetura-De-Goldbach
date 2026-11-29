@@ -1,4 +1,5 @@
 DOC 142b — fixed D profile; D=1000000 squarefree=607926 A_h(D)=0.000255161992064 max_lambda=999949000866995087
+z=1000 L=z^5=1000000000000000 S_budget_log(L/lambda)_plus=4.54501142954 S_window_band=-0.343814524531
 jump groups positive=32396 negative=67197 first_positive=4206125 first_negative=8
 t,B_D(t),B*log(t),B*log(t)^2,count
 1000000,0.0660620955729,0.912681578869,12.6091619889,3274
