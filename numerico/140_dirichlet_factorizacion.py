@@ -80,7 +80,9 @@ def main():
     local_ok = True
     for p in (2, 3, 5, 7, 11, 13):
         q0 = Fraction(p * (p - 2), (p - 1) ** 2)
-        qh = Fraction(p * (p - 1), p * p - p + 1)
+        qh = ((Fraction(1, 1)
+               - Fraction(p, p * p - p + 1))
+              / Fraction(p - 1, p))
         hp = Fraction(p * (p - 1), p * p - p + 1)
         local_ok &= (qh == hp)
         if p == 2:
