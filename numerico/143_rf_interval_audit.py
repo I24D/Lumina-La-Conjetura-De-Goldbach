@@ -107,6 +107,7 @@ def main():
     F = defaultdict(Fraction)
     pf_of_d = {}
     pairs = 0
+    direct_sum = Fraction(0)
     for n in N:
         fn = phin[n]
         for rp, d, mu_d, dpf in gen_divs(npf[n]):
@@ -115,6 +116,7 @@ def main():
             phi_rp = fn // phi_of_pf(dpf)
             F[d] += Fraction(1, phi_rp)
             pf_of_d[d] = dpf
+            direct_sum += Fraction(mu_d, fn)
             pairs += 1
 
     short_F = Fraction(0)
@@ -140,14 +142,16 @@ def main():
             long_coeff += a * h
 
     assert short_F + long_F == all_total
+    assert all_total == direct_sum
     if (z, L) == (53, 2585):
         assert len(short_rows) == 10
         assert all_total == Fraction(-1857644937680857,
                                      8528772936499200)
 
-    print(f"DOC 142 exact decomposition audit — z={z}, L={L}")
+    print(f"DOC 142 exact decomposition audit - z={z}, L={L}")
     print(f"pairs={pairs}; fibers={len(F)}; short={len(short_rows)}")
     print(f"sum_all_aF={all_total}")
+    print(f"direct pair sum={direct_sum}; reaggregation exact: PASS")
     print(f"sum_short_aF={short_F}")
     print(f"sum_long_aF={long_F}")
     print(f"short+long exact identity: "
