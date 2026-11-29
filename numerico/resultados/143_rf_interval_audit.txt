@@ -85,3 +85,33 @@ Reproducibility:
   numerico/142_residuo_RF.py now sets UTF-8 stdout/file encoding and uses
   the elementary rigorous log-tail bound 1/P. It was rerun on Windows
   with ordinary python (no -X utf8) and completed successfully.
+
+Certified short residual by omega(d), z=53, L=2585:
+  omega=1 (4 fibers), prime block:
+    [4.502869606320, 4.502972769535] Qc
+  omega=2 (6 fibers), composite block:
+    [-0.335459941654, -0.335449765898] Qc
+  total short residual:
+    [4.167419840422, 4.167512827881] Qc
+
+Certified short residual by omega(d), z=53, L=83639098:
+  omega=1 (13 fibers), prime block:
+    [45.485454275273, 45.486364041685] Qc
+  omega=2 (78 fibers):
+    [-15.252129220520, -15.251824068231] Qc
+  omega=3 (282 fibers):
+    [2.498759978719, 2.498810085235] Qc
+  omega=4 (678 fibers):
+    [-0.252831137601, -0.252825999853] Qc
+  omega=5 (479 fibers):
+    [0.007655983985, 0.007656149911] Qc
+  omega=6 (83 fibers):
+    [-0.000070287458, -0.000070285739] Qc
+  composite short block (omega>=2):
+    [-12.998614682874, -12.998254118679] Qc
+  total short residual:
+    [32.487149884152, 32.487799631253] Qc
+
+These omega-group intervals use the same exact Fraction enumeration,
+the P=50000 K-infinity enclosure, and cached rational logarithm intervals.
+All displayed endpoints are rounded outward to 12 decimal places.
