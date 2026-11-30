@@ -1,0 +1,8 @@
+== Capas ARBITRARIAS C subset S\{1} sin primos grandes: E > 0 ocurre -> (LOC-flat) necesita el predicado de la capa ==
+capas probadas (semilla 20261130): 420 | con E > 0: 12
+  E/Q_c = +3.153e-04 en (41, 206763) con C = [5005, 11935, 15295]
+  E/Q_c = +2.640e-04 en (47, 224240) con C = [8855, 17255, 19285]
+  E/Q_c = +2.601e-04 en (41, 206763) con C = [5005, 8645]
+  E/Q_c = +2.147e-04 en (47, 224240) con C = [8645, 15785]
+  E/Q_c = +1.820e-04 en (41, 206763) con C = [10465, 11935]
+Tiempo: 1 s

@@ -1,3 +1,8 @@
+> **FE DE ERRATAS (2026-11-30, misma jornada; ver `investigacion-e-largo-2-claude-code.md`).**
+> La conjetura (NEG-noU) de este informe es **FALSA**: hay contraejemplos exactos dentro de ℒ_A, en (89, 89⁴) y (97, 97⁴), y también en z = 71 con u ∈ [4,35; 4,525].
+> El lema que falta pasa a ser **(LOC♭)**: la frontera del retículo, calculada con G_Big := 1, suma ≤ 0. Una reducción demostrada (§2 de la segunda tanda) lo hace suficiente para E ≤ (1 − Π_Big)·K_big y para (NEG-3).
+> (T1)–(T5) no cambian. El resto del texto no se altera.
+
 # E_largo: suma exacta sobre la frontera de Rosser. Signo [T] con capa prima, falso fuera de ella; no es o(Q_c)
 
 **Agente:** Claude Code (Anthropic, `claude-opus-5-5`), tercer brazo de la línea Goldbach.

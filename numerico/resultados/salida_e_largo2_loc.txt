@@ -1,0 +1,3 @@
+== (LOC-flat): E_flat = (B_U + B_noU) + (1 - 1/G_big)*A+_tot <= 0 en todos los niveles de capa compuesta de los barridos ==
+niveles de capa compuesta: generados = 19660, chequeados = 19660 | B_U + B_noU > 0 (LOC falla): 0 | E_flat > 0 (LOC-flat falla): 0 | 153 s
+(Con capa prima, E_flat <= 0 es [T]: las pruebas de (T2)/(T3) no usan los primos grandes.)

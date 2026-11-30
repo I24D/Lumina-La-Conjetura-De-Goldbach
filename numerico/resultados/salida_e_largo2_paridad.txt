@@ -1,0 +1,82 @@
+== LEY DE PARIDAD DE LA CAPA ==
+rho = sum_C mu(c)h(c) / sum_C h(c), h(c) = prod 1/(p-2): +1 capa toda de omega par, -1 toda impar.
+
+-- A. La escalera de omega en u (z = 67, 71; L = floor(z^u)), exacta --
+  z=67 u=2.000 |C|=   2 omega:{1: 2} rho=-1.000 | grande/Q_c=-0.0042 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0155 E/Q_c=-0.01968
+  z=67 u=2.125 |C|=   2 omega:{1: 2} rho=-1.000 | grande/Q_c=-0.0010 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0285 E/Q_c=-0.03116
+  z=67 u=2.250 |C|=   2 omega:{2: 2} rho=+1.000 | grande/Q_c=+0.0179 masa+ fuera de U/Q_c=1.67e-05 B_U/Q_c=-0.0118 E/Q_c=-0.00581
+  z=67 u=2.375 |C|=   6 omega:{2: 6} rho=+1.000 | grande/Q_c=+0.0398 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0172 E/Q_c=+0.01414
+  z=67 u=2.500 |C|=  15 omega:{2: 15} rho=+1.000 | grande/Q_c=+0.0567 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0402 E/Q_c=+0.00890
+  z=67 u=2.625 |C|=  26 omega:{2: 26} rho=+1.000 | grande/Q_c=+0.0468 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0452 E/Q_c=-0.00025
+  z=67 u=2.750 |C|=  42 omega:{2: 42} rho=+1.000 | grande/Q_c=+0.0174 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0590 E/Q_c=-0.04433
+  z=67 u=2.875 |C|=  47 omega:{2: 46, 3: 1} rho=+0.968 | grande/Q_c=+0.0062 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0466 E/Q_c=-0.04605
+  z=67 u=3.000 |C|=  68 omega:{2: 59, 3: 9} rho=+0.759 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0436 E/Q_c=-0.05051
+  z=67 u=3.125 |C|=  73 omega:{2: 46, 3: 27} rho=+0.264 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0263 E/Q_c=-0.03586
+  z=67 u=3.250 |C|=  85 omega:{2: 25, 3: 60} rho=-0.352 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0113 E/Q_c=-0.02296
+  z=67 u=3.375 |C|= 106 omega:{2: 5, 3: 101} rho=-0.885 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=5.15e-06 B_U/Q_c=-0.0021 E/Q_c=-0.01153
+  z=67 u=3.500 |C|= 152 omega:{3: 152} rho=-1.000 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=1.21e-06 B_U/Q_c=-0.0007 E/Q_c=-0.00967
+  z=67 u=3.625 |C|= 162 omega:{3: 162} rho=-1.000 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0008 E/Q_c=-0.00693
+  z=67 u=3.750 |C|= 133 omega:{3: 129, 4: 4} rho=-0.970 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0008 E/Q_c=-0.00420
+  z=67 u=3.875 |C|= 123 omega:{3: 79, 4: 44} rho=-0.530 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=4.64e-06 B_U/Q_c=-0.0007 E/Q_c=-0.00227
+  z=67 u=4.000 |C|= 181 omega:{3: 33, 4: 148} rho=+0.472 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=5.50e-05 B_U/Q_c=-0.0007 E/Q_c=-0.00122
+  z=67 u=4.125 |C|= 310 omega:{3: 2, 4: 308} rho=+0.981 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=1.28e-04 B_U/Q_c=-0.0006 E/Q_c=-0.00082
+  z=67 u=4.250 |C|= 456 omega:{4: 456} rho=+1.000 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=1.11e-04 B_U/Q_c=-0.0006 E/Q_c=-0.00069
+  z=67 u=4.375 |C|= 570 omega:{4: 570} rho=+1.000 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=6.44e-05 B_U/Q_c=-0.0005 E/Q_c=-0.00059
+  z=67 u=4.500 |C|= 627 omega:{4: 626, 5: 1} rho=+0.998 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=3.21e-05 B_U/Q_c=-0.0004 E/Q_c=-0.00046
+  z=67 u=4.625 |C|= 611 omega:{4: 598, 5: 13} rho=+0.969 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=7.61e-06 B_U/Q_c=-0.0003 E/Q_c=-0.00035
+  z=67 u=4.750 |C|= 521 omega:{4: 450, 5: 71} rho=+0.782 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=7.56e-07 B_U/Q_c=-0.0002 E/Q_c=-0.00023
+  z=67 u=4.875 |C|= 581 omega:{4: 290, 5: 291} rho=+0.109 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0001 E/Q_c=-0.00015
+  z=67 u=5.000 |C|= 799 omega:{4: 138, 5: 661} rho=-0.610 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0000 E/Q_c=-0.00009
+  z=67 u=5.125 |C|=1038 omega:{4: 44, 5: 994} rho=-0.908 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0000 E/Q_c=-0.00005
+  z=67 u=5.250 |C|=1105 omega:{4: 5, 5: 1100} rho=-0.990 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0000 E/Q_c=-0.00003
+  z=67 u=5.375 |C|= 953 omega:{5: 953} rho=-1.000 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0000 E/Q_c=-0.00002
+  z=67 u=5.500 |C|= 709 omega:{5: 695, 6: 14} rho=-0.981 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0000 E/Q_c=-0.00001
+  z=71 u=2.000 |C|=   3 omega:{1: 3} rho=-1.000 | grande/Q_c=-0.0085 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0271 E/Q_c=-0.03566
+  z=71 u=2.125 |C|=   2 omega:{1: 2} rho=-1.000 | grande/Q_c=-0.0011 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0300 E/Q_c=-0.03281
+  z=71 u=2.250 |C|=   2 omega:{2: 2} rho=+1.000 | grande/Q_c=+0.0193 masa+ fuera de U/Q_c=1.70e-05 B_U/Q_c=-0.0123 E/Q_c=-0.00534
+  z=71 u=2.375 |C|=   8 omega:{2: 8} rho=+1.000 | grande/Q_c=+0.0526 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0323 E/Q_c=+0.00936
+  z=71 u=2.500 |C|=  19 omega:{2: 19} rho=+1.000 | grande/Q_c=+0.0747 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0429 E/Q_c=+0.02750
+  z=71 u=2.625 |C|=  31 omega:{2: 31} rho=+1.000 | grande/Q_c=+0.0438 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0540 E/Q_c=-0.01093
+  z=71 u=2.750 |C|=  44 omega:{2: 44} rho=+1.000 | grande/Q_c=+0.0209 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0566 E/Q_c=-0.03826
+  z=71 u=2.875 |C|=  59 omega:{2: 55, 3: 4} rho=+0.881 | grande/Q_c=+0.0061 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0513 E/Q_c=-0.05146
+  z=71 u=3.000 |C|=  86 omega:{2: 70, 3: 16} rho=+0.642 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0468 E/Q_c=-0.05494
+  z=71 u=3.125 |C|=  93 omega:{2: 54, 3: 39} rho=+0.184 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0286 E/Q_c=-0.03972
+  z=71 u=3.250 |C|= 110 omega:{2: 31, 3: 79} rho=-0.356 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0131 E/Q_c=-0.02576
+  z=71 u=3.375 |C|= 152 omega:{2: 7, 3: 145} rho=-0.891 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0028 E/Q_c=-0.01630
+  z=71 u=3.500 |C|= 195 omega:{3: 195} rho=-1.000 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=7.08e-06 B_U/Q_c=-0.0009 E/Q_c=-0.01130
+  z=71 u=3.625 |C|= 202 omega:{3: 201, 4: 1} rho=-0.995 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0010 E/Q_c=-0.00824
+  z=71 u=3.750 |C|= 185 omega:{3: 159, 4: 26} rho=-0.835 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0010 E/Q_c=-0.00482
+  z=71 u=3.875 |C|= 205 omega:{3: 101, 4: 104} rho=-0.232 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=2.34e-06 B_U/Q_c=-0.0009 E/Q_c=-0.00261
+  z=71 u=4.000 |C|= 288 omega:{3: 43, 4: 245} rho=+0.584 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=6.36e-05 B_U/Q_c=-0.0008 E/Q_c=-0.00145
+  z=71 u=4.125 |C|= 440 omega:{3: 5, 4: 435} rho=+0.965 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=1.61e-04 B_U/Q_c=-0.0007 E/Q_c=-0.00091
+  z=71 u=4.250 |C|= 628 omega:{4: 628} rho=+1.000 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=1.31e-04 B_U/Q_c=-0.0007 E/Q_c=-0.00079
+  z=71 u=4.375 |C|= 806 omega:{4: 806} rho=+1.000 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=1.07e-04 B_U/Q_c=-0.0007 E/Q_c=-0.00064
+  z=71 u=4.500 |C|= 894 omega:{4: 889, 5: 5} rho=+0.993 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=5.09e-05 B_U/Q_c=-0.0005 E/Q_c=-0.00052
+  z=71 u=4.625 |C|= 860 omega:{4: 816, 5: 44} rho=+0.928 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=1.03e-05 B_U/Q_c=-0.0004 E/Q_c=-0.00041
+  z=71 u=4.750 |C|= 894 omega:{4: 636, 5: 258} rho=+0.529 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=6.71e-07 B_U/Q_c=-0.0002 E/Q_c=-0.00029
+  z=71 u=4.875 |C|=1090 omega:{4: 411, 5: 679} rho=-0.180 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0001 E/Q_c=-0.00019
+  z=71 u=5.000 |C|=1395 omega:{4: 204, 5: 1191} rho=-0.699 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0000 E/Q_c=-0.00011
+  z=71 u=5.125 |C|=1603 omega:{4: 69, 5: 1534} rho=-0.910 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0000 E/Q_c=-0.00006
+  z=71 u=5.250 |C|=1594 omega:{4: 11, 5: 1583} rho=-0.984 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0000 E/Q_c=-0.00004
+  z=71 u=5.375 |C|=1410 omega:{5: 1392, 6: 18} rho=-0.987 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0000 E/Q_c=-0.00002
+  z=71 u=5.500 |C|=1189 omega:{5: 1079, 6: 110} rho=-0.893 | grande/Q_c=+0.0000 masa+ fuera de U/Q_c=0.00e+00 B_U/Q_c=-0.0000 E/Q_c=-0.00002
+
+-- B. Todos los niveles con capa de los barridos (union, sin repetir): signo de E y del bloque grande contra la paridad --
+  niveles distintos con capa: generados = chequeados = 49662
+  capa con algun elemento de omega par: False | E > 0: False -> 30432
+  capa con algun elemento de omega par: True  | E > 0: False -> 14113
+  capa con algun elemento de omega par: True  | E > 0: True  -> 5117
+  E > 0 sin ningun elemento par en la capa: 0
+  E > 0 sin ningun elemento de omega = 2 en la capa: 0
+  bloque grande > 0 sin ningun elemento par: 0
+  omega dominante (por masa h) 1 | E > 0: False -> 39296
+  omega dominante (por masa h) 1 | E > 0: True  -> 75
+  omega dominante (por masa h) 2 | E > 0: False -> 4536
+  omega dominante (por masa h) 2 | E > 0: True  -> 5042
+  omega dominante (por masa h) 3 | E > 0: False -> 694
+  omega dominante (por masa h) 4 | E > 0: False -> 19
+
+-- C. Capas ARBITRARIAS solo impares (semilla 1130): la ley necesita la ventana del predicado --
+  capas solo impares probadas: 550 | E > 0: 1
+    E/Q_c = +4.677e-04 en (41, 206763) con C = [455, 595]
+Tiempo: 27 s

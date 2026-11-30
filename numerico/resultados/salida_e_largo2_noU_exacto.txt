@@ -1,0 +1,38 @@
+== (NEG-noU) REFUTADA: contraejemplos exactos (racionales) ==
+B_noU = suma de kappa(b)/phi(b) sobre la frontera del reticulo fuera de U. (NEG-noU) afirmaba B_noU <= 0.
+
+(z, L) = (89, 62742241) [marco A (s = z), u_L = 4] | |Pc| = 21, primos grandes = 0, |C| = 1076 (compuestos 1076), |frontera reticulo| = 3671
+   R2 == R3: True | E/Q_c = -1.581874336e-03 | B_U/Q_c = -1.682975e-03
+   B_noU/Q_c = +1.011003420e-04  (masa positiva +4.370650e-04, masa negativa -3.359647e-04)  =>  B_noU > 0: True
+   B_noU = 23189387562560276124893053/608076622184820952478515200000
+   kappa(b) > 0 con b en U: 0 (Lema U [T])
+   kappa(b) > 0: 185, todos fuera de U: True | con 3 primos: 185 | con A+ = 0: 185 | A-/A^C: min -0, max 63
+     b = 67673 (59, 37, 31): kappa/phi = +6.318e-06 Q_c (A+ 0.00e+00, A- +6.22e-06, A^C 9.94e-08)
+     b = 69967 (61, 37, 31): kappa/phi = +6.108e-06 Q_c (A+ 0.00e+00, A- +6.01e-06, A^C 9.64e-08)
+     b = 67363 (53, 41, 31): kappa/phi = +5.858e-06 Q_c (A+ 0.00e+00, A- +5.76e-06, A^C 1.02e-07)
+   (3 s)
+
+(z, L) = (97, 88529281) [marco A (s = z), u_L = 4] | |Pc| = 22, primos grandes = 0, |C| = 1657 (compuestos 1657), |frontera reticulo| = 4905
+   R2 == R3: True | E/Q_c = -1.458279606e-03 | B_U/Q_c = -1.948372e-03
+   B_noU/Q_c = +4.900926183e-04  (masa positiva +5.774860e-04, masa negativa -8.739337e-05)  =>  B_noU > 0: True
+   B_noU = 264091579938711896658682129901/1444790054311134583088952115200000
+   kappa(b) > 0 con b en U: 0 (Lema U [T])
+   kappa(b) > 0: 275, todos fuera de U: True | con 3 primos: 275 | con A+ = 0: 255 | A-/A^C: min -1, max 65
+     b = 71299 (47, 41, 37): kappa/phi = +7.591e-06 Q_c (A+ 0.00e+00, A- +7.48e-06, A^C 1.16e-07)
+     b = 74777 (47, 43, 37): kappa/phi = +7.231e-06 Q_c (A+ 0.00e+00, A- +7.12e-06, A^C 1.11e-07)
+     b = 65231 (43, 41, 37): kappa/phi = +7.204e-06 Q_c (A+ 0.00e+00, A- +7.08e-06, A^C 1.25e-07)
+   (11 s)
+
+(z, L) = (71, 214122630) [u = 4,5] | |Pc| = 17, primos grandes = 0, |C| = 894 (compuestos 894), |frontera reticulo| = 2935
+   R2 == R3: True | E/Q_c = -5.168900881e-04 | B_U/Q_c = -5.376521e-04
+   B_noU/Q_c = +2.076197374e-05  (masa positiva +5.090752e-05, masa negativa -3.014554e-05)  =>  B_noU > 0: True
+   B_noU = 210253549909461827/25465551384716771328000
+   kappa(b) > 0 con b en U: 0 (Lema U [T])
+   kappa(b) > 0: 26, todos fuera de U: True | con 3 primos: 26 | con A+ = 0: 26 | A-/A^C: min 322, max 440
+     b = 135407 (67, 47, 43): kappa/phi = +2.423e-06 Q_c (A+ 0.00e+00, A- +2.42e-06, A^C 5.75e-09)
+     b = 134461 (59, 53, 43): kappa/phi = +2.412e-06 Q_c (A+ 0.00e+00, A- +2.41e-06, A^C 5.88e-09)
+     b = 139019 (61, 53, 43): kappa/phi = +2.331e-06 Q_c (A+ 0.00e+00, A- +2.33e-06, A^C 5.67e-09)
+   ruta directa R1 (fibra a fibra): fibras largas 125996, con prefijo fuera de U 97220, pares 121370604 | suma == B_noU: True | E_largo R1 == R2: True
+   (338 s)
+
+Tiempo: 352 s

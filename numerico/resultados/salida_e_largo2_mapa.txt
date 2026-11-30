@@ -1,0 +1,11 @@
+== Mapa EXACTO de (NEG-noU) y de E en u en [4, 5], z <= 71 ==
+L = floor(z^u), u = 4 + 0,025 i (i = 0..40), z en {53, 59, 61, 67, 71}; niveles con capa vacia o |Pc| > 17, omitidos y contados.
+  B_noU > 0: z=71 u=4.350 L=112972780 |C|=771  B_noU/Q_c=+9.7924e-06 E/Q_c=-0.00068
+  B_noU > 0: z=71 u=4.375 L=125676846 |C|=806  B_noU/Q_c=+3.9039e-05 E/Q_c=-0.00064
+  B_noU > 0: z=71 u=4.400 L=139809516 |C|=841  B_noU/Q_c=+4.2139e-05 E/Q_c=-0.00062
+  B_noU > 0: z=71 u=4.425 L=155531440 |C|=862  B_noU/Q_c=+4.7898e-05 E/Q_c=-0.00058
+  B_noU > 0: z=71 u=4.450 L=173021332 |C|=882  B_noU/Q_c=+4.2906e-05 E/Q_c=-0.00056
+  B_noU > 0: z=71 u=4.475 L=192478005 |C|=890  B_noU/Q_c=+3.1617e-05 E/Q_c=-0.00054
+  B_noU > 0: z=71 u=4.500 L=214122630 |C|=894  B_noU/Q_c=+2.0762e-05 E/Q_c=-0.00052
+  B_noU > 0: z=71 u=4.525 L=238201245 |C|=896  B_noU/Q_c=+6.7339e-06 E/Q_c=-0.00050
+niveles generados = 205, chequeados = 205, omitidos (capa vacia o |Pc| > 17) = 0 | B_noU > 0 en 8 | E > 0 en 0 | 53 s

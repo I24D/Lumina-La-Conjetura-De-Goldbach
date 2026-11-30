@@ -1,0 +1,10 @@
+== Signo n a n: J(n) = sum_{d | n, d no en S, n/d no en C u {1}} mu(d), para n en U\S del reticulo de Pc ==
+(Para niveles con primos grandes solo se recorren los n del reticulo de Pc; enteros exactos.)
+  (53, 2585): primos grandes = 9, capa prima = True | n en U\S (reticulo) generados = chequeados = 5 | J > 0: 0, J < 0: 1, J = 0: 4
+  (53, 2745): primos grandes = 9, capa prima = True | n en U\S (reticulo) generados = chequeados = 5 | J > 0: 0, J < 0: 1, J = 0: 4
+  (61, 3450): primos grandes = 11, capa prima = True | n en U\S (reticulo) generados = chequeados = 5 | J > 0: 0, J < 0: 1, J = 0: 4
+  (71, 2630): primos grandes = 13, capa prima = True | n en U\S (reticulo) generados = chequeados = 5 | J > 0: 0, J < 0: 0, J = 0: 5
+  (53, 11380): primos grandes = 7, capa prima = False | n en U\S (reticulo) generados = chequeados = 20 | J > 0: 0, J < 0: 15, J = 0: 5
+  (71, 25411681): primos grandes = 0, capa prima = False | n en U\S (reticulo) generados = chequeados = 119956 | J > 0: 14262, J < 0: 101367, J = 0: 4327
+  (53, 83639098): primos grandes = 0, capa prima = False | n en U\S (reticulo) generados = chequeados = 6220 | J > 0: 582, J < 0: 4865, J = 0: 773
+Tiempo: 0 s
