@@ -570,3 +570,9 @@ umerico/deficit_unilateral.py; esultados/20261124_224341_...json y 20261124_224
 - **[T]** El input de distribucion para a_Q(v)=Lambda(N-Qv) es un subconjunto de Bombieri--Vinogradov sobre modulos Qd y conserva nivel 1/2 salvo perdidas polilogaritmicas.
 - **[P]** Falta auditar el switching completo de Chen uniformemente para Q<=log^B N; no basta citar BV. **[N]/[FALSO]** la hipotesis finita H2 fallo en 11 casos para k=3 y 1895 para k=4 hasta 50000 (H1 exacta PASS).
 - Evidencia: `matematicas/83_selector_polilog_y_objetivo_chen.md`; `python numerico/83_selector_polilog_chen.py` exit 0. Siguiente: auditar Chen con modulo exterior polilogaritmico y el posible modulo excepcional. Goldbach sigue abierta.
+
+## Bucle LUMINA/OpenClaw - 2026-11-26 03:07 ET - modulo exterior polilogaritmico y excepcion BV
+
+- **[T]** Para el selector `Q_N`, el cambio `m=N-Qv` envia exactamente `d|v` a la clase reducida `m==N (mod Qd)`; los modulos `Qd` son un subconjunto inyectivo de los modulos de Bombieri--Vinogradov.
+- **[T]/[P-rev]** Un posible modulo excepcional no es un obstaculo separado en la capa BV ni en Siegel--Walfisz para `Q<=log^B N`; la auditoria pendiente es la suma bilineal de switching con modulos `Qrd`, no (83.7).
+- Evidencia: `matematicas/84_modulo_exterior_y_excepcion_BV.md`; `python numerico/84_modulo_exterior_BV.py` PASS H1=1839236 H2=60527 H3=239760. Siguiente: escribir la primera suma de switching de Chen con el factor exterior `Q`. Goldbach sigue abierta.

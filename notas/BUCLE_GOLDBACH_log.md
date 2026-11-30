@@ -69,3 +69,4 @@
 2026-11-26 02:12 ET | frente: C_k+C_{k+1} / reduccion exacta de I_k a formas de Chen | resultado: [T]/[P-rev] N-p=Quv, (Q,N)=1 automatico; la uniformidad completa es en A=Qu; serie singular local exacta, PASS H1=366399 H2=640050 | siguiente: cota uniforme de Chen para la subincidencia positiva u=1 en ventanas disjuntas.
 
 2026-11-26 02:37 ET | frente: C_k+C_{k+1} / selector polilogaritmico y Chen uniforme | resultado: [T]/[P] Q_N<<log^(k-1)N y BV en Qd; H2 finita [FALSO] para k=3,4, H1 PASS | siguiente: auditar switching de Chen y modulo excepcional para Q<=log^B N.
+2026-11-26 03:07 ET | frente: C_k+C_{k+1} / modulo exterior polilogaritmico y excepcion BV | resultado: [T]/[P-rev] Qd es subconjunto inyectivo de BV; no hace falta evitar modulo excepcional en la capa prima, switching bilineal sigue abierto; PASS H1=1839236 H2=60527 H3=239760 | siguiente: escribir la primera suma de switching de Chen con Q exterior.
