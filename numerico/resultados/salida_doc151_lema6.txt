@@ -1,0 +1,3 @@
+== Doc 151: identidad del Lema 6 (inclusión-exclusión vía M) ==
+casos |ℛ'|∈{1,2} con A⁻>0: generados=chequeados=35; identidad A⁻⁽Q⁾=Σ(−1)^(|J|+1)M(∪J) exacta en 35/35
+instancias L6 (|ℛ'|=2, perfil (2,2), |∩|=1): 12; patrón de signos M(ρ₁)>0, M(ρ₂)>0, M(ρ₁∪ρ₂)<0 en 12/12; A⁻⁽Q⁾>0 en 12/12

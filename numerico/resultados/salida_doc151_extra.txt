@@ -1,0 +1,13 @@
+== (A) censo |ℛ'| ≤ 2 con A⁻ > 0 ==
+conteos (|ℛ'|, perfil, ∩, Q≠∅): {(2, (2, 2), 1, False): 12, 'L6_instancias': 12, (1, (2,), None, False): 14, 'solitario ω(ρ)=2': 14, (2, (2, 3), 1, False): 9}
+
+== (B) esquina en niveles nuevos (k ≤ 17) ==
+(67,u=3.0,L=300763): |C|=68 k=16 𝒟=0
+(67,u=3.25,L=860484): |C|=85 k=16 𝒟=0
+(67,u=3.5,L=2461851): |C|=152 k=16 𝒟=0
+(67,u=3.75,L=7043370): |C|=133 k=16 𝒟=0
+(71,u=3.0,L=357911): |C|=86 k=17 𝒟=0
+(71,u=3.25,L=1038938): |C|=110 k=17 𝒟=0
+(71,u=3.5,L=3015811): |C|=195 k=17 𝒟=0
+(71,u=3.75,L=8754247): |C|=185 k=17 𝒟=0
+TOTAL extra: niveles=8 b=4262 𝒟=0 esquina=0 violW5=0 divisores-en-banda gen=0 chk=0 viol=0

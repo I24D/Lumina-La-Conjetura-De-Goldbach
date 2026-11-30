@@ -1,0 +1,11 @@
+== (i) Lema de truncamiento: divisores en banda de elementos de C ==
+(71,14632): |C|=2 divisores-en-banda generados=0 chequeados=0
+(53,11380): |C|=2 divisores-en-banda generados=0 chequeados=0
+(61,302215487): |C|=349 divisores-en-banda generados=0 chequeados=0
+(71,214122630): |C|=894 divisores-en-banda generados=0 chequeados=0
+(43,521362): |C|=5 divisores-en-banda generados=0 chequeados=0
+(53,83639098): |C|=197 divisores-en-banda generados=0 chequeados=0
+TOTAL truncamiento: generados=0 chequeados=0 violaciones=0
+
+== (ii) Lema 5 numérico: b ∈ ∂S ∩ U en 49 niveles ==
+niveles=49 b∈U∩∂S generados=chequeados=15315 peso vacuo=1351 violaciones=0
