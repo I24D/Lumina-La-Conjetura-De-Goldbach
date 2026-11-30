@@ -1,0 +1,45 @@
+== Doc 149: estructura de los positivos de κ♭ ==
+(53, 11380): |C|=2 ω(C)=[2] |Pc|=6 b generados=chequeados=18 pos=0
+   pos con ω≠3: 0; pos con A⁺≠0: 0; pos en U: 0; κ♭>0 con ω(b)≥5: 0; residuos minimales de pos todos pares: True
+   b∉U con minimales unitarios: 4; de ellos A⁻>0: 0 (lema 2 ⇒ 0)
+(61, 11570): |C|=2 ω(C)=[2] |Pc|=6 b generados=chequeados=18 pos=0
+   pos con ω≠3: 0; pos con A⁺≠0: 0; pos en U: 0; κ♭>0 con ω(b)≥5: 0; residuos minimales de pos todos pares: True
+   b∉U con minimales unitarios: 4; de ellos A⁻>0: 0 (lema 2 ⇒ 0)
+(71, 42476): |C|=19 ω(C)=[2] |Pc|=9 b generados=chequeados=68 pos=0
+   pos con ω≠3: 0; pos con A⁺≠0: 0; pos en U: 0; κ♭>0 con ω(b)≥5: 0; residuos minimales de pos todos pares: True
+   b∉U con minimales unitarios: 7; de ellos A⁻>0: 0 (lema 2 ⇒ 0)
+(71, 357911): |C|=86 ω(C)=[2, 3] |Pc|=17 b generados=chequeados=517 pos=0
+   pos con ω≠3: 0; pos con A⁺≠0: 0; pos en U: 0; κ♭>0 con ω(b)≥5: 0; residuos minimales de pos todos pares: True
+   b∉U con minimales unitarios: 25; de ellos A⁻>0: 0 (lema 2 ⇒ 0)
+(71, 3015811): |C|=195 ω(C)=[3] |Pc|=17 b generados=chequeados=545 pos=20
+   pos con ω≠3: 0; pos con A⁺≠0: 0; pos en U: 0; κ♭>0 con ω(b)≥5: 0; residuos minimales de pos todos pares: False
+   b∉U con minimales unitarios: 174; de ellos A⁻>0: 0 (lema 2 ⇒ 0)
+(71, 214122630): |C|=894 ω(C)=[4, 5] |Pc|=17 b generados=chequeados=2935 pos=26
+   pos con ω≠3: 0; pos con A⁺≠0: 0; pos en U: 0; κ♭>0 con ω(b)≥5: 0; residuos minimales de pos todos pares: False
+   b∉U con minimales unitarios: 41; de ellos A⁻>0: 0 (lema 2 ⇒ 0)
+(53, 83639098): |C|=197 ω(C)=[4] |Pc|=13 b generados=chequeados=659 pos=4
+   pos con ω≠3: 0; pos con A⁺≠0: 0; pos en U: 0; κ♭>0 con ω(b)≥5: 0; residuos minimales de pos todos pares: False
+   b∉U con minimales unitarios: 9; de ellos A⁻>0: 0 (lema 2 ⇒ 0)
+(53, 57443568): |C|=196 ω(C)=[4] |Pc|=13 b generados=chequeados=731 pos=5
+   pos con ω≠3: 0; pos con A⁺≠0: 0; pos en U: 0; κ♭>0 con ω(b)≥5: 0; residuos minimales de pos todos pares: False
+   b∉U con minimales unitarios: 33; de ellos A⁻>0: 0 (lema 2 ⇒ 0)
+(61, 13845841): |C|=69 ω(C)=[3, 4] |Pc|=15 b generados=chequeados=782 pos=14
+   pos con ω≠3: 0; pos con A⁺≠0: 0; pos en U: 0; κ♭>0 con ω(b)≥5: 0; residuos minimales de pos todos pares: False
+   b∉U con minimales unitarios: 57; de ellos A⁻>0: 0 (lema 2 ⇒ 0)
+(43, 22418577): |C|=23 ω(C)=[4] |Pc|=11 b generados=chequeados=257 pos=4
+   pos con ω≠3: 0; pos con A⁺≠0: 0; pos en U: 0; κ♭>0 con ω(b)≥5: 0; residuos minimales de pos todos pares: False
+   b∉U con minimales unitarios: 8; de ellos A⁻>0: 0 (lema 2 ⇒ 0)
+(89, 74726): |C|=36 ω(C)=[2] |Pc|=11 b generados=chequeados=131 pos=0
+   pos con ω≠3: 0; pos con A⁺≠0: 0; pos en U: 0; κ♭>0 con ω(b)≥5: 0; residuos minimales de pos todos pares: True
+   b∉U con minimales unitarios: 12; de ellos A⁻>0: 0 (lema 2 ⇒ 0)
+(97, 290818): |C|=88 ω(C)=[2, 3] |Pc|=16 b generados=chequeados=424 pos=0
+   pos con ω≠3: 0; pos con A⁺≠0: 0; pos en U: 0; κ♭>0 con ω(b)≥5: 0; residuos minimales de pos todos pares: True
+   b∉U con minimales unitarios: 9; de ellos A⁻>0: 0 (lema 2 ⇒ 0)
+(71, 14632): |C|=2 ω(C)=[2] |Pc|=7 b generados=chequeados=33 pos=1
+   pos con ω≠3: 0; pos con A⁺≠0: 0; pos en U: 0; κ♭>0 con ω(b)≥5: 0; residuos minimales de pos todos pares: True
+   b∉U con minimales unitarios: 9; de ellos A⁻>0: 0 (lema 2 ⇒ 0)
+(79, 55471): |C|=27 ω(C)=[2] |Pc|=10 b generados=chequeados=96 pos=0
+   pos con ω≠3: 0; pos con A⁺≠0: 0; pos en U: 0; κ♭>0 con ω(b)≥5: 0; residuos minimales de pos todos pares: True
+   b∉U con minimales unitarios: 9; de ellos A⁻>0: 0 (lema 2 ⇒ 0)
+
+TOTAL: b generados = chequeados = 7214; positivos = 74; violaciones estructurales: ninguna

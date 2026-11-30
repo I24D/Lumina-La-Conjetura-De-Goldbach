@@ -1,0 +1,96 @@
+== Doc 149: descomposición de κ♭(b) ==
+
+--- (53, 11380): |C| = 2, ω(C) = [2], |Pc| = 6
+    C = [77, 91]
+    b ∈ ∂S∩Pc generados = chequeados = 18; κ♭(b) > 0: 0; κ♭(b) = 0: 0; κ♭(b) < 0: 18
+    E♭ = -3839/829440 (-4.628424e-03)
+    FAM(b'): 8 familias generadas = chequeadas; con suma > 0: 0
+    COL(p0): 4 columnas; con suma > 0: 0 []
+    ω-clases con suma > 0: []
+    familias con b' ∈ U y suma > 0: 0 (lema 1 ⇒ 0)
+
+--- (61, 11570): |C| = 2, ω(C) = [2], |Pc| = 6
+    C = [77, 91]
+    b ∈ ∂S∩Pc generados = chequeados = 18; κ♭(b) > 0: 0; κ♭(b) = 0: 0; κ♭(b) < 0: 18
+    E♭ = -3839/829440 (-4.628424e-03)
+    FAM(b'): 8 familias generadas = chequeadas; con suma > 0: 0
+    COL(p0): 4 columnas; con suma > 0: 0 []
+    ω-clases con suma > 0: []
+    familias con b' ∈ U y suma > 0: 0 (lema 1 ⇒ 0)
+
+--- (71, 42476): |C| = 19, ω(C) = [2], |Pc| = 9
+    C = [77, 85, 91, 95, 115, 119, 133, 143, 161, 187, 203, 209] …
+    b ∈ ∂S∩Pc generados = chequeados = 68; κ♭(b) > 0: 0; κ♭(b) = 0: 0; κ♭(b) < 0: 68
+    E♭ = -101019487/7664025600 (-1.318100e-02)
+    FAM(b'): 21 familias generadas = chequeadas; con suma > 0: 0
+    COL(p0): 7 columnas; con suma > 0: 0 []
+    ω-clases con suma > 0: []
+    familias con b' ∈ U y suma > 0: 0 (lema 1 ⇒ 0)
+
+--- (71, 3015811): |C| = 195, ω(C) = [3], |Pc| = 17
+    C = [5083, 5117, 5159, 5185, 5291, 5365, 5369, 5405, 5423, 5453, 5551, 5593] …
+    b ∈ ∂S∩Pc generados = chequeados = 545; κ♭(b) > 0: 20; κ♭(b) = 0: 0; κ♭(b) < 0: 525
+    E♭ = -457681363565049832181/101862205538867085312000 (-4.493142e-03)
+    positivos con b ∈ U: 0  (el lema 1 predice 0)
+    positivos por ω(b): {3: 20}
+    positivos por p(b): {37: 1, 41: 3, 43: 6, 47: 6, 53: 3, 59: 1}
+    masa positiva total Σ κ♭⁺/φ = +2.815107e-06
+      b = 241133 primos [59, 61, 67] ω=3 p(b)=59 enU=False A⁻=+0.1180 A^C=0.0078 A⁺=0.0000 κ♭/φ=+5.479e-07
+      b = 139019 primos [43, 53, 61] ω=3 p(b)=43 enU=False A⁻=+0.0153 A^C=0.0080 A⁺=0.0000 κ♭/φ=+1.780e-07
+      b = 152693 primos [43, 53, 67] ω=3 p(b)=43 enU=False A⁻=+0.0153 A^C=0.0080 A⁺=0.0000 κ♭/φ=+1.617e-07
+      b = 154757 primos [43, 59, 61] ω=3 p(b)=43 enU=False A⁻=+0.0153 A^C=0.0080 A⁺=0.0000 κ♭/φ=+1.594e-07
+      b = 147559 primos [41, 59, 61] ω=3 p(b)=41 enU=False A⁻=+0.0138 A^C=0.0082 A⁺=0.0000 κ♭/φ=+1.578e-07
+      b = 151951 primos [47, 53, 61] ω=3 p(b)=47 enU=False A⁻=+0.0140 A^C=0.0079 A⁺=0.0000 κ♭/φ=+1.522e-07
+      b = 169979 primos [43, 59, 67] ω=3 p(b)=43 enU=False A⁻=+0.0153 A^C=0.0080 A⁺=0.0000 κ♭/φ=+1.450e-07
+      b = 162073 primos [41, 59, 67] ω=3 p(b)=41 enU=False A⁻=+0.0138 A^C=0.0082 A⁺=0.0000 κ♭/φ=+1.435e-07
+    FAM(b'): 220 familias generadas = chequeadas; con suma > 0: 0
+    COL(p0): 15 columnas; con suma > 0: 3 [(47, 7.206084094340645e-07), (53, 1.6240658743108767e-07), (59, 5.478682168276692e-07)]
+    ω-clases con suma > 0: []
+    familias con b' ∈ U y suma > 0: 0 (lema 1 ⇒ 0)
+
+--- (71, 214122630): |C| = 894, ω(C) = [4, 5], |Pc| = 17
+    C = [359455, 359605, 359723, 359879, 360349, 361195, 362135, 362645, 362791, 363103, 363341, 363377] …
+    b ∈ ∂S∩Pc generados = chequeados = 2935; κ♭(b) > 0: 26; κ♭(b) = 0: 0; κ♭(b) < 0: 2909
+    E♭ = -193869343602464597/943168569804324864000 (-2.055511e-04)
+    positivos con b ∈ U: 0  (el lema 1 predice 0)
+    positivos por ω(b): {3: 26}
+    positivos por p(b): {41: 7, 43: 9, 47: 6, 53: 3, 59: 1}
+    masa positiva total Σ κ♭⁺/φ = +2.024434e-05
+      b = 135407 primos [43, 47, 67] ω=3 p(b)=43 enU=False A⁻=+0.1226 A^C=0.0003 A⁺=0.0000 κ♭/φ=+9.637e-07
+      b = 134461 primos [43, 53, 59] ω=3 p(b)=43 enU=False A⁻=+0.1212 A^C=0.0003 A⁺=0.0000 κ♭/φ=+9.591e-07
+      b = 139019 primos [43, 53, 61] ω=3 p(b)=43 enU=False A⁻=+0.1212 A^C=0.0003 A⁺=0.0000 κ♭/φ=+9.272e-07
+      b = 129109 primos [41, 47, 67] ω=3 p(b)=41 enU=False A⁻=+0.1122 A^C=0.0003 A⁺=0.0000 κ♭/φ=+9.266e-07
+      b = 119239 primos [43, 47, 59] ω=3 p(b)=43 enU=False A⁻=+0.1034 A^C=0.0003 A⁺=0.0000 κ♭/φ=+9.255e-07
+      b = 128207 primos [41, 53, 59] ω=3 p(b)=41 enU=False A⁻=+0.1110 A^C=0.0003 A⁺=0.0000 κ♭/φ=+9.223e-07
+      b = 146969 primos [47, 53, 59] ω=3 p(b)=47 enU=False A⁻=+0.1246 A^C=0.0003 A⁺=0.0000 κ♭/φ=+9.005e-07
+      b = 123281 primos [43, 47, 61] ω=3 p(b)=43 enU=False A⁻=+0.1034 A^C=0.0003 A⁺=0.0000 κ♭/φ=+8.946e-07
+    FAM(b'): 899 familias generadas = chequeadas; con suma > 0: 9
+      familia b' = 4087: suma = +3.050506e-06
+      familia b' = 3599: suma = +2.791115e-06
+      familia b' = 3127: suma = +2.781921e-06
+      familia b' = 3953: suma = +2.776557e-06
+      familia b' = 3233: suma = +2.689199e-06
+      familia b' = 3551: suma = +2.444639e-06
+    COL(p0): 15 columnas; con suma > 0: 5 [(41, 5.873207330951304e-06), (43, 7.859742602613459e-06), (47, 4.602199312524384e-06), (53, 1.523168048350162e-06), (59, 3.860187991311967e-07)]
+    ω-clases con suma > 0: [(3, 2.0244336093570507e-05)]
+    familias con b' ∈ U y suma > 0: 0 (lema 1 ⇒ 0)
+
+--- (53, 83639098): |C| = 197, ω(C) = [4], |Pc| = 13
+    C = [216931, 218569, 219443, 222053, 222343, 224257, 225929, 227447, 227513, 229313, 230299, 231287] …
+    b ∈ ∂S∩Pc generados = chequeados = 659; κ♭(b) > 0: 4; κ♭(b) = 0: 0; κ♭(b) < 0: 655
+    E♭ = -762117914647/7107310780416000 (-1.072301e-04)
+    positivos con b ∈ U: 0  (el lema 1 predice 0)
+    positivos por ω(b): {3: 4}
+    positivos por p(b): {37: 3, 41: 1}
+    masa positiva total Σ κ♭⁺/φ = +3.336868e-06
+      b = 71299 primos [37, 41, 47] ω=3 p(b)=37 enU=False A⁻=+0.0609 A^C=0.0001 A⁺=0.0000 κ♭/φ=+9.203e-07
+      b = 65231 primos [37, 41, 43] ω=3 p(b)=37 enU=False A⁻=+0.0531 A^C=0.0001 A⁺=0.0000 κ♭/φ=+8.788e-07
+      b = 74777 primos [37, 43, 47] ω=3 p(b)=37 enU=False A⁻=+0.0590 A^C=0.0001 A⁺=0.0000 κ♭/φ=+8.492e-07
+      b = 82861 primos [41, 43, 47] ω=3 p(b)=41 enU=False A⁻=+0.0532 A^C=0.0001 A⁺=0.0000 κ♭/φ=+6.885e-07
+    FAM(b'): 243 familias generadas = chequeadas; con suma > 0: 3
+      familia b' = 2021: suma = +1.537724e-06
+      familia b' = 1927: suma = +9.203012e-07
+      familia b' = 1763: suma = +8.788433e-07
+    COL(p0): 9 columnas; con suma > 0: 2 [(37, 2.648380614207259e-06), (41, 6.884875294159557e-07)]
+    ω-clases con suma > 0: [(3, 3.336868143623215e-06)]
+    familias con b' ∈ U y suma > 0: 0 (lema 1 ⇒ 0)

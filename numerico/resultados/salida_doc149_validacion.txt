@@ -1,0 +1,51 @@
+== Doc 149: validación de la maquinaria ==
+
+-- λ posicional contra doc 146 §1 --
+λ(3) = 27  (doc 146: 27)  OK
+λ(6) = 27  (doc 146: 27)  OK
+λ(15) = 125  (doc 146: 125)  OK
+λ arrays vs lista: 64 máscaras generadas = chequeadas, 0 discrepancias
+monotonicidad λ (r|d ⇒ λ(r) ≤ λ(d)): 729 pares generados = chequeados, 0 violaciones
+
+-- R1 directo (fibras una a una) contra lo publicado --
+(53, 11380): capa por predicado = [77, 91]
+  E_largo R1 = 33952979208283/42643864682496000  == publicado 33952979208283/42643864682496000 : True
+(53, 2585): capa por predicado = [7, 11, 13]
+  E_largo/Q_c R1 = -0.030007  (publicado -0.030007)  OK
+
+-- capa: umbrales del doc 148 --
+C(53, 9625) = []  (esperado [])  OK
+C(53, 9626) = [77]  (esperado [77])  OK
+C(53, 11380) = [77, 91]  (esperado [77, 91])  OK
+
+-- capa: Nivel (numpy) contra DFS exacto independiente y |C| publicado --
+(53, 11380): |C| Nivel = 2, DFS = 2, publicado = 2, conjuntos iguales: True
+(53, 2585): |C| Nivel = 3, DFS = 3, publicado = 3, conjuntos iguales: True
+(61, 11570): |C| Nivel = 2, DFS = 2, publicado = 2, conjuntos iguales: True
+(71, 14632): |C| Nivel = 2, DFS = 2, publicado = 2, conjuntos iguales: True
+(71, 42476): |C| Nivel = 19, DFS = 19, publicado = 19, conjuntos iguales: True
+(71, 214122630): |C| Nivel = 894, DFS = 894, publicado = 894, conjuntos iguales: True
+(89, 62742241): |C| Nivel = 1076, DFS = 1076, publicado = 1076, conjuntos iguales: True
+(97, 88529281): |C| Nivel = 1657, DFS = 1657, publicado = 1657, conjuntos iguales: True
+
+-- E♭ por dos rutas (J y frontera) + descomposición de E_largo --
+(53, 2585): C = [7, 11, 13], |Pc| = 4, |∂S∩Pc| = 4
+  E♭ vía J       = -1/2880  (-3.472222e-04)
+  E♭ vía frontera= -1/2880  iguales: True
+  E_ret = E♭ + (G_Big−1)·X1 : True   (X1 = -1.215278e-02 ≤ 0: True)
+  E_largo = E_ret + (1−Π_Big)·K_big : True contra R1 directo (capa R1 = [7, 11, 13])
+  J convolución vs fuerza bruta: 16 máscaras generadas = chequeadas, 0 discrepancias
+  ω(b) impar en todo b ∈ ∂S∩Pc: True
+(53, 11380): C = [77, 91], |Pc| = 6, |∂S∩Pc| = 18
+  E♭ vía J       = -3839/829440  (-4.628424e-03)
+  E♭ vía frontera= -3839/829440  iguales: True
+  E_ret = E♭ + (G_Big−1)·X1 : True   (X1 = -8.292342e-03 ≤ 0: True)
+  E_largo = E_ret + (1−Π_Big)·K_big : True contra R1 directo (capa R1 = [77, 91])
+  J convolución vs fuerza bruta: 64 máscaras generadas = chequeadas, 0 discrepancias
+  ω(b) impar en todo b ∈ ∂S∩Pc: True
+(61, 11570): C = [77, 91], |Pc| = 6, |∂S∩Pc| = 18
+  E♭ vía J       = -3839/829440  (-4.628424e-03)
+  E♭ vía frontera= -3839/829440  iguales: True
+  E_ret = E♭ + (G_Big−1)·X1 : True   (X1 = -8.292342e-03 ≤ 0: True)
+  J convolución vs fuerza bruta: 64 máscaras generadas = chequeadas, 0 discrepancias
+  ω(b) impar en todo b ∈ ∂S∩Pc: True
