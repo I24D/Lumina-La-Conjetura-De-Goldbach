@@ -714,7 +714,8 @@ class Out:
     def __init__(self, name):
         os.makedirs(OUTDIR, exist_ok=True)
         self.path = os.path.join(OUTDIR, name)
-        self.f = open(self.path, "w", encoding="utf-8")
+        # LF siempre: las salidas son identicas byte a byte en todo SO
+        self.f = open(self.path, "w", encoding="utf-8", newline="\n")
 
     def __call__(self, s=""):
         print(s)
