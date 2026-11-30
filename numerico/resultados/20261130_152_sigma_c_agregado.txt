@@ -1,0 +1,20 @@
+[doc99] X=333333 lnX=12.7169  Sigma_c=59.459819 (gate 59.459825 rel 9.52e-08)  n_high=29  L_high=0.773762  m_2=76.845128
+[doc99] top5_e 29:9.97; 43:7.538; 57:7.128; 111:6.414; 69:4.982
+[doc149] X=3333333 lnX=15.0195  Sigma_c=258.098068 (gate 258.098068 rel 1.76e-09)  n_high=59  L_high=1.002698  m_2=257.403514
+[doc149] top5_e 131:23.14; 393:19.95; 79:18.65; 127:16.4; 47:13.77
+[doc150] X=60666668 lnX=17.9209  Sigma_c=905.481267 (gate 905.481277 rel 1.07e-08)  n_high=171  L_high=1.403050  m_2=645.366509
+[doc150] top5_e 359:35.89; 669:33.96; 277:33.51; 1041:32.46; 717:28.26
+[G3] intersecciones 99n149=29 149n150=55 triple=25 (pub 29/55/25)
+[H-S1] Sigma_c interseccion triple: doc99=58.340882 doc149=78.863687 doc150=80.336967  factor max/min=1.3770
+[H-S1] VEREDICTO: PASS (banda <= 3)
+[H-S2] doc99->doc149: dSigma=198.638249 (4.341x)  nuevo=30 com=29 salida=0  share_nuevo=0.8789 share_comun=0.1211 share_salida=0.0000  identidad=OK
+[H-S2] doc99->doc149 VEREDICTO: PASS (banda >= 0.70)
+[H-S2] doc149->doc150: dSigma=647.383199 (3.508x)  nuevo=116 com=55 salida=4  share_nuevo=1.0797 share_comun=-0.0725 share_salida=-0.0072  identidad=OK
+[H-S2] doc149->doc150 VEREDICTO: PASS (banda >= 0.70)
+[H-S3] m_2: 76.8451/257.4035/645.3665  factor max/min=8.3983  |  L_high: 0.7738/1.0027/1.4030 factor=1.8133
+[H-S3] VEREDICTO: REFUTADA (banda m_2 <= 5)
+[H-S4] doc99->doc149: ratio Sigma=4.3407  p=8.821  alpha=0.638
+[H-S4] doc149->doc150: ratio Sigma=3.5083  p=7.106  alpha=0.433
+[H-S4] VEREDICTO: PASS (p en [5,12]: True; alpha decrece: True)
+[GATES] ALL_PASS
+RUN_EXIT=0
