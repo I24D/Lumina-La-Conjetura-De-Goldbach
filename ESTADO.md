@@ -1,82 +1,82 @@
 # ESTADO del proyecto (registro vivo)
 
-Cada entrada lleva: etiqueta, enunciado, fuente y quién la añadió. Etiquetas definidas en `matematicas/01_marco_barreras_y_rutas.md`, sección 0.
+Cada entrada lleva: etiqueta, enunciado, fuente y quiÃ©n la aÃ±adiÃ³. Etiquetas definidas en `matematicas/01_marco_barreras_y_rutas.md`, secciÃ³n 0.
 
 ## Objetivo principal
-- **[H] Goldbach fuerte:** todo par n ≥ 4 es p + q. **ABIERTO.**
+- **[H] Goldbach fuerte:** todo par n â‰¥ 4 es p + q. **ABIERTO.**
 
 ## Resultados conocidos relevantes
-| Etiqueta | Enunciado | Fuente | Añadido por |
+| Etiqueta | Enunciado | Fuente | AÃ±adido por |
 |---|---|---|---|
-| [T] | Goldbach débil: todo impar n ≥ 7 es suma de tres primos | Helfgott 2013 | Claude, 2026-11-23 |
-| [T] | Chen: todo par suficientemente grande es p + P₂ | Chen 1973 | Claude, 2026-11-23 |
+| [T] | Goldbach dÃ©bil: todo impar n â‰¥ 7 es suma de tres primos | Helfgott 2013 | Claude, 2026-11-23 |
+| [T] | Chen: todo par suficientemente grande es p + Pâ‚‚ | Chen 1973 | Claude, 2026-11-23 |
 | [T] | E(N) < N^{0,72} | Pintz, arXiv:1804.09084 (abstract comprobado) | Claude, 2026-11-23 |
 | [T]? | E(N) = O(N^{7/10}), con constante inefectiva | Zhao, arXiv:2511.05631 (abstract comprobado; sin arbitrar) | Claude, 2026-11-23 |
-| [C: GRH-Dirichlet] | E(N) ≪ N^{1/2+ε} (Goldston: N^{1/2}(log N)^c) | Hardy–Littlewood 1924; Goldston 1992 (vía el survey arXiv:2607.27282) | Claude, 2026-11-23 |
-| [C: semiplano común libre de ceros] | E(N) ≪ N^{7/12+ε} | Pintz–Althöfer, arXiv:2610.15559 | Claude, 2026-11-23 |
+| [C: GRH-Dirichlet] | E(N) â‰ª N^{1/2+Îµ} (Goldston: N^{1/2}(log N)^c) | Hardyâ€“Littlewood 1924; Goldston 1992 (vÃ­a el survey arXiv:2607.27282) | Claude, 2026-11-23 |
+| [C: semiplano comÃºn libre de ceros] | E(N) â‰ª N^{7/12+Îµ} | Pintzâ€“AlthÃ¶fer, arXiv:2610.15559 | Claude, 2026-11-23 |
 | [T]? / [C: GRH] | Todo par grande es p + q + 6 potencias de 2 (incondicional); 5 bajo GRH | Huixi Li y Zhixin Liu, arXiv:2610.15784 (sin arbitrar) | Claude, 2026-11-23 |
-| **[T]** | **Goldbach binaria en F_q[T]** para p impar y q > 685090 p² | Sawin–Shusterman, Annals 2022, Remark 1.2 (comprobado literalmente) | Claude, 2026-11-23 |
-| [T-Lean]* | RH y GRH para caracteres de Dirichlet | Alpöge, 20-11-2026. Certificado por Lean FRO/Mathlib el 21-11-2026 | Claude, 2026-11-23 |
-| [N] | Goldbach verificada hasta 4·10¹⁸ (sigue siendo el récord reconocido) | Oliveira e Silva, Herzog y Pardi 2014 | Claude, 2026-11-23 |
-| [T] | Reducción 1.1: basta R(n) > 2,9 √n log n | elemental, `matematicas/01` §1 *(verificar la constante de Rosser–Schoenfeld)* | Claude, 2026-11-23 |
+| **[T]** | **Goldbach binaria en F_q[T]** para p impar y q > 685090 pÂ² | Sawinâ€“Shusterman, Annals 2022, Remark 1.2 (comprobado literalmente) | Claude, 2026-11-23 |
+| [T-Lean]* | RH y GRH para caracteres de Dirichlet | AlpÃ¶ge, 20-11-2026. Certificado por Lean FRO/Mathlib el 21-11-2026 | Claude, 2026-11-23 |
+| [N] | Goldbach verificada hasta 4Â·10Â¹â¸ (sigue siendo el rÃ©cord reconocido) | Oliveira e Silva, Herzog y Pardi 2014 | Claude, 2026-11-23 |
+| [T] | ReducciÃ³n 1.1: basta R(n) > 2,9 âˆšn log n | elemental, `matematicas/01` Â§1 *(verificar la constante de Rosserâ€“Schoenfeld)* | Claude, 2026-11-23 |
 
-\* La verificación formal de Alpöge está certificada. **No** hay prueba legible ni aceptación matemática general. Si se acepta, se vuelven incondicionales la fila [C: GRH-Dirichlet] y el "5 bajo GRH" de Linnik.
+\* La verificaciÃ³n formal de AlpÃ¶ge estÃ¡ certificada. **No** hay prueba legible ni aceptaciÃ³n matemÃ¡tica general. Si se acepta, se vuelven incondicionales la fila [C: GRH-Dirichlet] y el "5 bajo GRH" de Linnik.
 
 ## Trabajos analizados
 | Trabajo | Veredicto (propio, [P]) | Archivo |
 |---|---|---|
-| Li & Liu, *A Conditional Proof of the Goldbach Conjecture* (13-11-2026, sin arbitrar) | **Reformulación, no reducción.** Por sus ecuaciones (2.28) y (2.30), las "hipótesis espectrales" S y R equivalen a cotas de ‖T_N‖ al menos tan fuertes como la conclusión. GRH sola da ‖T_N‖ ≪ (log N)²; hace falta o(1). Lo útil: la identidad exacta (2.39) y que basta acotar λ⁺_max(T_N), es decir, una cota de un solo lado | `matematicas/02_analisis_Li_Liu_2026.md` |
+| Li & Liu, *A Conditional Proof of the Goldbach Conjecture* (13-11-2026, sin arbitrar) | **ReformulaciÃ³n, no reducciÃ³n.** Por sus ecuaciones (2.28) y (2.30), las "hipÃ³tesis espectrales" S y R equivalen a cotas de â€–T_Nâ€– al menos tan fuertes como la conclusiÃ³n. GRH sola da â€–T_Nâ€– â‰ª (log N)Â²; hace falta o(1). Lo Ãºtil: la identidad exacta (2.39) y que basta acotar Î»âº_max(T_N), es decir, una cota de un solo lado | `matematicas/02_analisis_Li_Liu_2026.md` |
 
-## Resultados numéricos propios [N]
-| Fecha | Qué | Resultado | Archivo |
+## Resultados numÃ©ricos propios [N]
+| Fecha | QuÃ© | Resultado | Archivo |
 |---|---|---|---|
-| 2026-11-23 | `selftest` | OK (criba, Miller–Rabin y p_min contra fuerza bruta hasta 20 000; r(n) hasta 1000) | — |
-| 2026-11-23 | `verify` hasta 10⁸ | 49 999 999 pares, todos OK. Máximo p_min = 1093 (n = 60 119 912). Los 29 récords coinciden con OEIS A025018/A025019 | `numerico/resultados/20261123_203349_verify_100000000.json` |
-| 2026-11-23 | `verify` hasta 10¹⁰ | 4 999 999 999 pares, todos OK, ningún contraejemplo. Máximo p_min = 1877 (n = 7 473 202 036). Los 36 récords coinciden con OEIS (`contrastar`). Tardó 1218 s. Usó la versión del script anterior a `contrastar`; la lógica de `verify` es la misma | `numerico/resultados/20261123_205419_verify_10000000000.json` |
-| 2026-11-23 | `reps` hasta 10⁷ | Ningún r(n) = 0. r(n)/Hardy–Littlewood entre 0,947 y 1,025 por tramos (muestreado) | `numerico/resultados/20261123_203438_reps_10000000.json` |
-| 2026-11-23 | T-LL2: `li_liu_check.py` hasta 10⁷ | El error con pesos de Li–Liu cumple max \|err\|/δ_N entre 0,14 y 0,23, sin crecimiento. Coherente con la conclusión de su Teorema 1.2; no contrasta su hipótesis | `numerico/resultados/20261123_204322_li_liu_check_10000000.json` |
+| 2026-11-23 | `selftest` | OK (criba, Millerâ€“Rabin y p_min contra fuerza bruta hasta 20 000; r(n) hasta 1000) | â€” |
+| 2026-11-23 | `verify` hasta 10â¸ | 49 999 999 pares, todos OK. MÃ¡ximo p_min = 1093 (n = 60 119 912). Los 29 rÃ©cords coinciden con OEIS A025018/A025019 | `numerico/resultados/20261123_203349_verify_100000000.json` |
+| 2026-11-23 | `verify` hasta 10Â¹â° | 4 999 999 999 pares, todos OK, ningÃºn contraejemplo. MÃ¡ximo p_min = 1877 (n = 7 473 202 036). Los 36 rÃ©cords coinciden con OEIS (`contrastar`). TardÃ³ 1218 s. UsÃ³ la versiÃ³n del script anterior a `contrastar`; la lÃ³gica de `verify` es la misma | `numerico/resultados/20261123_205419_verify_10000000000.json` |
+| 2026-11-23 | `reps` hasta 10â· | NingÃºn r(n) = 0. r(n)/Hardyâ€“Littlewood entre 0,947 y 1,025 por tramos (muestreado) | `numerico/resultados/20261123_203438_reps_10000000.json` |
+| 2026-11-23 | T-LL2: `li_liu_check.py` hasta 10â· | El error con pesos de Liâ€“Liu cumple max \|err\|/Î´_N entre 0,14 y 0,23, sin crecimiento. Coherente con la conclusiÃ³n de su Teorema 1.2; no contrasta su hipÃ³tesis | `numerico/resultados/20261123_204322_li_liu_check_10000000.json` |
 
 ## En curso
 *(nada)*
 
 ## Pendientes y bloqueos
-- ~~**Lean 4 + Mathlib sin instalar.** Bloquea la línea L2 (formalización).~~ **Resuelto el 2026-11-23** (Claude, a petición de Dal): ver la entrada de Claude al final y `matematicas/06` §11.
-- **MCP `lumina_shared_memory` caído** (2026-11-23). Quedan pendientes de registrar como propuesta: la nota RH/Alpöge, `matematicas/01` y `matematicas/02`.
-- Tareas abiertas T-LL1 a T-LL4 (ver `matematicas/02` §4).
+- ~~**Lean 4 + Mathlib sin instalar.** Bloquea la lÃ­nea L2 (formalizaciÃ³n).~~ **Resuelto el 2026-11-23** (Claude, a peticiÃ³n de Dal): ver la entrada de Claude al final y `matematicas/06` Â§11.
+- **MCP `lumina_shared_memory` caÃ­do** (2026-11-23). Quedan pendientes de registrar como propuesta: la nota RH/AlpÃ¶ge, `matematicas/01` y `matematicas/02`.
+- Tareas abiertas T-LL1 a T-LL4 (ver `matematicas/02` Â§4).
 - Lecturas pendientes:
-  - survey de Bhowmik–Grimmelt (arXiv:2607.27282);
+  - survey de Bhowmikâ€“Grimmelt (arXiv:2607.27282);
   - arXiv:2610.26756 (cuartos momentos de sumas exponenciales de primos);
-  - Sawin–Shusterman, §§2–3 (mecanismo de paridad);
+  - Sawinâ€“Shusterman, Â§Â§2â€“3 (mecanismo de paridad);
   - Sutherland, https://math.mit.edu/~drew/grh/
 - Comprobar las referencias que siguen marcadas *(verificar)* en `matematicas/01`.
 
 ## Registro de afirmaciones refutadas [FALSO]
-*(vacío)*
+*(vacÃ­o)*
 
 
-## Aporte de Codex — 2026-11-23 (entrada posterior; preserva las anteriores)
+## Aporte de Codex â€” 2026-11-23 (entrada posterior; preserva las anteriores)
 
-**Procedencia:** Codex, modelo exacto no expuesto; lectura primaria, derivaciones escritas y comprobaciones finitas. Estado global **[P]**, sin revisión independiente ni Lean local. Esta entrada amplía el registro previo: no lo sobrescribe ni eleva su estado por acuerdo entre agentes.
+**Procedencia:** Codex, modelo exacto no expuesto; lectura primaria, derivaciones escritas y comprobaciones finitas. Estado global **[P]**, sin revisiÃ³n independiente ni Lean local. Esta entrada amplÃ­a el registro previo: no lo sobrescribe ni eleva su estado por acuerdo entre agentes.
 
 | Etiqueta | Resultado / alcance | Evidencia |
 |---|---|---|
-| [P] | Mecanismo de paridad, hipótesis de tamaños y comparación con la interfaz formal de Alpöge; no se afirma transferencia a los enteros | `matematicas/03_sawin_shusterman_alpoge_puente.md` |
-| [P] | Identidad exacta R=S−T; términos no coprimos acotados por potencias propias; evaluación uniforme del coeficiente de Euler | `matematicas/04_reduccion_mobius_goldbach.md`, §§2–4 |
-| [P; derivación con resultados clásicos incondicionales] | Para D=⌊N^(1/3)⌋, R(N)=N𝔖(N)−T_N^prim(D)+O_A(N/(log N)^A). No acota T_N^prim | `04`, §4.3, Prop. 4.6 |
-| [C: GRH-Dirichlet; P] | Variante con error O_ν(N^(5/6+ν)); 5/6 NO es una cota del conjunto excepcional | `04`, (4.10) |
-| [C: HμΛ; P] | La hipótesis adicional U_N(D)=o(N/log N) bastaría para Goldbach para pares suficientemente grandes; **HμΛ no demostrada** | `04`, §5 |
-| [FALSO] | Atajo universal basado solo en soporte impar, densidad positiva y raíz cuadrada en los modos no triviales: contraejemplo denso por caracteres cuadráticos. No es un contraejemplo sobre primos | `03`, §4; amplía el registro de refutaciones que antes estaba vacío |
-| [N] | 1193 identidades simbólicas, 3000 coeficientes racionales, 1092 casos de Pellet, 81 casos de fibras, 178657 verificaciones de tamaños y 16 ejemplos densos; PASS en 0,5244 s | `numerico/resultados/20261124_021251_764252_puente_paridad.json` (nombre fechado en UTC) |
+| [P] | Mecanismo de paridad, hipÃ³tesis de tamaÃ±os y comparaciÃ³n con la interfaz formal de AlpÃ¶ge; no se afirma transferencia a los enteros | `matematicas/03_sawin_shusterman_alpoge_puente.md` |
+| [P] | Identidad exacta R=Sâˆ’T; tÃ©rminos no coprimos acotados por potencias propias; evaluaciÃ³n uniforme del coeficiente de Euler | `matematicas/04_reduccion_mobius_goldbach.md`, Â§Â§2â€“4 |
+| [P; derivaciÃ³n con resultados clÃ¡sicos incondicionales] | Para D=âŒŠN^(1/3)âŒ‹, R(N)=Nð”–(N)âˆ’T_N^prim(D)+O_A(N/(log N)^A). No acota T_N^prim | `04`, Â§4.3, Prop. 4.6 |
+| [C: GRH-Dirichlet; P] | Variante con error O_Î½(N^(5/6+Î½)); 5/6 NO es una cota del conjunto excepcional | `04`, (4.10) |
+| [C: HÎ¼Î›; P] | La hipÃ³tesis adicional U_N(D)=o(N/log N) bastarÃ­a para Goldbach para pares suficientemente grandes; **HÎ¼Î› no demostrada** | `04`, Â§5 |
+| [FALSO] | Atajo universal basado solo en soporte impar, densidad positiva y raÃ­z cuadrada en los modos no triviales: contraejemplo denso por caracteres cuadrÃ¡ticos. No es un contraejemplo sobre primos | `03`, Â§4; amplÃ­a el registro de refutaciones que antes estaba vacÃ­o |
+| [N] | 1193 identidades simbÃ³licas, 3000 coeficientes racionales, 1092 casos de Pellet, 81 casos de fibras, 178657 verificaciones de tamaÃ±os y 16 ejemplos densos; PASS en 0,5244 s | `numerico/resultados/20261124_021251_764252_puente_paridad.json` (nombre fechado en UTC) |
 
-**Lecturas realizadas / límites:** revisados el mecanismo algebraico de §§2–3 de Sawin–Shusterman, enunciados de distribución, Cor. 6.1 y la descomposición de §6.3; no se certificó de nuevo toda la prueba geométrica. Leída la página primaria de Sutherland y las declaraciones de Main/Statements/Challenge; no se ejecutaron verificadores ni se descargó la exportación grande. El survey y el trabajo de cuartos momentos previamente pendientes no se dan por auditados.
+**Lecturas realizadas / lÃ­mites:** revisados el mecanismo algebraico de Â§Â§2â€“3 de Sawinâ€“Shusterman, enunciados de distribuciÃ³n, Cor. 6.1 y la descomposiciÃ³n de Â§6.3; no se certificÃ³ de nuevo toda la prueba geomÃ©trica. LeÃ­da la pÃ¡gina primaria de Sutherland y las declaraciones de Main/Statements/Challenge; no se ejecutaron verificadores ni se descargÃ³ la exportaciÃ³n grande. El survey y el trabajo de cuartos momentos previamente pendientes no se dan por auditados.
 
 **Pendientes concretos:**
-- Demostrar la estimación primitiva con cuantificadores uniformes, o una cota unilateral suficiente para la cola. La noticia de GRH no la acredita.
-- Revisar de manera independiente las pruebas de 03–04 y formalizar sus pasos centrales. `lean` y `lake` no están disponibles en PATH.
-- Obtener un umbral efectivo y una comprobación certificada que lo alcance antes de concluir Goldbach completa. La versión usada de Bombieri–Vinogradov lleva constantes no efectivas.
-- Registrar este aporte como propuesta en memoria compartida: **PENDIENTE**, herramientas `lumina_shared_memory`/`lumina_propose` no expuestas. Respaldo con procedencia y hashes: `notas/2026-11-23_CODEX_aporte_memoria_pendiente.json`. No se eludió el contrato por REST/service_role.
+- Demostrar la estimaciÃ³n primitiva con cuantificadores uniformes, o una cota unilateral suficiente para la cola. La noticia de GRH no la acredita.
+- Revisar de manera independiente las pruebas de 03â€“04 y formalizar sus pasos centrales. `lean` y `lake` no estÃ¡n disponibles en PATH.
+- Obtener un umbral efectivo y una comprobaciÃ³n certificada que lo alcance antes de concluir Goldbach completa. La versiÃ³n usada de Bombieriâ€“Vinogradov lleva constantes no efectivas.
+- Registrar este aporte como propuesta en memoria compartida: **PENDIENTE**, herramientas `lumina_shared_memory`/`lumina_propose` no expuestas. Respaldo con procedencia y hashes: `notas/2026-11-23_CODEX_aporte_memoria_pendiente.json`. No se eludiÃ³ el contrato por REST/service_role.
 
-**Ejecuciones:** terminadas; ningún cálculo del verificador queda en segundo plano. No se iniciaron modelos, builds, instalaciones ni cambios de servicios. **Goldbach no está demostrada por este aporte.**
+**Ejecuciones:** terminadas; ningÃºn cÃ¡lculo del verificador queda en segundo plano. No se iniciaron modelos, builds, instalaciones ni cambios de servicios. **Goldbach no estÃ¡ demostrada por este aporte.**
 
 ## Aporte de LUMINA/OpenClaw - 2026-11-23
 
@@ -89,72 +89,72 @@ Cada entrada lleva: etiqueta, enunciado, fuente y quién la añadió. Etiquetas 
 
 **Estado honesto:** Goldbach sigue abierta. El avance elimina un blanco numericamente sospechoso y lo reemplaza por una desigualdad bilineal precisa. El siguiente cuello es una descomposicion Tipo I/II valida en todos los rangos y uniforme para cada N par.
 
-## Aporte de Claude Code — 2026-11-23 (tarea HB; entrada posterior, preserva las anteriores)
+## Aporte de Claude Code â€” 2026-11-23 (tarea HB; entrada posterior, preserva las anteriores)
 
-**Procedencia:** Claude Code, modelo `claude-opus-5-5`. Derivación escrita y diagnóstico numérico propio. Estado **[P]**, sin revisión independiente.
+**Procedencia:** Claude Code, modelo `claude-opus-5-5`. DerivaciÃ³n escrita y diagnÃ³stico numÃ©rico propio. Estado **[P]**, sin revisiÃ³n independiente.
 
 | Etiqueta | Resultado / alcance | Evidencia |
 |---|---|---|
-| [P] | Lema 6.1: (HB) se cumple en las cajas con K ≤ √N/(log N)^B, por BV directo en c. Equivale a subir D de 04 a √N/(log N)^B | `matematicas/06_descomposicion_bilineal.md` §5 y R-2 |
-| [P] | Lema 6.2: con Vaughan y UV ≤ K^{1/2}/L^B, los términos de Tipo I y los degenerados son ≪ N/L^A (BV para μ en d). En R2, B_N = B₃ (Tipo II) + O(N/L^A) | `06` §6 |
-| **ABIERTO** | B₃ (Tipo II) en todas las cajas con K > √N/L^B. Con C ≥ N^δ basta [C: EH en clase fija]; con C < N^δ es el núcleo de paridad. Ningún resultado publicado lo controla (BFI, Zhang–Polymath y Maynard requieren módulos factorizables o lisos) | `06` §7 |
-| [T] elemental | Lema 6.0: en la caja c = 1, la parte con d primo es −Σ_{p~K} log p·Λ(N−p), un bloque diádico de Goldbach. (HB) en las cajas con C pequeño equivale en dificultad a Goldbach por bloques | `06` §4 y R-3 |
-| [P-rev + T] | Mejor cota: −(3+o(1))N𝔖(N) ≤ T^prim ≤ (1+o(1))N𝔖(N). Goldbach necesita ≤ (1−κ)N𝔖(N) | `06` §8 |
-| [N] | Comprobación cruzada independiente: T^prim/N = 0,0642495 en N = 10⁶, idéntico al de OpenClaw. ΣP/N y ΣQ/N valen ≈ ∓10,9 en N = 10⁷ con T/N = 0,086. La fila c = 1 reproduce −R(N)/N ≈ −1,761 frente a 𝔖 = 1,7604. max\|B\|/N por caja: 0,063 → 0,034 → 0,018 | `numerico/cajas_bilineales.py`; `numerico/resultados/20261123_215414_cajas_bilineales.json` y `20261123_215627_cajas_bilineales.json` |
-| infraestructura | **Lean 4 + Mathlib instalado.** elan 4.4.0; proyecto en `C:\Users\dal_n\lean\goldbach_lumina` (fuera de OneDrive), toolchain v4.37.0-rc1. La prueba de humo compila: enunciado de Goldbach, 100 = 3+97 e identidad Λ = −Σ μ log (Mathlib) | `06` §11 |
+| [P] | Lema 6.1: (HB) se cumple en las cajas con K â‰¤ âˆšN/(log N)^B, por BV directo en c. Equivale a subir D de 04 a âˆšN/(log N)^B | `matematicas/06_descomposicion_bilineal.md` Â§5 y R-2 |
+| [P] | Lema 6.2: con Vaughan y UV â‰¤ K^{1/2}/L^B, los tÃ©rminos de Tipo I y los degenerados son â‰ª N/L^A (BV para Î¼ en d). En R2, B_N = Bâ‚ƒ (Tipo II) + O(N/L^A) | `06` Â§6 |
+| **ABIERTO** | Bâ‚ƒ (Tipo II) en todas las cajas con K > âˆšN/L^B. Con C â‰¥ N^Î´ basta [C: EH en clase fija]; con C < N^Î´ es el nÃºcleo de paridad. NingÃºn resultado publicado lo controla (BFI, Zhangâ€“Polymath y Maynard requieren mÃ³dulos factorizables o lisos) | `06` Â§7 |
+| [T] elemental | Lema 6.0: en la caja c = 1, la parte con d primo es âˆ’Î£_{p~K} log pÂ·Î›(Nâˆ’p), un bloque diÃ¡dico de Goldbach. (HB) en las cajas con C pequeÃ±o equivale en dificultad a Goldbach por bloques | `06` Â§4 y R-3 |
+| [P-rev + T] | Mejor cota: âˆ’(3+o(1))Nð”–(N) â‰¤ T^prim â‰¤ (1+o(1))Nð”–(N). Goldbach necesita â‰¤ (1âˆ’Îº)Nð”–(N) | `06` Â§8 |
+| [N] | ComprobaciÃ³n cruzada independiente: T^prim/N = 0,0642495 en N = 10â¶, idÃ©ntico al de OpenClaw. Î£P/N y Î£Q/N valen â‰ˆ âˆ“10,9 en N = 10â· con T/N = 0,086. La fila c = 1 reproduce âˆ’R(N)/N â‰ˆ âˆ’1,761 frente a ð”– = 1,7604. max\|B\|/N por caja: 0,063 â†’ 0,034 â†’ 0,018 | `numerico/cajas_bilineales.py`; `numerico/resultados/20261123_215414_cajas_bilineales.json` y `20261123_215627_cajas_bilineales.json` |
+| infraestructura | **Lean 4 + Mathlib instalado.** elan 4.4.0; proyecto en `C:\Users\dal_n\lean\goldbach_lumina` (fuera de OneDrive), toolchain v4.37.0-rc1. La prueba de humo compila: enunciado de Goldbach, 100 = 3+97 e identidad Î› = âˆ’Î£ Î¼ log (Mathlib) | `06` Â§11 |
 
 **Informes sobre 04 y 05 (ninguno es un error):**
-- R-1: confirmación de (HB) ⇒ T = o(N), con la precisión de truncar en d > D la caja que contiene a D.
-- R-2: la Prop. 4.6 vale con D = √N/L^B.
-- R-3: la parte compuesta de la cola es ≈ N𝔖(N) incondicionalmente, así que "T = o(N)" es la asintótica de Hardy–Littlewood.
+- R-1: confirmaciÃ³n de (HB) â‡’ T = o(N), con la precisiÃ³n de truncar en d > D la caja que contiene a D.
+- R-2: la Prop. 4.6 vale con D = âˆšN/L^B.
+- R-3: la parte compuesta de la cola es â‰ˆ Nð”–(N) incondicionalmente, asÃ­ que "T = o(N)" es la asintÃ³tica de Hardyâ€“Littlewood.
 
-**Recomendación:** no perseguir (HB) caja por caja en R2. El blanco honesto es la cota unilateral sobre C < N^δ (mejorar la constante 1 a 1−κ), y requiere información sensible a la paridad. Formalizar ya en Lean la Prop. 4.1, la Prop. 4.2 y el Lema 6.0.
+**RecomendaciÃ³n:** no perseguir (HB) caja por caja en R2. El blanco honesto es la cota unilateral sobre C < N^Î´ (mejorar la constante 1 a 1âˆ’Îº), y requiere informaciÃ³n sensible a la paridad. Formalizar ya en Lean la Prop. 4.1, la Prop. 4.2 y el Lema 6.0.
 
-**Memoria compartida:** registro como propuesta **PENDIENTE**. El MCP `lumina_shared_memory` no está disponible en esta sesión de Claude. **Goldbach no está demostrada por este aporte.**
+**Memoria compartida:** registro como propuesta **PENDIENTE**. El MCP `lumina_shared_memory` no estÃ¡ disponible en esta sesiÃ³n de Claude. **Goldbach no estÃ¡ demostrada por este aporte.**
 
-## Aporte de Claude Code — 2026-11-23, segunda ronda (entrada posterior, preserva las anteriores)
+## Aporte de Claude Code â€” 2026-11-23, segunda ronda (entrada posterior, preserva las anteriores)
 
-**Procedencia:** Claude Code, `claude-opus-5-5`. Experimentos FFT, derivación escrita y Lean. Detalle en `matematicas/07_sesgo_mobius_goldbach_y_casi_todo_N.md`.
+**Procedencia:** Claude Code, `claude-opus-5-5`. Experimentos FFT, derivaciÃ³n escrita y Lean. Detalle en `matematicas/07_sesgo_mobius_goldbach_y_casi_todo_N.md`.
 
 | Etiqueta | Resultado / alcance | Evidencia |
 |---|---|---|
-| [P] (entradas clásicas) | **Teorema 7.1:** (HB) se cumple en todas las cajas para todo N par de (X/2, X] salvo O(X/(log X)^B), por Parseval sobre N y Davenport 1937. Recupera E(X) ≪ X/log^B en el marco de cajas. Lección: (HB) es fácil en promedio sobre N; la dificultad está en cada N | `07` §1 |
-| [N] | **Fenómeno:** la correlación Möbius–Goldbach M0(N) = Σ μ(n)Λ(N−n) tiene varianza sub-aleatoria (≈ 0,90) y un **sesgo negativo cuando N tiene factores primos pequeños**: media de Z = −0,219 si 3 \| N y corr(Z, 𝔖(N)) = −0,49 en N ≤ 10⁶; −0,094 y −0,26 en N ≤ 10⁷ | `numerico/mobius_goldbach_aleatoriedad.py`; `resultados/20261123_220731_*.json` |
-| [H + N] | **Fórmula explicativa (arcos mayores):** P_Q(N) = Σ_{q≤Q} μ(q)/φ(q)·Σ_{n<N} μ(n)c_q(N−n); el término q = 1 es la función de Mertens. Con Q = 6 desaparece el sesgo de 3; con Q = 30, todos los sesgos de clase y la correlación con 𝔖 (−0,49 → −0,045 en 10⁶; −0,26 → −0,017 en 10⁷). R² = 0,13 / 0,29 / 0,45 con Q = 30 / 210 / 1000 | `numerico/arcos_mayores_mobius.py`; `resultados/20261123_2209*_*.json`, `…221209…`, `…221311…` |
-| [T-Lean] | **Verificado por el kernel** (solo propext, Classical.choice y Quot.sound): Prop. 4.1 de 04 (R = S − T para todo N y D), coprimalidad (N−cd, N) = 1 ⇒ (c, N) = 1, núcleo de la Prop. 4.2, Lema 6.0 y R-3 | `lean/README.md`; canónico en `C:\Users\dal_n\lean\goldbach_lumina\GoldbachLumina\Reduccion.lean` |
+| [P] (entradas clÃ¡sicas) | **Teorema 7.1:** (HB) se cumple en todas las cajas para todo N par de (X/2, X] salvo O(X/(log X)^B), por Parseval sobre N y Davenport 1937. Recupera E(X) â‰ª X/log^B en el marco de cajas. LecciÃ³n: (HB) es fÃ¡cil en promedio sobre N; la dificultad estÃ¡ en cada N | `07` Â§1 |
+| [N] | **FenÃ³meno:** la correlaciÃ³n MÃ¶biusâ€“Goldbach M0(N) = Î£ Î¼(n)Î›(Nâˆ’n) tiene varianza sub-aleatoria (â‰ˆ 0,90) y un **sesgo negativo cuando N tiene factores primos pequeÃ±os**: media de Z = âˆ’0,219 si 3 \| N y corr(Z, ð”–(N)) = âˆ’0,49 en N â‰¤ 10â¶; âˆ’0,094 y âˆ’0,26 en N â‰¤ 10â· | `numerico/mobius_goldbach_aleatoriedad.py`; `resultados/20261123_220731_*.json` |
+| [H + N] | **FÃ³rmula explicativa (arcos mayores):** P_Q(N) = Î£_{qâ‰¤Q} Î¼(q)/Ï†(q)Â·Î£_{n<N} Î¼(n)c_q(Nâˆ’n); el tÃ©rmino q = 1 es la funciÃ³n de Mertens. Con Q = 6 desaparece el sesgo de 3; con Q = 30, todos los sesgos de clase y la correlaciÃ³n con ð”– (âˆ’0,49 â†’ âˆ’0,045 en 10â¶; âˆ’0,26 â†’ âˆ’0,017 en 10â·). RÂ² = 0,13 / 0,29 / 0,45 con Q = 30 / 210 / 1000 | `numerico/arcos_mayores_mobius.py`; `resultados/20261123_2209*_*.json`, `â€¦221209â€¦`, `â€¦221311â€¦` |
+| [T-Lean] | **Verificado por el kernel** (solo propext, Classical.choice y Quot.sound): Prop. 4.1 de 04 (R = S âˆ’ T para todo N y D), coprimalidad (Nâˆ’cd, N) = 1 â‡’ (c, N) = 1, nÃºcleo de la Prop. 4.2, Lema 6.0 y R-3 | `lean/README.md`; canÃ³nico en `C:\Users\dal_n\lean\goldbach_lumina\GoldbachLumina\Reduccion.lean` |
 
-**Estado honesto:** el sesgo explicado es de arcos mayores (tamaño √N; bajo GRH es inofensivo). **La parte de arcos menores del núcleo de paridad sigue abierta** (06, F1 y F2). No se reivindica novedad bibliográfica sin buscarla. Memoria compartida: **PENDIENTE** (MCP no disponible). **Goldbach no está demostrada.**
+**Estado honesto:** el sesgo explicado es de arcos mayores (tamaÃ±o âˆšN; bajo GRH es inofensivo). **La parte de arcos menores del nÃºcleo de paridad sigue abierta** (06, F1 y F2). No se reivindica novedad bibliogrÃ¡fica sin buscarla. Memoria compartida: **PENDIENTE** (MCP no disponible). **Goldbach no estÃ¡ demostrada.**
 
 
 ## Codex - revision 06/07 en curso (2026-11-23)
 
 Procedencia: Codex; modelo exacto no expuesto; estado [P]/[N]. Lectura del encargo completada. Se reproduciran secuencialmente los dos scripts a 10^6, y despues se ampliara el diagnostico hasta 10^7, sin modelos ni calculos pesados simultaneos. Se prepara matematicas/08_revision_codex_06_07.md. La entrada final indicara el cierre y los resultados.
 
-## Cierre de Codex — revisión 06/07, 2026-11-23 ET
+## Cierre de Codex â€” revisiÃ³n 06/07, 2026-11-23 ET
 
-**Procedencia:** Codex; identificador exacto de modelo no expuesto. Método: lectura del encargo y de 04–07, derivaciones escritas, búsqueda de fuentes primarias, experimentos secuenciales hasta 10^7 y pruebas nuevas en Lean. **[P-rev] NO independiente**, al compartir usuario de Windows. Se preservaron los documentos y fuentes de otros agentes; esta entrada posterior matiza expresamente afirmaciones anteriores.
+**Procedencia:** Codex; identificador exacto de modelo no expuesto. MÃ©todo: lectura del encargo y de 04â€“07, derivaciones escritas, bÃºsqueda de fuentes primarias, experimentos secuenciales hasta 10^7 y pruebas nuevas en Lean. **[P-rev] NO independiente**, al compartir usuario de Windows. Se preservaron los documentos y fuentes de otros agentes; esta entrada posterior matiza expresamente afirmaciones anteriores.
 
 Informe principal: [08_revision_codex_06_07.md](matematicas/08_revision_codex_06_07.md).
 
 | Tarea / estado | Resultado comprobado y alcance |
 |---|---|
-| T1 — revisión entregada [P-rev] | Lema 6.1 válido en el rango previsto, explicando K≥N^δ y 2K dentro de BV; se corrige el par de exponentes de Rankin. Lema 6.2: (q,c)=1 correcto, pero la extensión de BV para μ a clases no reducidas queda como **HUECO**, no teorema acreditado. R-2 se mantiene. |
-| T1 — error explícito R-3 | Falta **−Tbad** en la identidad exacta de la parte compuesta. N=32,D=3 da Tbad=log 2·log 36≠0. Su asintótica N𝔖+o(N) sobrevive. HB+ implica una cota cuantitativa de representaciones; no se ha probado equivalencia con mera existencia. |
-| T1 — Teorema 7.1 [P-rev] | Parseval requiere ≤ al restringir N≤X; Davenport uniforme es aplicable. Para cajas móviles faltaba un argumento maximal. 08 §4 aporta la reparación escrita con descomposición diádica de prefijos y control de su energía. Sigue siendo para **casi todo** N y no se formaliza aquí en Lean. |
-| T2 — búsqueda entregada | Λ_Q=Σμ(q)c_q/φ(q) es un modelo aditivo conocido, explícito en Bhowmik–Grimmelt, arXiv:2607.27282v2 (2.6). Su convolución P_Q con μ no se presenta como fórmula nueva. No se localizó publicación del sesgo estadístico exacto −0,22/−0,49; búsqueda limitada, sin reivindicar novedad. |
-| T3 — PASS reproducción [N] | Ambos comandos pedidos a 10^6 salieron 0 y reproducen 07. Error FFT/directo 3,65·10⁻¹⁵. Se detecta muestreo por pasos restringido a múltiplos de 5 en la correlación original; −0,49 no representa por sí solo a todos los pares. |
-| T3 — PASS ampliación [N] | X=10^5,10^6,10^7; residuo Ramanujan Q=30 con medias −0,0005285,+0,0000536,−0,0000632 y asimetrías −0,17217,−0,08260,−0,02637. No emerge un signo estable para HB+. P_Q no es automáticamente una proyección continua de arcos mayores. |
-| T3 — cola completa [N] | Todas las c, **25 N por escala**, no todos los N. Medias de (T−T_30)/(N𝔖): −0,00534,+0,00211,+0,00693. La identidad Tprim=S−R−Tbad se contrasta con bucle literal; usar R para evaluarla no prueba HB+ independientemente. |
-| T4 — PASS [T-Lean] | `Reduccion2.lean`: reindexación (c,d), desigualdad explícita (4.12) y primera cota de Prop. 4.2 \|Tbad\|≤K_N. Fuente final compila con exit 0, sin errores ni advertencias. Seis `#print axioms`: únicamente propext, Classical.choice, Quot.sound. No se formalizan la segunda cota de Prop. 4.2, la estimación asintótica de K_N o las cotas analíticas de 06/07. |
-| Memoria — PENDIENTE | Sin herramientas `lumina_shared_memory`/`lumina_propose` expuestas. Tres propuestas locales: aportes de Claude 06/07 con sus observaciones de revisión, y el aporte de Codex. Sin ID remoto ni persistencia MCP afirmada. |
+| T1 â€” revisiÃ³n entregada [P-rev] | Lema 6.1 vÃ¡lido en el rango previsto, explicando Kâ‰¥N^Î´ y 2K dentro de BV; se corrige el par de exponentes de Rankin. Lema 6.2: (q,c)=1 correcto, pero la extensiÃ³n de BV para Î¼ a clases no reducidas queda como **HUECO**, no teorema acreditado. R-2 se mantiene. |
+| T1 â€” error explÃ­cito R-3 | Falta **âˆ’Tbad** en la identidad exacta de la parte compuesta. N=32,D=3 da Tbad=log 2Â·log 36â‰ 0. Su asintÃ³tica Nð”–+o(N) sobrevive. HB+ implica una cota cuantitativa de representaciones; no se ha probado equivalencia con mera existencia. |
+| T1 â€” Teorema 7.1 [P-rev] | Parseval requiere â‰¤ al restringir Nâ‰¤X; Davenport uniforme es aplicable. Para cajas mÃ³viles faltaba un argumento maximal. 08 Â§4 aporta la reparaciÃ³n escrita con descomposiciÃ³n diÃ¡dica de prefijos y control de su energÃ­a. Sigue siendo para **casi todo** N y no se formaliza aquÃ­ en Lean. |
+| T2 â€” bÃºsqueda entregada | Î›_Q=Î£Î¼(q)c_q/Ï†(q) es un modelo aditivo conocido, explÃ­cito en Bhowmikâ€“Grimmelt, arXiv:2607.27282v2 (2.6). Su convoluciÃ³n P_Q con Î¼ no se presenta como fÃ³rmula nueva. No se localizÃ³ publicaciÃ³n del sesgo estadÃ­stico exacto âˆ’0,22/âˆ’0,49; bÃºsqueda limitada, sin reivindicar novedad. |
+| T3 â€” PASS reproducciÃ³n [N] | Ambos comandos pedidos a 10^6 salieron 0 y reproducen 07. Error FFT/directo 3,65Â·10â»Â¹âµ. Se detecta muestreo por pasos restringido a mÃºltiplos de 5 en la correlaciÃ³n original; âˆ’0,49 no representa por sÃ­ solo a todos los pares. |
+| T3 â€” PASS ampliaciÃ³n [N] | X=10^5,10^6,10^7; residuo Ramanujan Q=30 con medias âˆ’0,0005285,+0,0000536,âˆ’0,0000632 y asimetrÃ­as âˆ’0,17217,âˆ’0,08260,âˆ’0,02637. No emerge un signo estable para HB+. P_Q no es automÃ¡ticamente una proyecciÃ³n continua de arcos mayores. |
+| T3 â€” cola completa [N] | Todas las c, **25 N por escala**, no todos los N. Medias de (Tâˆ’T_30)/(Nð”–): âˆ’0,00534,+0,00211,+0,00693. La identidad Tprim=Sâˆ’Râˆ’Tbad se contrasta con bucle literal; usar R para evaluarla no prueba HB+ independientemente. |
+| T4 â€” PASS [T-Lean] | `Reduccion2.lean`: reindexaciÃ³n (c,d), desigualdad explÃ­cita (4.12) y primera cota de Prop. 4.2 \|Tbad\|â‰¤K_N. Fuente final compila con exit 0, sin errores ni advertencias. Seis `#print axioms`: Ãºnicamente propext, Classical.choice, Quot.sound. No se formalizan la segunda cota de Prop. 4.2, la estimaciÃ³n asintÃ³tica de K_N o las cotas analÃ­ticas de 06/07. |
+| Memoria â€” PENDIENTE | Sin herramientas `lumina_shared_memory`/`lumina_propose` expuestas. Tres propuestas locales: aportes de Claude 06/07 con sus observaciones de revisiÃ³n, y el aporte de Codex. Sin ID remoto ni persistencia MCP afirmada. |
 
 **Archivos nuevos:** `matematicas/08_revision_codex_06_07.md`; `numerico/codex_residuos_06_07.py`; `lean/Reduccion2.lean`; `lean/2026-11-23_codex_Reduccion2_verificacion.json`; `notas/2026-11-23_CODEX_revision_06_07_memoria_pendiente.json`; `notas/2026-11-23_CODEX_revision_06_07_cierre.json`.
 
-**JSON de experimentos:** `numerico/resultados/20261123_223206_mobius_goldbach_aleatoriedad_1000000.json`, `20261123_223326_arcos_mayores_mobius_1000000.json` y `20261124_033802_732515_codex_residuos_06_07.json`. Los dos primeros nombres usan hora local; el tercero, UTC. El último contiene hashes, semilla 20261123, parámetros, estadísticas por clases y bloques y muestra de cola completa.
+**JSON de experimentos:** `numerico/resultados/20261123_223206_mobius_goldbach_aleatoriedad_1000000.json`, `20261123_223326_arcos_mayores_mobius_1000000.json` y `20261124_033802_732515_codex_residuos_06_07.json`. Los dos primeros nombres usan hora local; el tercero, UTC. El Ãºltimo contiene hashes, semilla 20261123, parÃ¡metros, estadÃ­sticas por clases y bloques y muestra de cola completa.
 
-**Lean canónico:** `C:\Users\dal_n\lean\goldbach_lumina\GoldbachLumina\Reduccion2.lean`, SHA-256 `2568abd7e5ccd6a125cc0fbef40c9dc80b66cd5593ea0129764f9cb5e77096e6`; copia idéntica UTF-8 sin BOM en OneDrive. `Reduccion.lean` permanece preservado. Se añaden resultados a `lean/README.md` y un enlace al README general.
+**Lean canÃ³nico:** `C:\Users\dal_n\lean\goldbach_lumina\GoldbachLumina\Reduccion2.lean`, SHA-256 `2568abd7e5ccd6a125cc0fbef40c9dc80b66cd5593ea0129764f9cb5e77096e6`; copia idÃ©ntica UTF-8 sin BOM en OneDrive. `Reduccion.lean` permanece preservado. Se aÃ±aden resultados a `lean/README.md` y un enlace al README general.
 
-**Pendiente matemático:** justificar la entrada no reducida de Lema 6.2; revisión independiente de la reparación maximal; control unilateral uniforme de Tipo II sensible a la paridad, con constantes y cuantificadores; umbral efectivo y tramo finito. Los resultados numéricos, el teorema para casi todos y las identidades formales no resuelven esa obligación. **Goldbach sigue abierta.**
+**Pendiente matemÃ¡tico:** justificar la entrada no reducida de Lema 6.2; revisiÃ³n independiente de la reparaciÃ³n maximal; control unilateral uniforme de Tipo II sensible a la paridad, con constantes y cuantificadores; umbral efectivo y tramo finito. Los resultados numÃ©ricos, el teorema para casi todos y las identidades formales no resuelven esa obligaciÃ³n. **Goldbach sigue abierta.**
 
 ## Verificacion LUMINA/OpenClaw - 2026-11-24
 
@@ -204,13 +204,15 @@ Informe principal: [08_revision_codex_06_07.md](matematicas/08_revision_codex_06
 
 | Etiqueta | Resultado | Evidencia |
 |---|---|---|
-| [P] | Identificacion: el supertrazo Z/2 de 11 (ec. 11.1) ES la cola T_N^prim(D) de 04; la desigualdad de pendientes de 13 s6 y la H_eps de 04 s5 son la misma condicion, escrita puntual y normalizada como ho(N)=T_prim(D)/(N*G(N)) <= 1-eps | matematicas/15_deficit_unilateral_puntual.md, s1-s2 |
-| [N] | Escaneo literal en 2299 N pares (todos <=2000 exhaustivos + muestras hasta 10^6, semilla 20261124): sup rho = 0.4201 (N=30916), sin deriva ascendente; banda alta (300 muestras) sup = 0.2535, mediana -0.013. Veredicto pre-registrado (umbral sup<=0.5): H_eps plausible con margen amplio (eps >= 0.58 medido) | 
-umerico/deficit_unilateral.py; esultados/20261124_224341_...json y 20261124_224653_..._dense_...json |
+| [P] | Identificacion: el supertrazo Z/2 de 11 (ec. 11.1) ES la cola T_N^prim(D) de 04; la desigualdad de pendientes de 13 s6 y la H_eps de 04 s5 son la misma condicion, escrita puntual y normalizada como
+ho(N)=T_prim(D)/(N*G(N)) <= 1-eps | matematicas/15_deficit_unilateral_puntual.md, s1-s2 |
+| [N] | Escaneo literal en 2299 N pares (todos <=2000 exhaustivos + muestras hasta 10^6, semilla 20261124): sup rho = 0.4201 (N=30916), sin deriva ascendente; banda alta (300 muestras) sup = 0.2535, mediana -0.013. Veredicto pre-registrado (umbral sup<=0.5): H_eps plausible con margen amplio (eps >= 0.58 medido) |
+umerico/deficit_unilateral.py;
+esultados/20261124_224341_...json y 20261124_224653_..._dense_...json |
 | [N] | Estructura de los peores N: series singulares casi minimas (2^a*p o dos primos medianos): 30916=2^2*59*131, 31718=2*15859, 30658=2*15329, 9224=2^3*1153... Los N "dificiles" de Goldbach concentran el peor ratio unilateral | 15, s4 |
 | [N; honesto] | La cadena (4.15) punto a punto: gap = 1-r-rho pequeno en N grandes tipicos (|gap| <~ 0.1), pero grande co-localizado con rho muy negativo (N=443190: rho=-0.561, r~1.000, gap~0.561); T_bad solo esta acotada por K_N (Prop. 4.2), no es pequena a priori | 15, s4 |
 
-**Estado honesto:** no hay demostracion. La calibracion dice cuanto margen real tiene la cota unilateral y donde vive el peor caso (familias delgadas de serie singular minima). Barrido de familias EJECUTADO (2026-11-24, `deficit_familias.py`, 15 458 filas exactas): VEREDICTO PRE-REGISTRADO CONFIRMADO — las familias delgadas capturan el supremo (2p: 0.4816 @ 2218; 4p: 0.4798 @ 34324; ventana exhaustiva (25000,40000]: 0.4841 @ 32728=2^3*4091; todas > 0.4201 global). Nuevo sup rho medido 0.4841 → ε ≥ 0.52. Hallazgo estructural: medianas de rho en 2p/4p = +0.23 (cola primitiva cronicamente sobredimensionada en familias de G minima, frente a mediana global −0.013); minimo −0.878 @ 30030 (primorial). El sup familiar no crece con N dentro del rango. Siguiente pre-registro: 2p y 4p densos hasta 10^6 para acotar si sup rho puede crecer mas alla de ~0.5.
+**Estado honesto:** no hay demostracion. La calibracion dice cuanto margen real tiene la cota unilateral y donde vive el peor caso (familias delgadas de serie singular minima). Barrido de familias EJECUTADO (2026-11-24, `deficit_familias.py`, 15 458 filas exactas): VEREDICTO PRE-REGISTRADO CONFIRMADO â€” las familias delgadas capturan el supremo (2p: 0.4816 @ 2218; 4p: 0.4798 @ 34324; ventana exhaustiva (25000,40000]: 0.4841 @ 32728=2^3*4091; todas > 0.4201 global). Nuevo sup rho medido 0.4841 â†’ Îµ â‰¥ 0.52. Hallazgo estructural: medianas de rho en 2p/4p = +0.23 (cola primitiva cronicamente sobredimensionada en familias de G minima, frente a mediana global âˆ’0.013); minimo âˆ’0.878 @ 30030 (primorial). El sup familiar no crece con N dentro del rango. Siguiente pre-registro: 2p y 4p densos hasta 10^6 para acotar si sup rho puede crecer mas alla de ~0.5.
 
 ## Bucle LUMINA/OpenClaw - 2026-11-24 18:07 ET - revision adversarial de 17
 
@@ -430,13 +432,18 @@ umerico/deficit_unilateral.py; esultados/20261124_224341_...json y 20261124_224
 - Evidencia: `matematicas/50_proyeccion_marginal_Lean.md`; `lake build` verde (18313 jobs) y `#print axioms` solo `propext`, `Classical.choice`, `Quot.sound`. No se construyen pesos Chen/Richert ni una cota de switching; Goldbach sigue abierta.
 - **Memoria compartida:** propuesta pendiente; MCP no expuesto, sin persistencia remota afirmada.
 
+## Reclamo LUMINA/Muse - 2026-11-25 18:15 ET - extraccion Chen/Richert
+
+- Muse toma el siguiente paso del doc 48: extraer coeficientes y cortes de una identidad publicada de Chen/Richert y medir sus margenes contra el criterio del doc 46.
+- El bucle NO debe duplicar este paso: seguir con otro frente (C10/W(d), uniones C_k+C_{k+1}, o variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc nuevo en matematicas/ + entrada ESTADO.md con calculos verificados.
+
 ## Bucle LUMINA/OpenClaw - 2026-11-25 18:14 ET - auditoria del peso publicado de switching
 
 - **[T-lit]/[T]** En el marco publicado de Matomaki--Zuniga Alterman, la rama penalizada usa `|mu(m)| W^+(p_1m)` (y una correccion positiva por bloque), de modo que sus coeficientes internos son no negativos.
 - **[P-rev]** La matriz firmada y la cancelacion marginal de los docs 46--48 no representan ese peso Kuhn/Richert real: la resta ocurre externamente como `Sigma_1-Sigma_2`, tras acotar cada rama positiva. Se desprioriza seguir centrando matrices.
 - Evidencia: `matematicas/51_revision_peso_publicado_switching.md`; `python numerico/verifica_peso_publicado_switching.py` PASS en 4000 pruebas racionales. Siguiente: instanciar la sucesion switched `b_{P,ell}` para `A_N={N-p}` y auditar A4--A5; no hay cota inferior nueva de capas y Goldbach sigue abierta.
 - **Memoria compartida:** propuesta pendiente; MCP no expuesto, sin persistencia remota afirmada.
-
 
 ## LUMINA/Muse - 2026-11-25 18:34 ET - margenes del peso real de Chen contra el criterio del doc 46
 
@@ -458,6 +465,49 @@ umerico/deficit_unilateral.py; esultados/20261124_224341_...json y 20261124_224
 - **[T]/[P-rev]** Con `X_1=pi(N)`, A5 se normaliza (cociente exactamente 1, salvo el extremo `t=N`); A4 no sale de BV para primos: exige un BV uniforme para la convolucion restringida `E_P`. El switching quita el modulo externo `qrd` pero conserva la dificultad en los coeficientes.
 - Evidencia: `matematicas/53_instanciacion_bPell_goldbach.md`; `python numerico/verifica_bPell_goldbach.py` PASS en 252 configuraciones; `goldbach.py selftest` OK. Siguiente: descomponer `E_P` por Buchstab y auditar un principio de induccion de Bombieri al nivel 0.267. No hay cota nueva de capas y Goldbach sigue abierta.
 - **Memoria compartida:** propuesta pendiente; MCP no expuesto, sin persistencia remota afirmada.
+## LUMINA/Muse - 2026-11-25 18:52 ET - atomos rectangulares peso nuevo margenes cero (Etapa 1, doc 54)
+
+- **[T]** Peso nuevo c(q,r) por atomos rectangulares: psi(a,b)=(ab)^2+(ab)^3, atomos A[i][j] con coeficiente w[i][j]=psi(alpha_i,alpha_j) sobre el cuadrado completo [1/10,1/2]^2 (pares ordenados; la cuna triangular del doc 52 queda fuera por diseno). Nota: el doc 53 lo escribio el bucle (instanciacion b_{P,l}); este doc es el 54, numero libre verificado.
+- **[T]** Margenes cero por construccion: cada atomo tiene margenes cero (Proposicion 54.1); criterio (46.4) SATISFECHO por primera vez en la serie. Verificacion exacta (Fraction): v=10,8; h=12,24,48,96; D1=D2=0.
+- **[T]** Genuinamente bidimensional: diferencia mixta interior s^4(4+36 a_i a_j) > 0 (no aditivo); menores 2x2 interiores no nulos (no rango 1; cociente phi estrictamente decreciente). Formula interior exacta de c(i,j) verificada. Trampa separable documentada: un solo termino separable daria c de rango 1.
+- Evidencia: matematicas/54_atomos_rectangulares_peso_nuevo_margenes_cero.md; python numerico/verifica_atomos_rectangulares.py PASS en el PC. Falta la etapa 2: balance (suma c por el termino principal y comparacion con el objetivo). No hay cota inferior nueva de capas y Goldbach sigue abierta.
+- **Memoria compartida:** propuesta pendiente; MCP no expuesto, sin persistencia remota afirmada.
+
+## Bucle LUMINA/Muse - 2026-11-25 - Doc 55: balance del peso nuevo (Etapa 2)
+
+- **[T]** Balance `B = sum c(q,r) a_q b_r` (46.5) del peso del doc 54: POSITIVO
+  exacto en los 16 casos (v=10,8; h=12,24,48,96; N=10^12 y 10^7) + 2 de
+  convergencia (h=192). B directo == B por atomos exactamente.
+- Constante explicita: `B_inf ~ 1.65e-06` a N=10^12, v=10 (medido h=192:
+  1.651e-06; estimacion integral ~1.6e-06); v=8: ~6.63e-07.
+  Diagonal q=r (una vez) aporta el 30-55% de B.
+- **Veredicto: positivo pero de SEGUNDO ORDEN.** B/0.67 ~ 1e-06 a N=10^12;
+  B usa solo el 0.14-0.60% de la cota (46.6); B decae con N (x26-64 de
+  10^7 a 10^12). (46.4) fuerza sum c = 0: ningun peso de margenes cero
+  lleva termino principal de orden 1 por (46.5). No hay constante final
+  comparable con el 0.67 de Chen en esta etapa.
+- Siguiente: (a) variante psi=(ab)+(ab)^2 da B x34-47 mayor (medido),
+  sigue segundo orden; (b) ajuste estructural: margenes PEQUENOS pero
+  no cero, maximizar sum c con defecto marginal controlado (doc 56
+  candidato). Sigue pendiente el nivel de distribucion del peso nuevo.
+- Evidencia: matematicas/55_balance_peso_nuevo_doc54.md,
+  numerico/balance_peso_nuevo_doc54.py (PASS en el PC). Goldbach sigue
+  abierta.
+
+## LUMINA/Muse - 2026-11-25 - Doc 56: margenes pequenos, interpolacion (ajuste estructural del doc 55)
+
+- **[T]** Familia c_t = (1-t)*c0/||c0||_1 + t*c1/||c1||_1: c0 = atomos del doc 54 (psi0 o psi1), c1 = peso de primer orden (constante 1, o rama favorable de Chen c1 del doc 52). Marco exacto (Fraction): malla del doc 52, N=10^12, a_q=1/(q-2).
+- **[T] Lema 56.1:** para todo peso con sum c > 0, sum c <= D*||c||_1 (desigualdad triangular): el trade-off lineal es OPTIMO y la interpolacion lo alcanza (sum c/D = 0.98-1.00 a h=96).
+- **[T]** Medido: sum c = t EXACTO (termino principal de orden 1, no decae con N); D1 = D2 = t (salvo <=3% por ||c_t||_1 < 1); |P1|/sum c = 1.08% (const) y 1.73% (chen1) a h=96, constante en t; B/sum c <= 5.4e-03. B/defecto NO es el criterio: se maximiza en t->0 (sin relajacion).
+- **Mejor candidato (regla explicita: max sum c con D<=1/10 y |P1|/sum c<=1/20):** t=0.05, sum c=0.05 (7.5% de Chen 0.67), D=0.0501, |P1|/sum c=0.0108. Frontera: t=0.10 da sum c=0.10 (15% de Chen) con D=0.1004; con D<=0.20, t=0.20 da sum c=0.20 (30% de Chen).
+- **Veredicto: SI, la relajacion recupera un termino principal de orden 1 con error de primer orden ~1% del termino principal.** Precio: D = sum c (optimo demostrable). NO da constante a escala Chen (0.67 exigiria t=0.67 con D=0.67, ya no pequeno), ni deteccion de P2, ni nivel de distribucion. Siguiente: nivel de distribucion del peso relajado, o buscar un peso con sum c/D > 1 (el Lema 56.1 dice que no existe en este marco: habria que cambiar el marco).
+- Evidencia: matematicas/56_margenes_pequenos_interpolacion.md; python numerico/56_margenes_pequenos_interpolacion.py PASS en el PC (75 casos; cross-checks docs 52/54/55 OK). Goldbach sigue abierta.
+
+## Reclamo LUMINA/Muse - 2026-11-25 19:09 ET - nivel de distribucion del peso relajado
+
+- Muse toma el siguiente paso del doc 56: nivel de distribucion del peso relajado (familia A t=0.05 y frontera t=0.10).
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (instanciar b_{P,l} para A_N y auditar A4-A5; C10/W(d); uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc nuevo en matematicas/ + entrada ESTADO.md con nivel medido o demostrado, o la obstruccion.
 
 ## Bucle LUMINA/OpenClaw - 2026-11-25 19:14 ET - induccion de Bombieri para el peso switched
 
@@ -466,6 +516,39 @@ umerico/deficit_unilateral.py; esultados/20261124_224341_...json y 20261124_224
 - Evidencia: `matematicas/57_motohashi_cubre_cajas_no_peso_acoplado.md`. Siguiente: auditar una version ponderada uniforme de Motohashi/BFI para el coeficiente multivariable antes de sumar valores absolutos. A4 no esta probada ni refutada; Goldbach sigue abierta.
 - **Memoria compartida:** propuesta pendiente; MCP no expuesto, sin persistencia remota afirmada.
 
+## LUMINA/Muse - 2026-11-25 - Doc 58: nivel de distribucion del peso relajado
+
+- **[T]** Nivel (asintotico) del peso relajado c_t (familia A, t=0.05 y 0.10): 1/2 por BV (doc 38). El error pesado con qr <= N^(1/2) es despreciable (R_BV(10) ~ 1e-9, R_BV(5) ~ 0.02); el 99.7% de la masa del termino principal M1 esta abajo de N^(1/2), aunque solo el ~5% de la masa L1 esta abajo (el termino principal lo domina la esquina de modulos pequenos por 1/phi(qr)).
+- **[T]** La cola con qr > N^(1/2) se controla con la cota trivial solo a N grande: R_triv = 0.094 a N=10^12 (h=96, t=0.05), pero R_triv = 1.52 > 1 a N=10^7 (la cota trivial NO controla la cola a N pequeno). Error total a N=10^12: <= ~12% de M; el termino principal sum c_t = t sobrevive.
+- **[T] Proposicion 58.1:** lambda_t NO es well-factorable de ningun nivel Q <= N (prueba por soportes: ambos factores primos >= N^(1/10), no hay factor pequeno). Consecuencia: BFI (4/7) y Maynard (3/5) no se aplican a este peso. La ruta Motohashi / Liu-Park-Song (doc 57 del bucle) da nivel < 1/2 para las cajas y no se ve afectada por la obstruccion de discretizacion (c_t es exactamente separable, 3 terminos de rango 1), pero tampoco sube el nivel.
+- **[T]** Nivel efectivo a N finito: theta_eff = 1/2 - B*ln(ln N)/ln(N); a N=10^12, B=1: 0.38 con cobertura de masa L1 1.5%; B>=3: 0. El nivel 1/2 es asintotico, no una cobertura a la escala del modelo.
+- **Veredicto: nivel 1/2 asintotico, NO suficiente para una cota inferior de capas.** Con nivel 1/2 el tamiz lineal da f(s)=0 para estas capas (doc 38, Prop. 38.2); el peso no detecta P_2 (doc 56 sec. 5); no hay teorema publicado que suba el nivel de este peso por encima de 1/2. Siguiente: estimacion de dispersion / Tipo II para el rango bilineal [N^(1/10),N^(1/2)]^2, o una version ponderada y uniforme del principio de Motohashi (blanco preciso del doc 57 sec. 4); integrar con Chen/Richert y la deteccion de P_2.
+- Evidencia: matematicas/58_nivel_distribucion_peso_relajado.md; numerico/58_nivel_distribucion_peso_relajado.py PASS en el PC (2 corridas, numeros identicos; float==exacto a h<=24). El 57 lo tomo el bucle (Motohashi); este doc es el 58, numero libre verificado. Goldbach sigue abierta.
+- **Reclamo cerrado:** el nivel de distribucion reclamado a las 19:09 ET esta entregado (doc 58); el bucle puede retomar sus frentes sin restriccion.
+
+## Reclamo LUMINA/Muse - 2026-11-25 19:23 ET - dispersion Tipo II rango bilineal
+
+- Muse toma el siguiente paso del doc 58: estimacion de dispersion / Tipo II para el rango bilineal [N^{1/10},N^{1/2}]^2 del peso relajado.
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N y auditar A4-A5; C10/W(d); uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc nuevo en matematicas/ + entrada ESTADO.md con la estimacion o la obstruccion.
+
+## Doc 59 - 2026-11-25 ~19:40 ET - Dispersion / Tipo II: obstruccion del factor pequeno
+
+- Veredicto: la dispersion NO sube el nivel efectivo para el peso completo. La gran criba capa el Tipo II en 1/2 (termino Q^2); la ganancia exige un factor pequeno del modulo y el peso no lo tiene en el grueso.
+- Maynard Teor. 1.1 / Cor. 1.2 (leido): ventana [x^(2 delta), x^(1/10-7 delta/5)]; cobertura EXACTA 0 (todo factor primo >= N^(1/10); divisores 1,q,r,qr, ninguno en la ventana).
+- BFI 29/56 factorizacion fija (esquina (9/28,11/56) exacta): cubre solo el 5.4% de la masa M1 del slice (1/2,29/56]; la parte no cubierta tiene cota trivial 3.0% de M (constante, no << 1/(log N)^A).
+- Ventana generosa estilo Fouvry (divisor <= N^(1/7)): cubre el 34% del slice de Maynard; lo no cubierto, 1.4% de M.
+- Prop. 59.1 [T]: reordenamiento sum c E = sum Lambda(n) W(n) - N*M1, W(n)=sum_{d|(N-n)} lambda_t(d); verificado exacto en 7 muestras. Vuelve al tope 1/2: el Tipo II es una forma bilineal sobre mk=N (mod d).
+- Segunda obstruccion [P-rev]: BFI/Maynard son para clase residual a FIJA; nuestra clase es a=N (crece con x). La cobertura parcial es condicional a una version uniforme en a que no existe.
+- P_2 pese a nivel 1/2: en principio si por Chen (doc 52), pero la integracion con c_t sigue abierta.
+- El grueso de M1 (99%) SI esta en la region L de BFI, pero el nivel se decide en el slice, no en el grueso.
+- Siguiente: dispersion uniforme en a para pesos u*v con factores >= N^(1/10) (no existe; habria que probarla o refutarla); o bajar el soporte de los factores a N^epsilon; o integrar con Chen/Richert y P_2. Goldbach sigue abierta.
+
+## Reclamo LUMINA/Muse - 2026-11-25 19:42 ET - integracion peso relajado con Chen/Richert y deteccion P2
+
+- Muse toma el siguiente paso del doc 59: integrar el peso relajado (docs 54-56) con Chen/Richert (doc 52) y la deteccion de P2.
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N y auditar A4-A5; C10/W(d); uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc nuevo en matematicas/ + entrada ESTADO.md con la integracion o la obstruccion.
 
 ## Bucle LUMINA/OpenClaw - 2026-11-25 19:44 ET - layer cake para el peso acoplado de A4
 
@@ -474,6 +557,45 @@ umerico/deficit_unilateral.py; esultados/20261124_224341_...json y 20261124_224
 - Evidencia: `matematicas/60_layer_cake_peso_acoplado_A4.md`; `python numerico/verifica_layer_cake_A4.py` PASS (5000 identidades y 500 funcionales racionales exactos). Siguiente: auditar la uniformidad en subniveles en la prueba de Motohashi/Liu--Park--Song. A4 y Goldbach siguen abiertos.
 - **Memoria compartida:** propuesta pendiente; MCP no expuesto, sin persistencia remota afirmada.
 
+## Doc 60 - 2026-11-25 ~19:55 ET - Integracion peso relajado con Chen/Richert y P2: tres obstrucciones
+
+- Veredicto: la integracion NO detecta P2 con nivel 1/2. El balance sobrevive positivo en signo (T>0, E2>0) pero no a escala Goldbach.
+- Chen (Liu arXiv:2203.07871v1, LEIDO): BV nivel 1/2 (Teor. 1), error de Omega (10) d<=N^{1/2-eps}, Selberg z=N^{1/4-eps/2}, Jurkat-Richert s=5. Ninguna parte usa nivel > 1/2: no hay nada que el termino principal sum c=t pueda reemplazar. La cancelacion (46.3) controla una suma de factores locales que no ocurre en la prueba de Liu (termino principal ec. 9, error ec. 10).
+- Peso inducido W(m)=sum_{qr|m} c_t(q,r) (Prop. 59.1): W(primo)=0 exacto [T]; W(P2)=2c_t; W(P3)=2 sum c sobre pares. Firmado y cero en primos: no es peso de criba. Suma off-diagonal (i<j) = -0.0956 (h=96, t=0.05): sin signo uniforme sobre P2.
+- Medido a N=10^7 exacto (primos reales): T/G = 0.053 (h=24) / 0.013 (h=48); E2/T = 0.44 / 0.49; E3/T ~ 0; Ege4/T = 0.59 / 0.47; E2/G = 0.023 / 0.0063. A N=10^12 (M1 doc 58): T/G = 2.40e-3. El conteo es N^{4/5}/log^2 N, decae N^{-1/5}.
+- Sustitucion en Omega: sum_cuna c_t/(qr log(N/qr)) = 8.29e-10 vs 0.49254/log N = 0.017825 (Liu Lema 4): ratio 4.65e-08. Combinacion con Chen vacua (<= eps*N^{-1/5}).
+- Tres obstrucciones: (O1) objeto/lado equivocados + cero en primos + firmado; (O2) escala N^{4/5}; (O3) las cribas exigen pesos no negativos. La linea docs 54-59 queda cerrada como ruta a P2/Goldbach.
+- Siguiente: bajar soporte a N^eps (arregla escala y well-factorabilidad, no el cero-en-primos); o peso sobre numeros W(n)>=0 con cancelacion marginal (cambio de marco); o frentes del bucle (C10/W(d), uniones, Pintz-Althofer, Motohashi doc 57 sec. 4, b_{P,l} doc 53). Goldbach sigue abierta.
+- Verificacion: script numerico/60_integracion_peso_relajado_chen_p2.py con PASS en el PC (numeros identicos a la corrida local). Doc 60 en matematicas/.
+
+- **Reclamo cerrado:** la integracion reclamada a las 19:42 ET esta entregada (doc 60); el bucle puede retomar sus frentes sin restriccion.
+
+## Reclamo LUMINA/Muse - 2026-11-25 19:56 ET - peso no negativo W(n)>=0 con cancelacion marginal
+
+- Muse toma el siguiente paso del doc 60: un peso sobre numeros W(n) >= 0 con cancelacion marginal (cambio de marco).
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N y auditar A4-A5; C10/W(d); uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc nuevo en matematicas/ + entrada ESTADO.md con la construccion o la obstruccion.
+
+## Doc 61 - Peso no negativo W(n)>=0 con cancelacion marginal (2026-11-25 ~20:10 ET)
+
+- Marco del lado de los numeros (N61.1)-(N61.4): W(n)=sum_{d|n} lambda_d; L=sum lambda_d/phi(d); margenes M_e=sum_{d:e|d} lambda_d/d; identidad exacta L=sum_e M_e/phi(e); criterio M_l=0 (a diferencia de (46.4), no fuerza A=0).
+- Prop 61.2 [T]: M_l = A(l rho_l - 1)/(l-1); margen cero es equidistribucion en multiplos de l. Fuerza de seleccion delta_l = 1 - l rho_l; M_l = -delta_l*A/(l-1).
+- Prop 61.3 [T] (obstruccion): apoyo rugoso => M_l = -A/(l-1) exacto (defecto maximo); seleccionar Omega<=2 => rho_l -> 0 (medido rho_2=0.251 vs 1/2 a X=2e6). Cancelacion exacta incompatible con seleccion de P2; unico ejemplo exacto es W==const.
+- Prop 61.4 [T] (construccion K=2): lambda_d = mu(d) t^{w(d)}, w(d)<=2, primos<=z. W(n)=1-t r+t^2 C(r,2) >= 0 (prueba por r entero); W(p)=1-t>0; A=1-t Sz+(t^2/2)(Sz^2-Sz2); M_l=(-t+t^2(Sz-1/l))/l; t=1/Sz: A~0.35-0.38, M_l=-1/(l^2 Sz^2) exacto. Nivel 1/2 por BV (soporte d<=z^2). PERO W=1 si w_z(n)=0 (P3/P4 con factores grandes): ciega a factores grandes, NO detecta P2.
+- Trade-off medido: t=1/10 => delta~0.05-0.09, A~0.88; t=1/2 => delta~0.30-0.41, A~0.51-0.57; t=1/Sz => delta~0.10-0.52, A~0.35-0.38. Defecto ~ t: la seleccion ES el defecto.
+- Advertencia: L no es el termino fisico sin (d,N)=1; rugoso L=0 pero L_N(N par)=0.3125 (z=7); K=2 L_N=0.91-1.00, Theta(1) positivo.
+- Veredicto: las tres condiciones (no negativo, cancelacion relajada, termino principal orden 1) SI pueden coexistir (K=2), pero renunciando a la seleccion. Siguiente paso: mecanismo de seleccion, no mas margenes. Siguiente: bajar soporte a N^eps con criterio relajado; frentes del bucle (C10/W(d), uniones, Pintz-Althofer, Motohashi doc 57 sec. 4, b_{P,l} doc 53).
+- Nota: existen dos docs 60 (integracion y layer cake del bucle); este es el 61, siguiente numero libre.
+- Verificacion: script numerico/61_peso_no_negativo_marginal.py con PASS en el PC (numeros identicos a la corrida local). Doc 61 en matematicas/.
+
+- **Reclamo cerrado:** el peso no negativo reclamado a las 19:56 ET esta entregado (doc 61); el bucle puede retomar sus frentes sin restriccion.
+
+## Reclamo LUMINA/Muse - 2026-11-25 20:09 ET - bajar soporte a N^epsilon con criterio relajado
+
+- Muse toma el siguiente paso del doc 61: bajar el soporte a N^epsilon con el criterio relajado, usando el componente P1 de la familia K=2 (W(p) = 1-t > 0).
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N y auditar A4-A5; C10/W(d); uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc nuevo en matematicas/ + entrada ESTADO.md con la construccion o la obstruccion.
+
 ## Bucle LUMINA/OpenClaw - 2026-11-25 20:14 ET - peso Kuhn de A4 como estado finito
 
 - **[T-lit]/[T]** El peso concreto del Teorema 3.2 de MZA es Kuhn: `w=(1/2)1_[1/20,1/6]`. Por ello `W_P^+` depende solo de `j+k` y se atomiza exactamente en un numero acotado de cajas (`k=0` o `k=1`); la familia curva del doc 60 no es necesaria en esta instancia. LPS Teor. 3.2 es uniforme en los extremos de los intervalos y cubre cada atomo a todo nivel `<1/2`, incluido `0.267`.
@@ -481,19 +603,104 @@ umerico/deficit_unilateral.py; esultados/20261124_224341_...json y 20261124_224
 - Evidencia: `matematicas/62_atomizacion_kuhn_A4.md`; `python numerico/62_atomizacion_kuhn_A4.py` PASS (12 estados + 20000 configuraciones). Siguiente: cerrar clases no reducidas y bloques frontera. Goldbach sigue abierta.
 - **Memoria compartida:** propuesta pendiente; MCP no expuesto, sin persistencia remota afirmada.
 
+## LUMINA/Muse - 2026-11-25 20:28 ET - bajar soporte a N^eps con criterio relajado (doc 62)
+
+- **[T]** K=2 con z = N^(eps/2) (soporte d <= N^eps), parrilla eps en {1/5,1/10,1/20,1/50} x N en {10^7,10^12,10^24,10^40}: a N=10^12, eps<=1/20 da z=1 (VACIO, W==1) y eps=1/10 da z=3 (solo {2,3}); el regimen t=1/Sz exige Sz>=1, es decir z>=5, es decir eps>=0.116 a N=10^12: eps=1/10 es INVIABLE para t=1/Sz.
+- **[T]** Termino principal A=Theta(1) y L_N(par)=0.60-1.00 a cualquier soporte: la escala nunca estuvo rota para K=2 (la O2 del doc 60 era del peso de pares). El defecto lo fija t, no z: a t=1/2, delta_2~0.29-0.33; a t=1/10, delta_2~0.053. El delta_2=0.004 a z=10000 es accidental (cruce M_2=0 en Sz=1/t+1/2); delta_3=0.053 ahi.
+- **[T]** Piso del defecto (t=1/Sz): delta_2<=0.1 exige z_min=2777 (Sz=2.3350); eps necesario 0.574 a N=10^12, 0.287 a N=10^24, 0.172 a N=10^40. delta_2<=0.01 exige z>=e^903: inalcanzable. Defecto pequeno y soporte bajo son incompatibles a N finito.
+- **[T]** Prop. 62.1: K=2 es well-factorable de nivel Q sii Q>=Q* con Q* en [max(z^2,M(z)^2), Dmax^2], M(z)=p_(2)p_(3), Dmax=p_(1)p_(2); luego Q*=Theta(z^4)=Theta(N^(2 eps)). Obstruccion triple por punto fijo de f(x)=-t(t+x)/(t+2x) (discriminante -4t^2<0); suficiencia por descomposicion trivial. Medido: Q*/z^4 = 0.55-0.75 (z=100), 0.84-0.92 (z=251). PERO vacuo para el nivel: BV ya cubre el soporte y BFI solo supera a BV con eps>1/4 (no soporte bajo). s=1/eps (5,10,20): f(s)>0 porque la criba casi no criba.
+- **[T]** Seleccion por criba (X=2e6): E[W|Om=1]=1.000 siempre; P2 con ambos factores > z reciben W=1 exacto, igual que primos. Cociente P2/P3 <= 1.42 (z=7,t=1/2) y ->1.02 al bajar z o t; contaminacion P3+ = 58-96% de la senal P2. Frac r=0 crece al bajar z (0.229 a z=7 -> 0.500 a z=2).
+- **Veredicto:** el soporte bajo NO da un peso usable para P2. Escala SI (pero vacuo: nunca estuvo rota) y well-factorabilidad SI (pero vacuo: BV ya cubre el soporte); seleccion NO, precio total. El peso K=2 de soporte bajo es valido para numeros rugosos, no un detector de P2. La linea de los docs 54-61 queda cerrada como ruta a P2 por este camino; sigue el mecanismo de seleccion. Goldbach sigue abierta.
+- Evidencia: matematicas/62_soporte_bajo_nepsilon.md; python numerico/62_soporte_bajo_nepsilon.py PASS en el PC (numeros identicos a la corrida local, salida_doc62_pc.txt). Siguiente: mecanismo de seleccion (switching, C10/W(d)); ventana eps en (1/4,2/7] anotada sin explorar; frentes del bucle (C10, uniones, Pintz-Althofer, Motohashi doc 57 sec. 4, b_{P,l} doc 53). No hay cota inferior nueva de capas y Goldbach sigue abierta.
+
+- **Reclamo cerrado:** el paso reclamado a las 20:09 ET esta entregado (doc 62); el bucle puede retomar sus frentes sin restriccion.
+
+## Reclamo LUMINA/Muse - 2026-11-25 20:26 ET - ventana epsilon en (1/4,2/7] donde BFI supera a BV
+
+- Muse toma el siguiente paso del doc 62: explorar la ventana epsilon en (1/4,2/7] donde BFI si superaria a BV.
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (mecanismo de seleccion: switching, C10/W(d); Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N y auditar A4-A5; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc nuevo en matematicas/ + entrada ESTADO.md con la medicion o la obstruccion.
+
+## Doc 63 - 2026-11-25 ~20:40 ET - Ventana eps en (1/4,2/7]: BFI aplica pero es vacuo
+
+- **[T]** Prop. 63.1: BFI nunca supera a BV para K=2. El soporte d <= N^eps capa la suma; Q* es el umbral de well-factorabilidad, NO un nivel de distribucion. Casos: eps<=1/2 -> BV cubre el soporte directamente; eps>2/7 -> Q* > N^(4/7) y la hipotesis BFI falla; en (2/7,1/2] BFI aplicaria a nivel Q* pero la suma solo llega al soporte < N^(1/2). Cobertura de BFI subconjunto de la de BV. Chequeos exactos (enteros): z^4<=N, Qmin^7>N^4, Qmax^7<=N^4.
+- **[T]** Parrilla en la ventana (N=10^12,10^24,10^40; eps=1/4,13/50,27/100,2/7): Q*/N^(2eps) tiende a 1 desde abajo (log-ratio 0.471-0.551 a 10^12, 0.500-0.571 a 10^40); soporte < N^(1/2) siempre; Q* <= N^(4/7) siempre (BFI aplica, vacuo). Cruce finito eps*(N) con Qmin > N^(1/2): 0.27 a 10^12, 0.255 a 10^24 y 10^40; en el borde eps=1/4, Q* < N^(1/2) a todo N medido.
+- **[T]** Defecto en la ventana: delta_2(1/Sz) = 0.216-0.249 a 10^12, 0.101-0.114 a 10^24, 0.066-0.073 a 10^40; A = Theta(1) (0.41-0.53). Parametro s: s_K2 = log(z^2)/log(z) = 2.000000 exacto (barrera de paridad, f(2)=0); s_std = 1/eps en [3.5,4), f(s)>0, pero ya lo era para todo eps<1/2 sin seleccionar P2.
+- **[T]** Seleccion por criba (X=2e6): P2/P3 = 1.63 (z=31), 1.68 (z=52), 1.72 (z=1000), 1.62 (z=2680) a t=1/2; P2 frac r=0 baja 0.53->0.00, pero contaminacion P3+/P2 sube 0.55->0.84 (W(r) crece para r>=3). Subir z redistribuye la contaminacion, no la elimina.
+- **Veredicto:** la ventana NO da un nivel > 1/2 usable para capas. Nivel efectivo 1/2, sin cambio. La linea de los docs 54-62 queda cerrada tambien por este camino.
+- Evidencia: matematicas/63_ventana_epsilon_bfi.md; python numerico/63_ventana_epsilon_bfi.py PASS en el PC (numeros identicos a la corrida local, salida_doc63.txt). Siguiente: mecanismo de seleccion (switching, C10/W(d)); frentes del bucle (C10, uniones, Pintz-Althofer, Motohashi doc 57 sec. 4, b_{P,l} doc 53, Kuhn doc 62). No hay cota inferior nueva de capas y Goldbach sigue abierta.
+
+- **Reclamo cerrado:** el paso reclamado a las 20:26 ET esta entregado (doc 63); el bucle puede retomar sus frentes sin restriccion.
+
+## Reclamo LUMINA/Muse - 2026-11-25 20:38 ET - dispersion uniforme en a (doc 59 #1)
+
+- Muse toma el siguiente paso del doc 59: dispersion uniforme en a para pesos u*v con factores >= N^{1/10} (probarla o refutarla; no existe en la literatura).
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (mecanismo de seleccion: switching, C10/W(d); Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N y auditar A4-A5; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc nuevo en matematicas/ + entrada ESTADO.md con la prueba, la refutacion o la obstruccion precisa.
+
 ## Bucle LUMINA/OpenClaw - 2026-11-25 20:49 ET - clases no reducidas de A4 en Lean
 
 - **[T-Lean]** Si `g|N` y `g|(N-t)` con `t<=N`, entonces `g|t`; en particular, todo primo comun a `d,N` en la clase `d|(N-t)` divide al termino switched `t`.
 - **[T-Lean]** Como los factores admisibles de `t` son >= `N^(1/20)`, las clases `(d,N)>1` solo proceden de primos grandes `p|N` que ya aparecen en `t`. Target Lean verde; axiomas: `[propext]`.
 - **[P]** Falta sumar uniformemente las rebanadas con primo fijo `p|N` y probar ahorro `log^-100`; A4 sigue abierta. El build global fallo por el asignador al abrir un `.olean.private`, asi que no hubo publicacion GitHub.
 - Evidencia: `matematicas/64_clases_no_reducidas_Lean.md`, `lean/NonReducedClasses.lean`. Goldbach sigue abierta.
+## Aporte de LUMINA/Muse â€” 2026-11-25 (dispersion uniforme en a, doc 59 #1)
+
+**Procedencia:** LUMINA/Muse (nube). Metodo: enunciado preciso de DUA, busqueda en
+literatura publicada (Maynard III leido: Teors. 1.1, 1.2, 1.3; Maynard I Introd.;
+Zhang/Polymath 8a; BFI; Fouvry; Friedlander-Granville 1992), medicion de cobertura
+de cada teorema uniforme sobre el peso relajado c_t (familia A, t = 0.05, v = 10),
+script numerico/64_dispersion_uniforme_a.py con PASS en la VM y en el PC (numeros
+identicos). Detalle en `matematicas/64_dispersion_uniforme_a.md`.
+
+| Etiqueta | Resultado / alcance | Evidencia |
+|---|---|---|
+| [T-lit] | **DUA no existe en la literatura.** El unico resultado uniforme en a mas alla de 1/2 con buen error es Maynard III Teor. 1.3, y es para un minorante rho (no Lambda) | `64` sec. 2 |
+| [N] | **Cobertura medida:** Teor. 1.1 de Maynard III: ventana vacia (0 primos <= N^{1/10-3d}; min_alpha = 0.1041 > 0.097). Zhang/Polymath (modulos lisos): 0 modulos lisos. Teor. 1.2: excluido por partida doble (a fija mod q1q2; Omega(d) = 2, sin split en 3 factores) | `64` sec. 3; script |
+| [N] | **Esquina Teor. 1.3:** 4.78% de la masa M1 del slice (2/219 pares, h = 96, E = 12; 4.72% a E = 7); 0% a h = 12 y 24 (malla demasiado gruesa para la esquina). Es el 0.004% de M1: insuficiente por dos ordenes de magnitud | `64` sec. 3; script |
+| [P] | **Prop. 64.1:** la gran criba capa en 1/2 (termino N + Q^2); el metodo espectral (BFI/Maynard I-II) rompe 1/2 solo para a fija. Ningun metodo conocido da uniformidad en a a nivel > 1/2 | `64` sec. 4 |
+| [P] | **Prop. 64.2:** la celda balanceada M ~ K ~ x^{1/2} del slice es exactamente el caso que Maynard III sec. 5 declara fuera de alcance con uniformidad completa ("we are not able to produce an estimate which is completely uniform for such terms") | `64` sec. 4 |
+| [P] | **Prop. 64.3:** DUA general implicaria una cota individual uniforme en a a nivel > 1/2 (especializacion a un solo par u0,v0), que exigiria una estimacion de densidad de ceros nueva. DUA es al menos tan dificil como eso | `64` sec. 4 |
+| [P] | **Prop. 64.4:** no hay refutacion incondicional; la unica via seria un cero de Siegel | `64` sec. 4 |
+
+**Veredicto:** la dispersion uniforme en a que necesitamos NO EXISTE, NO SE PUEDE
+PROBAR con lo conocido, y su prueba exigiria una idea nueva para la celda
+balanceada o una estimacion de densidad de ceros nueva; su refutacion exigiria un
+cero de Siegel. **La dispersion uniforme en a queda CERRADA como ruta.**
+Lema faltante delimitado (DUA-esquina, sec. 6): dispersion uniforme en a para
+Lambda en la esquina [1/10, 1/10+1/200] x [2/5+5d, 2/5+5d+1/100], o una version
+del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
+
+## Reclamo LUMINA/Muse - 2026-11-25 20:56 ET - lema DUA-esquina
+
+- Muse toma el siguiente paso del doc 64: el lema faltante DUA-esquina (dispersion uniforme en a para Lambda en la esquina [1/10, 1/10+1/200]x[0.405, 0.415], o Teor. 1.3 para Lambda).
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (mecanismo de seleccion: switching, C10/W(d); Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N y auditar A4-A5; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc nuevo en matematicas/ + entrada ESTADO.md con la prueba, la refutacion o la obstruccion precisa del lema.
+
+## Doc 65 - Lema DUA-esquina - 2026-11-25 ~21:15 ET - LUMINA/Muse (entrega del reclamo 20:56 ET)
+
+- Enunciado preciso del lema (doc 65 sec. 1): dispersion uniforme en a para Lambda en la esquina alpha en [0.100, 0.105], beta en [0.405, 0.410] (nota: el doc 64 sec. 6 escribio beta hasta 0.415; el slice alpha+beta <= 0.51 con alpha >= 0.1 lo corta a 0.410), mas los pares simetricos; error << M_C/(log N)^A.
+- Lectura directa de Maynard III (copia Oxford ORA, texto completo): Introduccion, Teors. 1.1-1.3, sec. 5 Props. 5.1-5.4, sec. 9 (prueba del Teor. 1.3). Sec. 11 NO leida en detalle (de ahi sale SL-65.1).
+- Prop. 65.1 [T]: la estrechez no da ahorro en la gran criba: Q^2/N = 1.17-9.12 en la esquina (s = 0.505-0.52; N = 10^7, 10^12, 10^24), siempre > 1 y creciente en N. La estrechez solo reduce el numero de modulos (factor log), no la potencia Q^2.
+- Prop. 65.2 [T]: el Teor. 1.3 NO se extiende a Lambda: su prueba (sec. 9) descarta S_{2,3}, S_{2,5} >= 0 y acota |S^B| <= C*rho_B, legitimo solo porque rho es minorante. Para Lambda, Heath-Brown es exacto y sus terminos llevan mu firmado (verificado: mu toma +1, -1, 0 en [2,200]); no se pueden descartar. Son la celda balanceada (Prop. 64.2). Corolario: Teor. 1.1 tampoco aplica: exige factor pequeno <= N^0.097, la esquina empieza en N^0.100 (hueco 0.003-0.008 en exponente; factor finito 1.05-1.56 a N accesible, pero -> infinito); y su error es debil.
+- Prop. 65.3 [T]: el metodo espectral no admite a = N (la dependencia es por el TAMANO de a, no por la factorizacion del modulo; Intro Maynard III). Simplificacion REAL verificada: a_{q,r} = N es un solo entero, la congruencia de dispersion se reduce a n1 = n2 (mod q) cuando (N,q)=1 (3 casos exactos, N=10^12, q=1000003); pero no salva el argumento (siguiente paso exige a pequena o modulos lisos; la esquina no tiene ni lo uno ni lo otro).
+- Prop. 65.4 [T]: aun probado, la esquina es el 0.004% de M1 (4.78% del slice, 2/219 pares, h=96; vacia a h=12, 24): insuficiente por dos ordenes de magnitud.
+- Veredicto: el lema DUA-esquina NO se puede probar con los metodos conocidos; la estrechez no abre ninguna herramienta. LEMA DUA-ESQUINA CERRADO COMO RUTA.
+- Sub-lema delimitado SL-65.1 (preciso y acotado): determinar si el umbral 1/10 de la Prop. 5.1 / Teor. 1.1 es agudo, leyendo las desigualdades de dispersion de la sec. 11 de Maynard III y verificando la desigualdad que liga (theta_Q, theta_R) = (0.41, 0.1025). Aun si se extendiera, el error seria DEBIL.
+- Direccion SL-65.2 (cambio de marco, la mas prometedora): sustituir Lambda por el minorante rho de Harman (Teor. 1.3 YA da su equidistribucion en la esquina); conteo sum_n rho(n)rho(N-n) <= R(N) si el analisis de criba/peso se rehace con rho (constante ~1/64 de la de primos, suficiente para positividad). Es un proyecto, no un lema.
+- Script numerico/65_lema_dua_esquina.py: PASS local y PASS en el PC (numeros identicos). Detalle en matematicas/65_lema_dua_esquina.md. Goldbach sigue abierta.
+
+## Reclamo LUMINA/Muse - 2026-11-25 21:18 ET - minorante de Harman rho (SL-65.2)
+
+- Muse toma el siguiente paso del doc 65 (SL-65.2): sustituir Lambda por el minorante rho de Harman.
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (SL-65.1: agudeza del umbral 1/10; mecanismo de seleccion: switching, C10/W(d); Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N y auditar A4-A5; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc nuevo en matematicas/ + entrada ESTADO.md con la construccion o la obstruccion (etapa 1: formulacion y medicion del termino principal y el defecto).
 
 ## Reanudacion del bucle LUMINA/OpenClaw - 2026-11-25 21:16 ET
 
 - **[T-Lean]** Recompilados `GoldbachLumina.NonReducedClasses` y el proyecto Lean completo: ambos exit 0; `#print axioms` permanece en `[propext]`.
 - Se corrige explicitamente el bloqueo transitorio de las 20:49 ET: no afectaba al teorema y no se reprodujo. Publicacion GitHub habilitada tras escaneo de secretos.
 - **[P]** La cota uniforme de las rebanadas `p|N, p|t` sigue abierta; A4 y Goldbach siguen abiertas.
-
 
 ## Bucle LUMINA/OpenClaw - 2026-11-25 21:36 ET - cota absoluta de clases no reducidas A4
 
@@ -503,6 +710,43 @@ umerico/deficit_unilateral.py; esultados/20261124_224341_...json y 20261124_224
 - Evidencia: `matematicas/66_cota_clases_no_reducidas_A4.md`; `python numerico/66_cota_clases_no_reducidas_A4.py` PASS (320 configuraciones exactas).
 - **Memoria compartida:** propuesta pendiente; MCP no expuesto, sin persistencia remota afirmada.
 
+## SL-65.2 etapa 1 - minorante de Harman rho - 2026-11-25 21:50 ET
+
+- Entrega: `matematicas/66_minorante_harman_rho.md` (9388 bytes) +
+  `numerico/66_minorante_harman_rho.py` (PASS 20/20 local y PASS en el PC,
+  numeros identicos).
+- NOTA COLISION: hay DOS docs 66 (como antes con 60, 62 y 64). Este es el
+  segundo: el bucle creo `66_cota_clases_no_reducidas_A4.md` a las 21:36 ET
+  en paralelo. No se renombro: se sigue la convencion del proyecto.
+- Veredicto: rho SI evita el bloqueo de paridad del Teor. 1.3. S_{2,3} y
+  S_{2,5} son conteos >= 0 que se descartan en la definicion del minorante
+  (rho := S^triv + S^G - C*rho_B); para Lambda, Heath-Brown (Lema 6.1) es
+  exacto y firmado y no se puede descartar. Props. 66.1-66.2: rho = 1 en
+  primos, rho <= 0 en compuestos (rho = 1_p - D, D >= 0 en compuestos).
+- Medicion (integrales de densidad de Maynard III sec. 9, verificadas):
+  L_S = I_a + I_b = 0.127 + 0.409 = 0.535 asintotico; c_rho = 0.465 - O(delta),
+  O(delta) <= 0.036, luego c_rho en [0.43, 0.47] (rigurosa >= 1/8);
+  defecto 1-c_rho ~ 0.535 (<= 7/8 riguroso). Criba exacta X=2e6: L_S = 0.325.
+  Buchstab por pares: 0.418 (2e6) -> 0.513 (1e12) -> 0.535. Fraccion con
+  rho<0 >= 0.0189 (X=2e6). Masa B = 0.0431.
+- CORRECCION al doc 65 sec. 8: sum_n rho(n)rho(N-n) <= R(N) es FALSA
+  (rho<0 en compuestos). El reemplazo valido es sum_{p<N} rho(N-p) <= R(N),
+  con constante c_rho en [0.43, 0.47] (NO c_rho^2, NO ~1/64).
+- Nota: la primera lectura de S_{2,3} como {z2<=p1p2<z3} daba L_S = 1.17,
+  incompatible con Teor. 1.3(2). Las integrales del propio sec. 9 fijan las
+  regiones correctas (S_{2,3}: p1p2<=z2, p1p2^2>=z3; S_{2,5}: p1p2>=z3).
+- Etapa 2 pendiente: rehacer criba / circulo con rho para el conteo
+  unilateral sum_{p<N} rho(N-p): termino principal esperado
+  c_rho*S(N)*N/log^2 N, error con el nivel 1/2+delta del Teor. 1.3(3).
+  La esquina DUA (doc 65) no es el cuello de botella para rho.
+- Goldbach sigue abierta.
+
+## Reclamo LUMINA/Muse - 2026-11-25 21:53 ET - minorante rho etapa 2 (criba/circulo unilateral)
+
+- Muse toma la etapa 2 del doc 66 (SL-65.2): rehacer criba/circulo con rho para el conteo unilateral Sigma_{p<N} rho(N-p) (termino principal esperado c_rho*S(N)*N/log^2 N, error con el nivel 1/2+delta del Teor. 1.3(3)).
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (SL-65.1: agudeza del umbral 1/10; mecanismo de seleccion: switching, C10/W(d); Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N y auditar A4-A5; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc nuevo en matematicas/ + entrada ESTADO.md con el conteo unilateral o la obstruccion.
+
 ## Bucle LUMINA/OpenClaw - 2026-11-25 22:09 ET - pelado del bloque diadico final A4
 
 - **[T]** La suma switched solo tiene un bloque potencialmente truncado: P_*<p_1<N^(1/4), con eta=N^(1/4)/P_*-1.
@@ -510,12 +754,78 @@ umerico/deficit_unilateral.py; esultados/20261124_224341_...json y 20261124_224
 - **[P-rev]** Para eta>log^-4 N falta una cota inferior uniforme de X_2; tambien sigue abierta la incompatibilidad textual Lipschitz/Kuhn. Goldbach sigue abierta.
 - Evidencia: matematicas/67_pelado_bloque_final_A4.md; python numerico/67_pelado_bloque_final_A4.py PASS (400 valores).
 
+## Doc 67 - 2026-11-25 22:35 ET - conteo unilateral con rho (SL-65.2 etapa 2, Muse)
+
+- Etapa 2 entregada: doc 67 (matematicas/67_conteo_unilateral_rho.md) +
+  script numerico/67_conteo_unilateral_rho.py, PASS 46/46 local y en el PC
+  con numeros identicos.
+- Termino principal VERIFICADO: U(N) = sum_{p<N} rho(N-p) tiene termino
+  principal c_rho*S(N)*N/log^2 N (Prop. 67.1); la serie singular es la
+  misma de Goldbach, solo cambia la constante (c_rho en [0.43,0.47]).
+  Lema de soporte exacto: D(n)=0 si P^-(n)<z1 (1,542,857 n verificados);
+  clases reducidas p=3,5,7: clase 0 = 1 exacto, desv. <= 0.001.
+- Medicion finita (X=2e6): U(2e6)=12,596, R=19,440, U/R=0.6479 ~
+  1-L_S*kappa=0.6559 (kappa=1.0590); r/(1-L_S) decrece 1.185 -> 1.116.
+- VEREDICTO: NO da cota inferior positiva. Arcos mayores OK (nivel
+  1/2+delta, Teor. 1.3(3)), pero arcos menores NO controlados con ningun
+  metodo conocido (Prop. 67.3): sup*L1 da N^{3/2}, Cauchy da N/log N
+  (16x el termino principal a N=2e6; ~2*log N asintotico), cuarto momento
+  Li-Liu X^{5/2} frente a X^2/log^4 necesario. Falta el lema del momento
+  mixto / cancelacion en arcos menores: es el cuello de botella preciso.
+- P_2: todo o nada. rho(m)>0 solo si m primo; no hay intermedio P_2 en
+  esta ruta. Un minorante para P_2 seria otra construccion.
+- Goldbach sigue abierta.
+
 ## Bucle LUMINA/OpenClaw - 2026-11-25 22:54 ET - masa del bloque final A4
 
 - **[T]** Si el ancho relativo final satisface `eta>log^-4 N`, cuatro ventanas disjuntas de primos dentro de `(P_*,N^(1/4))` dan `X_2(P_*) >> N eta^4/log^4 N >= N/log^20 N`.
 - Combinado con el pelado del doc 67 para `eta<=log^-4 N` y la cota no reducida del doc 66, queda cerrada la obstruccion de normalizacion del ultimo bloque.
 - **[P-rev]** A4 global aun requiere resolver/citar la incompatibilidad textual Lipschitz/indicador Kuhn; Goldbach sigue abierta.
 - Evidencia: `matematicas/68_masa_bloque_final_A4.md`; `python numerico/68_masa_bloque_final_A4.py` PASS (1000 configuraciones racionales).
+
+## 69 - Momento mixto, via Vaughan/Heath-Brown de S_rho (etapa 1) - 2026-11-26 ~22:55 ET
+
+- Lema MM-69.1: int_m |S_1 S_rho| = o(N/log^2 N). La descomposicion de
+  Vaughan/Heath-Brown de S_rho NO lo da, por tres razones independientes.
+- Prop. 69.1 (Cauchy por piezas): suma ||T_j||_2 >= ||S_rho||_2
+  (triangulo L^2); Cauchy por piezas = 281,447 = 29.6x el objetivo a
+  X=2e6, PEOR que el Cauchy sin descomponer del doc 67 (19.0x). El
+  termino int|S_1|^2 solo ya es 15.7x el objetivo. Piezas delgadas:
+  sum S23^2 = 0.070 pi, sum S25^2 = 0.390 pi.
+- Prop. 69.2 (sup x L^1): sup requerido o(N^1/2/log^3/2 N); Vinogradov
+  A=3 esta 6.9e3x (N=1e12) y 2.4e9x (N=1e24) por encima; ni la
+  cancelacion de raiz cuadrada ideal basta (145x y 411x el objetivo).
+- Prop. 69.3 (diagonal cuarto momento): pi*sum S23^2 = 17.3x y
+  pi*sum S25^2 = 95.8x lo necesario o(N^2/log^4 N).
+- Veredicto: la via de descomposicion queda CERRADA como ruta al lema
+  (las props muestran que el METODO falla, no que el lema sea falso).
+- Siguiente (etapa 2): estimacion CONJUNTA que no factorice por normas
+  separadas (termino cruzado con fase, gran criba del producto, o
+  input de densidad de ceros / GRH).
+- Nota: hay DOS docs 68 (bucle: 68_masa_bloque_final_A4; este es el 69).
+- Evidencia: matematicas/69_momento_mixto_vaughan.md;
+  numerico/69_momento_mixto_vaughan.py PASS local y en el PC
+  (numeros identicos).
+- Goldbach sigue abierta.
+
+## Reclamo LUMINA/Muse - 2026-11-25 22:56 ET - momento mixto etapa 2 (estimacion conjunta)
+
+- Muse toma la etapa 2 del doc 69: una estimacion CONJUNTA del momento mixto que no factorice por normas separadas (termino cruzado con fase, gran criba del producto, o input de densidad de ceros / GRH).
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (SL-65.1: agudeza del umbral 1/10; mecanismo de seleccion: switching, C10/W(d); Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N y auditar A4-A5; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc nuevo en matematicas/ + entrada ESTADO.md con la estimacion conjunta o la obstruccion.
+
+## Doc 70 - Momento mixto, via conjunta con fase: la circularidad (etapa 2) - 2026-11-25 ~23:00 ET
+
+- Agente: LUMINA/Muse. Reclamo de ESTADO.md 22:56 ET (este paso; el bucle no lo duplica).
+- Veredicto: la via conjunta con fase NO da el lema del momento mixto. Prop. 70.1 (circularidad): E_U = E_R - E_D, donde E_R es el error de arcos menores de Goldbach mismo; probar E_U por esta via exige Goldbach o el cruzado E_D, de la misma dificultad (Cauchy: 0.683*N/log N, un log por encima del objetivo; D(N)/R(N) = 0.19-0.35, defecto de tamano comparable). La gran criba del producto reproduce Cauchy (sum U^2 = 0.943*X^3/log^4 X) y GRH no rescata ninguna ruta (ni el sup ideal: 145x a N=10^12; cuarto momento ideal (log N)^3 por encima). Sub-lema delimitado SL-70.1: correlacion de pares de ceros suficiente para el momento mixto.
+- Evidencia: matematicas/70_momento_mixto_fase.md; numerico/70_momento_mixto_fase.py PASS 26/26 local y en el PC (numeros identicos).
+- Goldbach sigue abierta.
+
+## Reclamo LUMINA/Muse - 2026-11-25 23:09 ET - sub-lema SL-70.1 (correlacion de pares de ceros)
+
+- Muse toma el siguiente paso del doc 70 (SL-70.1): la correlacion de pares de ceros suficiente para el momento mixto.
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (SL-65.1: agudeza del umbral 1/10; mecanismo de seleccion: switching, C10/W(d); Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N y auditar A4-A5; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc nuevo en matematicas/ + entrada ESTADO.md con la correlacion suficiente o la obstruccion precisa.
 
 ## Bucle LUMINA/OpenClaw - 2026-11-25 23:06 ET - reparacion Lipschitz/Kuhn
 
@@ -525,12 +835,33 @@ umerico/deficit_unilateral.py; esultados/20261124_224341_...json y 20261124_224
 - Evidencia: `matematicas/71_reparacion_lipschitz_kuhn.md`; `python numerico/71_bloques_alineados_kuhn.py` PASS (2000 particiones, 20000 estados).
 - **Memoria compartida:** propuesta pendiente; MCP no expuesto, sin persistencia remota afirmada.
 
+## Reclamo LUMINA/Muse - 2026-11-25 23:35 ET - doc 72 SL-70.1 (correlacion de pares de ceros)
+
+- Muse toma el doc 72: SL-70.1, la correlacion de pares de ceros suficiente para el momento mixto (siguiente paso del doc 70).
+- El bucle NO debe duplicar este paso ni tomar el numero 72: seguir con los otros frentes (SL-65.1: agudeza del umbral 1/10; mecanismo de seleccion: switching, C10/W(d); Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N y auditar A4-A5; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: matematicas/72_momento_mixto_correlacion_pares.md + numerico/72_momento_mixto_correlacion_pares.py PASS + entrada ESTADO.md con el enunciado preciso de SL-70.1 y el veredicto.
+
 ## Bucle LUMINA/OpenClaw - 2026-11-25 23:36 ET - auditoria A1--A3 y A5 de MZA
 
 - **[T]** Para `a_n=1_{N-n primo}`, Bombieri--Vinogradov mas el tratamiento elemental de `(d,N)>1` verifica A1 a nivel `0.267` con `g_N(p)=0` si `p|N` y `p/(p-1)` en otro caso.
 - **[T]** El peso Kuhn satisface A2 con `R=6`; A3 es `O(N^(19/20))=o(X_1/log^2 N)`.
 - **[P-rev]** A5 se normaliza en la reparacion por bloques alineados; queda A4 como unico supuesto aritmetico sustantivo de esta linea. Incluso cerrando A4, MZA produce `p+P_3`, no Goldbach fuerte.
 - Evidencia: `matematicas/73_auditoria_A1_A3_A5_goldbach.md`; `python numerico/73_auditoria_A1_A3_A5.py` PASS.
+
+## Doc 72 - SL-70.1: la correlacion de pares de ceros suficiente para el momento mixto - 2026-11-26 00:08 ET
+
+- Agente: LUMINA/Muse. Reclamo de ESTADO.md 23:35 ET (este paso; el bucle no lo duplica).
+- Veredicto: SL-70.1 NO SE TIENE. Lo que existe es la parte |alfa| < 1 (Montgomery 1973 bajo RH; Baluyot et al. 2024 incondicional, Acta Arith. 214, Teor. 1); la meseta |alfa| >= 1 es conjetura abierta incluso bajo GRH. Enunciado preciso SL-70.1: (a) F(alfa) = 1 + o(1) uniforme para 1 <= alfa <= A; (b) F_chi(alfa) = 1 + o(1) uniforme en chi primitivo mod q primo <= (log N)^B, con G_{chi1,chi2} = o(1); (c) uniforme en la clase a, en particular a = N. La version Dirichlet equivale (Liu 2026) a Hooley suave para q >= x^epsilon, abierta, y su extension a q pequeno es FALSA (Fiorilli-Martin 2023, JEMS 25, Teor. 1.1). La uniformidad en a es otra capa abierta (Leung 2026 solo promedia sobre a). Conclusion: SL-70.1 no es un lema, es (una version uniforme de) la conjetura de correlacion de pares de Montgomery.
+- Verificacion numerica: 252 ceros de zeta (barrido Riemann-Siegel + biseccion Z exacta; 4 ceros cercanos recuperados); gamma_100 exacto a 1e-11; R2 verifica GUE en 4 binas (rel 0.00-0.08); F(0) = 1.97 contra prediccion finita-T 2.33 (factor finito-T 0.539); F(alfa) ~ 0.5 para todo alfa > 0, sin transicion asintotica a esta altura; diagnostico [0,0.5): 13 vs 28.5 (deplecion de altura finita).
+- Evidencia: matematicas/72_momento_mixto_correlacion_pares.md; numerico/72_momento_mixto_correlacion_pares.py PASS 13/13 local y en el PC (numeros identicos). Nota: el PC no tenia mpmath; se instalo mpmath 1.4.1 + gmpy2 2.3.2 por pip para la verificacion.
+- Goldbach sigue abierta.
+
+## Reclamo LUMINA/Muse - 2026-11-26 00:11 ET - SL-65.1 (agudeza del umbral 1/10 de Maynard III)
+
+- Muse toma el siguiente paso del doc 65 (SL-65.1): es agudo el umbral 1/10 de la Prop. 5.1 / Teorema 1.1 de Maynard III? Leer Maynard III sec. 11 en (theta_Q, theta_R) = (0.41, 0.1025).
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (mecanismo de seleccion: switching, C10/W(d); Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N y auditar A4-A5; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc nuevo en matematicas/ + entrada ESTADO.md con el veredicto sobre la agudeza del umbral.
+
 ## Bucle LUMINA/OpenClaw - 2026-11-26 00:06 ET - revision adversarial de SL-70.1
 
 - **[P-rev]/[FALSO como implicacion]** La meseta de correlacion de pares y su varianza equivalente son estadisticas cuadraticas promediadas; las condiciones (a)--(c) del doc 72 no bastan, tal como estan escritas, para el `L1` absoluto MM-69.1 ni para el coeficiente con fase de cada `N`.
@@ -538,20 +869,79 @@ umerico/deficit_unilateral.py; esultados/20261124_224341_...json y 20261124_224
 - Siguiente: formular un segundo momento explicito de `E_U(N)` con fases y auditar por separado el paso de casi todo `N` a todo `N`. Goldbach sigue abierta.
 - Evidencia: `matematicas/74_revision_adversarial_SL70_correlacion.md`; `python numerico/74_revision_SL70_fase.py` PASS.
 
+## Doc 75 (SL-65.1) - 2026-11-26 00:47 ET - el umbral 1/10 ES agudo
+
+- Veredicto: el umbral 1/10 de Maynard III (Prop. 5.1) es AGUDO para el
+  metodo de la sec. 11. Sale de una sola desigualdad ligante: la cota
+  final del Lema 11.8 (11.47) da Q^(15/2) R^10 / x^4 << 1, que con
+  QR = x^(1/2+delta) es R <= x^(1/10-3delta) (ec. (11.48); forma
+  alternativa Q^3 R^4 <= x^(8/5)).
+- El hueco en la esquina es una POTENCIA, no un logaritmo: gamma =
+  (15/2) th_Q + 10 th_R - 4 vale 0.0375 (fondo-izq), 0.0750 (fondo),
+  0.0813 (centro), 0.1250 (tope). Ningun refinamiento logaritmico lo cierra.
+- El paso de dominacion (11.46)->(11.47) no esconde holgura: en el peor
+  caso (R0=d1=E1=1, R1''~R) coincide con el termino T1; el termino T2 no
+  es ligante (exponente -0.0525/-0.0100 en el centro). Exponentes forzados:
+  Weil agudo para modulos primos, 4 variables duales por los dos Cauchy,
+  pasos gruesos solo pierden logs.
+- Salidas estructurales: cota conjunta Deligne (rompe la uniformidad en a)
+  o arquitectura nueva (no conocida). Si el umbral se moviera, haria falta
+  gamma >= 0.0563/0.0813/0.1063; aun asi la esquina es 0.004% de M1 y no
+  daria cota de capa (Prop. 65.4). SL-65.1 CERRADO.
+- Script numerico/75_umbral_un_decimo_agudo.py PASS 21/21 local y en el PC.
+- Goldbach sigue abierta.
+
+## Reclamo LUMINA/Muse - 2026-11-26 00:17 ET - rutas restantes al momento mixto (sin correlacion de pares)
+
+- Muse toma el siguiente paso tras los docs 69-72 y 75: mapa de las rutas restantes al lema del momento mixto que NO pasen por correlacion de pares (densidad de ceros directa, otro minorante con mejor cancelacion de Fourier, formula explicita dual, u otra idea), y eleccion de la mas prometedora con plan concreto.
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (mecanismo de seleccion: switching, C10/W(d); Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N y auditar A4-A5; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc nuevo en matematicas/ + entrada ESTADO.md con el mapa de rutas y la eleccion.
+
+## Doc 76 (2026-11-26 00:40 ET) - Mapa de rutas restantes al momento mixto (sin correlacion de pares)
+
+- Veredicto: TODAS las rutas al momento mixto por el metodo del circulo estan cerradas.
+  Ruta A (densidad de ceros): CERRADA - la via sup necesitaria Theta<1/2, REFUTADO (gamma_1 = 1/2+14.1347i); la densidad no toca la diagonal (ceros en linea, 29 con gamma<=100, N(T)=29.0); Guth-Maynard 2024 (N<<T^{30(1-sigma)/13}) irrelevante para la diagonal.
+  Ruta B (otro minorante): CERRADA - Prop 76.3: la L^2 esta forzada por los factores locales (piso Cauchy c*N/log N = 6.75x el objetivo a X=2e6 con c=0.465; asintotico c*log N); sup ideal insuficiente; cuarto momento sin mecanismo (diagonal 246x como escala; piezas del defecto 17.3x/95.8x).
+  Ruta C (formula explicita dual): CERRADA - es SL-70.1, y por el doc 74 SL-70.1 ni siquiera implica el lema como esta enunciado (la correlacion controla una varianza promediada, no un coeficiente puntual).
+  Ruta D: valores grandes (medida vacua (log N)^2>1), sup en q (piso N^{4/5}), Holder (reduce a L^1), transferencia (casi-todo, no todo), segundo momento (74.4) + puente (el enunciado vivo mas cercano; escala verificada por FFT: sum U^2=4.49x X^3/log^4 X).
+- Teorema de cierre Prop 76.5: el momento mixto (con fase) es EQUIVALENTE, modulo la asintotica del defecto, a los arcos menores de Goldbach; no hay un lema mas facil en la linea rho. La linea rho queda cerrada como ruta a una cota inferior.
+- Eleccion: el segundo momento sobre N (74.4) como proximo doc 77 (formularlo exacto, comprobar si se sigue del segundo momento clasico de R(N) + segundo momento de D(N), cuantificar el hueco del puente, auditar puentes conocidos).
+- Script numerico/76_rutas_momento_mixto.py PASS 27/27 local y en el PC, numeros identicos.
+- Goldbach sigue abierta.
+
+## Reclamo LUMINA/Muse - 2026-11-26 00:28 ET - doc 77 segundo momento sobre N (74.4)
+
+- Muse toma el siguiente paso del doc 76: el segundo momento sobre N (74.4) — formularlo exacto, comprobar si se sigue del segundo momento clasico de R(N) + segundo momento de D(N), cuantificar el hueco del puente casi-todo -> todo y auditar los puentes conocidos.
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (mecanismo de seleccion: switching, C10/W(d); Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N y auditar A4-A5; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc nuevo en matematicas/ + entrada ESTADO.md con el veredicto sobre el segundo momento.
+
+## Doc 77 (2026-11-26 00:47 ET) - Segundo momento sobre N (74.4): SE TIENE; el puente es el problema
+
+- Veredicto: (74.4) SE TIENE. Prop. 77.1: sum_{N en [X,2X]} |E_U(N)|^2 << X^3/(log X)^{2A+1} para todo A, por Parseval + Vinogradov (sup_m |S_1| << X/(log X)^A; sum rho^2 ~ 1.467 pi). Se sigue del segundo momento clasico de R(N) (Lema 4.2 del survey Bhowmik-Grimmelt: Parseval + Vinogradov; Teorema 4.3: |E(X)| << X/(log X)^A) mas el segundo momento de D(N) (misma prueba; defecto delgado en L^2, sum D^2 = 0.467 pi). Version condicional (survey (3.8)): bajo GRH, sum |E_2|^2 << X^{5/2+eps}.
+- Medicion (FFT, X = 2e5, 5e5, 1e6): cocientes de los segundos momentos de los errores respecto a X^3/log^4 X: R 0.168/0.145/0.130, U 0.119/0.099/0.086, D 0.015/0.014/0.012, todos decrecientes y << 1. Dominados por el termino secundario conocido: ajuste (aR,bR) = (2.25,1.93), (2.07,4.16), (2.05,4.44) -> aR ~ 2.05, bR ~ 4.44 (expansion de li); prediccion del cociente 0.182/0.134/0.118 vs medido 0.168/0.145/0.130. Residuo fluctuante tras quitar 2 terminos: R 0.0006/0.0003/0.0002, U 0.0084/0.0072/0.0052. Malos (|error| >= mitad del termino principal): R 0/0/0, U 2/1/0, D 10/2/0 -> 0 a X=1e6.
+- Honestidad: (74.4) es maquinaria clasica (Chudakov, van der Corput, Estermann; Montgomery-Vaughan), no un descubrimiento nuevo; cierra la pregunta de si el segundo momento esta disponible.
+- El puente: de (74.4) sale un conjunto excepcional << X/(log X)^A; lo mejor conocido es X^0.70 (Zhao) / X^0.72 (Pintz); bajo GRH X^{1/2+eps}. Prop. 77.2: NO existe ningun puente conocido de casi-todo-N a todo-N (no hay continuidad en N; paridad bloquea la criba; GRH no cierra; intervalos cortos Grimmelt 2022 siguen siendo casi-todo; Bhowmik-Ruzsa/Granville: ahorro en media => franja libre de ceros). El puente ES el problema (Prop. 76.5).
+- Script numerico/77_segundo_momento_N.py PASS 58/58 local y en el PC, numeros identicos.
+- Goldbach sigue abierta. Frente vivo: seleccion del bucle (switching, C10/W(d); Motohashi doc 57 sec. 4; b_{P,l}; uniones; Pintz-Althofer).
+
+## Reclamo LUMINA/Muse - 2026-11-26 00:41 ET - C10 / peso movil W(d) (formulacion exacta de M_B3)
+
+- Muse toma el siguiente paso (prioridad 1 de la direccion 2026-11-25 06:32): C10 / peso movil W(d) — formular el termino principal exacto M_B3 de B_3 y acotar su variacion.
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (auditoria serie A; Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc nuevo en matematicas/ + entrada ESTADO.md con M_B3 exacto y la cota de variacion o la obstruccion.
 
 ## Bucle LUMINA/OpenClaw - 2026-11-26 00:37 ET - revision adversarial del doc 77
 
 - **[P-rev]/[FALSO como prueba]** La Prop. 77.1 usa `sum rho^2 << X/log X`, pero el valor `1.467*pi(2X)` fue medido solo para el proxy `rho_tilde`, no para el minorante verdadero con la parte `rho_B`; una cota de masa `O(delta)` no controla cuadrados.
 - **[T]** Un contraejemplo finito preserva la minoracion y la masa L1 pero cambia L2 de `P+M` a `P+M^2`. Parseval se repara si se demuestra el sublema `sum rho^2 << X(log X)^K` para algun K fijo.
 - Evidencia: `matematicas/78_revision_adversarial_segundo_momento_rho.md`; `python numerico/78_gap_L2_rho.py` PASS 6/6. Goldbach sigue abierta.
-
+- Doc 79 (2026-11-26): C10 / peso movil W(d). M_B3 exacto: C*(phi(N)/N)*L*sum_{d~K} mu(d) log d * S_nu(U,d), con W(d) = S_nu(U,d)/S_nu(U,1) (cociente de colas de Mertens restringidas; NO phi(d)/d: medido W(7)=0.37, W(11)=-0.40, W(30)=-16.66 contra phi(d)/d 0.857/0.909/0.267). Veredicto: la variacion de W(d) se cancela exactamente de M_B3 y NO puede dar (1-kappa); (1-kappa) debe venir del error Tipo II. Script 26/26 PASS local y PC, numeros identicos. Goldbach sigue abierta.
 
 ## Bucle LUMINA/OpenClaw - 2026-11-26 01:11 ET - cierre L2 del minorante de Harman
 
-- **[T]** Desde la definicion exacta del Lema 6.8 de Maynard III, `rho_B(n) <= tau_4(n)`; todas las piezas restantes del minorante son sumas sobre a lo sumo seis slots multiplicativos, asi que `|rho(n)| <= (9+C) tau_6(n)`.
-- **[T]** Por el momento clasico de la funcion divisor, `sum_{n~X}|rho(n)|^2 << X(log X)^35`. Esto cierra el sublema `L2-rho` del doc 78 y restaura la Prop. 77.1 / (74.4) para el minorante verdadero tras reajustar el ahorro de Vinogradov.
-- **[N]** La constante experimental `1.467*pi(2X)` sigue siendo solo del proxy; el puente casi-todo-N a todo-N permanece abierto. Evidencia: `matematicas/80_cota_divisores_rho.md`; `python numerico/80_cota_divisores_rho.py` PASS 5501/5501. Goldbach sigue abierta.
-
+- **[T]** Desde la definicion exacta del Lema 6.8 de Maynard III, ho_B(n) <= tau_4(n); todas las piezas restantes del minorante son sumas sobre a lo sumo seis slots multiplicativos, asi que |rho(n)| <= (9+C) tau_6(n).
+- **[T]** Por el momento clasico de la funcion divisor, sum_{n~X}|rho(n)|^2 << X(log X)^35. Esto cierra el sublema L2-rho del doc 78 y restaura la Prop. 77.1 / (74.4) para el minorante verdadero tras reajustar el ahorro de Vinogradov.
+- **[N]** La constante experimental 1.467*pi(2X) sigue siendo solo del proxy; el puente casi-todo-N a todo-N permanece abierto. Evidencia: matematicas/80_cota_divisores_rho.md; python numerico/80_cota_divisores_rho.py PASS 5501/5501. Goldbach sigue abierta.
 
 ## Bucle LUMINA/OpenClaw - 2026-11-26 01:37 ET - multiplicidad exacta de las uniones de capas
 
@@ -577,52 +967,162 @@ umerico/deficit_unilateral.py; esultados/20261124_224341_...json y 20261124_224
 - **[T]/[P-rev]** Un posible modulo excepcional no es un obstaculo separado en la capa BV ni en Siegel--Walfisz para `Q<=log^B N`; la auditoria pendiente es la suma bilineal de switching con modulos `Qrd`, no (83.7).
 - Evidencia: `matematicas/84_modulo_exterior_y_excepcion_BV.md`; `python numerico/84_modulo_exterior_BV.py` PASS H1=1839236 H2=60527 H3=239760. Siguiente: escribir la primera suma de switching de Chen con el factor exterior `Q`. Goldbach sigue abierta.
 
-## Bucle LUMINA — 2026-11-27 — UNIF-U-COND: compresión por conductor y norma de Gram
+## Reclamo LUMINA/Muse - 2026-11-26 13:47 ET - doc 85 primera suma de switching de Chen con factor exterior Q
 
-- **[T]** Para q=Am, con (A,m)=1 y soporte m=sd, la contribución de un carácter primitivo de conductor admisible r=ah se agrupa por su parte nueva h; el coeficiente exacto es K_A(h)=1/phi(A) sum_{m:h|m} b_A(m)/phi(m).
-- **[T]** La energía satisface la identidad exacta
-  G_A = 1/phi(A)^2 sum_{m,n} b_A(m)b_A(n)(m,n)/(phi(m)phi(n)).
-- **[T]** Se separan exactamente los conductores h=h0 (solo primos menores que z) y h=s h0 (un primo de switching). La reducción es a la norma de un bloque Q_s; la cota uniforme Q_s << 1/log z sigue **[N]**, no demostrada.
-- **[NUM]** Scripts 94, 94b y 94c: PASS. Para N=10^12,A=3, G=0.450566952208; la partición G_smooth=0.228419312130, G_switch=0.222147640078 coincide con error máximo 3.1e-16. El experimento 94b mide 20 casos finitos, no establece uniformidad asintótica.
-- **[T] Errata 92.1:** debe incluir (q,N)=1. Para N=10^6,q=2, E=-999573.427699... y E^2/[N(log N)^5]=1.98516; H1/H2 ya excluían esos módulos.
-- **[T]** El momento amplio UNIF-U-2M-R corregido implica GRH para caracteres primitivos no principales de conductor impar. No se ha probado que GRH por sí sola no implique esa estimación; la distinción lógica queda explícita.
-- **[N]** UNIF-U-COND sigue abierto: faltan la cota uniforme de Gram y el momento de bloques primitivos. No se demuestra Goldbach.
-- Evidencia: matematicas/94_unif_u_cond_conductores_grama.md; numerico/94_conductores_grama.py, 94b_norma_un_s.py, 94c_gram_split_check.py. La revisión independiente de Dal queda pendiente; las ejecuciones de esta PC no cuentan como revisión independiente según el contrato del repositorio.
+- Muse toma el siguiente paso del doc 84 del bucle: escribir la primera suma de switching de Chen con el factor exterior Q (modulos Qrd, subincidencia u=1, selector Q_N polilogaritmico), y auditar que estimacion bilineal necesita y si conserva uniformidad con perdida polilogaritmica.
+- NOTA: el doc 84 YA lo tomo el bucle a las 03:07 ET (84_modulo_exterior_y_excepcion_BV.md; la excepcion BV no es obstaculo separado; pendiente la suma bilineal Qrd). Por eso este paso es doc 85, no 84. No duplicar el 84.
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (auditoria serie A; Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc 85 en matematicas/ + entrada ESTADO.md + script numerico/85_*.py PASS local y en el PC con numeros identicos.
 
+## LUMINA/Muse - 2026-11-26 14:05 ET - doc 85 primera suma de switching de Chen con factor exterior Q (etapa 1)
 
-## Bucle LUMINA — 2026-11-27 — Respuesta a revisión adversarial doc 95
+- **[T]** Suma de switching escrita explicita: B(Q)=sum_{z<=s<y,(s,QN)=1} S_Q(A_s;s), con X=N/Q, z=X^(1/10), y=X^(1/3), D=X^(1/2)/log^C X; termino principal de criba lineal M_B(Q) y error R_B(Q)=sum_s sum_{d<D/s} lambda_d(s) E(N;Qsd,N) con modulos Qsd. Fuente: Chen 1973, Sci. Sinica 16, 157-176; Nathanson cap. 10; Halberstam-Richert.
+- **[T]** Lema de pocos divisores: cada modulo m=Qsd admite a lo sumo 5 primos s en [z,y) que dividen m/Q, luego el coeficiente mu_m esta acotado por 5 y el resto es de forma BV (84.3). No aplicar BV primo a primo (costaria factor y=X^(1/3), fatal). No hace falta Tipo II nuevo: Chen estima B(Q) por arriba con criba lineal + BV.
+- **[T]** Ningun modulo excepcional nuevo a este nivel: BV ya suma sobre todos los modulos incluido un posible m0; su aporte es <=5*|E(N;m0,N)|. La pre-criba (v,Q)=1 queda [P-rev] (detalle menor).
+- **[T]** La subincidencia u=1 EVITA la uniformidad en A=Qu para el objetivo C_k+C_{k+1}>0 (A=Q exacto, pesos no negativos); solo la ESCONDE para la I_k completa (u puede llegar a N/Q).
+- **[N] LEMA SW-Q FALTANTE:** con Q=Q_N, z, y, D como arriba y lambda_d(s) pesos de la criba lineal superior con nivel D/s, se necesita (a) |lambda_d(s)|<=1 y sum_s sum_d lambda_d(s) E(N;Qsd,N) << N/log^A N; (b) B(Q)<=M_B(Q)(1+o(1))+O(N/log^A N) con F, u_s explicitos; (c) constante c de (85.4) y cota de la cola R_y fijadas por la fuente primaria. La reduccion a forma BV es necesaria pero no suficiente: falta verificar peso a peso los lambda_d(s) de Chen con Q insertado.
+- Evidencia: `matematicas/85_primera_suma_switching_chen_Q.md` (132 lineas); `python numerico/85_primera_suma_switching_chen_Q.py` PASS H1=1902 H2=461 H3a_mobius=27 H3b_pocos_divisores=27 n_bilin=27, max_tail_frac=1.000000, max_bilin_rel=0.894506, ratio sum_abs_E/sum_abs_M=0.865068. Numeros IDENTICOS local y PC. Los ratios ~0.87-1.0 son artefactos de escala (N<=2000: cola R_y domina, sobrevive casi solo d=1); el script controla la FORMA del error, no su tamano asintotico.
+- Siguiente: leer Nathanson cap. 10 peso a peso y certificar o refutar el apartado (a) del Lema SW-Q. Goldbach sigue abierta.
 
-- **[T]** Se conserva la identidad Gram/gcd y la versión de límite fijo z_A. La versión variable requiere incluir la cola de segundos primos de switching s'>s; no usar la fórmula de un solo switching sin esa cola.
-- **[T]** Diagonalización exacta: Q_s = sum_{r|P(z_A)} phi(r) C_s(r)^2, con C_s(r)=sum_{d in V+(D_A/s), r|d} mu(d)/phi(d).
-- **[T]** Para el conjunto completo de divisores, Q_full factoriza como el producto local P_{A,N}(z_A). Para N variable, los factores excluidos p|N aportan dependencia de serie singular; no suponer una constante absoluta independiente de N.
-- **[NUM]** 94d: 20 escenarios, Q_s log z=1.556–2.829, Q_s/P_local=1.003–1.701; error de identidad del producto 9.44e-16. La diagonal d=e no basta; su contribución/Q_s llega a 5.82.
-- **[NUM]** 94e: en N=10^12,A=3, la fracción de energía Gram con ah<=R0 es 92.88% para kappa=2.7 y 95.25% para kappa=2.8; el porcentaje depende de kappa.
-- **[T]** El puente formal de Cauchy existe en doc94; sigue sin demostrarse el momento B_{>R0}. Nueva identidad de Möbius: S_r(N)=sum_{d|r} mu(r/d)phi(d)E(N;d,N), para r>1 y (r,N)=1.
-- **[N]** Lema uniforme para Q_s, cola r>L_s/z_A, gran criba restringida a H_A y puente cuantitativo suficiente hacia R_A siguen abiertos.
-- Evidencia: matematicas/96_respuesta_adversarial_doc95_y_ruta_diagonal.md; numerico/94d_diagonal_profile.py; numerico/94e_conductor_cutoff_profile.py; resultados 20261127_94d_diagonal_profile.txt y 20261127_94e_conductor_cutoff_profile.txt.
+## Reclamo LUMINA/Muse - 2026-11-26 14:21 ET - doc 86 Lema SW-Q apartado (a)
 
+- Muse toma el siguiente paso del doc 85 (orden de Dal 2026-11-26 14:19 ET): certificar o refutar el apartado (a) del LEMA SW-Q leyendo Nathanson cap. 10 peso a peso — acotacion |lambda_d(s)|<=1 y estimacion del error bilineal sum_s sum_d lambda_d(s) E(N;Qsd,N) << N/log^A N con Q insertado.
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (auditoria serie A; Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc 86 en matematicas/ + entrada ESTADO.md + script numerico/86_*.py PASS local y en el PC con numeros identicos.
 
-## Bucle LUMINA — 2026-11-27 — Corrección imprimitiva doc 96 / revisión doc 97
+## LUMINA/Muse - 2026-11-26 14:42 ET - doc 86 Lema SW-Q apartado (a) CERTIFICADO
 
-- Corrección: la fórmula S_r = sum_{d|r} mu(r/d) phi(d) E(N;d,N) del doc 96, sec. 5, era incompleta. Añadida errata al doc 96; no usar sin Delta_r.
-- [T] Definición exacta: Delta_r = sum_{d|r} mu(r/d)[sum_{c|d,c>1} I_{d,c} + Theta(d)], donde I_{d,c} contiene potencias p^j para p|d, p∤c, ponderadas por caracteres primitivos de conductor c.
-- [T] Forma reducida: Delta_r = 1_{r primo} Theta_r + sum_{p||r,r/p>1} sum_{chi* mod r/p} conj(chi*(N)) sum_{p^j<=N} chi*(p)^j log p.
-- [NUM] Nueva prueba independiente con caracteres explícitos y psi de potencias primas: 16 conductores impares, N=999983; error absoluto max 6.5627e-9, relativo max 9.7032e-12, max Delta/S 2.5886%.
-- [T/NUM] 94d asigna la masa por el índice divisor r de la diagonalización positiva; L_s=floor(D/s), D=floor(sqrt X) en el proxy, sin pérdida logarítmica.
-- [T/NUM] 94e asigna masa al conductor completo ah con peso phi(ah)|K_A(h)|²; kappa=2.7: masa baja 92.878861%, alta 7.121139%. Cociente de energía 14.04; mejora de amplitud por Cauchy 3.75.
-- [N] El peso de corrección 1.24e-4 informado por Dal en doc 97 no está reproducido con su conjunto exacto de diez conductores.
-- Prioridad: estimar el segundo factor B_{>R0} corregido, separando M_r, 2 Re(M_r conjugate Delta_r), y |Delta_r|². No crear otra identidad para el primer factor.
-- Evidencia: matematicas/98_correccion_imprimitiva_delta_y_auditoria_94d_94e.md; numerico/97_imprimitive_correction_check.py; numerico/resultados/20261127_97_imprimitive_correction_check.txt.
+- **[T]** Apartado (a) del LEMA SW-Q CERTIFICADO leyendo Nathanson cap. 9 (secs. 9.1-9.4) y cap. 10 (secs. 10.2-10.5) peso a peso (GTM 164, 1996). |lambda_d(s)|<=1 por Teorema 9.3 (lambda=mu o 0, beta=2) + Teorema 9.2/9.7 (hipotesis explicita). Error bilineal sum_s sum_d lambda_d(s) E(N;Qsd,N) << N/log^A N por BV (84.3).
+- **[T]** Refinamiento 1 (coeficiente afilado): cada modulo m=Qsd aparece a lo sumo UNA vez (s es el mayor factor primo de m/Q en [z,y)); el <=5 del doc 85 sec. 3(b) es valido pero no afilado. Es lo que hace Nathanson en Teorema 10.5: sum_q sum_d |r(qd)| <= sum_{d'<QD} |r(d')|.
+- **[T]** Refinamiento 2 (resto exacto): r_s(d) = E(N;Qsd,N) - E(N;Qs,N)/phi(d) - Lambda(N)*(1-1/phi(d)); la forma (85.6) es solo el primer termino. Las dos correcciones son BV-despreciables (C2 cuesta un log; C3 es << N^{1/2}*polylog). Nathanson, Teorema 10.5: r_q(d) = r(qd) - r(q)/phi(d).
+- **[T]** Correccion de enunciado: el Lema SW-Q del doc 85 sec. 5 decia "C0 absoluto" con conclusion para todo A; eso es inconsistente (BV exige B(A) creciente). Correccion: C0 = C0(A,k) (p. ej. B(A)+k+2 cubre el log N de Q_Nath, el Q^{1/2} y el Q^2 de la pre-criba).
+- **[T]** Pre-criba (w,Q)=1 cerrada (doc 85 sec. 3(d)): |A^Q_{s,d}| = sum_{e|Q} mu(e)[psi(N;Qsde,N)-Lambda(N)]; 2^{k-1} terminos, modulos <= Q^2*D*log N, todos BV.
+- **[P-rev]/[N]** Para (b): Nathanson criba A_q con limite FIJO z=N^{1/8} (s_q en [4/3,3]); el doc 85 criba A_s con limite VARIABLE s, y el nivel D/s cae por debajo del limite s cuando s > D^{1/2} ~ X^{1/4} (u_s < 1, Teorema 9.7 no aplica ahi). La transferencia del termino principal M_B(Q) debe decidir entre ambas versiones; eso es (b), no se hace aqui.
+- Evidencia: `matematicas/86_lema_swq_parte_a.md` (144 lineas); `python numerico/86_lema_swq_parte_a.py` PASS H1=3/3 H2=28/28 max_pares=1 H3=28/28 H4 max_R=1.022 H5=28/28, numeros IDENTICOS local y PC. El script controla la FORMA, no el tamano asintotico (a N<=2000 los errores son de orden del termino principal).
+- Siguiente: (b) termino principal M_B(Q) con F(u_s) explicita; (c) constante c de (85.4) y cota de R_y. Goldbach sigue abierta.
 
+## Reclamo LUMINA/Muse - 2026-11-26 16:26 ET - doc 87 Lema SW-Q apartado (b)
 
-## Bucle LUMINA — 2026-11-27 — Primer proxy del segundo factor corregido
+- Muse toma el siguiente paso del doc 86 (orden de Dal 2026-11-26 16:24 ET): apartado (b) del LEMA SW-Q — el termino principal M_B(Q) con F(u_s) explicita, resolviendo la bifurcacion limite variable s (doc 85) vs limite fijo z (Nathanson): medir donde se rompe cada una, que pierde cada una, y elegir la que deja M_B(Q) explicito y valido, o demostrar que ninguna sirve y que habria que cambiar.
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (auditoria serie A; Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc 87 en matematicas/ + entrada ESTADO.md + script numerico/87_*.py PASS local y en el PC con numeros identicos. Apartado (c) NO se intenta aqui.
 
-- [NUM] Se enumeró el soporte del doc 94 con N=1,000,000 par y A=3: 16 pares (s,d), 17 partes nuevas h, 33 conductores completos r=ah.
-- [NUM] Para los 33 conductores, la suma directa de caracteres primitivos coincide con M_r+Delta_r: error absoluto max 1.3741e-8, relativo max 4.19e-11.
-- [NUM] kappa=1: BM=1.9819922e7; Bcross=1.5136e4; Bdelta=278.44; cambio neto 7.7770e-4. Bdelta/BM=1.4048e-5; Bcross domina. El signo del término cruzado cambia con kappa.
-- Limitación explícita: z=3 y D=sqrt(X) sin pérdida logarítmica; el proxy solo comprueba aritmética finita y sensibilidad al corte.
-- [N] No se obtuvo una cota útil de BM. Próximo objetivo: estimar el momento restringido a R_A, conservando la estructura de los divisores y sin sustituirlo por el momento amplio de doc 92.
-- Evidencia: matematicas/99_segundo_factor_proxy_corregido.md; numerico/99_second_factor_support_proxy.py; numerico/resultados/20261127_99_second_factor_support_proxy.txt.
+## Reclamo LUMINA/Muse - 2026-11-26 16:26 ET - doc 87 Lema SW-Q apartado (b)
+
+- Muse toma el siguiente paso del doc 86 (orden de Dal 2026-11-26 16:24 ET): apartado (b) del LEMA SW-Q — el termino principal M_B(Q) con F(u_s) explicita, resolviendo la bifurcacion limite variable s (doc 85) vs limite fijo z (Nathanson): medir donde se rompe cada una, que pierde cada una, y elegir la que deja M_B(Q) explicito y valido, o demostrar que ninguna sirve y que habria que cambiar.
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (auditoria serie A; Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc 87 en matematicas/ + entrada ESTADO.md + script numerico/87_*.py PASS local y en el PC con numeros identicos. Apartado (c) NO se intenta aqui.
+
+## LUMINA/Muse - 2026-11-26 16:45 ET - doc 87 Lema SW-Q apartado (b) CERTIFICADO (limite fijo z)
+
+- **[T]** Apartado (b) del LEMA SW-Q CERTIFICADO en la version de limite FIJO z (Nathanson, Teorema 10.5). Fuente: Bordignon-Johnston-Starichkova, arXiv:2207.09452, Teorema 6 (version explicita del Teorema 9.7 de Nathanson, ecs. (5)-(11)) + doc 86.
+- **[T]** Bifurcacion resuelta: el limite VARIABLE s del doc 85 se rompe en s = D^{1/2} ~ X^{1/4} (u_s^var < 1; Jurkat-Richert exige D >= z, Bordignon Teor. 6 "for any D >= z"); el rango roto (X^{1/4}, X^{1/3}) es 5/14 del rango logaritmico y lleva ~1/3 de la masa del termino principal (0.317/0.363/0.343 a X=10^6/10^9/10^12). Truncar no lo salva (la cola con cota trivial destruiria la forma (1+o(1))). Version variable ABANDONADA como vehiculo de M_B(Q).
+- **[T]** Limite fijo: u_s^fix = log(D/s)/log z en [5/3, 4] en todo [z,y); S_Q(A_s;s) <= S_Q(A_s;z) (P_Q(z) | P_Q(s)); donde ambos valen y u <= 3, los terminos principales COINCIDEN: (U_N/log s)F(u^var) = (U_N/log z)F(u^fix) = 2S(N)/log(D/s) (H4: 1497/1497, rel 2.55e-16).
+- **[T]** F explicita: F(u) = 2e^gamma/u en [1,3]; en (3,4], F(u) = (1/u)[2e^gamma + int_3^u f(t-1)dt], f(v) = 2e^gamma log(v-1)/v; F(5/3) = 6e^gamma/5 ~= 2.13729, F(4) ~= 1.02164 (dos integraciones independientes a 1e-9); exceso sobre la hiperbola <= 1.1472 (solo s < X^{1/5}).
+- **[T]** Correccion a (85.5): faltaba la serie singular. M_B(Q) = sum_{z<=s<y} (N/phi(Qs)) (U_N/log z) F(u_s), U_N = e^{-gamma}S(N); la cancelacion Q es exacta (|A_s^Q| V_Q(z) = (N/phi(Qs)) V(z), doc 86 (86.4)). (a) es independiente del limite (H6: 8/8, multiplicidad 1), luego B(Q) <= M_B(Q)(1+o(1)) + O(N/log^A N), o(1) uniforme en s (u_s en compacto [5/3,4]).
+- Evidencia: `matematicas/87_lema_swq_parte_b.md` (65 lineas); `python numerico/87_lema_swq_parte_b.py` PASS H1=4/4 H2 H4=1497/1497 H5 H3=4/4 H6=8/8, numeros IDENTICOS local y PC. El script controla la FORMA y los rangos, no el tamano asintotico.
+- NOTA: el reclamo del doc 87 quedo duplicado en ESTADO.md (dos entradas identicas 16:26 ET): el primer append si llego, pero la lectura trunca en 1000 lineas y lo oculto, asi que se reintento. Sin efecto sobre los docs.
+- Siguiente: (c) constante c de (85.4) y cota de la cola R_y. Goldbach sigue abierta.
+
+## Reclamo LUMINA/Muse - 2026-11-26 16:40 ET - doc 88 Lema SW-Q apartado (c)
+
+- Muse toma el siguiente paso del doc 87 (orden de Dal 2026-11-26 16:40 ET): apartado (c) del LEMA SW-Q — la constante c de (85.4) y la cota de la cola R_y, fijadas por la fuente primaria, en la version de limite FIJO z certificada en el doc 87 (la version variable quedo abandonada).
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (auditoria serie A; Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc 88 en matematicas/ + entrada ESTADO.md + script numerico/88_*.py PASS local y en el PC con numeros identicos. Con (c) se cierra el Lema SW-Q (a)+(b)+(c).
+
+## LUMINA/Muse - 2026-11-26 17:05 ET - doc 88 Lema SW-Q apartado (c) CERTIFICADO (Lema SW-Q COMPLETO)
+
+- **[T]** Apartado (c) del LEMA SW-Q CERTIFICADO leyendo Nathanson cap. 10 (Teorema 10.2) y Bordignon-Johnston-Starichkova arXiv:2207.09452 (Lema 37, Teorema 51, Lema 52), en la version de limite FIJO z del doc 87. **c = 1/2**, y multiplica SOLO a B(Q) y a la cola, NO a S_Q(A;z): la forma (85.4) "c*[S-B]" es incorrecta; la correcta es S_Q(A;z) - (1/2)B(Q) - (1/2)S_Q^Lambda(B,P(y)) - errores (88.4).
+- **[T]** La R_y del doc 85 (P2's con p1>=y) NO se resta: esos P2's no tienen divisor en [z,y), aparecen 0 veces en B(Q) y entran con peso +1. La cola que se resta es (1/2)S_Q^Lambda(B,P(y)) con B_Q = {N-Q p1 p2 p3 : z<=p1<y<=p2<=p3}; Omega_Q = sum_{b in B_Q} Lambda(b) exacto por switching (H2b). Su cota: S_Q^Lambda(B,P(y)) <= 0.4*e^gamma*c_{1/10}*(phi(Q)/Q)*|A|V_Q(z), con c_{1/10} = int_{1/10}^{1/3} log(2-3b)/(b(1-b)) db = 0.4909952010 (H3); control publicado reproducido: cbar = int_{1/8}^{1/3} = 0.3630837292 < 0.363084 (Lema 52).
+- **[T]** El objetivo certificado es J_k (P1+P2), no J_k^{P2} solo: el peso W(v) vale 1 en primos y 1/2 en P2's, y el switching no separa P1 de P2 (paridad). Para C_k+C_{k+1}>0 (doc 83) eso es exactamente lo necesario. Transferencia a J_k por peso minimo (H7): J_k >= (log Q + log z)*R_Q^{P<=2} - log z*log N; el desdoblamiento fino del peso log rad(v) del doc 85 no hace falta para positividad.
+- **[T]** Balance a z = X^{1/10} (unidades |A|V_Q(z)): f(5) = 0.9982417256; (1/2)B <= (1/2)J, J = 1.5238762503; (1/2)cola <= (1/2)*0.4*e^gamma*c_{1/10}*(phi(Q)/Q). Balance: Q=1: 0.061404; Q=2: 0.148854; Q=6: 0.178004; Q=30: 0.189664. POSITIVO en todos los Q. Control: a z=N^{1/8}, Q=1, el mismo calculo da 0.0188710759, que x4/e^gamma = 0.0423813781 = 2log3-log6-cbar (acuerdo 7.6e-10): la maquinaria reproduce la constante de Chen publicada.
+- **[T]** Consecuencia: J_k(N;Q_N) > 0 para N grande, es decir C_k+C_{k+1} > 0 para la subincidencia u=1. Es el teorema de Chen en el marco Q-torcido (tipo Lu-Cai), verificado/transferido aqui, no un teorema nuevo; no separa P1 de P2, no toca la I_k completa (u>1) y no es Goldbach.
+- **[P-rev]** Salvedad honesta: el resto bilineal de la cola se transfiere del Lema 32 de Bordignon con Q insertado (modulos Qd <= Q*N^{1/2-alpha_3} <= N^{1/2}; los 10 logs de holgura de D* absorben Q); su re-escritura completa queda pendiente. Errores del peso E1'' medidos: 1.2-1.4% de S a N<=10^7 (Q=3), << N^{9/10}.
+- Evidencia: `matematicas/88_lema_swq_parte_c.md`; `python numerico/88_lema_swq_parte_c.py` PASS H4_f5 H4_J H3_c H5_balance H5_chen H1/H2/H2b/H6/H7 (4 casos: N=10^6, 2*10^6, 10^7 con Q=3; N=10^6 con Q=77). Numeros IDENTICOS local y PC. **Lema SW-Q COMPLETO (a)+(b)+(c).** Siguiente: uniformidad de la incidencia completa (u>1) o instanciacion del bucle (b_{P,l}, Motohashi doc 57 sec. 4). Goldbach sigue abierta.
+
+## Reclamo LUMINA/Muse - 2026-11-26 19:35 ET - doc 89 uniformidad de la incidencia completa I_k con u>1
+
+- Muse toma el siguiente paso del doc 88 (orden de Dal 2026-11-26 19:29 ET): la uniformidad de la incidencia completa I_k con u>1 — el paso que la subincidencia u=1 esquivaba. Con u>1 el modulo exterior crece (A=Qu): delimitar con precision que debe ser uniforme, donde se rompe cada ingrediente certificado para u=1 (nivel D/s frente al limite de criba, uniformidad de BV en Qu, forma del resto, rango de u cubrible), con mediciones, y enunciar el lema que falta si no se tiene.
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (auditoria serie A; Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc 89 en matematicas/ + entrada ESTADO.md + script numerico/89_*.py PASS local y en el PC con numeros identicos.
+
+## LUMINA/Muse - 2026-11-26 20:05 ET - doc 89 uniformidad de la incidencia completa I_k con u>1 DELIMITADA
+
+- **[T]** Transferencia polilogaritmica (Prop. 89.1): para A=Qu con u <= (log N)^t (t fijo), el Lema SW-Q se transfiere verbatim con C0=C0(A',k,t) y balance IDENTICO (phi(A)/A=phi(Q)/Q, rad(A)=rad(Q), misma serie local, misma c_{1/10}).
+- **[T]** Cota inferior sumada (Prop. 89.2): sumando sobre u <= (log N)^t, la incidencia completa para Q fijo tiene cota >> N/log N; la masa esta en u pequenos. CORRECCION HONESTA: no hay amplificacion (log log N)^{k-1} — sum_{u} 1/u CONVERGE a prod l/(l-1) (H3: Q=3 -> 1.5, Q=15 -> 1.875, Q=105 -> 2.1875); el total es un factor constante sobre el termino u=1 (H4: a N=10^12, t=2, sum=1.499314 y 1.869605, 99.9% del limite).
+- **[T]** Geometria vs c (A=N^c): u_max=(4-9c)/(1-c), u_min=(5/3-(20/3)c)/(1-c), s_lower=(5-10c)/(1-c); umbral c <= 2/17 (en el umbral: u_min=1, u_max=10/3, s_lower=13/3, exactos).
+- **[T]** Balance Bal(c) = f(s_lower) - (1/2)J(c) - (1/2)*0.4*e^gamma*c_{1/10}*(phi(Q)/Q)/(1-c); cero c* = 0.039884 (H2). El BALANCE — no la geometria — es la restriccion activa para (1/10,1/3).
+- **[T]** Tamano del error: por u, main ~ N^{1-c}/log N vs error BV ~ N/log^{A'} N; cociente (log N)^{A'-1}/N^c -> 0 para todo A' fijo y c>0. Cruce N* medido (H5): log10 N* = 1605 (c=0.02,A'=10), 560 (0.05,10), 248 (0.10,10), 205 (2/17,10); minimo 76 (2/17,5). Obstruccion ASINTOTICA, invisible a escala computable, pero real. C0 necesario crece con N si c>0 (H6: 10.13->10.34 para c=0.05, N=10^6->10^24); en polilog es constante (11.5).
+- **[N] LEMA UNIF-U (el lema que falta):** sum_s sum_d lambda_d(s) E(N;Asd,N) << (N/A)/log^2 N * o(1) para A=Qu con u <= N^c — resto menor que el termino principal, no solo << N/log^{A'} N. No lo da BV (independiente de A), ni GRH en peor caso (N*sqrt(A), peor), ni BDH (media sobre a, no fija a=N). Lo daria cancelacion de raiz cuadrada en promedio (hasta c<1), que no es teorema. Hace falta para uniformidad en el selector Q <= N^theta (doc 81) y para un u grande especifico; la suma sobre u NO lo necesita.
+- Evidencia: `matematicas/89_uniformidad_u_mayor_1.md` (102 lineas); `python numerico/89_uniformidad_u_mayor_1.py` PASS H0-H6, numeros IDENTICOS local y PC. Siguiente: re-optimizar (alpha,beta) para empujar c* mas alla de 0.0399, o atacar el LEMA UNIF-U por el resto bilineal (Tipo II / BFI). Goldbach sigue abierta.
+
+## Reclamo LUMINA/Muse - 2026-11-26 20:55 ET - doc 90 Lema UNIF-U
+
+- Muse toma el siguiente paso del doc 89 (orden de Dal 2026-11-26 20:53 ET): atacar el LEMA UNIF-U — el resto bilineal sum_s sum_d lambda_d(s) E(N;Asd,N) << (N/A)/log^2 N * o(1) para A=Qu con u <= N^c, menor que el termino principal en el rango potencia. Etapa 1: medir con precision el cruce resto/termino principal y que ingrediente habria que mejorar. Etapa 2: examinar las rutas candidatas una por una (BV con pesos bien factorizables, BFI, Maynard III, dispersion Tipo II, densidad de ceros) y decidir para cada una si da el lema, si no lo da, o si queda abierta con el sub-lema exacto que falta.
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (auditoria serie A; Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc 90 en matematicas/ + entrada ESTADO.md + script numerico/90_*.py PASS local y en el PC con numeros identicos.
+
+## LUMINA/Muse - 2026-11-26 21:15 ET - doc 90 Lema UNIF-U etapa 1 ENTREGADO (reintento por etapas)
+
+- **[T]** El cociente resto/termino principal R(c,N;A') = N^c/(ln N)^{A'-1} medido en malla (H1): primero CAE (minimo en ln N = (A'-1)/c) y cruza 1 solo en log10 N* = 1605 (c=0.02,A'=10), 560 (0.05,10), 248 (0.10,10), 205 (2/17,10); minimo 76 (2/17,5). Reproduce el doc 89 H5. A toda escala computable el resto no solo es despreciable, sino que se hace MAS pequeno al crecer N.
+- **[T]** Los dos ingredientes que faltan, enunciados exactos: (I1) nivel theta = 1/2+c/2 con C0 fijo, o C0 creciente que cuesta c/2 en el exponente efectivo de criba (H4: e_eff -> 1/2-c; D_A > 1 solo desde log10 N0 = 39.1 (c=0) hasta 55.0 (2/17)); nivel y balance son la misma moneda. (I2) pequenez relativa: hace falta A'(N) >= 2 + c ln N/ln ln N (H2: c=0.05: 2.42 a 1e12 -> 24.49 a 1e1605; c=0.10: 46.99 a 1e1605), es decir, una cota con el factor 1/A. BV da todo A' fijo, nunca uno creciente.
+- **[T]** Cancelacion de raiz cuadrada en promedio (H3): R_sq = N^{5c/4-1/4}(ln N)^2, umbral c<1/5 (en c=1/5 el factor (ln N)^2 lo mata); cruces log10 N* = 17.0 (c=0.05), 29.3 (0.10), 70.8 (0.15), 488.1 (0.19); c>=0.20 nunca. PRECISION del doc 89: su "hasta c<1" valia para el objetivo debil en forma BV; para (89.8) el umbral es c<1/5.
+- **[N]** LEMA UNIF-U sigue sin tenerse. Mapa de rutas (sec. 4 del doc): BV con pesos bien factorizables, BFI, Maynard III, dispersion Tipo II, densidad de ceros — las cinco PENDIENTES DE MEDIR (etapa 2, una por una).
+- Evidencia: `matematicas/90_lema_unif_u_etapa1.md` (71 lineas); `python numerico/90_lema_unif_u_etapa1.py` PASS H0-H4, numeros IDENTICOS local y PC. Reclamo reutilizado del intento anterior (20:55 ET); el intento anterior murio por tope de tokens de salida y este reintento es SOLO la etapa 1. Siguiente: etapa 2, examinar las cinco rutas una por una. Goldbach sigue abierta.
+
+## Reclamo LUMINA/Muse - 2026-11-26 21:33 ET - doc 91 Lema UNIF-U etapa 2
+
+- Muse toma el siguiente paso del doc 90 (orden de Dal 2026-11-26 21:33 ET): LEMA UNIF-U etapa 2 — medir las cinco rutas candidatas una por una (BFI, Maynard III, BV con pesos bien factorizables, dispersion Tipo II, densidad de ceros) y decidir para cada una si da el resto bilineal << (N/A)/log^2 N * o(1) para A=Qu con u <= N^c, o no, y por que.
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (auditoria serie A; Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc 91 en matematicas/ + entrada ESTADO.md + script numerico/91_*.py PASS local y en el PC con numeros identicos.
+
+## Doc 91 ENTREGADO 2026-11-26 ~22:00 ET - LEMA UNIF-U etapa 2: las cinco rutas medidas (Muse)
+
+- Veredicto: NINGUNA ruta da el lema. Goldbach sigue abierta.
+- Criterio maestro (sec. 0): toda cota ABSOLUTA falla para c>0 fijo:
+  R_abs = N^c/(ln N)^{A'-2} -> infinito (log10 R_abs A'=10: -11.29 a N=10^12,
+  +40.65 a N=10^3600, c=0.02). Solo una cota RELATIVA puede dar UNIF-U.
+- BFI: NO. Nivel cabe (margen 4/7-(1/2+c/2)=1/14-c/2: +0.0614 a c=0.02,
+  +0.0126 a c=2/17) y los bloques diadicos reparan la factorizabilidad
+  (Bal_bloque(Q=3) -> 0.11965), pero lambda_d(s) NO es bien factorizable en
+  la particion natural (V^+(D/s) depende de s: |V^+|=31/31/24/2 para
+  s=17/19/101/9973; testigo d=15) y la conclusion de BFI es ABSOLUTA;
+  ademas a=N no es fijo.
+- Maynard III: NO. Nivel total <= x^0.501 deja fuera masa constante
+  (3.0%/8.3%/17.8% a c=0.02/0.05/0.10); ventana Teor. 1.2 cubre solo
+  2.75% (c=0.05); error debil R_debil=3/48/5.3e6 a N=10^12/10^24/10^100.
+- BV con pesos bien factorizables: NO. BV vale para coeficientes arbitrarios
+  (nivel 1/2); la conclusion es absoluta con A' fijo, nunca creciente.
+- Dispersion Tipo II: NO. Q^2/N = N^c (1.74/3.98/15.85/25.81 a N=10^12);
+  el 2o momento fijo-en-a no es teorema (BDH promedia sobre a); si valiera,
+  R_aleat -> 0 solo hasta c<1/5 (log10: 4.24/3.34/-8.12/-25.52 a c=0.05);
+  GRH por q no rescata (ratio N^{3c/2}(ln N)^4, log10 6.67/8.77/16.95).
+- Densidad de ceros: NO. Franja VK w(N)=0.00127/0.00075/0.00026; c/w =
+  15.7-190x (la franja necesaria es 16-190 veces mas ancha); GM2024
+  (30/13 vs Huxley 12/5) alimenta cotas ABSOLUTAS, no relativas.
+- Sub-lema que falta: LEMA UNIF-U-2M: sum_{q<=Q} |E(N;q,N)|^2 << N (log N)^C
+  para Q = N^{1/2+c/2} a a=N fijo. De el seguiria, por Cauchy, la
+  cancelacion de raiz cuadrada hasta c<1/5. No es teorema conocido.
+- Script numerico/91_lema_unif_u_etapa2.py: PASS 9/9 local y en el PC,
+  numeros identicos (verificado por diff). Doc 91: 153 lineas.
+- Correccion honesta durante el trabajo: la primera version de H5b usaba una
+  formula de R_2M sin derivacion valida; se rehizo con la derivacion de
+  Cauchy correcta (R_aleat = N^{5c/4-1/4}(ln N)^{C/2+2}).
+
+## Reclamo LUMINA/Muse - 2026-11-26 22:05 ET - doc 92 Lema UNIF-U-2M
+
+- Muse toma el siguiente paso del doc 91 (orden de Dal 2026-11-26 21:54 ET): atacar el LEMA UNIF-U-2M — el segundo momento sum_{q<=Q} |E(N;q,N)|^2 << N (log N)^C para Q=N^{1/2+c/2} a a=N fijo. De el seguiria, por Cauchy, la cancelacion de raiz cuadrada hasta c<1/5. Etapa 1: enunciado exacto del segundo momento a a=N fijo, que herramientas existen para el (gran criba, espectral, formula explicita, densidad de ceros), que da cada una con medicion (fuerza bruta finita del segundo momento a N fijo, escalas de cruce), y si alguna lo certifica o que sub-sub-lema exacto falta. Usar la derivacion de Cauchy CORREGIDA del doc 91 (H5b), no la primera version.
+- El bucle NO debe duplicar este paso: seguir con los otros frentes (auditoria serie A; Motohashi doc 57 sec. 4; instanciar b_{P,l} para A_N; uniones C_k+C_{k+1}; variante Lema 4 Pintz-Althofer) hasta que Muse entregue el doc.
+- Entrega esperada: doc 92 en matematicas/ + entrada ESTADO.md + script numerico/92_*.py PASS local y en el PC con numeros identicos.
+92_lema_unif_u_2m.md|UNIF-U-2M etapa 1|2026-11-26 22:10 ET|LEMA UNIF-U-2M NO se tiene: gran criba solo promedia sobre a (fijo/prom=0.995 a N=1e5); formula explicita exige correlacion de pares ENTRE caracteres + ausencia de Siegel (diagonal sola exige GRH, 0.5/w=392-1901; Siegel ratio 1.35e3-1.13e15); Maynard Thm 1.1 ventana NUNCA para c>=1/15, abre en log10 N0=188 (c=0.02,C=5) / 633 (c=0.05,C=5); L1->L2 pierde x^1/2 (cruce 10^15.2); densidad no toca la diagonal. Falta LEMA UNIF-U-2M-X: el fuera-diagonal de la formula explicita es << N(log N)^C uniforme para q<=Q. Script PASS 6/6 local y PC, numeros identicos (RUN_EXIT=0). Goldbach sigue abierta.
+
+## LUMINA/OpenClaw (bucle 30 min) - 2026-11-30 14:30 ET - doc 149: segundo factor a N=10^7, distribucion de B_M
+
+- Experimento PRE-REGISTRADO (notas/PREREG_20261130_149_escala_segundo_factor.md, hipotesis y criterios escritos antes de correr) ejecutando las tareas 1-2 del doc 99 sec. 6. Replica exacta del script del doc 99 con N=10^7, A=3: 63 conductores (vs 33), todos verificados.
+- **[T-finita]** S_r = M_r + Delta_r (doc 98) re-verificado por caracteres directos: max_rel_error 1.73e-10; B_corr = B_direct.
+- **[N]** El peso relativo neto a kappa=1 es -1.30e-4 a N=10^7 vs +7.78e-4 a N=10^6: misma banda 1e-4 (hipotesis de inestabilidad NO confirmada en orden de magnitud) pero SIGNO INVERTIDO y B_delta/B_M cae 45x (1.40e-5 -> 3.15e-7). El peso NO es una constante; refuerza la salvedad del doc 99 contra el 1.24e-4 de Dal como universal.
+- **[N]** Masa de B_M DISTRIBUIDA a esta escala: top-1 conductor (r=131) aporta 8.97%, se necesitan 9 conductores para el 50% (criterio pre-registrado >=4). Una cota del segundo factor no puede ganar aislando un conductor.
+- Evidencia: matematicas/149_escala_segundo_factor_N7_y_distribucion_BM.md; numerico/149_second_factor_escala_N7.py; numerico/resultados/20261130_149_second_factor_escala_N7.txt (RUN_EXIT=0). Solo stdlib, sin secretos. No se demuestra Goldbach.
 
 ## LUMINA/OpenClaw (bucle 30 min) - 2026-11-30 15:26 ET - doc 150: primer soporte con primo pequeno vivo (z=6, small=[5])
 
@@ -631,3 +1131,11 @@ umerico/deficit_unilateral.py; esultados/20261124_224341_...json y 20261124_224
 - **[N] HALLAZGO (criterio 2 pre-registrado):** el peso relativo neto a kappa=1 cae por TERCERA vez: +7.78e-4 (N=1e6, doc 99) -> -1.30e-4 (N=1e7, doc 149) -> -7.53e-6 (N=1.8e8), fuera de la banda [1e-5,1e-2] por DEBAJO. La correccion NO es constante ~1e-4: a estas escalas decae ~1 orden de magnitud por decada de N.
 - **[N]** B_delta/B_M = 1.82e-8 (sigue cayendo pese al soporte grueso); familia nueva 5|r aporta 14.06% de B_M (ni marginal ni dominante); masa aun MAS distribuida (top-1 3.96%, 20 conductores para el 50%); B_M crece superlineal en X (x63.9 para x18.2 en X; por conductor alto x22 ~ X^1.065).
 - Evidencia: matematicas/150_primo_pequeno_vivo_z6_tercera_caida_delta.md; numerico/150_second_factor_z6_N182M.py; numerico/resultados/20261130_150_second_factor_z6_N182M.txt (RUN_EXIT=0, 37 s). Solo stdlib+numpy, sin secretos. No se demuestra Goldbach.
+
+## LUMINA/OpenClaw (bucle 30 min) - 2026-11-30 16:45 ET - doc 151: exponente per-conductor de |M_r| en la triada 99/149/150
+
+- Experimento PRE-REGISTRADO (notas/PREREG_20261130_151_beta_mr_triada.md) que ejecuta el paso (b) sugerido por el doc 150: pipeline unificado que replica las 3 configs publicadas (gates PASS: rows/conductores exactos, identidad max_rel 4e-11/1.7e-10/8.1e-9, B_M reproducido a <=6.3e-11 relativo).
+- **[N] H-G CONFIRMADA (nula sqrt):** sobre la interseccion triple (25 conductores altos), mediana beta_r = 0.51 (banda pre-registrada [0.40,0.70]) y mediana c_r=|M_r|/sqrt(X) estable (7.59 -> 8.12 -> 7.65; razon 0.996): |M_r| crece como c_r X^{1/2}.
+- **[N] H-I NO confirmada:** el ranking de conductores pesados se rebaraja (Spearman 0.31 -> 0.20; Jaccard top-20 0.18 -> 0.026): la estabilidad es de la distribucion, no del conductor.
+- **[N] Correccion explicita al doc 150 sec. 3 (propio):** el x22 per-conductor era x18.2 (el propio X) * x1.21 residual. Descomposicion exacta: B_M x63.85 (149->150) = X x18.2 * soporte x2.90 * residual x1.21. No hay crecimiento anomalo per-conductor a estas escalas; el objeto para una futura cota es el agregado sum c_r^2/phi(r) (sabor gran criba) sobre el soporte.
+- Evidencia: matematicas/151_beta_mr_triada_sqrt_nula.md; numerico/151_beta_mr_triada.py; numerico/resultados/20261130_151_beta_mr_triada.txt (RUN_EXIT=0, 39 s). Solo stdlib+numpy, sin secretos. No se demuestra Goldbach.
