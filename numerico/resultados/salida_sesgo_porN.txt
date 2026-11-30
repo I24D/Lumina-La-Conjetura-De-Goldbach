@@ -1,0 +1,37 @@
+== N a N: factores de los primos q <= 100 que no dividen N ==
+Lambda: M0 = sum mu(n) Lambda(N-n); W_R = c_R sum_{(n,R)=1} mu(n); W_pc = c_R sum_{(n,R)=1} mu(n) prod_{q no en R} g_q(n); W_z = sum mu(n) prod_{q<=100} beta_q(N,n).
+g_q(n) = q/(q-1) [(q-2)/(q-1) + 1[q|n]/(q-1)] (parte de caracter principal de beta_q). Res_R, Res_pc: residuos en s = 0 de c_R N^s/(s zeta(s)) prod_R (1-q^-s)^-1 [prod h_q(s)].
+C-tipo (modo D): mismos pesos / log(N-n), indicador exacto de primo si N-n < 10^4; C = sum_{p<N} mu(N-p).
+esp    210210 w=6 | M0   -10938.6 W_R   -12111.1 W_pc   -10726.3 W_z   -12591.7 | Res_R   -11921.9 Res_pc   -10536.1 | C   -950 P_R  -1057.2 P_pc   -941.5 P_z  -1099.3
+esp    510510 w=7 | M0   -21196.9 W_R   -24567.2 W_pc   -22298.3 W_z   -22590.3 | Res_R   -24593.0 Res_pc   -22328.7 | C  -1679 P_R  -1931.9 P_pc  -1752.0 P_z  -1786.4
+esp    990990 w=6 | M0   -16906.6 W_R   -21266.0 W_pc   -18169.4 W_z   -18459.5 | Res_R   -21742.4 Res_pc   -18649.4 | C  -1267 P_R  -1578.4 P_pc  -1344.0 P_z  -1369.4
+esp   1000230 w=6 | M0    -7213.7 W_R   -13612.3 W_pc   -10728.8 W_z    -8402.8 | Res_R   -13976.9 Res_pc   -11087.7 | C   -524 P_R  -1021.3 P_pc   -802.8 P_z   -630.1
+esp   1021020 w=7 | M0   -30423.9 W_R   -32732.2 W_pc   -29443.3 W_z   -30893.3 | Res_R   -32692.5 Res_pc   -29403.5 | C  -2310 P_R  -2460.8 P_pc  -2212.3 P_z  -2321.3
+esp   2102100 w=6 | M0   -19721.5 W_R   -28523.3 W_pc   -24109.3 W_z   -23271.8 | Res_R   -28479.9 Res_pc   -24070.9 | C  -1402 P_R  -2035.8 P_pc  -1719.9 P_z  -1647.7
+esp   2552550 w=7 | M0   -46061.3 W_R   -46303.7 W_pc   -41077.4 W_z   -44490.7 | Res_R   -46772.8 Res_pc   -41539.2 | C  -3237 P_R  -3237.8 P_pc  -2867.7 P_z  -3146.1
+esp   3003000 w=6 | M0   -26695.3 W_R   -32256.2 W_pc   -27073.0 W_z   -27452.4 | Res_R   -32230.0 Res_pc   -27049.1 | C  -1800 P_R  -2198.7 P_pc  -1836.8 P_z  -1872.2
+esp   4620000 w=5 | M0   -16506.2 W_R   -20559.0 W_pc   -15258.6 W_z   -10455.7 | Res_R   -20838.1 Res_pc   -15567.9 | C  -1133 P_R  -1406.4 P_pc  -1047.0 P_z   -714.7
+esp   6306300 w=6 | M0   -33398.9 W_R   -41765.7 W_pc   -34609.4 W_z   -38207.3 | Res_R   -41344.9 Res_pc   -34190.3 | C  -2224 P_R  -2812.7 P_pc  -2338.9 P_z  -2544.7
+esp   6636630 w=7 | M0   -60876.7 W_R   -65830.1 W_pc   -57580.1 W_z   -62268.7 | Res_R   -66622.0 Res_pc   -58383.8 | C  -4024 P_R  -4326.6 P_pc  -3779.3 P_z  -4102.5
+esp   9240000 w=5 | M0   -25093.0 W_R   -25819.1 W_pc   -18963.6 W_z   -26820.8 | Res_R   -25470.7 Res_pc   -18623.4 | C  -1625 P_R  -1661.1 P_pc  -1218.6 P_z  -1725.7
+esp   9699690 w=8 | M0   -97656.1 W_R  -114609.6 W_pc  -104180.2 W_z  -100343.0 | Res_R  -114208.2 Res_pc  -103770.4 | C  -6285 P_R  -7388.6 P_pc  -6713.0 P_z  -6467.0
+esp   9999990 w=7 | M0   -51663.1 W_R   -63941.3 W_pc   -53757.9 W_z   -52768.8 | Res_R   -65627.1 Res_pc   -55465.0 | C  -3219 P_R  -4057.5 P_pc  -3400.5 P_z  -3268.6
+esp  15015000 w=6 | M0   -42450.0 W_R   -53438.8 W_pc   -43192.9 W_z   -45745.7 | Res_R   -54602.9 Res_pc   -44373.7 | C  -2557 P_R  -3266.9 P_pc  -2624.2 P_z  -2778.9
+esp  15315300 w=7 | M0   -75670.4 W_R   -88912.7 W_pc   -76919.0 W_z   -82664.8 | Res_R   -89458.9 Res_pc   -77477.6 | C  -4677 P_R  -5539.9 P_pc  -4787.0 P_z  -5190.0
+esp  16170000 w=5 | M0   -17885.5 W_R   -29288.9 W_pc   -20941.7 W_z   -17636.7 | Res_R   -29777.7 Res_pc   -21393.9 | C  -1033 P_R  -1806.3 P_pc  -1288.7 P_z  -1023.3
+esp  19399380 w=8 | M0  -116846.4 W_R  -148283.3 W_pc  -133784.9 W_z  -132067.5 | Res_R  -148158.0 Res_pc  -133678.4 | C  -7168 P_R  -9124.3 P_pc  -8225.9 P_z  -8171.0
+gen   1271976 w=3 | M0    -3820.5 W_R    -1080.0 W_pc     -311.6 W_z    -1014.0 | Res_R     -699.2 Res_pc      +57.7 | C   -273 P_R    -72.0 P_pc    -14.9 P_z    -77.0
+gen   1348426 w=3 | M0    +1691.1 W_R      -77.5 W_pc     +135.8 W_z     -872.7 | Res_R     -174.5 Res_pc      +56.7 | C   +151 P_R     +4.0 P_pc    +21.4 P_z    -67.2
+gen   4994882 w=3 | M0    -1958.8 W_R     -975.5 W_pc     -677.8 W_z    -9699.4 | Res_R     -185.9 Res_pc      +33.7 | C   -174 P_R    -54.6 P_pc    -40.4 P_z   -691.4
+gen   5305156 w=3 | M0    +5437.4 W_R    -1466.3 W_pc    -1227.5 W_z    -4513.1 | Res_R     -274.1 Res_pc      +70.7 | C   +398 P_R   -108.8 P_pc    -92.5 P_z   -316.0
+gen   5379928 w=3 | M0    +8825.4 W_R    -1319.5 W_pc    -1164.4 W_z    +3873.1 | Res_R     -184.8 Res_pc      +35.8 | C   +632 P_R    -56.9 P_pc    -52.3 P_z   +297.2
+gen   5466514 w=2 | M0    -1039.6 W_R     -982.0 W_pc     -890.2 W_z    -1462.8 | Res_R      -85.7 Res_pc      -28.5 | C    -53 P_R    -90.7 P_pc    -87.1 P_z    -97.6
+
+Cocientes (especiales): media [min, max]
+  Res_pc/Res_R  = 0.842 [0.718, 0.909]   <- factor de caracter principal (formula)
+  W_pc/W_R      = 0.840 [0.715, 0.909]   <- lo mismo, medido en el modelo
+  W_z/W_pc      = 1.016 [0.685, 1.414]   <- caracteres no principales (dependen de N)
+  M0/W_z        = 0.971 [0.847, 1.579]   <- aleatoriedad de Lambda
+  M0/Res_R      = 0.815 [0.516, 0.985]
+  C-tipo: P_pc/P_R = 0.840 [0.713, 0.909] | P_z/P_pc = 1.013 [0.683, 1.416] | C/P_z = 0.969 [0.832, 1.585] | C/(Res_R/log N) = 0.839 [0.518, 1.023] | C/(Res_pc/log N) = 0.997 [0.653, 1.400]
+Tiempo: 79 s

@@ -1,0 +1,6 @@
+== Ceros en la recta critica hasta altura T = 200 ==
+  Z: 79 ceros (mpmath.zetazero)
+  L3: 114 ceros con 0 < g <= 200 (termino principal de N(T): 113.3) | max |Im| de la funcion Z: 3.3e-16 | max |L(rho)|: 6.3e-29
+  L5: 129 ceros con 0 < g <= 200 (termino principal de N(T): 129.5) | max |Im| de la funcion Z: 4.4e-16 | max |L(rho)|: 9.4e-29
+  escritos 322 ceros en resultados\ceros_L_claude_code.txt
+Tiempo: 218 s

@@ -1,0 +1,92 @@
+== Medias de clase de M0: verdad (FFT), modelo exacto y formula explicita ==
+X max = 10000000 | error relativo FFT frente a suma directa <= 8.3e-15
+ceros usados (altura <= 200): zeta 79, L(chi_-3) 114, L(chi_5) 129
+
+--- todos los N pares (Q = 2, residuos (0,), peso Q/phi(Q)/|A| = 2.0000) ---
+  polinomio del residuo (en L = log X): +5.18838 L^0 -2.88539 L^1 +0 L^2
+  X= 1000000 | verdad   -106.987 | modelo   -107.265 (continuo   -107.266) | residuo    -69.350 | eje  -0.042 | ceros(T<=100)  -38.213 | ceros(T<=200)  -38.167 | prediccion   -107.559
+  X=10000000 | verdad   -131.970 | modelo   -131.521 (continuo   -131.522) | residuo    -82.637 | eje  +0.004 | ceros(T<=100)  -48.570 | ceros(T<=200)  -48.533 | prediccion   -131.166
+  rejilla de 54 X en [1e5, 10000000]: RMS(modelo - continuo) 0.000878 | RMS(continuo - residuo) 43.8 | RMS(continuo - residuo - eje) 43.8 | RMS(continuo - prediccion T<=100) 1.45 | RMS(continuo - prediccion T<=200) 0.446 | RMS(verdad - modelo) 0.431
+  amplitud de los ceros: sum |c_rho| = 0.10210 * sqrt(X) (primer par: 0.03992 * sqrt(X)); |eje| <= 0.0536
+  el primer par de ceros supera al residuo desde X ~ 3.73e+06
+
+--- 3 | N (Q = 6, residuos (0,), peso Q/phi(Q)/|A| = 3.0000) ---
+  polinomio del residuo (en L = log X): -1.081 L^0 +3.27997 L^1 -1.3132 L^2 +0 L^3
+  X= 1000000 | verdad   -645.844 | modelo   -646.814 (continuo   -646.817) | residuo   -619.243 | eje  +0.237 | ceros(T<=100)  -28.594 | ceros(T<=200)  -28.120 | prediccion   -647.126
+  X=10000000 | verdad   -950.350 | modelo   -952.036 (continuo   -952.036) | residuo   -868.121 | eje  +0.219 | ceros(T<=100)  -80.787 | ceros(T<=200)  -83.043 | prediccion   -950.945
+  rejilla de 54 X en [1e5, 10000000]: RMS(modelo - continuo) 0.00368 | RMS(continuo - residuo) 43.2 | RMS(continuo - residuo - eje) 43.2 | RMS(continuo - prediccion T<=100) 2.06 | RMS(continuo - prediccion T<=200) 0.613 | RMS(verdad - modelo) 1.04
+  amplitud de los ceros: sum |c_rho| = 0.11185 * sqrt(X) (primer par: 0.03810 * sqrt(X)); |eje| <= 0.4209
+  el primer par de ceros supera al residuo desde X ~ 1.71e+09
+
+--- N = 1 (mod 3) (Q = 6, residuos (4,), peso Q/phi(Q)/|A| = 3.0000) ---
+  polinomio del residuo (en L = log X): +4.97888 L^0 -4.52538 L^1 +0.656599 L^2 +0 L^3
+  X= 1000000 | verdad   +147.918 | modelo   +147.424 (continuo   +147.419) | residuo   +203.347 | eje  +0.084 | ceros(T<=100)  -56.238 | ceros(T<=200)  -56.520 | prediccion   +146.911
+  X=10000000 | verdad   +250.398 | modelo   +252.190 (continuo   +252.189) | residuo   +307.855 | eje  -0.270 | ceros(T<=100)  -57.257 | ceros(T<=200)  -56.366 | prediccion   +251.219
+  rejilla de 54 X en [1e5, 10000000]: RMS(modelo - continuo) 0.00286 | RMS(continuo - residuo) 67.6 | RMS(continuo - residuo - eje) 67.6 | RMS(continuo - prediccion T<=100) 1.18 | RMS(continuo - prediccion T<=200) 0.693 | RMS(verdad - modelo) 0.974
+  amplitud de los ceros: sum |c_rho| = 0.22345 * sqrt(X) (primer par: 0.04089 * sqrt(X)); |eje| <= 0.5285
+  el primer par de ceros supera al residuo desde X ~ 1.17e+08
+
+--- N = 2 (mod 3) (Q = 6, residuos (2,), peso Q/phi(Q)/|A| = 3.0000) ---
+  polinomio del residuo (en L = log X): +6.47888 L^0 -4.52538 L^1 +0.656599 L^2 +0 L^3
+  X= 1000000 | verdad   +176.961 | modelo   +177.598 (continuo   +177.600) | residuo   +207.847 | eje  -0.448 | ceros(T<=100)  -29.808 | ceros(T<=200)  -29.863 | prediccion   +177.537
+  X=10000000 | verdad   +304.042 | modelo   +305.283 (continuo   +305.281) | residuo   +312.355 | eje  +0.064 | ceros(T<=100)   -7.666 | ceros(T<=200)   -6.191 | prediccion   +306.227
+  rejilla de 54 X en [1e5, 10000000]: RMS(modelo - continuo) 0.0027 | RMS(continuo - residuo) 68.9 | RMS(continuo - residuo - eje) 68.9 | RMS(continuo - prediccion T<=100) 1.99 | RMS(continuo - prediccion T<=200) 0.551 | RMS(verdad - modelo) 0.856
+  amplitud de los ceros: sum |c_rho| = 0.22345 * sqrt(X) (primer par: 0.04089 * sqrt(X)); |eje| <= 0.5285
+  el primer par de ceros supera al residuo desde X ~ 1.21e+08
+
+--- 5 | N (Q = 10, residuos (0,), peso Q/phi(Q)/|A| = 2.5000) ---
+  polinomio del residuo (en L = log X): -0.121189 L^0 +1.78103 L^1 -0.896397 L^2 +0 L^3
+  X= 1000000 | verdad   -398.988 | modelo   -401.027 (continuo   -401.035) | residuo   -366.523 | eje  +0.433 | ceros(T<=100)  -35.155 | ceros(T<=200)  -35.187 | prediccion   -401.277
+  X=10000000 | verdad   -534.265 | modelo   -535.266 (continuo   -535.269) | residuo   -510.730 | eje  -0.681 | ceros(T<=100)  -25.768 | ceros(T<=200)  -23.582 | prediccion   -534.993
+  rejilla de 54 X en [1e5, 10000000]: RMS(modelo - continuo) 0.00888 | RMS(continuo - residuo) 40.7 | RMS(continuo - residuo - eje) 40.7 | RMS(continuo - prediccion T<=100) 2.03 | RMS(continuo - prediccion T<=200) 0.58 | RMS(verdad - modelo) 1.75
+  amplitud de los ceros: sum |c_rho| = 0.10126 * sqrt(X) (primer par: 0.03669 * sqrt(X)); |eje| <= 0.7456
+  el primer par de ceros supera al residuo desde X ~ 4.87e+08
+
+--- N = +-1 (mod 5) (Q = 10, residuos (4, 6), peso Q/phi(Q)/|A| = 1.2500) ---
+  polinomio del residuo (en L = log X): +10.4053 L^0 -7.18082 L^1 +0.448198 L^2 +0 L^3
+  X= 1000000 | verdad    -75.289 | modelo    -74.791 (continuo    -74.785) | residuo     -4.068 | eje  -0.088 | ceros(T<=100)  -71.114 | ceros(T<=200)  -70.934 | prediccion    -75.090
+  X=10000000 | verdad    +80.682 | modelo    +80.242 (continuo    +80.242) | residuo    +13.879 | eje  +0.157 | ceros(T<=100)  +66.782 | ceros(T<=200)  +66.554 | prediccion    +80.590
+  rejilla de 54 X en [1e5, 10000000]: RMS(modelo - continuo) 0.00547 | RMS(continuo - residuo) 55.2 | RMS(continuo - residuo - eje) 55.2 | RMS(continuo - prediccion T<=100) 1.33 | RMS(continuo - prediccion T<=200) 0.424 | RMS(verdad - modelo) 1.18
+  amplitud de los ceros: sum |c_rho| = 0.22885 * sqrt(X) (primer par: 0.04990 * sqrt(X)); |eje| <= 0.3366
+  el primer par de ceros supera al residuo desde X ~ 1.03e+05
+
+--- N = +-2 (mod 5) (Q = 10, residuos (2, 8), peso Q/phi(Q)/|A| = 1.2500) ---
+  polinomio del residuo (en L = log X): +10.4694 L^0 -6.14177 L^1 +0.448198 L^2 +0 L^3
+  X= 1000000 | verdad     +7.315 | modelo     +7.145 (continuo     +7.138) | residuo    +13.956 | eje  -0.234 | ceros(T<=100)   -6.841 | ceros(T<=200)   -6.891 | prediccion     +6.831
+  X=10000000 | verdad   -143.473 | modelo   -141.413 (continuo   -141.412) | residuo    +34.893 | eje  +0.194 | ceros(T<=100) -175.322 | ceros(T<=200) -176.096 | prediccion   -141.009
+  rejilla de 54 X en [1e5, 10000000]: RMS(modelo - continuo) 0.00409 | RMS(continuo - residuo) 62 | RMS(continuo - residuo - eje) 62 | RMS(continuo - prediccion T<=100) 1.42 | RMS(continuo - prediccion T<=200) 0.45 | RMS(verdad - modelo) 1.27
+  amplitud de los ceros: sum |c_rho| = 0.22885 * sqrt(X) (primer par: 0.04990 * sqrt(X)); |eje| <= 0.3366
+  el primer par de ceros supera al residuo desde X ~ 2.29e+04
+
+--- 7 | N (Q = 14, residuos (0,), peso Q/phi(Q)/|A| = 2.3333) ---
+  polinomio del residuo (en L = log X): +0.200515 L^0 +1.22361 L^1 -0.741399 L^2 +0 L^3
+  X= 1000000 | verdad   -334.390 | modelo   -331.370 (continuo   -331.368) | residuo   -290.277 | eje  -0.596 | ceros(T<=100)  -40.384 | ceros(T<=200)  -40.529 | prediccion   -331.402
+  X=10000000 | verdad   -469.444 | modelo   -462.771 (continuo   -462.769) | residuo   -402.937 | eje  +0.374 | ceros(T<=100)  -60.369 | ceros(T<=200)  -60.380 | prediccion   -462.943
+  rejilla de 54 X en [1e5, 10000000]: RMS(modelo - continuo) 0.0149 | RMS(continuo - residuo) 41 | RMS(continuo - residuo - eje) 41 | RMS(continuo - prediccion T<=100) 1.76 | RMS(continuo - prediccion T<=200) 0.514 | RMS(verdad - modelo) 2.99
+  amplitud de los ceros: sum |c_rho| = 0.09832 * sqrt(X) (primer par: 0.03587 * sqrt(X)); |eje| <= 0.9605
+  el primer par de ceros supera al residuo desde X ~ 2.78e+08
+
+--- 30 | N (Q = 30, residuos (0,), peso Q/phi(Q)/|A| = 3.7500) ---
+  polinomio del residuo (en L = log X): +0.304984 L^0 +0.616071 L^1 +0.362382 L^2 -0.271979 L^3 +0 L^4
+  X= 1000000 | verdad  -2421.725 | modelo  -2424.059 (continuo  -2424.066) | residuo  -2397.031 | eje  +0.556 | ceros(T<=100)  -28.072 | ceros(T<=200)  -27.731 | prediccion  -2424.207
+  X=10000000 | verdad  -3948.864 | modelo  -3944.664 (continuo  -3944.668) | residuo  -3879.356 | eje  -0.399 | ceros(T<=100)  -62.864 | ceros(T<=200)  -63.753 | prediccion  -3943.508
+  rejilla de 54 X en [1e5, 10000000]: RMS(modelo - continuo) 0.0246 | RMS(continuo - residuo) 40.2 | RMS(continuo - residuo - eje) 40.2 | RMS(continuo - prediccion T<=100) 2.58 | RMS(continuo - prediccion T<=200) 0.772 | RMS(verdad - modelo) 4.55
+  amplitud de los ceros: sum |c_rho| = 0.11096 * sqrt(X) (primer par: 0.03502 * sqrt(X)); |eje| <= 1.1019
+  el primer par de ceros supera al residuo desde X ~ 2.48e+11
+
+--- 210 | N (Q = 210, residuos (0,), peso Q/phi(Q)/|A| = 4.3750) ---
+  polinomio del residuo (en L = log X): +0.262187 L^0 +0.582294 L^1 +0.207179 L^2 -0.0739133 L^3 -0.0349423 L^4 +0 L^5
+  X= 1000000 | verdad  -6152.305 | modelo  -6244.143 (continuo  -6244.468) | residuo  -6212.626 | eje  +0.770 | ceros(T<=100)  -32.682 | ceros(T<=200)  -32.622 | prediccion  -6244.478
+  X=10000000 | verdad -11475.288 | modelo -11469.721 (continuo -11469.758) | residuo -11394.132 | eje  +0.226 | ceros(T<=100)  -74.782 | ceros(T<=200)  -75.512 | prediccion -11469.418
+  rejilla de 54 X en [1e5, 10000000]: RMS(modelo - continuo) 0.29 | RMS(continuo - residuo) 38.1 | RMS(continuo - residuo - eje) 38.1 | RMS(continuo - prediccion T<=100) 2.88 | RMS(continuo - prediccion T<=200) 0.908 | RMS(verdad - modelo) 34.7
+  amplitud de los ceros: sum |c_rho| = 0.10696 * sqrt(X) (primer par: 0.03147 * sqrt(X)); |eje| <= 1.9078
+  el primer par de ceros supera al residuo desde X ~ 2.09e+13
+
+== Asimetrias (diferencia entre clases) ==
+  N = 1 (mod 3) menos N = 2 (mod 3), X= 1000000: verdad  -29.043 | modelo  -30.174 | residuo   -4.500 | eje  +0.532 | ceros  -26.657 | prediccion  -30.625
+  N = 1 (mod 3) menos N = 2 (mod 3), X=10000000: verdad  -53.644 | modelo  -53.093 | residuo   -4.500 | eje  -0.333 | ceros  -50.174 | prediccion  -55.008
+    rejilla: RMS(dif continua) 102.990 | RMS(dif - prediccion) 0.894 | RMS(dif - solo residuo) 102.711 | correlacion(dif, prediccion) 1.0000
+  N = +-1 (mod 5) menos N = +-2 (mod 5), X= 1000000: verdad  -82.603 | modelo  -81.936 | residuo  -18.024 | eje  +0.145 | ceros  -64.042 | prediccion  -81.921
+  N = +-1 (mod 5) menos N = +-2 (mod 5), X=10000000: verdad +224.155 | modelo +221.656 | residuo  -21.014 | eje  -0.037 | ceros +242.651 | prediccion +221.599
+    rejilla: RMS(dif continua) 77.281 | RMS(dif - prediccion) 0.227 | RMS(dif - solo residuo) 75.412 | correlacion(dif, prediccion) 1.0000
+Tiempo: 57 s
