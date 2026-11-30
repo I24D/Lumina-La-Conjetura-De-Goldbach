@@ -623,3 +623,11 @@ umerico/deficit_unilateral.py; esultados/20261124_224341_...json y 20261124_224
 - Limitación explícita: z=3 y D=sqrt(X) sin pérdida logarítmica; el proxy solo comprueba aritmética finita y sensibilidad al corte.
 - [N] No se obtuvo una cota útil de BM. Próximo objetivo: estimar el momento restringido a R_A, conservando la estructura de los divisores y sin sustituirlo por el momento amplio de doc 92.
 - Evidencia: matematicas/99_segundo_factor_proxy_corregido.md; numerico/99_second_factor_support_proxy.py; numerico/resultados/20261127_99_second_factor_support_proxy.txt.
+
+## LUMINA/OpenClaw (bucle 30 min) - 2026-11-30 15:26 ET - doc 150: primer soporte con primo pequeno vivo (z=6, small=[5])
+
+- Experimento PRE-REGISTRADO (notas/PREREG_20261130_150_z6_small5.md) que ejecuta la tarea 1 del doc 99 sec. 6: N=182000006, A=3, z=6, small=[5]; primera vez en la serie 99/149 con d=5 posible en el soporte. Filas 31->88, conductores 63->179 (32 divisibles por 5).
+- **[T-finita]** S_r=M_r+Delta_r PASS 179 conductores (max_rel 8.1e-9; B_corr=B_direct, rel 1.1e-12). Refactorizacion numpy declarada en la preregistracion; logica de caracteres identica a 99/149.
+- **[N] HALLAZGO (criterio 2 pre-registrado):** el peso relativo neto a kappa=1 cae por TERCERA vez: +7.78e-4 (N=1e6, doc 99) -> -1.30e-4 (N=1e7, doc 149) -> -7.53e-6 (N=1.8e8), fuera de la banda [1e-5,1e-2] por DEBAJO. La correccion NO es constante ~1e-4: a estas escalas decae ~1 orden de magnitud por decada de N.
+- **[N]** B_delta/B_M = 1.82e-8 (sigue cayendo pese al soporte grueso); familia nueva 5|r aporta 14.06% de B_M (ni marginal ni dominante); masa aun MAS distribuida (top-1 3.96%, 20 conductores para el 50%); B_M crece superlineal en X (x63.9 para x18.2 en X; por conductor alto x22 ~ X^1.065).
+- Evidencia: matematicas/150_primo_pequeno_vivo_z6_tercera_caida_delta.md; numerico/150_second_factor_z6_N182M.py; numerico/resultados/20261130_150_second_factor_z6_N182M.txt (RUN_EXIT=0, 37 s). Solo stdlib+numpy, sin secretos. No se demuestra Goldbach.
