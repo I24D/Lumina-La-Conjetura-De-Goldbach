@@ -1,0 +1,10 @@
+== C. Pseudoprimos con la funcion de conteo de los primos y Goldbach falsa en una sucesion N_k ==
+N_k (multiplos de 6, N_{k+1} >= 2 N_k): [30030, 240240, 1921920, 15375360]
+  N=    30030: representaciones con primos =   1810 | con P' = 0
+  N=   240240: representaciones con primos =   9476 | con P' = 0
+  N=  1921920: representaciones con primos =  54658 | con P' = 0
+  N= 15375360: representaciones con primos = 327896 | con P' = 0
+primos quitados = falsos anadidos = 185294 | distancia maxima primo-falso = 4
+max_{x<=X} |pi_{P'}(x) - pi(x)| = 1 (exacto, todo x <= 20000000)
+control: 300 pares N al azar en [2e5, X] fuera de la sucesion (semilla 1130): fallan en P' 0
+=> G'(N_k) = 0 en todos: True | Tiempo: 8 s

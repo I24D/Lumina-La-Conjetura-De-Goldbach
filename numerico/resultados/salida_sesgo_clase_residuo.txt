@@ -1,0 +1,25 @@
+== G. Sesgo de clase de M0(N) = sum_{n<N} mu(n) Lambda(N-n) contra la formula de residuo en s = 0 ==
+Z = M0/sqrt(V0), V0 = sum mu(n)^2 Lambda(N-n)^2 (exactos, FFT). Prediccion por N: sesgo_R(N)/sqrt(V0(N)), con
+sesgo_R(N) = prod_{q in R} q/(q-1) * Res_{s=0}[N^s/(s zeta(s)) prod_{q in R} (1-q^-s)^-1]; para la clase 3 no divide N:
+sesgo = 2[(3/2) Res_{2} - (3/4) Res_{2,3}] (factor local de q=3 con 3 no divide N; la parte del caracter es O(1)).
+  X=1000000: N pares en (X/2, X] = 250000 | error relativo FFT/directo <= 2.8e-15
+    todos los N pares  n= 250000 | media Z observada -0.0327 | prediccion residuo -0.0256 | cociente 1.28
+    3 | N              n=  83333 | media Z observada -0.2193 | prediccion residuo -0.2144 | cociente 1.02
+    N = 1 mod 3        n=  83334 | media Z observada +0.0548 | prediccion residuo +0.0779 | cociente 0.70
+    N = 2 mod 3        n=  83333 | media Z observada +0.0664 | prediccion residuo +0.0779 | cociente 0.85
+    5 | N              n=  50000 | media Z observada -0.1215 | prediccion residuo -0.1322 | cociente 0.92
+    7 | N              n=  35714 | media Z observada -0.1025 | prediccion residuo -0.1058 | cociente 0.97
+    30 | N             n=  16667 | media Z observada -0.8171 | prediccion residuo -0.8118 | cociente 1.01
+    210 | N            n=   2381 | media Z observada -2.0589 | prediccion residuo -2.0798 | cociente 0.99
+    varianza de Z (todos): 0.8956; tras restar la prediccion de su clase mod 210: 0.8451
+  X=10000000: N pares en (X/2, X] = 2500000 | error relativo FFT/directo <= 3.8e-16
+    todos los N pares  n=2500000 | media Z observada -0.0119 | prediccion residuo -0.0089 | cociente 1.34
+    3 | N              n= 833333 | media Z observada -0.0936 | prediccion residuo -0.0874 | cociente 1.07
+    N = 1 mod 3        n= 833334 | media Z observada +0.0268 | prediccion residuo +0.0342 | cociente 0.79
+    N = 2 mod 3        n= 833333 | media Z observada +0.0312 | prediccion residuo +0.0342 | cociente 0.91
+    5 | N              n= 500000 | media Z observada -0.0456 | prediccion residuo -0.0536 | cociente 0.85
+    7 | N              n= 357143 | media Z observada -0.0411 | prediccion residuo -0.0427 | cociente 0.96
+    30 | N             n= 166667 | media Z observada -0.3871 | prediccion residuo -0.3819 | cociente 1.01
+    210 | N            n=  23810 | media Z observada -1.1159 | prediccion residuo -1.1091 | cociente 1.01
+    varianza de Z (todos): 0.8609; tras restar la prediccion de su clase mod 210: 0.8486
+Tiempo: 12 s

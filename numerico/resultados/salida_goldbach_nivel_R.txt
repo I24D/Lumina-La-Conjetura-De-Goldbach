@@ -1,0 +1,31 @@
+== F. Condicion (R) de Friedlander-Iwaniec (tipo I, residuo FIJO N) para la sucesion de Goldbach ==
+a_n = 1 si N-n es primo (1 <= n < N); A_d = #{n : d | n, a_n = 1} = #{p < N : p = N mod d}; g(d) = 1/phi(d) si (d,N) = 1, 0 si no.
+R(D) = sum_{d<=D, d libre de cuadrados} |A_d - g(d) A|.  Modelo de signos al azar: R_mod(D) = sum sqrt(2 g(d) A / pi).
+  N=999996  A=78498  (factores de N: [2, 3, 167, 499])
+    theta=0.400 D=     251 | R(D)/A = 0.00805 | R_mod/A = 0.02854 | R/R_mod = 0.282
+    theta=0.500 D=     999 | R(D)/A = 0.02251 | R_mod/A = 0.05665 | R/R_mod = 0.397
+    theta=0.550 D=    1995 | R(D)/A = 0.03664 | R_mod/A = 0.08026 | R/R_mod = 0.456
+    theta=0.600 D=    3981 | R(D)/A = 0.05703 | R_mod/A = 0.11321 | R/R_mod = 0.504
+    theta=0.667 D=    9999 | R(D)/A = 0.10341 | R_mod/A = 0.17968 | R/R_mod = 0.576
+    theta=0.700 D=   15848 | R(D)/A = 0.13837 | R_mod/A = 0.22613 | R/R_mod = 0.612
+    theta=0.750 D=   31622 | R(D)/A = 0.21082 | R_mod/A = 0.31934 | R/R_mod = 0.660
+    theta=0.800 D=   63095 | R(D)/A = 0.31763 | R_mod/A = 0.45111 | R/R_mod = 0.704
+  N=9999996  A=664579  (factores de N: [2, 3, 191, 4363])
+    theta=0.400 D=     630 | R(D)/A = 0.00508 | R_mod/A = 0.01551 | R/R_mod = 0.327
+    theta=0.500 D=    3162 | R(D)/A = 0.01552 | R_mod/A = 0.03484 | R/R_mod = 0.446
+    theta=0.550 D=    7079 | R(D)/A = 0.02613 | R_mod/A = 0.05203 | R/R_mod = 0.502
+    theta=0.600 D=   15848 | R(D)/A = 0.04371 | R_mod/A = 0.07792 | R/R_mod = 0.561
+    theta=0.667 D=   46415 | R(D)/A = 0.08359 | R_mod/A = 0.13332 | R/R_mod = 0.627
+    theta=0.700 D=   79432 | R(D)/A = 0.11437 | R_mod/A = 0.17439 | R/R_mod = 0.656
+    theta=0.750 D=  177827 | R(D)/A = 0.18212 | R_mod/A = 0.26094 | R/R_mod = 0.698
+    theta=0.800 D=  398107 | R(D)/A = 0.28774 | R_mod/A = 0.39042 | R/R_mod = 0.737
+  N=19999998  A=1270606  (factores de N: [2, 3, 239, 4649])
+    theta=0.400 D=     832 | R(D)/A = 0.00475 | R_mod/A = 0.01298 | R/R_mod = 0.366
+    theta=0.500 D=    4472 | R(D)/A = 0.01433 | R_mod/A = 0.02998 | R/R_mod = 0.478
+    theta=0.550 D=   10364 | R(D)/A = 0.02417 | R_mod/A = 0.04560 | R/R_mod = 0.530
+    theta=0.600 D=   24022 | R(D)/A = 0.03977 | R_mod/A = 0.06945 | R/R_mod = 0.573
+    theta=0.667 D=   73680 | R(D)/A = 0.07665 | R_mod/A = 0.12160 | R/R_mod = 0.630
+    theta=0.700 D=  129038 | R(D)/A = 0.10634 | R_mod/A = 0.16093 | R/R_mod = 0.661
+    theta=0.750 D=  299069 | R(D)/A = 0.17212 | R_mod/A = 0.24498 | R/R_mod = 0.703
+    theta=0.800 D=  693144 | R(D)/A = 0.27708 | R_mod/A = 0.37296 | R/R_mod = 0.743
+Tiempo: 4 s

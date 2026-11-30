@@ -1,0 +1,13 @@
+== E. Pseudoprimos que conservan pi(x; 30, a) para toda clase a, con Goldbach falsa en N_k ==
+Cada primo quitado b se sustituye por un falso c = b + jQ (misma clase mod 30) divisible por algun l de (7, 11, 13); como esos l dividen N_k, N_k - c es multiplo de l.
+N_k (N_{k+1} = 8 N_k): [30030, 240240, 1921920, 15375360]
+  N=    30030: representaciones con primos =   1810 | con P' = 0
+  N=   240240: representaciones con primos =   9476 | con P' = 0
+  N=  1921920: representaciones con primos =  54658 | con P' = 0
+  N= 15375360: representaciones con primos = 327896 | con P' = 0
+primos quitados = falsos anadidos = 185294 | desplazamiento maximo |c - b| = 5280 | falsos colocados por debajo de b: 66885
+max_{x<=X} |pi_{P'}(x) - pi(x)| = 36 (exacto, todo x <= 20000000)
+max_{x<=X, a mod 30} |pi_{P'}(x;30,a) - pi(x;30,a)| = 9 (clase 1)
+precio: suma sobre l de (7, 11, 13) de [pi_{P'}(X;l,0) - pi(X;l,0)] = 212542 (esos modulos no se conservan; ver la version diagonal del informe)
+control: 300 pares N al azar en [2e5, X] fuera de la sucesion (semilla 1130): fallan en P' 0
+=> G'(N_k) = 0 en todos: True | Tiempo: 3 s
