@@ -1,0 +1,13 @@
+== PARTICION POR PREFIJO DE ROSSER: para cada b de la frontera, sum_{d larga, prefijo(d) = b} a(d)F(d) == kappa(b)/phi(b) ==
+Lado izquierdo: fibras F(d) de la ruta directa R1 (fibra a fibra). Lado derecho: kappa(b) del motor (R3); primos grandes p: Pi_{Big<p} K_big/(p-1).
+  (53, 2585): fibras largas = 8177 | prefijos b generados = 13, chequeados = 13, iguales en racionales = 13
+  (53, 2745): fibras largas = 8178 | prefijos b generados = 13, chequeados = 13, iguales en racionales = 13
+  (61, 3450): fibras largas = 32754 | prefijos b generados = 15, chequeados = 15, iguales en racionales = 15
+  (53, 11380): fibras largas = 8167 | prefijos b generados = 25, chequeados = 25, iguales en racionales = 25
+  (53, 19972): fibras largas = 8157 | prefijos b generados = 36, chequeados = 36, iguales en racionales = 36
+  (61, 11570): fibras largas = 32743 | prefijos b generados = 27, chequeados = 27, iguales en racionales = 27
+  (47, 200000): fibras largas = 3916 | prefijos b generados = 143, chequeados = 143, iguales en racionales = 143
+  (53, 83639098): fibras largas = 6577 | prefijos b generados = 659, chequeados = 659, iguales en racionales = 659
+  (43, 30000): fibras largas = 1990 | prefijos b generados = 75, chequeados = 75, iguales en racionales = 75
+  (71, 2213): fibras largas = 131056 | prefijos b generados = 17, chequeados = 17, iguales en racionales = 17
+  => 1023 de 1023 prefijos identicos (241715 fibras largas) | 396.8 s | PASS

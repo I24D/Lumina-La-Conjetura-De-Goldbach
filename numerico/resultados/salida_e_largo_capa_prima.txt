@@ -1,0 +1,10 @@
+== CAPA PRIMA: formula cerrada (R4) == motor, kappa(b) <= 0 en cada b, y cota de dos lados ==
+niveles de capa prima no vacia (union de los barridos): generados = 30002, chequeados = 30002
+elementos de frontera b revisados uno a uno: 1753289 | kappa(b) > 0: 0 (assert en cada b)
+formula cerrada (R4) == motor (R2) en racionales: 30002 de 30002
+niveles con |C| >= 2 y E = 0: 0
+cota inferior |E| >= e2+(C)(Pi_Pc - Pi_full): se cumple en 30002 de 30002
+cota superior |E| <= sum_{n in U} N_d(n)/phi(n) + e2+(C)(sum_S mu/phi - Pi_full): se cumple en 30002 de 30002
+cota inferior / |E|: min 0.0000 p10 0.0786 mediana 0.6084 p90 0.8362 max 0.9260
+|E| / cota superior: min 0.2127 p10 0.3998 mediana 0.6642 p90 0.7646 max 0.8936
+Tiempo: 43.6 s | PASS

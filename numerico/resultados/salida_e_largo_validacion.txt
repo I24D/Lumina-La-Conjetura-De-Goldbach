@@ -1,0 +1,56 @@
+== VALIDACION: E_largo por tres rutas exactas ==
+(R1) directa par a par sobre todo enum | (R2) reticulo | (R3) frontera de Rosser
+
+-- A. Los seis niveles de los docs 142/143/144 --
+(z, L) = (53, 2585): |C| = 3 C = [7, 11, 13] | pares externos no extremos generados = 1508650, chequeados = 1508650
+   E_largo/Q_c = -0.030007227 (publicado -0.030007) | B_ext^ne/Q_c = -0.511867 (pub. -0.511867) | B_ext^ext/Q_c = +0.598562 (pub. +0.598562)
+   R1 == R2 == R3 en racionales: True | coincide con lo publicado a 6 decimales: True
+   E_largo = -15557261480477/1218396133785600
+(z, L) = (53, 2745): |C| = 2 C = [11, 13] | pares externos no extremos generados = 1396694, chequeados = 1396694
+   E_largo/Q_c = -0.016077336 (publicado -0.016077) | B_ext^ne/Q_c = -0.289274 (pub. -0.289274) | B_ext^ext/Q_c = +0.326853 (pub. +0.326853)
+   R1 == R2 == R3 en racionales: True | coincide con lo publicado a 6 decimales: True
+   E_largo = -4167651225631/609198066892800
+(z, L) = (53, 2922): |C| = 2 C = [11, 13] | pares externos no extremos generados = 1396694, chequeados = 1396694
+   E_largo/Q_c = -0.016077336 (publicado -0.016077) | B_ext^ne/Q_c = -0.289274 (pub. -0.289274) | B_ext^ext/Q_c = +0.326853 (pub. +0.326853)
+   R1 == R2 == R3 en racionales: True | coincide con lo publicado a 6 decimales: True
+   E_largo = -4167651225631/609198066892800
+(z, L) = (53, 3122): |C| = 2 C = [11, 13] | pares externos no extremos generados = 1396694, chequeados = 1396694
+   E_largo/Q_c = -0.016077336 (publicado -0.016077) | B_ext^ne/Q_c = -0.289274 (pub. -0.289274) | B_ext^ext/Q_c = +0.326853 (pub. +0.326853)
+   R1 == R2 == R3 en racionales: True | coincide con lo publicado a 6 decimales: True
+   E_largo = -4167651225631/609198066892800
+(z, L) = (53, 83639098): |C| = 197 (capa compuesta) | pares externos no extremos generados = 1429456, chequeados = 1429456
+   E_largo/Q_c = -0.000251999 (publicado -0.000252) | B_ext^ne/Q_c = +0.000193 (pub. +0.000193) | B_ext^ext/Q_c = +0.000252 (pub. +0.000252)
+   R1 == R2 == R3 en racionales: True | coincide con lo publicado a 6 decimales: True
+   E_largo = -762117914647/7107310780416000
+(z, L) = (61, 3450): |C| = 2 C = [11, 13] | pares externos no extremos generados = 12672662, chequeados = 12672662
+   E_largo/Q_c = -0.018502931 (publicado -0.018503) | B_ext^ne/Q_c = -0.334905 (pub. -0.334905) | B_ext^ext/Q_c = +0.380408 (pub. +0.380408)
+   R1 == R2 == R3 en racionales: True | coincide con lo publicado a 6 decimales: True
+   E_largo = -481127222613923/63356598956851200
+  => A: PASS (6 de 6)
+
+-- B. Ruta directa contra el motor en TODOS los niveles de los marcos z <= 61 (60 niveles por z, sin muestreo) --
+  z=17: niveles generados = 60, chequeados = 60, discrepancias R1/R2/R3 = 0 | pares (n, r') recorridos = 0
+  z=23: niveles generados = 60, chequeados = 60, discrepancias R1/R2/R3 = 0 | pares (n, r') recorridos = 0
+  z=29: niveles generados = 60, chequeados = 60, discrepancias R1/R2/R3 = 0 | pares (n, r') recorridos = 2530
+  z=31: niveles generados = 60, chequeados = 60, discrepancias R1/R2/R3 = 0 | pares (n, r') recorridos = 24338
+  z=37: niveles generados = 60, chequeados = 60, discrepancias R1/R2/R3 = 0 | pares (n, r') recorridos = 280449
+  z=41: niveles generados = 60, chequeados = 60, discrepancias R1/R2/R3 = 0 | pares (n, r') recorridos = 1157986
+  z=43: niveles generados = 60, chequeados = 60, discrepancias R1/R2/R3 = 0 | pares (n, r') recorridos = 3981110
+  z=47: niveles generados = 60, chequeados = 60, discrepancias R1/R2/R3 = 0 | pares (n, r') recorridos = 15009674
+  z=53: niveles generados = 60, chequeados = 60, discrepancias R1/R2/R3 = 0 | pares (n, r') recorridos = 60561206
+  z=59: niveles generados = 60, chequeados = 60, discrepancias R1/R2/R3 = 0 | pares (n, r') recorridos = 226330249
+  z=61: niveles generados = 60, chequeados = 60, discrepancias R1/R2/R3 = 0 | pares (n, r') recorridos = 702432494
+  => B: PASS (660 niveles generados = 660 chequeados)
+
+-- C. Descomposicion por fibras: grupos (omega(d), lambda(d)/L, d en U) del motor contra la suma fibra a fibra de R1 --
+  (53, 2585): fibras largas recorridas = 8177 | grupos = 26 | identicos grupo a grupo: True
+  (53, 2745): fibras largas recorridas = 8178 | grupos = 27 | identicos grupo a grupo: True
+  (61, 3450): fibras largas recorridas = 32754 | grupos = 30 | identicos grupo a grupo: True
+  (53, 83639098): fibras largas recorridas = 6577 | grupos = 35 | identicos grupo a grupo: True
+  (43, 30000): fibras largas recorridas = 1990 | grupos = 40 | identicos grupo a grupo: True
+  (47, 200000): fibras largas recorridas = 3916 | grupos = 34 | identicos grupo a grupo: True
+  (53, 11380): fibras largas recorridas = 8167 | grupos = 36 | identicos grupo a grupo: True
+  (53, 19972): fibras largas recorridas = 8157 | grupos = 37 | identicos grupo a grupo: True
+  => C: PASS
+
+Tiempo: 402.8 s | PASS

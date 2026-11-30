@@ -1,0 +1,157 @@
+== NIVELES NOMBRADOS: E_largo exacto, frontera y fibras ==
+Todo cociente /Q_c es el redondeo de un racional exacto. Fibras: todas las d con lambda(d) >= L, sin muestreo.
+
+### ref doc 142: (z, L) = (53, 2585), u_L = 1.9791
+|Pc| = 4 (primos con p^3 < L) | |Big| = 9 | |S| = 11 | |frontera| = 4 en el reticulo + 9 primos grandes
+capa: 3 elementos (3 primos, 0 compuestos): [7, 11, 13]
+E_largo/Q_c = -0.030007227 | rutas R2 == R3: True | E_largo = -15557261480477/1218396133785600
+formula cerrada de capa prima (R4) == motor: True
+frontera: bloque de primos grandes (1-Pi_Big)K_big = -0.018257 Q_c | b en U: -0.011750 Q_c | b no en U (reticulo): +0.000000 Q_c
+   K_big = -0.027083 = P(X in C) 0.207292 + E[nu(X)] -0.234375 | kappa(b) > 0 en 0 b del reticulo (todos fuera de U: True), masa +0.000000 Q_c
+   b = 385 (11, 7, 5): kappa/phi = -0.004061 Q_c (A+ 0.014669, A- +0.009792, A^C 0.000816; en U: True)
+   b = 455 (13, 7, 5): kappa/phi = -0.003437 Q_c (A+ 0.012413, A- +0.008160, A^C 0.000816; en U: True)
+   b = 715 (13, 11, 5): kappa/phi = -0.002187 Q_c (A+ 0.007899, A- +0.004896, A^C 0.000816; en U: True)
+   b = 1001 (13, 11, 7): kappa/phi = -0.002066 Q_c (A+ 0.004514, A- +0.002448, A^C 0.000000; en U: True)
+fibras por omega(d) (Q_c): 1: -0.231405 | 2: +0.287971 | 3: -0.098256 | 4: +0.012710 | 5: -0.001088 | 6: +0.000064 | 7: -0.000003 | 8: +0.000000 | >=9: -0.000000
+fibras por lambda(d)/L (Q_c): [2,4): -0.004061 | [4,16): -0.005623 | [16,256): -0.002066 | con primo >= L^(1/3): -0.018257
+fibras por d en U (Q_c): en U +0.144193 | fuera de U -0.174200
+masa de los grupos de fibras: positiva +0.300745 Q_c, negativa -0.330752 Q_c (|E| / masa absoluta = 0.0475)
+
+### ref doc 143, capado: (z, L) = (53, 2745), u_L = 1.9942
+|Pc| = 4 (primos con p^3 < L) | |Big| = 9 | |S| = 11 | |frontera| = 4 en el reticulo + 9 primos grandes
+capa: 2 elementos (2 primos, 0 compuestos): [11, 13]
+E_largo/Q_c = -0.016077336 | rutas R2 == R3: True | E_largo = -4167651225631/609198066892800
+formula cerrada de capa prima (R4) == motor: True
+frontera: bloque de primos grandes (1-Pi_Big)K_big = -0.003511 Q_c | b en U: -0.012566 Q_c | b no en U (reticulo): +0.000000 Q_c
+   K_big = -0.005208 = P(X in C) 0.104167 + E[nu(X)] -0.109375 | kappa(b) > 0 en 0 b del reticulo (todos fuera de U: True), masa +0.000000 Q_c
+   b = 385 (11, 7, 5): kappa/phi = -0.004061 Q_c (A+ 0.014669, A- +0.009792, A^C 0.000816; en U: True)
+   b = 455 (13, 7, 5): kappa/phi = -0.003437 Q_c (A+ 0.012413, A- +0.008160, A^C 0.000816; en U: True)
+   b = 715 (13, 11, 5): kappa/phi = -0.003003 Q_c (A+ 0.007899, A- +0.004896, A^C 0.000000; en U: True)
+   b = 1001 (13, 11, 7): kappa/phi = -0.002066 Q_c (A+ 0.004514, A- +0.002448, A^C 0.000000; en U: True)
+fibras por omega(d) (Q_c): 1: -0.145959 | 2: +0.204536 | 3: -0.085653 | 4: +0.012029 | 5: -0.001094 | 6: +0.000067 | 7: -0.000003 | 8: +0.000000 | >=9: -0.000000
+fibras por lambda(d)/L (Q_c): [2,4): -0.004061 | [4,16): -0.006439 | [16,256): -0.002066 | con primo >= L^(1/3): -0.003511
+fibras por d en U (Q_c): en U +0.079134 | fuera de U -0.095211
+masa de los grupos de fibras: positiva +0.216632 Q_c, negativa -0.232710 Q_c (|E| / masa absoluta = 0.0358)
+
+### ref doc 143, z = 61: (z, L) = (61, 3450), u_L = 1.9816
+|Pc| = 4 (primos con p^3 < L) | |Big| = 11 | |S| = 11 | |frontera| = 4 en el reticulo + 11 primos grandes
+capa: 2 elementos (2 primos, 0 compuestos): [11, 13]
+E_largo/Q_c = -0.018502931 | rutas R2 == R3: True | E_largo = -481127222613923/63356598956851200
+formula cerrada de capa prima (R4) == motor: True
+frontera: bloque de primos grandes (1-Pi_Big)K_big = -0.003967 Q_c | b en U: -0.014536 Q_c | b no en U (reticulo): +0.000000 Q_c
+   K_big = -0.005208 = P(X in C) 0.104167 + E[nu(X)] -0.109375 | kappa(b) > 0 en 0 b del reticulo (todos fuera de U: True), masa +0.000000 Q_c
+   b = 385 (11, 7, 5): kappa/phi = -0.004771 Q_c (A+ 0.015769, A- +0.010152, A^C 0.000846; en U: True)
+   b = 455 (13, 7, 5): kappa/phi = -0.004037 Q_c (A+ 0.013343, A- +0.008460, A^C 0.000846; en U: True)
+   b = 715 (13, 11, 5): kappa/phi = -0.003415 Q_c (A+ 0.008491, A- +0.005076, A^C 0.000000; en U: True)
+   b = 1001 (13, 11, 7): kappa/phi = -0.002314 Q_c (A+ 0.004852, A- +0.002538, A^C 0.000000; en U: True)
+fibras por omega(d) (Q_c): 1: -0.181020 | 2: +0.258658 | 3: -0.111832 | 4: +0.017356 | 5: -0.001786 | 6: +0.000128 | 7: -0.000007 | 8: +0.000000 | >=9: -0.000000
+fibras por lambda(d)/L (Q_c): [2,4): -0.008807 | [4,16): -0.005729 | con primo >= L^(1/3): -0.003967
+fibras por d en U (Q_c): en U +0.096783 | fuera de U -0.115286
+masa de los grupos de fibras: positiva +0.276142 Q_c, negativa -0.294645 Q_c (|E| / masa absoluta = 0.0324)
+
+### ref doc 143, nivel grande: (z, L) = (53, 83639098), u_L = 4.5946
+|Pc| = 13 (primos con p^3 < L) | |Big| = 0 | |S| = 1614 | |frontera| = 659 en el reticulo + 0 primos grandes
+capa: 197 elementos (0 primos, 197 compuestos); menores: [216931, 218569, 219443, 222053, 222343, 224257, 225929, 227447]
+E_largo/Q_c = -0.000251999 | rutas R2 == R3: True | E_largo = -762117914647/7107310780416000
+frontera: bloque de primos grandes (1-Pi_Big)K_big = +0.000000 Q_c | b en U: -0.000225 Q_c | b no en U (reticulo): -0.000027 Q_c
+   K_big = +0.000704 = P(X in C) 0.000312 + E[nu(X)] +0.000393 | kappa(b) > 0 en 4 b del reticulo (todos fuera de U: True), masa +0.000008 Q_c
+fibras por omega(d) (Q_c): 3: -0.000020 | 4: +0.000048 | 5: -0.000341 | 6: +0.000064 | 7: -0.000004 | 8: +0.000000 | >=9: -0.000000
+fibras por lambda(d)/L (Q_c): [1,2): -0.000094 | [2,4): -0.000056 | [4,16): -0.000072 | [16,256): -0.000029 | [256,inf): -0.000001
+fibras por d en U (Q_c): en U -0.000233 | fuera de U -0.000019
+masa de los grupos de fibras: positiva +0.000113 Q_c, negativa -0.000365 Q_c (|E| / masa absoluta = 0.5275)
+
+### marco A z=71, minimo de E/Q_c en los marcos: (z, L) = (71, 2213), u_L = 1.8069
+|Pc| = 4 (primos con p^3 < L) | |Big| = 13 | |S| = 11 | |frontera| = 4 en el reticulo + 13 primos grandes
+capa: 4 elementos (4 primos, 0 compuestos): [5, 7, 11, 13]
+E_largo/Q_c = -0.103107449 | rutas R2 == R3: True | E_largo = -10287235918019459591/250892131869130752000
+formula cerrada de capa prima (R4) == motor: True
+frontera: bloque de primos grandes (1-Pi_Big)K_big = -0.088447 Q_c | b en U: -0.014661 Q_c | b no en U (reticulo): +0.000000 Q_c
+   K_big = -0.105208 = P(X in C) 0.379167 + E[nu(X)] -0.484375 | kappa(b) > 0 en 0 b del reticulo (todos fuera de U: True), masa +0.000000 Q_c
+   b = 385 (11, 7, 5): kappa/phi = -0.005445 Q_c (A+ 0.016796, A- +0.010478, A^C 0.000873; en U: True)
+   b = 455 (13, 7, 5): kappa/phi = -0.004608 Q_c (A+ 0.014212, A- +0.008731, A^C 0.000873; en U: True)
+   b = 715 (13, 11, 5): kappa/phi = -0.002932 Q_c (A+ 0.009044, A- +0.005239, A^C 0.000873; en U: True)
+   b = 1001 (13, 11, 7): kappa/phi = -0.001676 Q_c (A+ 0.005168, A- +0.002619, A^C 0.000873; en U: True)
+fibras por omega(d) (Q_c): 1: -0.454104 | 2: +0.490055 | 3: -0.160863 | 4: +0.024154 | 5: -0.002533 | 6: +0.000194 | 7: -0.000011 | 8: +0.000000 | >=9: -0.000000
+fibras por lambda(d)/L (Q_c): [4,16): -0.012985 | [16,256): -0.001676 | con primo >= L^(1/3): -0.088447
+fibras por d en U (Q_c): en U +0.282598 | fuera de U -0.385706
+masa de los grupos de fibras: positiva +0.514403 Q_c, negativa -0.617511 Q_c (|E| / masa absoluta = 0.0911)
+
+### capa prima, z grande (u = 1,8): (z, L) = (199, 13738), u_L = 1.8000
+|Pc| = 7 (primos con p^3 < L) | |Big| = 36 | |S| = 31 | |frontera| = 33 en el reticulo + 36 primos grandes
+capa: 7 elementos (7 primos, 0 compuestos): [5, 7, 11, 13, 17, 19, 23]
+E_largo/Q_c = -0.266096019 | rutas R2 == R3: True | E_largo = -2634721666701860652163797689222824115503007458588373991100190388102749/30907803029654025791165559974529452729113749651775394571878400000000000
+formula cerrada de capa prima (R4) == motor: True
+frontera: bloque de primos grandes (1-Pi_Big)K_big = -0.192704 Q_c | b en U: -0.073392 Q_c | b no en U (reticulo): +0.000000 Q_c
+   K_big = -0.168309 = P(X in C) 0.395900 + E[nu(X)] -0.564209 | kappa(b) > 0 en 0 b del reticulo (todos fuera de U: True), masa +0.000000 Q_c
+fibras por omega(d) (Q_c): 1: -1.179025 | 2: +1.461123 | 3: -0.678722 | 4: +0.152460 | 5: -0.024774 | 6: +0.003136 | 7: -0.000319 | 8: +0.000027 | >=9: -0.000002
+fibras por lambda(d)/L (Q_c): [1,2): -0.029649 | [2,4): -0.021402 | [4,16): -0.015319 | [16,256): -0.006807 | [256,inf): -0.000216 | con primo >= L^(1/3): -0.192704
+fibras por d en U (Q_c): en U +0.695121 | fuera de U -0.961217
+masa de los grupos de fibras: positiva +1.616747 Q_c, negativa -1.882843 Q_c (|E| / masa absoluta = 0.0760)
+
+### primer E > 0 de la malla (z = 53): (z, L) = (53, 11380), u_L = 2.3524
+|Pc| = 6 (primos con p^3 < L) | |Big| = 7 | |S| = 24 | |frontera| = 18 en el reticulo + 7 primos grandes
+capa: 2 elementos (0 primos, 2 compuestos): [77, 91]
+E_largo/Q_c = +0.001871124 | rutas R2 == R3: True | E_largo = 33952979208283/42643864682496000
+frontera: bloque de primos grandes (1-Pi_Big)K_big = +0.017289 Q_c | b en U: -0.007781 Q_c | b no en U (reticulo): -0.007637 Q_c
+   K_big = +0.037815 = P(X in C) 0.018446 + E[nu(X)] +0.019368 | kappa(b) > 0 en 0 b del reticulo (todos fuera de U: True), masa +0.000000 Q_c
+fibras por omega(d) (Q_c): 1: -0.011471 | 2: +0.056951 | 3: -0.052696 | 4: +0.010030 | 5: -0.001006 | 6: +0.000067 | 7: -0.000003 | 8: +0.000000 | >=9: -0.000000
+fibras por lambda(d)/L (Q_c): [1,2): -0.004021 | [2,4): -0.002844 | [4,16): -0.008103 | [16,256): -0.000420 | [256,inf): -0.000030 | con primo >= L^(1/3): +0.017289
+fibras por d en U (Q_c): en U -0.016062 | fuera de U +0.017933
+masa de los grupos de fibras: positiva +0.067047 Q_c, negativa -0.065176 Q_c (|E| / masa absoluta = 0.0142)
+
+### primer E > 0 en un marco A (z = 61): (z, L) = (61, 11570), u_L = 2.2760
+|Pc| = 6 (primos con p^3 < L) | |Big| = 9 | |S| = 24 | |frontera| = 18 en el reticulo + 9 primos grandes
+capa: 2 elementos (0 primos, 2 compuestos): [77, 91]
+E_largo/Q_c = +0.003705139 | rutas R2 == R3: True | E_largo = 6744067909437029/4434961926979584000
+frontera: bloque de primos grandes (1-Pi_Big)K_big = +0.020607 Q_c | b en U: -0.008701 Q_c | b no en U (reticulo): -0.008202 Q_c
+   K_big = +0.037815 = P(X in C) 0.018446 + E[nu(X)] +0.019368 | kappa(b) > 0 en 0 b del reticulo (todos fuera de U: True), masa +0.000000 Q_c
+fibras por omega(d) (Q_c): 1: -0.015195 | 2: +0.072531 | 3: -0.065890 | 4: +0.013703 | 5: -0.001557 | 6: +0.000120 | 7: -0.000007 | 8: +0.000000 | >=9: -0.000000
+fibras por lambda(d)/L (Q_c): [1,2): -0.004322 | [2,4): -0.003067 | [4,16): -0.009046 | [16,256): -0.000432 | [256,inf): -0.000035 | con primo >= L^(1/3): +0.020607
+fibras por d en U (Q_c): en U -0.019412 | fuera de U +0.023118
+masa de los grupos de fibras: positiva +0.086354 Q_c, negativa -0.082649 Q_c (|E| / masa absoluta = 0.0219)
+
+### marco A z=53 con E > 0: (z, L) = (53, 19972), u_L = 2.4940
+|Pc| = 7 (primos con p^3 < L) | |Big| = 6 | |S| = 34 | |frontera| = 30 en el reticulo + 6 primos grandes
+capa: 5 elementos (0 primos, 5 compuestos): [77, 91, 119, 133, 143]
+E_largo/Q_c = +0.001718536 | rutas R2 == R3: True | E_largo = 7796036274973/10660966170624000
+frontera: bloque de primos grandes (1-Pi_Big)K_big = +0.025838 Q_c | b en U: -0.014716 Q_c | b no en U (reticulo): -0.009404 Q_c
+   K_big = +0.070389 = P(X in C) 0.032947 + E[nu(X)] +0.037442 | kappa(b) > 0 en 0 b del reticulo (todos fuera de U: True), masa +0.000000 Q_c
+fibras por omega(d) (Q_c): 1: -0.015519 | 2: +0.079599 | 3: -0.075051 | 4: +0.013906 | 5: -0.001295 | 6: +0.000081 | 7: -0.000003 | 8: +0.000000 | >=9: -0.000000
+fibras por lambda(d)/L (Q_c): [1,2): -0.007535 | [2,4): -0.007631 | [4,16): -0.006827 | [16,256): -0.002074 | [256,inf): -0.000053 | con primo >= L^(1/3): +0.025838
+fibras por d en U (Q_c): en U -0.028110 | fuera de U +0.029829
+masa de los grupos de fibras: positiva +0.093586 Q_c, negativa -0.091868 Q_c (|E| / masa absoluta = 0.0093)
+
+### marco A, maximo de E/Q_c: (z, L) = (71, 49784), u_L = 2.5372
+|Pc| = 9 (primos con p^3 < L) | |Big| = 8 | |S| = 67 | |frontera| = 64 en el reticulo + 8 primos grandes
+capa: 22 elementos (0 primos, 22 compuestos); menores: [85, 91, 95, 115, 119, 133, 143, 145]
+E_largo/Q_c = +0.034564394 | rutas R2 == R3: True | E_largo = 53034650450962669849/3858416876472238080000
+frontera: bloque de primos grandes (1-Pi_Big)K_big = +0.076106 Q_c | b en U: -0.040050 Q_c | b no en U (reticulo): -0.001491 Q_c
+   K_big = +0.195224 = P(X in C) 0.081503 + E[nu(X)] +0.113721 | kappa(b) > 0 en 0 b del reticulo (todos fuera de U: True), masa +0.000000 Q_c
+fibras por omega(d) (Q_c): 1: -0.037089 | 2: +0.198505 | 3: -0.156503 | 4: +0.032961 | 5: -0.003567 | 6: +0.000273 | 7: -0.000016 | 8: +0.000001 | >=9: -0.000000
+fibras por lambda(d)/L (Q_c): [1,2): -0.016068 | [2,4): -0.010838 | [4,16): -0.009290 | [16,256): -0.005145 | [256,inf): -0.000200 | con primo >= L^(1/3): +0.076106
+fibras por d en U (Q_c): en U -0.085821 | fuera de U +0.120386
+masa de los grupos de fibras: positiva +0.231740 Q_c, negativa -0.197175 Q_c (|E| / masa absoluta = 0.0806)
+
+### u = 2, z = 593: (z, L) = (593, 351649), u_L = 2.0000
+|Pc| = 17 (primos con p^3 < L) | |Big| = 88 | |S| = 373 | |frontera| = 518 en el reticulo + 88 primos grandes
+capa: 67 elementos (10 primos, 57 compuestos); menores: [29, 31, 35, 37, 41, 43, 47, 53]
+E_largo/Q_c = +0.301650160 | rutas R2 == R3: True | E_largo = (racional exacto: numerador de 210 digitos, denominador de 211)
+frontera: bloque de primos grandes (1-Pi_Big)K_big = +0.435105 Q_c | b en U: -0.133455 Q_c | b no en U (reticulo): +0.000000 Q_c
+   K_big = +0.359542 = P(X in C) 0.252787 + E[nu(X)] +0.106755 | kappa(b) > 0 en 0 b del reticulo (todos fuera de U: True), masa +0.000000 Q_c
+fibras por omega(d) (Q_c): 1: -0.847819 | 2: +2.380569 | 3: -1.694852 | 4: +0.568682 | 5: -0.122611 | 6: +0.020102 | 7: -0.002698 | 8: +0.000304 | >=9: -0.000027
+fibras por lambda(d)/L (Q_c): [1,2): -0.035208 | [2,4): -0.030790 | [4,16): -0.037844 | [16,256): -0.025450 | [256,inf): -0.004163 | con primo >= L^(1/3): +0.435105
+fibras por d en U (Q_c): en U -0.231469 | fuera de U +0.533120
+masa de los grupos de fibras: positiva +2.969659 Q_c, negativa -2.668009 Q_c (|E| / masa absoluta = 0.0535)
+
+### marco A z=71, u = 4: (z, L) = (71, 25411681), u_L = 4.0000
+|Pc| = 17 (primos con p^3 < L) | |Big| = 0 | |S| = 2164 | |frontera| = 1479 en el reticulo + 0 primos grandes
+capa: 288 elementos (0 primos, 288 compuestos); menores: [42517, 42883, 43129, 43301, 43483, 43493, 44321, 44591]
+E_largo/Q_c = -0.001453016 | rutas R2 == R3: True | E_largo = -98096587913925571121/169770342564778475520000
+frontera: bloque de primos grandes (1-Pi_Big)K_big = +0.000000 Q_c | b en U: -0.000810 Q_c | b no en U (reticulo): -0.000643 Q_c
+   K_big = +0.003199 = P(X in C) 0.001728 + E[nu(X)] +0.001470 | kappa(b) > 0 en 39 b del reticulo (todos fuera de U: True), masa +0.000064 Q_c
+fibras por omega(d) (Q_c): 3: -0.001548 | 4: +0.002115 | 5: -0.002285 | 6: +0.000280 | 7: -0.000016 | 8: +0.000001 | >=9: -0.000000
+fibras por lambda(d)/L (Q_c): [1,2): -0.000359 | [2,4): -0.000249 | [4,16): -0.000462 | [16,256): -0.000335 | [256,inf): -0.000048
+fibras por d en U (Q_c): en U -0.000618 | fuera de U -0.000835
+masa de los grupos de fibras: positiva +0.002396 Q_c, negativa -0.003849 Q_c (|E| / masa absoluta = 0.2326)
+
+Tiempo: 1.8 s

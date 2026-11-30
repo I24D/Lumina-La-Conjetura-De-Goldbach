@@ -1,0 +1,17 @@
+== E(53, L) para L en [626, 9625] (region de la serie): funcion escalonada de L ==
+Cada fila: intervalo maximal de L con el mismo (S, C); E solo depende de (S, C) y de z. Niveles generados = chequeados = 9000.
+L en [  626,   875]: |S| =   4  C = []                      E/Q_c = +0.000000
+L en [  876,  1331]: |S| =   4  C = [7]                     E/Q_c = +0.000000
+L en [ 1332,  1375]: |S| =   7  C = [7]                     E/Q_c = -0.004877
+L en [ 1376,  1715]: |S| =   7  C = [7, 11]                 E/Q_c = -0.015049
+L en [ 1716,  1929]: |S| =   7  C = [5, 7, 11]              E/Q_c = -0.065910
+L en [ 1930,  2197]: |S| =   7  C = [7, 11]                 E/Q_c = -0.015049
+L en [ 2198,  2700]: |S| =  11  C = [7, 11, 13]             E/Q_c = -0.030007
+L en [ 2701,  4244]: |S| =  11  C = [11, 13]                E/Q_c = -0.016077
+L en [ 4245,  4913]: |S| =  11  C = [13]                    E/Q_c = -0.009633
+L en [ 4914,  5015]: |S| =  16  C = [13, 17]                E/Q_c = -0.021153
+L en [ 5016,  6559]: |S| =  16  C = [17]                    E/Q_c = -0.012368
+L en [ 6560,  6859]: |S| =  16  C = []                      E/Q_c = +0.000000
+L en [ 6860,  7331]: |S| =  22  C = [19]                    E/Q_c = -0.015208
+L en [ 7332,  9625]: |S| =  22  C = []                      E/Q_c = +0.000000
+niveles generados = chequeados = 9000 | intervalos = 14 | 0.3 s
