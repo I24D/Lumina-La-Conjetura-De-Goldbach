@@ -1,0 +1,15 @@
+== DOC 132: verificacion del sobreconteo del 130b §2 (z=53, L=2585) ==
+Q_c = 0.4255188228 | |capa| = 3 | |N(L)| = 7159
+C1 EXT-EXT (n unicos) = 0.2546995328 | /Q_c = 0.5985623 | n con mu=+1: 3578
+pares (r,d') generados = 12288 | admisibles (signo+lambda) chequeados = 6135 | n distintos alcanzados = 3578
+consistencia {n alcanzados} == {n en N, mu=+1}: True
+C2 suma por W(r) = 0.2682603722 | /Q_c = 0.6304313
+sobreconteo C2-C1 = 0.0135608394 | /Q_c = 0.0318690
+C3 sum_n (m(n)-1)*2/phi(n) == sobreconteo: True | distribucion de m: {1: 1533, 2: 1533, 3: 512} | n con m>=2: 2045 | m max: 3
+C4 factorizacion corregida (peso 1/m(n)): sum_r (2/phi(r))*Wt(r) = 0.2546995328 | == EXT-EXT exacto: True | diferencia racional: 0
+C5 n0 = 9928765: en N(L): True | pf = [41, 37, 17, 11, 7, 5] | mu = +1 | lambda(n0) = 97301897 >= L: True | m(n0) = 2
+   via r=7: d'=1418395 en lados(7): True | mu(d')=-1 mu(r)=-1 | termino 2/phi(n0) = 0.0000008 de Q_c
+   via r=11: d'=902615 en lados(11): True | mu(d')=-1 mu(r)=-1 | termino 2/phi(n0) = 0.0000008 de Q_c
+   divisores de n0 que estan en la capa: [7, 11]
+Tiempo: 0.2 s
+VEREDICTO SCRIPT: PASS

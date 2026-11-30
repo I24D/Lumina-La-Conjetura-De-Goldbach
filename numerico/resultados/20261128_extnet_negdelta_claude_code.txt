@@ -1,0 +1,182 @@
+(EXT-NET) y (NEG-δ) a escala — Claude Code. Python 3.14.10
+
+==============================================================================
+Validación del evaluador nuevo contra el informe anterior (z <= 151)
+==============================================================================
+    z=53: max marco 0.2656 en L=1756 (esperado 0.2656 en L=1756); max capados 0.0867 (esperado 0.0867)
+    z=71: max marco 0.3239 en L=1759 (esperado 0.3239 en L=1759); max capados 0.0526 (esperado 0.0526)
+    z=101: max marco 0.3925 en L=2190 (esperado 0.3925 en L=2190); max capados 0.0386 (esperado 0.0386)
+    z=151: max marco 0.3895 en L=4281 (esperado 0.3895 en L=4281); max capados 0.1346 (esperado 0.1346)
+  [PASS] V.0: el evaluador nuevo reproduce los máximos de marco y de capados del informe anterior | discrepancias en z = ninguna
+
+==============================================================================
+Barrido por marco: TODOS los niveles de la muestra de 60 (salvo los declarados por coste)
+==============================================================================
+    z=37: 15386 primos s en [z, y=168787); niveles 60 evaluados / 60 de la muestra (0 omitidos por coste, u_L >= -) en 0.0s | max B_ext/Q_c = 0.0933 en L=899=floor(z^5/77069) (u_L=1.884, |capa|=1) | capados max 0.0933 (L=1286) | max NEG = 0.0000 (L=410, u_L=1.666, 0 negativos)
+    z=53: 45997 primos s en [z, y=559224); niveles 60 evaluados / 60 de la muestra (0 omitidos por coste, u_L >= -) en 0.0s | max B_ext/Q_c = 0.2656 en L=1756=floor(z^5/238099) (u_L=1.882, |capa|=3) | capados max 0.0867 (L=2585) | max NEG = 0.0000 (L=7890481, u_L=4.000, 10 negativos)
+    z=61: 70797 primos s en [z, y=893510); niveles 60 evaluados / 60 de la muestra (0 omitidos por coste, u_L >= -) en 0.0s | max B_ext/Q_c = 0.2963 en L=1721=floor(z^5/490619) (u_L=1.812, |capa|=3) | capados max 0.0455 (L=3450) | max NEG = 0.0102 (L=7388, u_L=2.167, 2 negativos)
+    z=71: 112876 primos s en [z, y=1482044); niveles 60 evaluados / 60 de la muestra (0 omitidos por coste, u_L >= -) en 0.0s | max B_ext/Q_c = 0.3239 en L=1759=floor(z^5/1025417) (u_L=1.753, |capa|=3) | capados max 0.0526 (L=4421) | max NEG = 0.0090 (L=6891, u_L=2.073, 3 negativos)
+    z=83: 182647 primos s en [z, y=2494175); niveles 60 evaluados / 60 de la muestra (0 omitidos por coste, u_L >= -) en 0.1s | max B_ext/Q_c = 0.3608 en L=1738=floor(z^5/2266079) (u_L=1.688, |capa|=3) | capados max 0.0401 (L=6081) | max NEG = 0.0243 (L=12177, u_L=2.129, 3 negativos)
+    z=101: 335290 primos s en [z, y=4798121); niveles 60 evaluados / 60 de la muestra (0 omitidos por coste, u_L >= -) en 0.2s | max B_ext/Q_c = 0.3925 en L=2190=floor(z^5/4798091) (u_L=1.667, |capa|=3) | capados max 0.0386 (L=10358) | max NEG = 0.0200 (L=12245, u_L=2.040, 3 negativos)
+    z=113: 475098 primos s en [z, y=6975812); niveles 60 evaluados / 60 de la muestra (0 omitidos por coste, u_L >= -) en 0.3s | max B_ext/Q_c = 0.3435 en L=2641=floor(z^5/6975803) (u_L=1.667, |capa|=4) | capados max 0.0755 (L=11548) | max NEG = 0.0149 (L=12446, u_L=1.995, 3 negativos)
+    z=127: 682921 primos s en [z, y=10296249); niveles 60 evaluados / 60 de la muestra (0 omitidos por coste, u_L >= -) en 0.5s | max B_ext/Q_c = 0.3523 en L=3208=floor(z^5/10296241) (u_L=1.667, |capa|=4) | capados max 0.0580 (L=17806) | max NEG = 0.0188 (L=31922, u_L=2.141, 3 negativos)
+    z=151: 1171294 primos s en [z, y=18333968); niveles 60 evaluados / 60 de la muestra (0 omitidos por coste, u_L >= -) en 1.1s | max B_ext/Q_c = 0.3895 en L=4281=floor(z^5/18333943) (u_L=1.667, |capa|=4) | capados max 0.1346 (L=23641) | max NEG = 0.0156 (L=32230, u_L=2.069, 3 negativos)
+    z=181: 2062957 primos s en [z, y=33542486); niveles 59 evaluados / 60 de la muestra (1 omitidos por coste, u_L >= 4.00) en 0.9s | max B_ext/Q_c = 0.3321 en L=5791=floor(z^5/33542477) (u_L=1.667, |capa|=5) | capados max 0.1494 (L=29194) | max NEG = 0.0186 (L=81648, u_L=2.176, 3 negativos)
+    z=211: 3334081 primos s en [z, y=55925282); niveles 59 evaluados / 60 de la muestra (1 omitidos por coste, u_L >= 4.00) en 1.8s | max B_ext/Q_c = 0.3239 en L=11619=floor(z^5/35994571) (u_L=1.749, |capa|=6) | capados max 0.2000 (L=49763) | max NEG = 0.0251 (L=86120, u_L=2.123, 5 negativos)
+    z=241: 5059040 primos s en [z, y=87107752); niveles 59 evaluados / 60 de la muestra (1 omitidos por coste, u_L >= 4.00) en 2.8s | max B_ext/Q_c = 0.3526 en L=11620=floor(z^5/69960031) (u_L=1.707, |capa|=6) | capados max 0.2087 (L=61887) | max NEG = 0.0300 (L=106980, u_L=2.111, 6 negativos)
+    z=271: 7313625 primos s en [z, y=128794594); niveles 59 evaluados / 60 de la muestra (1 omitidos por coste, u_L >= 4.00) en 4.1s | max B_ext/Q_c = 0.4075 en L=21029=floor(z^5/69506039) (u_L=1.777, |capa|=9) | capados max 0.2208 (L=67768) | max NEG = 0.0261 (L=109859, u_L=2.072, 6 negativos)
+    z=307: 10827582 primos s en [z, y=195191657); niveles 59 evaluados / 60 de la muestra (1 omitidos por coste, u_L >= 4.00) en 6.2s | max B_ext/Q_c = 0.4653 en L=24300=floor(z^5/112222651) (u_L=1.763, |capa|=10) | capados max 0.1924 (L=103043) | max NEG = 0.0221 (L=83199, u_L=1.978, 6 negativos)
+    z=353: 16809005 primos s en [z, y=310872532); niveles 59 evaluados / 60 de la muestra (1 omitidos por coste, u_L >= 4.00) en 10.5s | max B_ext/Q_c = 0.4747 en L=23481=floor(z^5/233428747) (u_L=1.716, |capa|=9) | capados max 0.2051 (L=146920) | max NEG = 0.0234 (L=104685, u_L=1.970, 6 negativos)
+    z=401: 25130477 primos s en [z, y=475497139); niveles 59 evaluados / 60 de la muestra (1 omitidos por coste, u_L >= 4.00) en 15.4s | max B_ext/Q_c = 0.4757 en L=23484=floor(z^5/441513889) (u_L=1.679, |capa|=8) | capados max 0.2178 (L=142906) | max NEG = 0.0222 (L=1670838, u_L=2.391, 34 negativos)
+    z=457: 37977180 primos s en [z, y=735169250); niveles 59 evaluados / 60 de la muestra (1 omitidos por coste, u_L >= 4.00) en 18.1s | max B_ext/Q_c = 0.5351 en L=48513=floor(z^5/410880499) (u_L=1.762, |capa|=16) | capados max 0.2203 (L=198173) | max NEG = 0.0223 (L=2062828, u_L=2.374, 44 negativos)
+    z=503: 51431613 primos s en [z, y=1012107438); niveles 59 evaluados / 60 de la muestra (1 omitidos por coste, u_L >= 4.00) en 19.9s | max B_ext/Q_c = 0.5783 en L=50591=floor(z^5/636453229) (u_L=1.741, |capa|=16) | capados max 0.2204 (L=207538) | max NEG = 0.0217 (L=2408117, u_L=2.362, 49 negativos)
+    z=601: 90360655 primos s en [z, y=1831955443); niveles 59 evaluados / 60 de la muestra (1 omitidos por coste, u_L >= 4.00) en 30.4s | max B_ext/Q_c = 0.5687 en L=49893=floor(z^5/1571547641) (u_L=1.691, |capa|=13) | capados max 0.2353 (L=278309) | max NEG = 0.0261 (L=579827, u_L=2.074, 18 negativos)
+    z=701: 147199284 primos s en [z, y=3060037344); niveles 59 evaluados / 60 de la muestra (1 omitidos por coste, u_L >= 4.00) en 48.0s | max B_ext/Q_c = 0.6056 en L=67239=floor(z^5/2517461119) (u_L=1.696, |capa|=17) | capados max 0.2223 (L=522921) | max NEG = 0.0295 (L=1282445, u_L=2.146, 30 negativos)
+    z=809: 231979547 primos s en [z, y=4933575045); niveles 59 evaluados / 60 de la muestra (1 omitidos por coste, u_L >= 4.00) en 65.6s | max B_ext/Q_c = 0.5833 en L=77080=floor(z^5/4495700453) (u_L=1.681, |capa|=18) | capados max 0.2377 (L=662049) | max NEG = 0.0360 (L=1621386, u_L=2.135, 36 negativos)
+    z=1009: 468209314 primos s en [z, y=10303162609); niveles 59 evaluados / 60 de la muestra (1 omitidos por coste, u_L >= 4.00) en 119.9s | max B_ext/Q_c = 0.6323 en L=148650=floor(z^5/7035403153) (u_L=1.722, |capa|=25) | capados max 0.2542 (L=827739) | max NEG = 0.0368 (L=7446402, u_L=2.288, 147 negativos)
+
+==============================================================================
+Descomposición del nivel maximizante: conductores, delta/Pi, masa g y piezas extremos / grande / resto
+==============================================================================
+    z=37 L=899 (u_L=1.884): B_ext=0.0933 | r<=13: 0.0933 (100 %) | primos: 0.0933 | sum_capa g/M_full=0.1733, media ponderada delta/Pi=0.5386 | ext 0.3134, grande -0.1862, resto -0.0339
+       conductores: r=7 (aporte 0.0933, g/M 0.1733, delta/Pi 0.5386)
+    z=53 L=1756 (u_L=1.882): B_ext=0.2656 | r<=13: 0.2656 (100 %) | primos: 0.2656 | sum_capa g/M_full=0.5569, media ponderada delta/Pi=0.4769 | ext 1.0632, grande -0.5721, resto -0.2255
+       conductores: r=5 (aporte 0.1428, g/M 0.2881, delta/Pi 0.4957); r=7 (aporte 0.0818, g/M 0.1728, delta/Pi 0.4730); r=11 (aporte 0.0411, g/M 0.0960, delta/Pi 0.4277)
+    z=61 L=1721 (u_L=1.812): B_ext=0.2963 | r<=13: 0.2963 (100 %) | primos: 0.2963 | sum_capa g/M_full=0.5565, media ponderada delta/Pi=0.5323 | ext 1.2087, grande -0.7351, resto -0.1773
+       conductores: r=5 (aporte 0.1588, g/M 0.2879, delta/Pi 0.5518); r=7 (aporte 0.0912, g/M 0.1727, delta/Pi 0.5283); r=11 (aporte 0.0462, g/M 0.0960, delta/Pi 0.4812)
+    z=71 L=1759 (u_L=1.753): B_ext=0.3239 | r<=13: 0.3239 (100 %) | primos: 0.3239 | sum_capa g/M_full=0.5562, media ponderada delta/Pi=0.5823 | ext 1.3450, grande -0.8439, resto -0.1772
+       conductores: r=5 (aporte 0.1733, g/M 0.2877, delta/Pi 0.6024); r=7 (aporte 0.0998, g/M 0.1726, delta/Pi 0.5781); r=11 (aporte 0.0508, g/M 0.0959, delta/Pi 0.5295)
+    z=83 L=1738 (u_L=1.688): B_ext=0.3608 | r<=13: 0.3608 (100 %) | primos: 0.3608 | sum_capa g/M_full=0.5559, media ponderada delta/Pi=0.6489 | ext 1.5346, grande -1.0286, resto -0.1452
+       conductores: r=5 (aporte 0.1926, g/M 0.2876, delta/Pi 0.6699); r=7 (aporte 0.1112, g/M 0.1725, delta/Pi 0.6446); r=11 (aporte 0.0569, g/M 0.0959, delta/Pi 0.5940)
+    z=101 L=2190 (u_L=1.667): B_ext=0.3925 | r<=13: 0.3925 (100 %) | primos: 0.3925 | sum_capa g/M_full=0.5557, media ponderada delta/Pi=0.7063 | ext 1.7045, grande -1.1669, resto -0.1451
+       conductores: r=5 (aporte 0.2092, g/M 0.2874, delta/Pi 0.7279); r=7 (aporte 0.1210, g/M 0.1725, delta/Pi 0.7017); r=11 (aporte 0.0622, g/M 0.0958, delta/Pi 0.6494)
+    z=113 L=2641 (u_L=1.667): B_ext=0.3435 | r<=13: 0.3435 (100 %) | primos: 0.3435 | sum_capa g/M_full=0.6339, media ponderada delta/Pi=0.5420 | ext 1.9191, grande -1.4354, resto -0.1402
+       conductores: r=5 (aporte 0.1701, g/M 0.2873, delta/Pi 0.5920); r=7 (aporte 0.0935, g/M 0.1724, delta/Pi 0.5421); r=11 (aporte 0.0450, g/M 0.0958, delta/Pi 0.4695); r=13 (aporte 0.0350, g/M 0.0784, delta/Pi 0.4468)
+    z=127 L=3208 (u_L=1.667): B_ext=0.3523 | r<=13: 0.3523 (100 %) | primos: 0.3523 | sum_capa g/M_full=0.6338, media ponderada delta/Pi=0.5559 | ext 1.9745, grande -1.4821, resto -0.1402
+       conductores: r=5 (aporte 0.1742, g/M 0.2873, delta/Pi 0.6063); r=7 (aporte 0.0958, g/M 0.1724, delta/Pi 0.5560); r=11 (aporte 0.0462, g/M 0.0958, delta/Pi 0.4828); r=13 (aporte 0.0360, g/M 0.0784, delta/Pi 0.4599)
+    z=151 L=4281 (u_L=1.667): B_ext=0.3895 | r<=13: 0.3895 (100 %) | primos: 0.3895 | sum_capa g/M_full=0.6336, media ponderada delta/Pi=0.6147 | ext 2.2156, grande -1.6860, resto -0.1401
+       conductores: r=5 (aporte 0.1916, g/M 0.2872, delta/Pi 0.6671); r=7 (aporte 0.1060, g/M 0.1723, delta/Pi 0.6148); r=11 (aporte 0.0516, g/M 0.0957, delta/Pi 0.5388); r=13 (aporte 0.0403, g/M 0.0783, delta/Pi 0.5151)
+    z=181 L=5791 (u_L=1.667): B_ext=0.3321 | r<=13: 0.3132 (94 %) | primos: 0.3321 | sum_capa g/M_full=0.6909, media ponderada delta/Pi=0.4807 | ext 2.4571, grande -1.9611, resto -0.1638
+       conductores: r=5 (aporte 0.1618, g/M 0.2872, delta/Pi 0.5633); r=7 (aporte 0.0845, g/M 0.1723, delta/Pi 0.4906); r=11 (aporte 0.0380, g/M 0.0957, delta/Pi 0.3970); r=13 (aporte 0.0289, g/M 0.0783, delta/Pi 0.3686); r=17 (aporte 0.0190, g/M 0.0574, delta/Pi 0.3305)
+    z=211 L=11619 (u_L=1.749): B_ext=0.3239 | r<=13: 0.3056 (94 %) | primos: 0.3239 | sum_capa g/M_full=0.7415, media ponderada delta/Pi=0.4368 | ext 2.6166, grande -1.9643, resto -0.3284
+       conductores: r=5 (aporte 0.1541, g/M 0.2871, delta/Pi 0.5366); r=7 (aporte 0.0863, g/M 0.1723, delta/Pi 0.5007); r=11 (aporte 0.0372, g/M 0.0957, delta/Pi 0.3886); r=13 (aporte 0.0281, g/M 0.0783, delta/Pi 0.3587); r=17 (aporte 0.0101, g/M 0.0574, delta/Pi 0.1761); r=19 (aporte 0.0082, g/M 0.0507, delta/Pi 0.1610)
+    z=241 L=11620 (u_L=1.707): B_ext=0.3526 | r<=13: 0.3309 (94 %) | primos: 0.3526 | sum_capa g/M_full=0.7414, media ponderada delta/Pi=0.4756 | ext 2.8500, grande -2.2197, resto -0.2777
+       conductores: r=5 (aporte 0.1660, g/M 0.2871, delta/Pi 0.5781); r=7 (aporte 0.0932, g/M 0.1723, delta/Pi 0.5413); r=11 (aporte 0.0408, g/M 0.0957, delta/Pi 0.4261); r=13 (aporte 0.0310, g/M 0.0783, delta/Pi 0.3954); r=17 (aporte 0.0119, g/M 0.0574, delta/Pi 0.2079); r=19 (aporte 0.0097, g/M 0.0507, delta/Pi 0.1923)
+    z=271 L=21029 (u_L=1.777): B_ext=0.4075 | r<=13: 0.3257 (80 %) | primos: 0.3558 | sum_capa g/M_full=0.8334, media ponderada delta/Pi=0.4889 | ext 2.9729, grande -2.2078, resto -0.3576
+       conductores: r=5 (aporte 0.1668, g/M 0.2871, delta/Pi 0.5812); r=7 (aporte 0.0960, g/M 0.1722, delta/Pi 0.5573); r=11 (aporte 0.0354, g/M 0.0957, delta/Pi 0.3699); r=55 (aporte 0.0297, g/M 0.0319, delta/Pi 0.9313); r=13 (aporte 0.0275, g/M 0.0783, delta/Pi 0.3515); r=77 (aporte 0.0219, g/M 0.0191, delta/Pi 1.1459); r=17 (aporte 0.0125, g/M 0.0574, delta/Pi 0.2183); r=19 (aporte 0.0103, g/M 0.0507, delta/Pi 0.2023)
+    z=307 L=24300 (u_L=1.763): B_ext=0.4653 | r<=13: 0.3535 (76 %) | primos: 0.3921 | sum_capa g/M_full=0.8594, media ponderada delta/Pi=0.5414 | ext 3.1495, grande -2.3346, resto -0.3496
+       conductores: r=5 (aporte 0.1802, g/M 0.2870, delta/Pi 0.6279); r=7 (aporte 0.1008, g/M 0.1722, delta/Pi 0.5855); r=11 (aporte 0.0430, g/M 0.0957, delta/Pi 0.4492); r=13 (aporte 0.0294, g/M 0.0783, delta/Pi 0.3760); r=55 (aporte 0.0256, g/M 0.0319, delta/Pi 0.8023); r=65 (aporte 0.0250, g/M 0.0261, delta/Pi 0.9581); r=77 (aporte 0.0227, g/M 0.0191, delta/Pi 1.1846); r=17 (aporte 0.0190, g/M 0.0574, delta/Pi 0.3314)
+    z=353 L=23481 (u_L=1.716): B_ext=0.4747 | r<=13: 0.3781 (80 %) | primos: 0.4214 | sum_capa g/M_full=0.8402, media ponderada delta/Pi=0.5649 | ext 3.4044, grande -2.6415, resto -0.2883
+       conductores: r=5 (aporte 0.1919, g/M 0.2870, delta/Pi 0.6686); r=7 (aporte 0.1076, g/M 0.1722, delta/Pi 0.6251); r=11 (aporte 0.0464, g/M 0.0957, delta/Pi 0.4854); r=13 (aporte 0.0321, g/M 0.0783, delta/Pi 0.4103); r=55 (aporte 0.0270, g/M 0.0319, delta/Pi 0.8473); r=65 (aporte 0.0263, g/M 0.0261, delta/Pi 1.0070); r=17 (aporte 0.0209, g/M 0.0574, delta/Pi 0.3646); r=19 (aporte 0.0129, g/M 0.0507, delta/Pi 0.2546)
+    z=401 L=23484 (u_L=1.679): B_ext=0.4757 | r<=13: 0.4000 (84 %) | primos: 0.4474 | sum_capa g/M_full=0.8141, media ponderada delta/Pi=0.5844 | ext 3.6374, grande -2.9098, resto -0.2519
+       conductores: r=5 (aporte 0.2023, g/M 0.2870, delta/Pi 0.7048); r=7 (aporte 0.1137, g/M 0.1722, delta/Pi 0.6603); r=11 (aporte 0.0495, g/M 0.0957, delta/Pi 0.5177); r=13 (aporte 0.0345, g/M 0.0783, delta/Pi 0.4409); r=55 (aporte 0.0283, g/M 0.0319, delta/Pi 0.8874); r=17 (aporte 0.0226, g/M 0.0574, delta/Pi 0.3942); r=19 (aporte 0.0143, g/M 0.0506, delta/Pi 0.2818); r=23 (aporte 0.0105, g/M 0.0410, delta/Pi 0.2563)
+    z=457 L=48513 (u_L=1.762): B_ext=0.5351 | r<=13: 0.3577 (67 %) | primos: 0.4038 | sum_capa g/M_full=1.0299, media ponderada delta/Pi=0.5196 | ext 3.7700, grande -2.8998, resto -0.3351
+       conductores: r=5 (aporte 0.1944, g/M 0.2870, delta/Pi 0.6775); r=7 (aporte 0.0889, g/M 0.1722, delta/Pi 0.5165); r=11 (aporte 0.0431, g/M 0.0957, delta/Pi 0.4509); r=13 (aporte 0.0312, g/M 0.0783, delta/Pi 0.3985); r=35 (aporte 0.0296, g/M 0.0574, delta/Pi 0.5165); r=77 (aporte 0.0256, g/M 0.0191, delta/Pi 1.3367); r=91 (aporte 0.0216, g/M 0.0157, delta/Pi 1.3800); r=17 (aporte 0.0167, g/M 0.0574, delta/Pi 0.2904)
+    z=503 L=50591 (u_L=1.741): B_ext=0.5783 | r<=13: 0.3923 (68 %) | primos: 0.4505 | sum_capa g/M_full=1.0299, media ponderada delta/Pi=0.5615 | ext 3.9754, grande -3.0873, resto -0.3099
+       conductores: r=5 (aporte 0.2065, g/M 0.2870, delta/Pi 0.7195); r=7 (aporte 0.0972, g/M 0.1722, delta/Pi 0.5644); r=11 (aporte 0.0493, g/M 0.0957, delta/Pi 0.5153); r=13 (aporte 0.0394, g/M 0.0783, delta/Pi 0.5030); r=35 (aporte 0.0324, g/M 0.0574, delta/Pi 0.5644); r=77 (aporte 0.0225, g/M 0.0191, delta/Pi 1.1785); r=17 (aporte 0.0205, g/M 0.0574, delta/Pi 0.3574); r=91 (aporte 0.0184, g/M 0.0157, delta/Pi 1.1785)
+    z=601 L=49893 (u_L=1.691): B_ext=0.5687 | r<=13: 0.4135 (73 %) | primos: 0.4760 | sum_capa g/M_full=0.9782, media ponderada delta/Pi=0.5814 | ext 4.3029, grande -3.4520, resto -0.2822
+       conductores: r=5 (aporte 0.2166, g/M 0.2870, delta/Pi 0.7547); r=7 (aporte 0.1041, g/M 0.1722, delta/Pi 0.6046); r=11 (aporte 0.0530, g/M 0.0957, delta/Pi 0.5542); r=13 (aporte 0.0398, g/M 0.0783, delta/Pi 0.5085); r=35 (aporte 0.0347, g/M 0.0574, delta/Pi 0.6046); r=77 (aporte 0.0236, g/M 0.0191, delta/Pi 1.2345); r=17 (aporte 0.0225, g/M 0.0574, delta/Pi 0.3923); r=55 (aporte 0.0177, g/M 0.0319, delta/Pi 0.5542)
+    z=701 L=67239 (u_L=1.696): B_ext=0.6056 | r<=13: 0.4116 (68 %) | primos: 0.4774 | sum_capa g/M_full=1.0544, media ponderada delta/Pi=0.5744 | ext 4.5881, grande -3.7092, resto -0.2732
+       conductores: r=5 (aporte 0.2202, g/M 0.2870, delta/Pi 0.7674); r=7 (aporte 0.1008, g/M 0.1722, delta/Pi 0.5853); r=11 (aporte 0.0518, g/M 0.0957, delta/Pi 0.5414); r=13 (aporte 0.0388, g/M 0.0783, delta/Pi 0.4957); r=35 (aporte 0.0336, g/M 0.0574, delta/Pi 0.5853); r=17 (aporte 0.0250, g/M 0.0574, delta/Pi 0.4357); r=77 (aporte 0.0217, g/M 0.0191, delta/Pi 1.1347); r=91 (aporte 0.0202, g/M 0.0157, delta/Pi 1.2909)
+    z=809 L=77080 (u_L=1.681): B_ext=0.5833 | r<=13: 0.4024 (69 %) | primos: 0.4614 | sum_capa g/M_full=1.0765, media ponderada delta/Pi=0.5419 | ext 4.8019, grande -3.9691, resto -0.2495
+       conductores: r=5 (aporte 0.2160, g/M 0.2870, delta/Pi 0.7527); r=7 (aporte 0.0990, g/M 0.1722, delta/Pi 0.5751); r=11 (aporte 0.0500, g/M 0.0957, delta/Pi 0.5225); r=13 (aporte 0.0375, g/M 0.0783, delta/Pi 0.4787); r=35 (aporte 0.0330, g/M 0.0574, delta/Pi 0.5751); r=17 (aporte 0.0230, g/M 0.0574, delta/Pi 0.4010); r=77 (aporte 0.0198, g/M 0.0191, delta/Pi 1.0337); r=91 (aporte 0.0183, g/M 0.0157, delta/Pi 1.1722)
+    z=1009 L=148650 (u_L=1.722): B_ext=0.6323 | r<=13: 0.4080 (65 %) | primos: 0.4853 | sum_capa g/M_full=1.1711, media ponderada delta/Pi=0.5399 | ext 5.1762, grande -4.2127, resto -0.3312
+       conductores: r=5 (aporte 0.2203, g/M 0.2869, delta/Pi 0.7678); r=7 (aporte 0.1025, g/M 0.1722, delta/Pi 0.5954); r=11 (aporte 0.0482, g/M 0.0956, delta/Pi 0.5039); r=13 (aporte 0.0370, g/M 0.0783, delta/Pi 0.4722); r=35 (aporte 0.0342, g/M 0.0574, delta/Pi 0.5954); r=17 (aporte 0.0236, g/M 0.0574, delta/Pi 0.4107); r=19 (aporte 0.0191, g/M 0.0506, delta/Pi 0.3769); r=55 (aporte 0.0161, g/M 0.0319, delta/Pi 0.5039)
+
+==============================================================================
+PARTE 1 — serie de máximos de marco y participación de conductores pequeños
+==============================================================================
+    z=37: max B_ext/Q_c=0.0933 (u_L=1.884) | cuota r<=13 = 1.000 | sum g/M = 0.1733 | media delta/Pi = 0.5386
+    z=53: max B_ext/Q_c=0.2656 (u_L=1.882) | cuota r<=13 = 1.000 | sum g/M = 0.5569 | media delta/Pi = 0.4769
+    z=61: max B_ext/Q_c=0.2963 (u_L=1.812) | cuota r<=13 = 1.000 | sum g/M = 0.5565 | media delta/Pi = 0.5323
+    z=71: max B_ext/Q_c=0.3239 (u_L=1.753) | cuota r<=13 = 1.000 | sum g/M = 0.5562 | media delta/Pi = 0.5823
+    z=83: max B_ext/Q_c=0.3608 (u_L=1.688) | cuota r<=13 = 1.000 | sum g/M = 0.5559 | media delta/Pi = 0.6489
+    z=101: max B_ext/Q_c=0.3925 (u_L=1.667) | cuota r<=13 = 1.000 | sum g/M = 0.5557 | media delta/Pi = 0.7063
+    z=113: max B_ext/Q_c=0.3435 (u_L=1.667) | cuota r<=13 = 1.000 | sum g/M = 0.6339 | media delta/Pi = 0.5420
+    z=127: max B_ext/Q_c=0.3523 (u_L=1.667) | cuota r<=13 = 1.000 | sum g/M = 0.6338 | media delta/Pi = 0.5559
+    z=151: max B_ext/Q_c=0.3895 (u_L=1.667) | cuota r<=13 = 1.000 | sum g/M = 0.6336 | media delta/Pi = 0.6147
+    z=181: max B_ext/Q_c=0.3321 (u_L=1.667) | cuota r<=13 = 0.943 | sum g/M = 0.6909 | media delta/Pi = 0.4807
+    z=211: max B_ext/Q_c=0.3239 (u_L=1.749) | cuota r<=13 = 0.944 | sum g/M = 0.7415 | media delta/Pi = 0.4368
+    z=241: max B_ext/Q_c=0.3526 (u_L=1.707) | cuota r<=13 = 0.939 | sum g/M = 0.7414 | media delta/Pi = 0.4756
+    z=271: max B_ext/Q_c=0.4075 (u_L=1.777) | cuota r<=13 = 0.799 | sum g/M = 0.8334 | media delta/Pi = 0.4889
+    z=307: max B_ext/Q_c=0.4653 (u_L=1.763) | cuota r<=13 = 0.760 | sum g/M = 0.8594 | media delta/Pi = 0.5414
+    z=353: max B_ext/Q_c=0.4747 (u_L=1.716) | cuota r<=13 = 0.797 | sum g/M = 0.8402 | media delta/Pi = 0.5649
+    z=401: max B_ext/Q_c=0.4757 (u_L=1.679) | cuota r<=13 = 0.841 | sum g/M = 0.8141 | media delta/Pi = 0.5844
+    z=457: max B_ext/Q_c=0.5351 (u_L=1.762) | cuota r<=13 = 0.668 | sum g/M = 1.0299 | media delta/Pi = 0.5196
+    z=503: max B_ext/Q_c=0.5783 (u_L=1.741) | cuota r<=13 = 0.678 | sum g/M = 1.0299 | media delta/Pi = 0.5615
+    z=601: max B_ext/Q_c=0.5687 (u_L=1.691) | cuota r<=13 = 0.727 | sum g/M = 0.9782 | media delta/Pi = 0.5814
+    z=701: max B_ext/Q_c=0.6056 (u_L=1.696) | cuota r<=13 = 0.680 | sum g/M = 1.0544 | media delta/Pi = 0.5744
+    z=809: max B_ext/Q_c=0.5833 (u_L=1.681) | cuota r<=13 = 0.690 | sum g/M = 1.0765 | media delta/Pi = 0.5419
+    z=1009: max B_ext/Q_c=0.6323 (u_L=1.722) | cuota r<=13 = 0.645 | sum g/M = 1.1711 | media delta/Pi = 0.5399
+    ajuste max de marco (z >= 101) ~ a + b*ln z: a=-0.3284, b=0.1376, R^2=0.832
+    ajuste max de marco (z >= 101) ~ a + b*ln ln z: a=-0.8743, b=0.7676, R^2=0.806
+
+==============================================================================
+Serie de niveles capados (4 más cercanos a u_L = 2): máximo por z y ajuste
+==============================================================================
+    z=37: capados max B_ext/Q_c = 0.0933 en L=1286 (u_L=1.983) | todos: 0.0933, 0.0578, 0.0859, 0.0859 | ext 0.3134 grande -0.1738 resto -0.0463
+    z=53: capados max B_ext/Q_c = 0.0867 en L=2585 (u_L=1.979) | todos: 0.0867, 0.0376, 0.0376, 0.0376 | ext 0.5986 grande -0.4106 resto -0.1013
+    z=61: capados max B_ext/Q_c = 0.0455 en L=3450 (u_L=1.982) | todos: 0.0455, 0.0455, 0.0455, 0.0455 | ext 0.3804 grande -0.3153 resto -0.0196
+    z=71: capados max B_ext/Q_c = 0.0526 en L=4421 (u_L=1.969) | todos: 0.0526, 0.0526, 0.0292, 0.0292 | ext 0.4309 grande -0.3564 resto -0.0218
+    z=83: capados max B_ext/Q_c = 0.0401 en L=6081 (u_L=1.972) | todos: 0.0401, 0.0401, 0.0027, 0.0027 | ext 0.5817 grande -0.5010 resto -0.0405
+    z=101: capados max B_ext/Q_c = 0.0386 en L=10358 (u_L=2.003) | todos: 0.0126, 0.0126, 0.0386, 0.0197 | ext 0.7098 grande -0.5723 resto -0.0989
+    z=113: capados max B_ext/Q_c = 0.0755 en L=11548 (u_L=1.979) | todos: 0.0755, 0.0319, 0.0212, 0.0212 | ext 0.8268 grande -0.6766 resto -0.0748
+    z=127: capados max B_ext/Q_c = 0.0580 en L=17806 (u_L=2.020) | todos: 0.0354, 0.0428, 0.0419, 0.0580 | ext 0.6665 grande -0.6263 resto 0.0179
+    z=151: capados max B_ext/Q_c = 0.1346 en L=23641 (u_L=2.007) | todos: 0.1119, 0.1157, 0.1346, 0.1068 | ext 0.7827 grande -0.7406 resto 0.0925
+    z=181: capados max B_ext/Q_c = 0.1494 en L=29194 (u_L=1.978) | todos: 0.1494, 0.1090, 0.1277, 0.1421 | ext 0.9461 grande -0.9124 resto 0.1157
+    z=211: capados max B_ext/Q_c = 0.2000 en L=49763 (u_L=2.021) | todos: 0.1483, 0.1508, 0.1659, 0.2000 | ext 0.8893 grande -1.0242 resto 0.3349
+    z=241: capados max B_ext/Q_c = 0.2087 en L=61887 (u_L=2.012) | todos: 0.1733, 0.1957, 0.2087, 0.1857 | ext 1.0241 grande -1.1699 resto 0.3545
+    z=271: capados max B_ext/Q_c = 0.2208 en L=67768 (u_L=1.986) | todos: 0.2100, 0.2208, 0.2057, 0.1850 | ext 1.1041 grande -1.2591 resto 0.3758
+    z=307: capados max B_ext/Q_c = 0.1924 en L=103043 (u_L=2.016) | todos: 0.1889, 0.1863, 0.1924, 0.1797 | ext 0.9271 grande -1.2821 resto 0.5473
+    z=353: capados max B_ext/Q_c = 0.2051 en L=146920 (u_L=2.028) | todos: 0.1814, 0.1912, 0.1918, 0.2051 | ext 1.0542 grande -1.3853 resto 0.5363
+    z=401: capados max B_ext/Q_c = 0.2178 en L=142906 (u_L=1.980) | todos: 0.2156, 0.2178, 0.1967, 0.2095 | ext 1.3081 grande -1.5775 resto 0.4872
+    z=457: capados max B_ext/Q_c = 0.2203 en L=198173 (u_L=1.991) | todos: 0.2192, 0.2203, 0.2141, 0.2071 | ext 1.2752 grande -1.6353 resto 0.5803
+    z=503: capados max B_ext/Q_c = 0.2204 en L=207538 (u_L=1.968) | todos: 0.2204, 0.2030, 0.2103, 0.2070 | ext 1.5567 grande -1.8373 resto 0.5010
+    z=601: capados max B_ext/Q_c = 0.2353 en L=278309 (u_L=1.959) | todos: 0.2353, 0.2179, 0.2257, 0.2023 | ext 1.7290 grande -2.0020 resto 0.5083
+    z=701: capados max B_ext/Q_c = 0.2223 en L=522921 (u_L=2.009) | todos: 0.2119, 0.2180, 0.2223, 0.2216
+    z=809: capados max B_ext/Q_c = 0.2377 en L=662049 (u_L=2.002) | todos: 0.2195, 0.2124, 0.2377, 0.2352
+    z=1009: capados max B_ext/Q_c = 0.2542 en L=827739 (u_L=1.970) | todos: 0.2542, 0.2541, 0.2384, 0.2074
+    ajuste capados (z >= 101) ~ a + b*ln z: a=-0.2939, b=0.08309, R^2=0.780
+    ajuste capados (z >= 101) ~ a + b*z: a=0.1109, b=0.0001844, R^2=0.540
+
+==============================================================================
+PARTE 2 — (NEG-δ): caza de conductores con delta < 0
+==============================================================================
+    z=1009 L=7446402 u_L=2.288: NEG/Q_c = 0.0368, 147 negativos de 700 | peor r=805: delta=-0.0672 = E_Rem 0.0000 + M_near 0.2662 + M_far 0.1556 - P_near 0.2726 - P_far 0.2164
+    z=1009 L=1358279 u_L=2.042: NEG/Q_c = 0.0364, 36 negativos de 165 | peor r=109: delta=-0.0612 = E_Rem -0.0471 + M_near 0.4729 + M_far 0.3381 - P_near 0.5339 - P_far 0.2911
+    z=809 L=1621386 u_L=2.135: NEG/Q_c = 0.0360, 36 negativos de 213 | peor r=101: delta=-0.0577 = E_Rem -0.0471 + M_near 0.4441 + M_far 0.2853 - P_near 0.5116 - P_far 0.2284
+    z=1009 L=1718812 u_L=2.076: NEG/Q_c = 0.0331, 37 negativos de 194 | peor r=107: delta=-0.0509 = E_Rem -0.0471 + M_near 0.4768 + M_far 0.3219 - P_near 0.5337 - P_far 0.2688
+    z=809 L=5199785 u_L=2.310: NEG/Q_c = 0.0329, 108 negativos de 585 | peor r=755: delta=-0.0952 = E_Rem -0.0133 + M_near 0.2757 + M_far 0.2267 - P_near 0.3387 - P_far 0.2456
+    z=1009 L=2328736 u_L=2.120: NEG/Q_c = 0.0319, 44 negativos de 251 | peor r=103: delta=-0.0482 = E_Rem -0.0388 + M_near 0.4760 + M_far 0.3001 - P_near 0.5440 - P_far 0.2415
+    z=1009 L=3574550 u_L=2.182: NEG/Q_c = 0.0310, 69 negativos de 360 | peor r=113: delta=-0.0502 = E_Rem -0.0451 + M_near 0.4581 + M_far 0.2783 - P_near 0.5229 - P_far 0.2185
+    z=241 L=106980 u_L=2.111: NEG/Q_c = 0.0300, 6 negativos de 44 | peor r=47: delta=-0.0793 = E_Rem -0.0389 + M_near 0.3637 + M_far 0.2028 - P_near 0.4323 - P_far 0.1746
+    z=701 L=1282445 u_L=2.146: NEG/Q_c = 0.0295, 30 negativos de 189 | peor r=107: delta=-0.0658 = E_Rem -0.0334 + M_near 0.4285 + M_far 0.2840 - P_near 0.5163 - P_far 0.2286
+    z=701 L=4121088 u_L=2.325: NEG/Q_c = 0.0277, 86 negativos de 510 | peor r=565: delta=-0.0779 = E_Rem -0.0133 + M_near 0.2762 + M_far 0.2105 - P_near 0.3367 - P_far 0.2146
+    z=809 L=1195908 u_L=2.090: NEG/Q_c = 0.0277, 27 negativos de 162 | peor r=97: delta=-0.0513 = E_Rem -0.0471 + M_near 0.4579 + M_far 0.3019 - P_near 0.5152 - P_far 0.2487
+    z=271 L=109859 u_L=2.072: NEG/Q_c = 0.0261, 6 negativos de 42 | peor r=47: delta=-0.0740 = E_Rem -0.0389 + M_near 0.3833 + M_far 0.2177 - P_near 0.4433 - P_far 0.1928
+    z=53: max NEG/Q_c por zona: u>=2.5 0.0000 | conductores negativos (todos los niveles): 10
+    z=61: max NEG/Q_c por zona: 2<=u<2.5 0.0102, u>=2.5 0.0001 | conductores negativos (todos los niveles): 18
+    z=71: max NEG/Q_c por zona: 2<=u<2.5 0.0090, u>=2.5 0.0001 | conductores negativos (todos los niveles): 49
+    z=83: max NEG/Q_c por zona: 2<=u<2.5 0.0243, u>=2.5 0.0001 | conductores negativos (todos los niveles): 86
+    z=101: max NEG/Q_c por zona: 2<=u<2.5 0.0200, u>=2.5 0.0001 | conductores negativos (todos los niveles): 99
+    z=113: max NEG/Q_c por zona: u<2 0.0149, 2<=u<2.5 0.0149, u>=2.5 0.0008 | conductores negativos (todos los niveles): 158
+    z=127: max NEG/Q_c por zona: u<2 0.0137, 2<=u<2.5 0.0188, u>=2.5 0.0015 | conductores negativos (todos los niveles): 228
+    z=151: max NEG/Q_c por zona: u<2 0.0085, 2<=u<2.5 0.0156, u>=2.5 0.0040 | conductores negativos (todos los niveles): 543
+    z=181: max NEG/Q_c por zona: u<2 0.0124, 2<=u<2.5 0.0186, u>=2.5 0.0065 | conductores negativos (todos los niveles): 66
+    z=211: max NEG/Q_c por zona: u<2 0.0137, 2<=u<2.5 0.0251 | conductores negativos (todos los niveles): 70
+    z=241: max NEG/Q_c por zona: u<2 0.0111, 2<=u<2.5 0.0300 | conductores negativos (todos los niveles): 74
+    z=271: max NEG/Q_c por zona: u<2 0.0093, 2<=u<2.5 0.0261 | conductores negativos (todos los niveles): 91
+    z=307: max NEG/Q_c por zona: u<2 0.0221, 2<=u<2.5 0.0209 | conductores negativos (todos los niveles): 116
+    z=353: max NEG/Q_c por zona: u<2 0.0234, 2<=u<2.5 0.0209 | conductores negativos (todos los niveles): 143
+    z=401: max NEG/Q_c por zona: u<2 0.0196, 2<=u<2.5 0.0222 | conductores negativos (todos los niveles): 179
+    z=457: max NEG/Q_c por zona: u<2 0.0169, 2<=u<2.5 0.0223 | conductores negativos (todos los niveles): 209
+    z=503: max NEG/Q_c por zona: u<2 0.0165, 2<=u<2.5 0.0217 | conductores negativos (todos los niveles): 247
+    z=601: max NEG/Q_c por zona: u<2 0.0143, 2<=u<2.5 0.0261 | conductores negativos (todos los niveles): 300
+    z=701: max NEG/Q_c por zona: u<2 0.0151, 2<=u<2.5 0.0295 | conductores negativos (todos los niveles): 367
+    z=809: max NEG/Q_c por zona: u<2 0.0180, 2<=u<2.5 0.0360 | conductores negativos (todos los niveles): 444
+    z=1009: max NEG/Q_c por zona: u<2 0.0128, 2<=u<2.5 0.0368 | conductores negativos (todos los niveles): 561
+
+==============================================================================
+RESUMEN
+==============================================================================
+  1/1 chequeos PASS | 349.9 s

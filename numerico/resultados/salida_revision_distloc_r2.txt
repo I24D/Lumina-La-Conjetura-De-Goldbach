@@ -1,0 +1,17 @@
+== (iii)(b) Identidad por modulo, implementacion independiente ==
+  N=40004 A=3 m=35: |psi - ([S]/phi - I)| = 7.059e-13; I = 0.402359 (forma CRT: 0.402359); I <= omega(m)logN = 21.193: OK
+  N=40004 A=3 m=385: |psi - ([S]/phi - I)| = 2.869e-14; I = 0.000000 (forma CRT: 0.000000); I <= omega(m)logN = 31.790: OK
+  N=30008 A=5 m=21: |psi - ([S]/phi - I)| = 1.793e-13; I = 0.549306 (forma CRT: 0.549306); I <= omega(m)logN = 20.618: OK
+  N=30008 A=5 m=39: |psi - ([S]/phi - I)| = 3.318e-13; I = 0.000000 (forma CRT: 0.000000); I <= omega(m)logN = 20.618: OK
+  N=50006 A=9 m=35: |psi - ([S]/phi - I)| = 3.776e-13; I = 0.000000 (forma CRT: 0.000000); I <= omega(m)logN = 21.640: OK
+  N=50006 A=9 m=65: |psi - ([S]/phi - I)| = 5.450e-13; I = 0.000000 (forma CRT: 0.000000); I <= omega(m)logN = 21.640: OK
+  N=40016 A=27 m=35: |psi - ([S]/phi - I)| = 7.694e-14; I = 0.000000 (forma CRT: 0.000000); I <= omega(m)logN = 21.194: OK
+  N=60010 A=3 m=77: |psi - ([S]/phi - I)| = 4.606e-13; I = 0.324318 (forma CRT: 0.324318); I <= omega(m)logN = 22.005: OK
+  casos con I_m^A != 0 ejercida: 3/8
+== (iv)(a)-(b) Cauchy por conductor y paso de Gauss [M] ==
+  N=40004 A=3 h=35: (a) |S|^2/phi = 247.2784 <= sum*|Psi|^2 = 629542.2515: OK; (b) sum*|Psi|^2 <= (phi/h)sum_b|What|^2 = 12048523.7173: OK
+  N=30008 A=5 h=21: (a) |S|^2/phi = 5151.1245 <= sum*|Psi|^2 = 184864.3211: OK; (b) sum*|Psi|^2 <= (phi/h)sum_b|What|^2 = 2835787.4532: OK
+  N=50006 A=9 h=35: (a) |S|^2/phi = 2370.3619 <= sum*|Psi|^2 = 421172.8857: OK; (b) sum*|Psi|^2 <= (phi/h)sum_b|What|^2 = 2380790.8395: OK
+  N=40004 A=3 h=5: (a) |S|^2/phi = 5596.9453 <= sum*|Psi|^2 = 36799.4172: OK; (b) sum*|Psi|^2 <= (phi/h)sum_b|What|^2 = 79849077.7865: OK
+GENERADOS: identidad 8, Gauss 4 | CHEQUEADOS: identidad 8, Gauss 4 | FALLOS: 0
+PASS

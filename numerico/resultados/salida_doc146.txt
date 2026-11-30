@@ -1,0 +1,14 @@
+== T1a: valores con la definicion efectiva ==
+lam(3): pf=(3,) -> 27 | afirmado 27 | True
+lam(6): pf=(3, 2) -> 27 | afirmado 27 | True
+lam(15): pf=(5, 3) -> 125 | afirmado 125 | True
+lam(2) = 8, lam(5) = 125 (para las predicciones)
+prediccion multiplicativa estricta: lam(2)lam(3) = 216 (real lam(6) = 27); lam(3)lam(5) = 3375 (real lam(15) = 125)
+los valores 54 y 135 de la auditoria son lam(3)*2 y lam(3)*5 (adjuntar el otro primo multiplicando solo por el primo): tampoco se alcanzan: lam(6)=27, lam(15)=125
+== T1b: descripcion posicional, n <= 500 ==
+generados = chequeados = 500 | fallos = 0
+donde se alcanza el max (n>=2): x_1^3 domina: 440 | el producto n domina: 0 | posicion impar intermedia m>=3 necesaria: 59
+== T1c: pares coprimos a<b, ab<=500 ==
+pares generados = chequeados = 643 | con lam(ab)=lam(a)lam(b): 0 | distintos: 643
+== T2: lam(r'p) = max(A, pD, [j par] p^3 Lam), identidad pura de lambda ==
+pares (r', p) generados = chequeados = 53248 | fallos = 0

@@ -1,0 +1,41 @@
+== NIVEL z=53 L=4000 == |capa|=2 |enum|=8192
+(H1) capa subset primos: True (primos en capa: [11, 13])
+(H2) sin primos permitidos entre 11 y 13 fuera de capa: True
+(H3) primer primo > maxC: 17, su cubo >= L: True
+(H4) r' pequenos generados = chequeados: 3 | con D en [L/13, L/11): 0 []
+identidad lam(r'p)=max(A,pD,[j par]p^3Lam): chequeos=4094 fallos=0
+primos de capa: en estrato [11, 13] | fuera []
+  p=11 (capa): |B|=2045 F_B=264869869129/441447874560 (~0.600003) testigos={'s=1': 2045}
+  p=13 (capa): |B|=2045 F_B=264869869129/441447874560 (~0.600003) testigos={'s=1': 2045}
+  p=5 (fuera): |B|=0 F_B=0 (~0.000000) testigos={}
+  p=7 (fuera): |B|=0 F_B=0 (~0.000000) testigos={}
+(B-ID) en estrato: primos generados = chequeados = 2 | conjuntos iguales: True | F_B comun: True
+Tiempo nivel: 0.2 s
+== NIVEL z=53 L=6000 == |capa|=1 |enum|=8192
+(H1) capa subset primos: True (primos en capa: [17])
+(H2) sin primos permitidos entre 17 y 17 fuera de capa: True
+(H3) primer primo > maxC: 19, su cubo >= L: True
+(H4) r' pequenos generados = chequeados: 15 | con D en [L/17, L/17): 0 []
+identidad lam(r'p)=max(A,pD,[j par]p^3Lam): chequeos=4095 fallos=0
+primos de capa: en estrato [17] | fuera []
+  p=17 (capa): |B|=4091 F_B=199203244901/300987187200 (~0.661833) testigos={'s=1': 4091}
+  p=5 (fuera): |B|=0 F_B=0 (~0.000000) testigos={}
+  p=7 (fuera): |B|=0 F_B=0 (~0.000000) testigos={}
+(B-ID) en estrato: primos generados = chequeados = 1 | conjuntos iguales: True | F_B comun: True
+Tiempo nivel: 0.3 s
+== NIVEL z=53 L=10000 == |capa|=1 |enum|=8192
+(H1) capa subset primos: False (primos en capa: [])
+  gruesa p=5: |B|=0 F_B=0.000000 testigos={}
+  gruesa p=7: |B|=2046 F_B=0.062262 testigos={'s>1': 2046}
+  gruesa p=11: |B|=2046 F_B=0.103770 testigos={'s>1': 2046}
+  gruesa p=13: |B|=0 F_B=0.000000 testigos={}
+  gruesa: |B(5) Delta B(7)| = 2046
+Tiempo nivel: 0.3 s
+== NIVEL z=53 L=20000 == |capa|=5 |enum|=8192
+(H1) capa subset primos: False (primos en capa: [])
+  gruesa p=5: |B|=0 F_B=0.000000 testigos={}
+  gruesa p=7: |B|=2808 F_B=0.127476 testigos={'s>1': 2808}
+  gruesa p=11: |B|=1276 F_B=0.088426 testigos={'s>1': 1276}
+  gruesa p=13: |B|=1276 F_B=0.096402 testigos={'s>1': 1276}
+  gruesa: |B(5) Delta B(7)| = 2808
+Tiempo nivel: 0.3 s

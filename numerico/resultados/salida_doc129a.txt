@@ -1,0 +1,42 @@
+== DOC 129a: descomposicion de B(L) = B_ext + B_Rem; extremos; localizacion ==
+K0/K1/K2 descomposicion exacta y localizacion (z = 37, 53, 61):
+  z=37 L=1286: |N| gen=254 cheq=254 | pares Out=254 | term ext=12862 (ne=12354) | B/Qc=0.0933 Bext/Qc=0.0933 BRem/Qc=0.0000 Bext^ext/Qc=0.3134 Bext^ne/Qc=-0.2201 | e_Snet=2.1e-17 e_BRem=0.0e+00 e_Bext-Sd=0.0e+00 | PiezaI==Rem: True | n en capa: 0 => PASS
+  z=37 L=1358: |N| gen=253 cheq=253 | pares Out=253 | term ext=12859 (ne=12353) | B/Qc=0.0578 Bext/Qc=0.0578 BRem/Qc=0.0000 Bext^ext/Qc=0.2423 Bext^ne/Qc=-0.1846 | e_Snet=2.1e-17 e_BRem=0.0e+00 e_Bext-Sd=0.0e+00 | PiezaI==Rem: True | n en capa: 0 => PASS
+  z=37 L=1437: |N| gen=379 cheq=379 | pares Out=506 | term ext=16974 (ne=16216) | B/Qc=0.0859 Bext/Qc=0.0859 BRem/Qc=0.0000 Bext^ext/Qc=0.3826 Bext^ne/Qc=-0.2967 | e_Snet=4.9e-17 e_BRem=0.0e+00 e_Bext-Sd=6.9e-18 | PiezaI==Rem: True | n en capa: 0 => PASS
+  z=37 L=1529: |N| gen=379 cheq=379 | pares Out=506 | term ext=16974 (ne=16216) | B/Qc=0.0859 Bext/Qc=0.0859 BRem/Qc=0.0000 Bext^ext/Qc=0.3826 Bext^ne/Qc=-0.2967 | e_Snet=4.9e-17 e_BRem=0.0e+00 e_Bext-Sd=6.9e-18 | PiezaI==Rem: True | n en capa: 0 => PASS
+  z=37 L=13868791: |N| gen=0 cheq=0 | pares Out=0 | term ext=0 (ne=0) | B/Qc=0.0000 Bext/Qc=0.0000 BRem/Qc=0.0000 Bext^ext/Qc=0.0000 Bext^ne/Qc=0.0000 | e_Snet=0.0e+00 e_BRem=0.0e+00 e_Bext-Sd=0.0e+00 | PiezaI==Rem: True | n en capa: 0 => PASS
+  z=53 L=2585: |N| gen=7159 cheq=7159 | pares Out=12276 | term ext=1522968 (ne=1508650) | B/Qc=0.0867 Bext/Qc=0.0867 BRem/Qc=0.0000 Bext^ext/Qc=0.5986 Bext^ne/Qc=-0.5119 | e_Snet=4.2e-16 e_BRem=0.0e+00 e_Bext-Sd=2.8e-17 | PiezaI==Rem: True | n en capa: 0 => PASS
+  z=53 L=2745: |N| gen=6137 cheq=6137 | pares Out=8184 | term ext=1408968 (ne=1396694) | B/Qc=0.0376 Bext/Qc=0.0376 BRem/Qc=0.0000 Bext^ext/Qc=0.3269 Bext^ne/Qc=-0.2893 | e_Snet=3.0e-16 e_BRem=0.0e+00 e_Bext-Sd=2.4e-17 | PiezaI==Rem: True | n en capa: 0 => PASS
+  z=53 L=2922: |N| gen=6137 cheq=6137 | pares Out=8184 | term ext=1408968 (ne=1396694) | B/Qc=0.0376 Bext/Qc=0.0376 BRem/Qc=0.0000 Bext^ext/Qc=0.3269 Bext^ne/Qc=-0.2893 | e_Snet=3.0e-16 e_BRem=0.0e+00 e_Bext-Sd=2.4e-17 | PiezaI==Rem: True | n en capa: 0 => PASS
+  z=53 L=3122: |N| gen=6137 cheq=6137 | pares Out=8184 | term ext=1408968 (ne=1396694) | B/Qc=0.0376 Bext/Qc=0.0376 BRem/Qc=0.0000 Bext^ext/Qc=0.3269 Bext^ne/Qc=-0.2893 | e_Snet=3.0e-16 e_BRem=0.0e+00 e_Bext-Sd=2.4e-17 | PiezaI==Rem: True | n en capa: 0 => PASS
+  z=53 L=83639098: |N| gen=6220 cheq=6220 | pares Out=100440 | term ext=1441896 (ne=1429456) | B/Qc=0.0004 Bext/Qc=0.0004 BRem/Qc=0.0000 Bext^ext/Qc=0.0003 Bext^ne/Qc=0.0002 | e_Snet=5.4e-20 e_BRem=0.0e+00 e_Bext-Sd=0.0e+00 | PiezaI==Rem: True | n en capa: 0 => PASS
+  z=61 L=3450: |N| gen=24569 cheq=24569 | pares Out=32760 | term ext=12721800 (ne=12672662) | B/Qc=0.0455 Bext/Qc=0.0455 BRem/Qc=0.0000 Bext^ext/Qc=0.3804 Bext^ne/Qc=-0.3349 | e_Snet=6.1e-16 e_BRem=0.0e+00 e_Bext-Sd=2.8e-17 | PiezaI==Rem: True | n en capa: 0 => PASS
+  z=61 L=3675: |N| gen=24569 cheq=24569 | pares Out=32760 | term ext=12721800 (ne=12672662) | B/Qc=0.0455 Bext/Qc=0.0455 BRem/Qc=0.0000 Bext^ext/Qc=0.3804 Bext^ne/Qc=-0.3349 | e_Snet=6.1e-16 e_BRem=0.0e+00 e_Bext-Sd=2.8e-17 | PiezaI==Rem: True | n en capa: 0 => PASS
+  z=61 L=3926: |N| gen=24569 cheq=24569 | pares Out=32759 | term ext=12721800 (ne=12672662) | B/Qc=0.0557 Bext/Qc=0.0455 BRem/Qc=0.0102 Bext^ext/Qc=0.3804 Bext^ne/Qc=-0.3349 | e_Snet=6.3e-16 e_BRem=0.0e+00 e_Bext-Sd=2.8e-17 | PiezaI==Rem: True | n en capa: 0 => PASS
+  z=61 L=4214: |N| gen=24569 cheq=24569 | pares Out=32759 | term ext=12721800 (ne=12672662) | B/Qc=0.0557 Bext/Qc=0.0455 BRem/Qc=0.0102 Bext^ext/Qc=0.3804 Bext^ne/Qc=-0.3349 | e_Snet=6.3e-16 e_BRem=0.0e+00 e_Bext-Sd=2.8e-17 | PiezaI==Rem: True | n en capa: 0 => PASS
+  z=61 L=168919260: |N| gen=28630 cheq=28630 | pares Out=848916 | term ext=13367340 (ne=13310080) | B/Qc=0.0005 Bext/Qc=0.0005 BRem/Qc=0.0000 Bext^ext/Qc=0.0003 Bext^ne/Qc=0.0002 | e_Snet=3.0e-19 e_BRem=0.0e+00 e_Bext-Sd=1.1e-19 | PiezaI==Rem: True | n en capa: 0 => PASS
+  => PASS
+
+K1 extremos en marcos extendidos (z = 67, 71, 83; forma cerrada):
+  z=67 L=4024: |N|=49145 | n con mu=+1: 24571 | Bext^ext/Qc = 0.4064 | (contexto) Snet/Qc = 0.0595, Sd/Qc = 0.0492
+  z=67 L=4279: |N|=49145 | n con mu=+1: 24571 | Bext^ext/Qc = 0.4064 | (contexto) Snet/Qc = 0.0595, Sd/Qc = 0.0492
+  z=67 L=4573: |N|=49145 | n con mu=+1: 24571 | Bext^ext/Qc = 0.4064 | (contexto) Snet/Qc = 0.0681, Sd/Qc = 0.0492
+  z=67 L=4911: |N|=49145 | n con mu=+1: 24571 | Bext^ext/Qc = 0.4064 | (contexto) Snet/Qc = 0.0681, Sd/Qc = 0.0492
+  z=67 L=270025021: |N|=60056 | n con mu=+1: 30001 | Bext^ext/Qc = 0.0004 | (contexto) Snet/Qc = 0.0005, Sd/Qc = 0.0005
+  z=71 L=4421: |N|=98297 | n con mu=+1: 49147 | Bext^ext/Qc = 0.4309 | (contexto) Snet/Qc = 0.0631, Sd/Qc = 0.0526
+  z=71 L=4707: |N|=98297 | n con mu=+1: 49147 | Bext^ext/Qc = 0.4309 | (contexto) Snet/Qc = 0.0719, Sd/Qc = 0.0526
+  z=71 L=5035: |N|=114676 | n con mu=+1: 57335 | Bext^ext/Qc = 0.4917 | (contexto) Snet/Qc = 0.0484, Sd/Qc = 0.0292
+  z=71 L=5402: |N|=114676 | n con mu=+1: 57335 | Bext^ext/Qc = 0.4917 | (contexto) Snet/Qc = 0.0484, Sd/Qc = 0.0292
+  z=71 L=360845870: |N|=123639 | n con mu=+1: 61785 | Bext^ext/Qc = 0.0004 | (contexto) Snet/Qc = 0.0006, Sd/Qc = 0.0006
+  z=83 L=6081: |N|=917492 | n con mu=+1: 458743 | Bext^ext/Qc = 0.5817 | (contexto) Snet/Qc = 0.0670, Sd/Qc = 0.0401
+  z=83 L=6499: |N|=917492 | n con mu=+1: 458743 | Bext^ext/Qc = 0.5817 | (contexto) Snet/Qc = 0.0670, Sd/Qc = 0.0401
+  z=83 L=6969: |N|=983022 | n con mu=+1: 491506 | Bext^ext/Qc = 0.6149 | (contexto) Snet/Qc = 0.0356, Sd/Qc = 0.0027
+  z=83 L=7517: |N|=983022 | n con mu=+1: 491506 | Bext^ext/Qc = 0.6149 | (contexto) Snet/Qc = 0.0356, Sd/Qc = 0.0027
+
+K2 localizacion pooled (z = 37, 53, 61; masa absoluta de B_ext^ne y pieza lejana):
+  kappa=1.5: masa ne total=5.2760 | lejana abs=2.5413 (48.2%) | lejana con signo pooled=-1.0646 | lejana lado u>3/2: 0.1806 | lado u<1: 2.3606
+  kappa=2.0: masa ne total=5.2760 | lejana abs=2.1525 (40.8%) | lejana con signo pooled=-1.0550 | lejana lado u>3/2: 0.0133 | lado u<1: 2.1391
+  kappa=4.0: masa ne total=5.2760 | lejana abs=1.5118 (28.7%) | lejana con signo pooled=-0.7422 | lejana lado u>3/2: 0.0099 | lado u<1: 1.5019
+  masa ne con rho_1 en [1/2,2] (sin mirar banda): 0.0193 (0.4%) | con z^du <= 2 (sin mirar corte 1): 3.1209 (59.2%)
+Tiempo total: 673.4 s
+PASS

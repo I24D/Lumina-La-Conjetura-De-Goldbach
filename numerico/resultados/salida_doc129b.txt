@@ -1,0 +1,13 @@
+z=127 (60 niveles): OBJETIVO generadas 129, chequeadas(no deg) 127 (45 con Rem) | CONTROL generadas 3417, chequeadas(no deg) 3144 (100 con Rem) | E_Rem>0: obj 0, ctl 0 | omega=3 en Vhat: obj 0, ctl 0 | en Rem: 0 | max omega Rem: 2 | 0.7 s
+z=131 (60 niveles): OBJETIVO generadas 242, chequeadas(no deg) 238 (78 con Rem) | CONTROL generadas 3856, chequeadas(no deg) 3551 (103 con Rem) | E_Rem>0: obj 0, ctl 0 | omega=3 en Vhat: obj 0, ctl 0 | en Rem: 0 | max omega Rem: 2 | 0.7 s
+z=137 (60 niveles): OBJETIVO generadas 429, chequeadas(no deg) 425 (130 con Rem) | CONTROL generadas 4529, chequeadas(no deg) 4164 (114 con Rem) | E_Rem>0: obj 0, ctl 0 | omega=3 en Vhat: obj 0, ctl 0 | en Rem: 0 | max omega Rem: 2 | 0.9 s
+z=139 (60 niveles): OBJETIVO generadas 519, chequeadas(no deg) 512 (159 con Rem) | CONTROL generadas 4906, chequeadas(no deg) 4518 (115 con Rem) | E_Rem>0: obj 0, ctl 0 | omega=3 en Vhat: obj 0, ctl 0 | en Rem: 0 | max omega Rem: 2 | 0.9 s
+z=149 (60 niveles): OBJETIVO generadas 902, chequeadas(no deg) 887 (214 con Rem) | CONTROL generadas 6068, chequeadas(no deg) 5583 (121 con Rem) | E_Rem>0: obj 0, ctl 0 | omega=3 en Vhat: obj 0, ctl 0 | en Rem: 0 | max omega Rem: 2 | 1.4 s
+z=151 (60 niveles): OBJETIVO generadas 1038, chequeadas(no deg) 1021 (261 con Rem) | CONTROL generadas 6561, chequeadas(no deg) 6035 (125 con Rem) | E_Rem>0: obj 0, ctl 0 | omega=3 en Vhat: obj 0, ctl 0 | en Rem: 0 | max omega Rem: 2 | 1.2 s
+TOTALES: OBJETIVO generadas 3259, chequeadas 3210 (887 con Rem) | CONTROL generadas 29337, chequeadas 26995 (678 con Rem)
+E_Rem>0: objetivo 0, control 0 | omega=3 en Vhat: obj 0, ctl 0 | omega=3 en Rem: 0 | max omega Rem: 2 | peor E_Rem: 0
+Formas Rem objetivo: {55: 92, 77: 884}
+Formas Rem control: {35: 678}
+Control de fidelidad (objetivo = cifras 128b 3210/887): OK
+Tiempo total: 5.6 s
+PASS

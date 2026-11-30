@@ -1,0 +1,46 @@
+Σ a(d)R_F(d) [RF0] = +13.82380911 | /Q_c = +32.486951 | d<=D: +31.970897 Q_c | d>D: +0.516054 Q_c
+Σ a(d)R_F(d) [RF1] = +13.82501087 | /Q_c = +32.489775 | d<=D: +31.970897 Q_c | d>D: +0.518879 Q_c
+Σ a(d)K_inf h l0 = -13.82372713 | /Q_c = -32.486758 (B_ext^ne/Q_c = +0.000193)
+[RF0] a*R_F: + : 3985 fibras, masa +47.992096 Q_c | - : 4205 fibras, masa -15.505145 Q_c | 0 : 0 fibras
+[RF1] a*R_F: + : 4050 fibras, masa +47.996337 Q_c | - : 4140 fibras, masa -15.506562 Q_c | 0 : 0 fibras
+fibras con modelo l0 > 0: 1613 de 8190
+max |R_F|/(K h l0) = 50.5403 en d=3323255 (F=0.632718, mod=0.012276, lam=83081375, omega=5)
+mediana |R_F|/(K h l0) = 0.9389
+estrato omega=1: 13 fibras | ΣaR_F = +45.485529 Q_c | Σ R_F = -230.1614
+estrato omega=2: 78 fibras | ΣaR_F = -15.251849 Q_c | Σ R_F = -1184.0974
+estrato omega=3: 286 fibras | ΣaR_F = +2.498744 Q_c | Σ R_F = -2397.1122
+estrato omega=4: 715 fibras | ΣaR_F = -0.252778 Q_c | Σ R_F = -3252.0912
+estrato omega=5: 1287 fibras | ΣaR_F = +0.007315 Q_c | Σ R_F = -126.7851
+estrato omega=6: 1716 fibras | ΣaR_F = -0.000006 Q_c | Σ R_F = +959.8635
+estrato omega=7: 1716 fibras | ΣaR_F = -0.000004 Q_c | Σ R_F = +869.7057
+estrato omega=8: 1287 fibras | ΣaR_F = +0.000000 Q_c | Σ R_F = +526.2462
+estrato omega=9: 715 fibras | ΣaR_F = -0.000000 Q_c | Σ R_F = +226.1618
+estrato omega=10: 286 fibras | ΣaR_F = +0.000000 Q_c | Σ R_F = +65.6239
+estrato omega=11: 78 fibras | ΣaR_F = -0.000000 Q_c | Σ R_F = +11.5433
+estrato omega=12: 13 fibras | ΣaR_F = +0.000000 Q_c | Σ R_F = +0.9309
+estrato lam<L / lam>=L=0: 1613 fibras | ΣaR_F = +32.487203 Q_c | Σ R_F = -7898.8399
+estrato lam<L / lam>=L=1: 6577 fibras | ΣaR_F = -0.000252 Q_c | Σ R_F = +3368.6679
+FIBRAS CORTAS lam<L: 1613 | ΣaR_F[l0] = +32.487203 Q_c | ΣaR_F[l1] = +32.487203 Q_c
+RESTO lam>=L: 6577 fibras | ΣaR_F[l0] = -0.000252 Q_c
+  corta d=5 om=1 lam=125 F=0.000173 mod=24.829365 aR_F/Q_c=+14.587599
+  corta d=7 om=1 lam=343 F=0.000321 mod=23.548262 aR_F/Q_c=+9.223227
+  corta d=11 om=1 lam=1331 F=0.000582 mod=21.280050 aR_F/Q_c=+5.000829
+  corta d=13 om=1 lam=2197 F=0.000754 mod=20.368878 aR_F/Q_c=+3.988880
+  corta d=17 om=1 lam=4913 F=0.001037 mod=18.865897 aR_F/Q_c=+2.770862
+  corta d=19 om=1 lam=6859 F=0.001257 mod=18.233410 aR_F/Q_c=+2.380382
+  corta d=35 om=2 lam=343 F=0.000163 mod=22.426916 aR_F/Q_c=-2.196020
+  corta d=23 om=1 lam=12167 F=0.001477 mod=17.138850 aR_F/Q_c=+1.830639
+  d=5 presente: lam=125, aR_F[l0]/Q_c=+14.587599
+  d=7 presente: lam=343, aR_F[l0]/Q_c=+9.223227
+signo(R_F) x mu(d): mu=-1,sgn=-1: 699 | mu=-1,sgn=+1: 3396 | mu=+1,sgn=-1: 809 | mu=+1,sgn=+1: 3286
+mayores |R_F| (var 0):
+  d=5 om=1 lam=125 F=0.000173 mod=24.829365 R_F=-24.829192 a*R_F/Q_c=+14.587599
+  d=7 om=1 lam=343 F=0.000321 mod=23.548262 R_F=-23.547941 a*R_F/Q_c=+9.223227
+  d=35 om=2 lam=343 F=0.000163 mod=22.426916 R_F=-22.426753 a*R_F/Q_c=-2.196020
+  d=11 om=1 lam=1331 F=0.000582 mod=21.280050 R_F=-21.279468 a*R_F/Q_c=+5.000829
+  d=77 om=2 lam=1331 F=0.002569 mod=20.785165 R_F=-20.782596 a*R_F/Q_c=-0.814010
+  d=13 om=1 lam=2197 F=0.000754 mod=20.368878 R_F=-20.368124 a*R_F/Q_c=+3.988880
+  d=55 om=2 lam=1331 F=0.000376 mod=20.266714 R_F=-20.266338 a*R_F/Q_c=-1.190684
+  d=143 om=2 lam=2197 F=0.004252 mod=20.185374 R_F=-20.181122 a*R_F/Q_c=-0.395226
+fibras con lam >= L: 6577 de 8190
+Tiempo: 11.1 s

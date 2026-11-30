@@ -1,0 +1,16 @@
+== C. Umbral exacto de primer compuesto L*(z), z en [7, 71] ==
+  z sin ningun compuesto posible: [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  z=26: L*=37376 r*=299 ligante=(C4)
+  z=29: L*=37376 r*=299 ligante=(C4)
+  z=31: L*=23376 r*=187 ligante=(C4)
+  z=37: L*=17876 r*=143 ligante=(C4)
+  z=41: L*=17876 r*=143 ligante=(C4)
+  z=43: L*=14876 r*=119 ligante=(C4)
+  z=47: L*=11376 r*=91 ligante=(C4)
+  z=48: L*=9626 r*=77 ligante=(C4)
+  z=53: L*=9626 r*=77 ligante=(C4)
+  z=61: L*=9626 r*=77 ligante=(C4)
+  z=71: L*=9626 r*=77 ligante=(C4)
+  minimo global de L*: 9626, alcanzado primero en z=48 con r=77
+  terminos ligantes por z: {'(C4)': (26, 71, 46)}
+

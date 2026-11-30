@@ -1,0 +1,26 @@
+== D. Margenes de (H4) en los 17 niveles del doc 145 ==
+  z=53 L=1500 C=[7, 11]: intervalo [136.36, 214.29) | #r' pequenos=1 | margen abajo=27.273 arriba=n/a | D en [z, z^1.5): 0
+  z=53 L=1800 C=[5, 7, 11]: intervalo [163.64, 360.00) | #r' pequenos=0 | margen abajo=n/a arriba=n/a | D en [z, z^1.5): 0
+  z=53 L=2000 C=[7, 11]: intervalo [181.82, 285.71) | #r' pequenos=1 | margen abajo=36.364 arriba=n/a | D en [z, z^1.5): 0
+  z=53 L=2200 C=[7, 11, 13]: intervalo [169.23, 314.29) | #r' pequenos=1 | margen abajo=33.846 arriba=n/a | D en [z, z^1.5): 0
+  z=53 L=2585 C=[7, 11, 13]: intervalo [198.85, 369.29) | #r' pequenos=1 | margen abajo=39.769 arriba=n/a | D en [z, z^1.5): 0
+  z=53 L=2745 C=[11, 13]: intervalo [211.15, 249.55) | #r' pequenos=3 | margen abajo=30.165 arriba=3.506 | D en [z, z^1.5): 0
+  z=53 L=2922 C=[11, 13]: intervalo [224.77, 265.64) | #r' pequenos=3 | margen abajo=32.110 arriba=3.294 | D en [z, z^1.5): 0
+  z=53 L=3122 C=[11, 13]: intervalo [240.15, 283.82) | #r' pequenos=3 | margen abajo=34.308 arriba=3.083 | D en [z, z^1.5): 0
+  z=53 L=4000 C=[11, 13]: intervalo [307.69, 363.64) | #r' pequenos=3 | margen abajo=43.956 arriba=2.406 | D en [z, z^1.5): 0
+  z=53 L=6000 C=[17]: intervalo [352.94, 352.94) | #r' pequenos=11 | margen abajo=27.149 arriba=2.479 | D en [z, z^1.5): 0
+  z=53 L=7000 C=[19]: intervalo [368.42, 368.42) | #r' pequenos=20 | margen abajo=21.672 arriba=2.375 | D en [z, z^1.5): 0
+  z=43 L=2500 C=[11, 13]: intervalo [192.31, 227.27) | #r' pequenos=3 | margen abajo=27.473 arriba=3.850 | D en [z, z^1.5): 0
+  z=61 L=2745 C=[7, 11, 13]: intervalo [211.15, 392.14) | #r' pequenos=1 | margen abajo=42.231 arriba=n/a | D en [z, z^1.5): 0
+  z=61 L=3450 C=[11, 13]: intervalo [265.38, 313.64) | #r' pequenos=3 | margen abajo=37.912 arriba=2.790 | D en [z, z^1.5): 0
+  z=61 L=5000 C=[11, 13, 17]: intervalo [294.12, 454.55) | #r' pequenos=3 | margen abajo=42.017 arriba=1.925 | D en [z, z^1.5): 0
+  z=61 L=7000 C=[17, 19]: intervalo [368.42, 411.76) | #r' pequenos=11 | margen abajo=28.340 arriba=2.125 | D en [z, z^1.5): 0
+  z=61 L=9000 C=[19]: intervalo [473.68, 473.68) | #r' pequenos=20 | margen abajo=27.864 arriba=1.847 | D en [z, z^1.5): 0
+  peor margen abajo: (21.671826625387, 53, 7000) | peor margen arriba: (1.8472222222222223, 61, 9000)
+
+== D2. Ventana peligrosa [z, z^1.5) sin valores D (z<=91) ==
+  z=43: D minimos con omega>=2: 875 | valores D en [z, z^1.5=282.0): [] | 875 > z^1.5: True
+  z=53: D minimos con omega>=2: 875 | valores D en [z, z^1.5=385.8): [] | 875 > z^1.5: True
+  z=61: D minimos con omega>=2: 875 | valores D en [z, z^1.5=476.4): [] | 875 > z^1.5: True
+  z=71: D minimos con omega>=2: 875 | valores D en [z, z^1.5=598.3): [] | 875 > z^1.5: True
+  z=91: z^1.5 = 868.1 < 875: True (solo aritmetica; enum no construido)

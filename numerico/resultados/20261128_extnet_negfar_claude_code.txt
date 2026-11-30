@@ -1,0 +1,8 @@
+
+==============================================================================
+PARTE 2b — (NEG-δ) más allá de z = 1009: niveles de L_A con u_L in [2.0, 2.4] (s primos propios, coma flotante [M])
+==============================================================================
+    z=1009 (9 niveles, u_L hasta 2.40, 3.0s): max sum delta^-/phi/Q_c = 0.0528 en L=16193426=floor(z^5/64582829) (u_L=2.400): 288 negativos de 1434; peor r=1015 (aporte -0.0005, delta/Pi -0.225) | B_ext del nivel 0.2063
+    z=1511 (9 niveles, u_L hasta 2.35, 11.8s): max sum delta^-/phi/Q_c = 0.0577 en L=29999994=floor(z^5/262543429) (u_L=2.352): 434 negativos de 1877; peor r=1547 (aporte -0.0004, delta/Pi -0.336) | B_ext del nivel 0.2170
+    z=2003 (9 niveles, u_L hasta 2.26, 15.6s): max sum delta^-/phi/Q_c = 0.0584 en L=14107871=floor(z^5/2285300207) (u_L=2.165): 212 negativos de 786; peor r=163 (aporte -0.0014, delta/Pi -0.262) | B_ext del nivel 0.2204
+    z=3001 (9 niveles, u_L hasta 2.15, 25.6s): max sum delta^-/phi/Q_c = 0.0701 en L=22206184=floor(z^5/10961147929) (u_L=2.113): 245 negativos de 884; peor r=157 (aporte -0.0013, delta/Pi -0.235) | B_ext del nivel 0.2347

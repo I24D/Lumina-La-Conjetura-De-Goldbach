@@ -1,0 +1,18 @@
+CHECO 1  z=53 L=1756  u_L=1.8817  Q_c=0.425519
+  capa completa: 3 conductores (sin seleccion de niveles)
+  sum delta/phi = 0.113023 | sum (M-P)/phi = 0.113023 | identidad Snet=Sd-SEr: err 5.27e-16
+  B_ext/Q_c = 0.2656   (afirmacion CC: 0.2656)
+  top-5 aportes delta/phi (sin normalizar / entre Q_c):
+    r=5     0.060759  = 0.1428 Q_c
+    r=7     0.034789  = 0.0818 Q_c
+    r=11    0.017475  = 0.0411 Q_c
+  => REPRODUCE
+CHECO 2  p0=5 (en capa)  Q(p0)=[13, 17, 19, 23, 29, 31, 37, 41, 43, 47]  q1=13
+  fibra q1*d'': generados=3 chequeados=3
+  toda la fibra en Near(p0) (Neither, fuera de V y Vhat): True
+  PA fibra (suma directa mu=+1) = 1/45 = 0.022222
+  PA cerrada (1/(q1-1))*sum_{w impar} 1/phi(d'') = 1/45 = 0.022222
+  diferencia exacta: 0
+  P_near(p0) total (serie) = 0.134390; la fibra aporta 0.022222 (16.5%)
+  => REPRODUCE
+VEREDICTO GLOBAL: PASS
