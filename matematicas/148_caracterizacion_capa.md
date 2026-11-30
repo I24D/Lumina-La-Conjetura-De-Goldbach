@@ -1,3 +1,11 @@
+> **FE DE ERRATAS (auditoría de Lumina Chat, 2026-11-30).**
+> La afirmación «L*(z) = 9 626 (r = 77) en todo z ≥ 48» excede su dominio:
+> por (C2), un compuesto r = 77 con L = 9 626 exige z·77 ≤ 9 626, es decir
+> z ≤ 125 (p. ej. en z = 127 ningún compuesto puede entrar con L = 9 626).
+> La forma correcta en el régimen demostrado es **48 ≤ z ≤ 91 ⟹ L*(z) = 9 626**,
+> y los umbrales de z = 26…47 tienen carácter de enumeración exhaustiva.
+> El teorema principal (z ≤ 91 ∧ L < L*(z)) no se afecta. El resto del texto no se altera.
+
 # Doc 148 — Caracterización de la capa:
 # (H1) es teorema bajo el umbral exacto de
 # primer compuesto (L*(53) = 9626, r = 77,
