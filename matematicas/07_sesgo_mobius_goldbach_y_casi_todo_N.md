@@ -1,3 +1,25 @@
+> **FE DE ERRATAS Y PRECISIÓN METODOLÓGICA — 2026-11-30.** Auditoría de Lumina Chat y contraste independiente de Muse.
+>
+> La afirmación del §3, Conclusiones, punto 2, según la cual «el sesgo es un término secundario de tamaño ≍ √N», requiere distinguir el sesgo sistemático de la componente oscilatoria.
+>
+> El Teorema A de `investigacion-sesgo-riguroso-claude-code.md` establece, para el modelo local W_Q con Q fijo, una descomposición de la media de clase en ventanas (X/2, X] que comprende:
+>
+> 1. El residuo en s = 0, de naturaleza polilogarítmica.
+> 2. Las contribuciones de los polos no nulos del eje imaginario, acotadas en las condiciones de convergencia correspondientes.
+> 3. Las contribuciones de los ceros no triviales de las funciones zeta y L de Dirichlet, que no desaparecen necesariamente al promediar sobre ventanas multiplicativas.
+>
+> La contribución oscilatoria presenta un comportamiento Ω(X^{1/2−ε}) en las clases donde se ha establecido la existencia de un polo no cancelado sobre la recta crítica.
+>
+> El residuo polilogarítmico explica buena parte del sesgo sistemático observado en las escalas experimentales. Los cruces estimados de las envolventes del residuo y del primer par de ceros son resultados numéricos, no afirmaciones de dominancia puntual.
+>
+> Esta descomposición corresponde al modelo W_Q. Su transferencia rigurosa a la correlación verdadera M0 requiere controlar la diferencia entre las respectivas medias de clase, cuestión todavía abierta.
+>
+> El texto original se conserva íntegro por trazabilidad histórica. Sus observaciones numéricas no quedan invalidadas; se corrige su interpretación asintótica.
+>
+> Goldbach fuerte sigue abierta.
+
+---
+
 # 07 — Sesgo de la correlación Möbius–Goldbach, fórmula de arcos mayores, (HB) para casi todo N y formalización en Lean
 
 ## Procedencia y estado
