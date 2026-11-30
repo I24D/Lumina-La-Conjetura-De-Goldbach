@@ -1,0 +1,87 @@
+== Doc 150: (M3) — caracterización de positivos e inyección b↦b·ρ ==
+(53, 11380): hecho (pos=0)
+(61, 11570): hecho (pos=0)
+(71, 14632): hecho (pos=1)
+(71, 42476): hecho (pos=0)
+(71, 357911): hecho (pos=0)
+(71, 3015811): hecho (pos=20)
+(71, 214122630): hecho (pos=26)
+(53, 83639098): hecho (pos=4)
+(53, 57443568): hecho (pos=5)
+(61, 13845841): hecho (pos=14)
+(43, 22418577): hecho (pos=4)
+(89, 74726): hecho (pos=0)
+(97, 290818): hecho (pos=0)
+(79, 55471): hecho (pos=0)
+(41, 1116707): hecho (pos=1)
+(41, 2825761): hecho (pos=6)
+(41, 45785010): hecho (pos=0)
+(43, 521362): hecho (pos=32)
+(43, 1335078): hecho (pos=0)
+(43, 3418801): hecho (pos=10)
+(43, 22418577): hecho (pos=4)
+(43, 57408363): hecho (pos=0)
+(47, 711774): hecho (pos=13)
+(47, 1863661): hecho (pos=1)
+(47, 4879681): hecho (pos=6)
+(47, 12776617): hecho (pos=6)
+(47, 33453407): hecho (pos=7)
+(47, 87592077): hecho (pos=1)
+(53, 401695): hecho (pos=0)
+(53, 1083840): hecho (pos=8)
+(53, 2924384): hecho (pos=0)
+(53, 7890481): hecho (pos=0)
+(53, 21289842): hecho (pos=19)
+(53, 57443568): hecho (pos=5)
+(53, 154992391): hecho (pos=0)
+(59, 569205): hecho (pos=0)
+(59, 1577546): hecho (pos=2)
+(59, 4372149): hecho (pos=0)
+(59, 12117361): hecho (pos=7)
+(59, 33583120): hecho (pos=32)
+(59, 93075215): hecho (pos=9)
+(59, 257956844): hecho (pos=0)
+(61, 634339): hecho (pos=0)
+(61, 1772778): hecho (pos=3)
+(61, 4954352): hecho (pos=0)
+(61, 13845841): hecho (pos=14)
+(61, 38694728): hecho (pos=51)
+(61, 108139475): hecho (pos=17)
+(61, 302215487): hecho (pos=1)
+
+positivos totales en 49 niveles: 329
+perfil: {'total': 329, 'ω=3': 329, 'A⁺=0': 329, '∉U': 329, 'A⁻>0': 302, 'minimales todos pares': 23, 'algún minimal unitario': 19, 'ρ par minimal único': 10}
+
+autopsia inyección b↦b·ρ: {'con ρ único': 10, 'b·ρ ∉ ∂S': 10, 'b·ρ ∉ ∂S pero ∈ U': 10}
+
+— márgenes (M3) por nivel con positivos: masa−(ω≥5) / masa+(ω=3) —
+  (71,14632): pos=1 masa+=6.741e-06 masa−=0.000e+00 cociente=0.0
+  (71,3015811): pos=20 masa+=2.815e-06 masa−=3.948e-04 cociente=140.2
+  (71,214122630): pos=26 masa+=2.024e-05 masa−=2.258e-04 cociente=11.2
+  (53,83639098): pos=4 masa+=3.337e-06 masa−=1.106e-04 cociente=33.1
+  (53,57443568): pos=5 masa+=3.410e-06 masa−=1.514e-04 cociente=44.4
+  (61,13845841): pos=14 masa+=9.308e-06 masa−=3.270e-04 cociente=35.1
+  (43,22418577): pos=4 masa+=6.199e-07 masa−=6.188e-05 cociente=99.8
+  (41,1116707): pos=1 masa+=5.757e-07 masa−=6.459e-05 cociente=112.2
+  (41,2825761): pos=6 masa+=6.008e-08 masa−=3.390e-05 cociente=564.3
+  (43,521362): pos=32 masa+=1.151e-05 masa−=2.369e-05 cociente=2.1
+  (43,3418801): pos=10 masa+=1.399e-07 masa−=4.914e-05 cociente=351.3
+  (43,22418577): pos=4 masa+=6.199e-07 masa−=6.188e-05 cociente=99.8
+  (47,711774): pos=13 masa+=8.236e-06 masa−=5.585e-05 cociente=6.8
+  (47,1863661): pos=1 masa+=2.359e-07 masa−=1.464e-04 cociente=620.7
+  (47,4879681): pos=6 masa+=7.221e-08 masa−=7.902e-05 cociente=1094.2
+  (47,12776617): pos=6 masa+=1.018e-06 masa−=5.923e-05 cociente=58.2
+  (47,33453407): pos=7 masa+=2.583e-06 masa−=1.098e-04 cociente=42.5
+  (47,87592077): pos=1 masa+=6.769e-07 masa−=6.088e-05 cociente=89.9
+  (53,1083840): pos=8 masa+=6.303e-06 masa−=1.144e-04 cociente=18.1
+  (53,21289842): pos=19 masa+=5.261e-06 masa−=1.614e-04 cociente=30.7
+  (53,57443568): pos=5 masa+=3.410e-06 masa−=1.514e-04 cociente=44.4
+  (59,1577546): pos=2 masa+=1.378e-06 masa−=1.922e-04 cociente=139.4
+  (59,12117361): pos=7 masa+=2.070e-06 masa−=2.079e-04 cociente=100.4
+  (59,33583120): pos=32 masa+=2.108e-05 masa−=2.430e-04 cociente=11.5
+  (59,93075215): pos=9 masa+=7.224e-06 masa−=1.539e-04 cociente=21.3
+  (61,1772778): pos=3 masa+=1.747e-06 masa−=2.309e-04 cociente=132.2
+  (61,13845841): pos=14 masa+=9.308e-06 masa−=3.270e-04 cociente=35.1
+  (61,38694728): pos=51 masa+=4.081e-05 masa−=2.928e-04 cociente=7.2
+  (61,108139475): pos=17 masa+=1.232e-05 masa−=1.902e-04 cociente=15.4
+  (61,302215487): pos=1 masa+=4.440e-07 masa−=8.914e-05 cociente=200.8

@@ -1,0 +1,23 @@
+== Doc 150: residuos minimales por ω(b), b ∉ U ==
+(53, 11380): hecho
+(61, 11570): hecho
+(71, 14632): hecho
+(71, 42476): hecho
+(71, 357911): hecho
+(71, 3015811): hecho
+(71, 214122630): hecho
+(53, 83639098): hecho
+(53, 57443568): hecho
+(61, 13845841): hecho
+(43, 22418577): hecho
+(89, 74726): hecho
+(97, 290818): hecho
+(79, 55471): hecho
+
+ω(b)≥5, b∉U: {'R vacío': 767, 'todo unitario': 112, 'algún minimal ω≥2': 1}
+ω(b)=3, b∉U: {'R vacío': 63, 'todo unitario': 289, 'algún minimal ω≥2': 266}
+
+— ejemplos ω≥5 con algún residuo minimal de ω≥2 —
+(71,214122630) b=162490421 [37, 41, 43, 47, 53] ω=5 A⁻=-0.52473 κ♭=-0.52460 minimales=[899, 5, 7, 11, 13, 17, 19, 23]
+
+ω≥5 con A⁻=0 pero ℛ≠∅: 0
