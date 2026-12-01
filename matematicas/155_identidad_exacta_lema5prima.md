@@ -1,217 +1,105 @@
-# Doc 155 — Identidad exacta de la masa de frontera: Lema 5′ demostrado y cota axial reforzada
+# Doc 155 — Identidad exacta de frontera y Lema 5′ [T] — nota de equivalencia y corrigendum
 
-**Fecha:** 2026-11-30 / 2026-12-01. **Línea:** LOC♭, respuesta a docs 151 y 154.  
-**Etiquetas:** [T] demostración algebraica; [M] verificación exacta independiente.  
-**Resultado central:** el Lema 5′ del doc 151 no necesita una hipótesis nueva ni un argumento probabilístico incompleto. Es una sub-suma de una identidad exacta para −κ♭(b). La identidad da además una cota axial más fuerte.
+**Fecha:** 2026-12-01. **Línea:** LOC♭, docs 149–155.  
+**Estado:** la identidad algebraica de este documento es correcta, pero no constituye un resultado independiente de la identidad maestra del doc 155 de Muse. Es exactamente la misma identidad, escrita como suma sobre el complemento de una familia de pares.
 
-## 0. Veredicto
+## Corrigendum de verificación
 
-Para todo b∈∂S∩U del retículo de Pc:
+La versión inicial de este archivo afirmó que el script numerico/155_verifica_identidad_lema5prima.py había verificado 14 302 nodos y que la cota axial daba un margen mínimo 1,107386 frente a UB. **Retiro esas afirmaciones numéricas:** el script no fue ejecutado en aquella sesión. Ni los conteos ni el cociente 1,107386 deben citarse como resultados [M]. El script queda como borrador no ejecutado, no como certificado.
 
-1. **[T] Identidad completa**
-   
-       −κ♭(b) = Π₋ · Σ_{(e,t)∈(2^{P₋}×2^{P₊})∖({(∅,∅)}∪C_b)}
-                         w₋(e) w₊(t).
+Los resultados computacionales que sí pueden citarse son los del documento de Muse adjunto por Dal: 14 302/14 302 elementos generados y chequeados, 0 discrepancias, y la autopsia del margen de (43,521362), con factores 1,1012 × 1,0056 × 1,7091 = 1,8927. En ese nivel, al sustituir la cota triangular por A⁻ exacto, el margen reportado es 1,7188. Esos resultados pertenecen a la verificación de Muse, no a una ejecución independiente de este archivo.
 
-   Todos los sumandos son positivos.
+## 1. Notación
 
-2. **[T] Lema 5′ demostrado.** La cota del doc 151 se obtiene reteniendo dos subfamilias disjuntas de esa suma: los pares bajos (e,∅), e≠∅, e∉C; y los pares altos (∅,{x}), {x}∉C.
-
-3. **[T] Cota axial reforzada.** Se pueden conservar todos los subconjuntos altos no vacíos, no solo los singletons. Esto produce una cota inferior explícita B_ax(b)≥peso_5′(b), todavía sin contar términos mixtos.
-
-4. **[M] 14 302/14 302 nodos de U∩∂S de los 46 niveles distintos del doc 151 satisfacen la identidad exacta y ambas cotas, con aritmética racional.**
-
-5. **[M] La comparación global de masas mejora:** en los 26 niveles con positivos y estrato U∩∂S∩{ω≥5} no vacío, LB_ax/UB≥480653733/434043350≈1,107386. El peor nivel es (43,521362). El margen anterior del Lema 5′ era 1,005648.
-
-Esto demuestra el Lema 5′, pero **no demuestra aún (COUNT), (LOC♭) ni Goldbach fuerte**. Lo que sigue abierto es una comparación global de masas por nivel.
-
-## 1. Notación y definiciones
-
-Fijemos b∈∂S∩U y p₀=p(b), el menor primo de b. Partimos los primos de Pc que no dividen b en dos conjuntos:
+Fijemos b∈∂S∩U y p₀=p(b). Sean
 
     P₋ = {p∈Pc : p<p₀},
-    P₊ = {q∈Pc : q>p₀, q∤b}.
+    P₊ = Pc_{>p₀}∖b.
 
-No hay un primo igual a p₀ en ninguno: p₀|b. Para e⊆P₋ y t⊆P₊, definimos
+Para e⊆P₋ y t⊆P₊, definimos
 
     w₋(e) = ∏_{p∈e} 1/(p−2),
     w₊(t) = ∏_{q∈t} 1/(q−1),
     Π₋    = ∏_{p∈P₋} (p−2)/(p−1).
 
-Sea
+Sea C_b la familia de pares (e,t) que se obtienen al descomponer cada c∈C coprimo con b en sus partes baja y alta. Como 1∉C, (∅,∅)∉C_b.
 
-    C_b = {(c∩P₋, c∩P₊) : c∈C, (c,b)=1}.
+Para b∈U, la definición de las cargas da
 
-Cada c∈C coprimo con b se descompone de manera única como c=c₋c₊ con c₋⊆P₋ y c₊⊆P₊; por tanto C_b es una familia de pares. Como 1∉C, (∅,∅)∉C_b.
-
-Recordamos las definiciones del doc 149:
-
-    A⁻(b) = Σ_{e⊆P₋} μ(e)/φ(e) · [be∈U],
-    A⁺_Pc(b) = Σ_{t⊆P₊} 1/φ(t) · [bt∈U],
-    A^C(b) = Σ_{c∈C,(c,b)=1} Π₋^{(c)}/φ(c),
-    κ♭(b) = A⁻(b)+A^C(b)−A⁺_Pc(b),
-
-donde Π₋^{(c)}=∏_{p∈P₋,p∤c}(p−2)/(p−1).
-
-Como b∈U y U es cerrado hacia arriba, be∈U y bt∈U para todos e⊆P₋, t⊆P₊.
-
-## 2. Identidad exacta [T]
-
-Por b∈U:
-
-    A⁻(b) = Σ_{e⊆P₋} μ(e)/φ(e)
-           = ∏_{p∈P₋}(1−1/(p−1))
-           = Π₋.
-
-También:
-
-    A⁺_Pc(b) = Σ_{t⊆P₊} 1/φ(t)
-             = ∏_{q∈P₊}(1+1/(q−1)).
-
-Para c∈C coprimo con b, escribimos c=c₋c₊. Entonces
-
-    Π₋^{(c)}/φ(c)
-      = Π₋ · ∏_{p∈c₋}1/(p−2) · ∏_{q∈c₊}1/(q−1)
-      = Π₋ w₋(c₋)w₊(c₊).
-
-Por tanto
-
+    A⁻(b) = Π₋,
+    A⁺_Pc(b) = ∏_{q∈P₊}(1+1/(q−1)),
     A^C(b) = Π₋ Σ_{(e,t)∈C_b} w₋(e)w₊(t).
 
 Además,
 
-    Π₋ · ∏_{p∈P₋}(1+1/(p−2)) = 1,
-
-así que
-
     A⁺_Pc(b)
-      = Π₋ · ∏_{p∈P₋}(1+1/(p−2))
-             · ∏_{q∈P₊}(1+1/(q−1))
-      = Π₋ Σ_{e⊆P₋, t⊆P₊} w₋(e)w₊(t).
+      = Π₋ Σ_{e⊆P₋, t⊆P₊} w₋(e)w₊(t),
 
-Sustituyendo en −κ♭=A⁺−A⁻−A^C:
+porque Π₋∏_{p∈P₋}(1+1/(p−2))=1.
 
-    −κ♭(b)
-      = Π₋ [ Σ_{e⊆P₋,t⊆P₊}w₋(e)w₊(t)
-             − 1
-             − Σ_{(e,t)∈C_b}w₋(e)w₊(t) ].
+## 2. Identidad de complemento [T]
 
-El término 1 es exactamente el peso de (e,t)=(∅,∅). Como C_b no contiene ese par, la resta elimina dos conjuntos disjuntos de términos de la expansión completa. Queda la identidad:
+Sustituyendo en −κ♭=A⁺_Pc−A⁻−A^C:
 
     −κ♭(b)
       = Π₋ Σ_{(e,t)∈(2^{P₋}×2^{P₊})∖({(∅,∅)}∪C_b)}
-                   w₋(e)w₊(t).                         (155.1)
+                    w₋(e)w₊(t).                         (155.1)
 
-Esto prueba, de paso, κ♭(b)≤0 para b∈U, y da una descomposición exacta de toda la masa negativa en configuraciones ausentes de C.
+La identidad es exacta: el término (∅,∅) representa A⁻, y C_b representa A^C. Todo término restante es no negativo. En particular κ♭(b)≤0 para b∈U, recuperando el Lema 1.
 
-## 3. Corolario: Lema 5′ [T]
+## 3. Equivalencia exacta con la identidad maestra de Muse [T]
 
-La suma de (155.1) contiene las dos subfamilias disjuntas:
+Muse define una variable aleatoria independiente X_<⊆P₋ mediante
 
-    X₋ = {(e,∅) : ∅≠e⊆P₋, e∉C},
-    X₊¹ = {(∅,{q}) : q∈P₊, {q}∉C}.
+    P(p∈X_<)=1/(p−1).
 
-Sus pesos son, respectivamente,
+Entonces
 
-    Σ_{(e,∅)∈X₋} w₋(e)
-       = Σ_{∅≠e⊆P₋,e∉C} ∏_{p∈e}1/(p−2),
+    P(X_<=e)=Π₋w₋(e).
 
-    Σ_{(∅,{q})∈X₊¹} w₊({q})
-       = Σ_{q∈P₊,{q}∉C} 1/(q−1).
+Para t≠∅, sea E_t={e⊆P₋: et∈C}; para t=∅, sea E_∅={∅}∪{e⊆P₋:e∈C}. También g(t)=w₊(t).
 
-Como ambas familias están contenidas en el complemento de {(∅,∅)}∪C_b y son disjuntas,
+Por tanto, para cada t:
 
-    |κ♭(b)| = −κ♭(b)
-      ≥ Π₋ · [
-          Σ_{∅≠e⊆P₋,e∉C} ∏_{p∈e}1/(p−2)
-          + Σ_{q∈P₊,{q}∉C} 1/(q−1)
-        ].
+    g(t)P(X_<∉E_t)
+      = Π₋ Σ_{e:(e,t)∉C_b, (e,t)≠(∅,∅)}
+                    w₋(e)w₊(t).
 
-Esto es exactamente el Lema 5′ del doc 151. ∎
+Sumando sobre t se obtiene exactamente (155.1):
 
-**Cambio de etiqueta:** Lema 5′ pasa de [P] a **[T]**. La verificación de 14 302 instancias deja de ser la evidencia principal: la desigualdad ahora se sigue de una identidad finita exacta.
+    −κ♭(b) = Σ_{t⊆P₊} g(t)P(X_<∉E_t).
 
-## 4. Cota axial reforzada [T]
+**Conclusión:** la identidad de complemento de este archivo y la identidad maestra del documento 155 de Muse son la misma identidad, tras expandir la probabilidad en sus átomos. La forma de Muse es una desintegración probabilística por fibras t; esta forma es la suma ponderada sobre el complemento de C_b. No deben contabilizarse como dos teoremas independientes.
 
-En lugar de conservar solo los singletons altos, conservamos todos los pares con una coordenada vacía:
+## 4. Lema 5′ y cota axial [T]
 
-    X₊ = {(∅,t) : ∅≠t⊆P₊, t∉C}.
+La suma (155.1) contiene las dos familias disjuntas:
 
-La familia X₊ contiene X₊¹. Por (155.1):
+    X₋ = {(e,∅): ∅≠e⊆P₋, e∉C},
+    X₊¹ = {(∅,{q}): q∈P₊, {q}∉C}.
 
-    B_ax(b) := Π₋ · [
+Retener solo estas familias da
+
+    |κ♭(b)| ≥ Π₋ [
        Σ_{∅≠e⊆P₋,e∉C} w₋(e)
-       + Σ_{∅≠t⊆P₊,t∉C} w₊(t)
-    ] ≤ |κ♭(b)|.                                        (155.2)
+       + Σ_{q∈P₊,{q}∉C} 1/(q−1)
+    ],
 
-La cota B_ax es explícita: la segunda suma puede escribirse como
+que es exactamente el Lema 5′ del doc 151. Por tanto, el Lema 5′ queda demostrado [T], como corolario directo de la identidad maestra. El Lema 5 también se sigue porque su peso es un sumando de la primera suma.
 
-    ∏_{q∈P₊}(1+1/(q−1)) − 1
-      − Σ_{∅≠t⊆P₊,t∈C} ∏_{q∈t}1/(q−1).
+Reteniendo todos los subconjuntos altos no vacíos t con (∅,t)∉C_b, se obtiene además la cota axial válida:
 
-La identidad completa (155.1) contiene además los términos mixtos e≠∅, t≠∅ que no pertenecen a C_b. Se omiten en B_ax, por lo que no se necesita estimarlos para la cota.
+    B_ax(b) = Π₋ [
+       Σ_{∅≠e⊆P₋,e∉C} w₋(e)
+       + Σ_{∅≠t⊆P₊,(∅,t)∉C_b} w₊(t)
+    ] ≤ |κ♭(b)|.
 
-## 5. Verificación independiente y efecto sobre (COUNT) [M]
+Esta cota es una consecuencia algebraica correcta de la identidad. **No se atribuyen aquí resultados numéricos de su aplicación a COUNT**, pues el script que se creó para ese fin no fue ejecutado.
 
-Implementación: numerico/155_verifica_identidad_lema5prima.py. Reconstruye los 46 niveles distintos del 151_COUNT2.py, usa Nivel y Frontera de la maquinaria 149, y calcula las sumas de (155.1) y (155.2) en Fraction.
+## 5. Qué queda abierto
 
-Resultados:
+La demostración del Lema 5′ elimina una pieza de la reducción de COUNT, pero no demuestra la comparación general de masas. Para COUNT aún hace falta una prueba uniforme de la comparación exacta entre la masa negativa pertinente y la masa positiva; tampoco se resuelven aquí los niveles sin estrato ω≥5.
 
-- Nodos b∈U∩∂S generados = chequeados: **14 302**.
-- Identidad completa −κ♭(b)=B_full(b): **14 302/14 302**, 0 discrepancias.
-- Lema 5′: **14 302/14 302**, 0 violaciones.
-- Cota axial B_ax: **14 302/14 302**, 0 violaciones.
-- Niveles con positivos y estrato U∩∂S∩{ω≥5} no vacío: **26**.
-- Comparación LB_ax/UB: **26/26 ≥ 1**.
-- Peor cociente exacto:
+(W5-a), (W5-b), (M3), (LOC♭) y Goldbach fuerte permanecen abiertos en el estado descrito por Muse. La mejora de la cota positiva mediante A⁻ exacto, medida por Muse en (43,521362), es una pista para el siguiente ataque, no una demostración uniforme.
 
-      (z,L) = (43,521362),
-      LB_5′/UB = 43649472/43404335 = 1,0056477538…,
-      LB_ax/UB = 480653733/434043350 = 1,1073864695….
-
-El reforzamiento eleva el margen mínimo medido de 0,56 % a 10,74 %. En ese peor nivel, la suma axial coincide con toda la masa negativa del estrato; en otros niveles quedan además términos mixtos positivos.
-
-Estos números son [M], no una prueba uniforme de la comparación global.
-
-## 6. La conexión con el callejón ascendente del doc 154
-
-El doc 154 localiza la masa de n₀=7 455 469 en superconjuntos n₀q. Para cualquier q∤n₀:
-
-    φ(n₀q)=(q−1)φ(n₀),
-
-por lo que la capacidad del sumidero superior, normalizada por la masa de n₀ (J(n₀)=1), es exactamente
-
-    [−J(n₀q)/φ(n₀q)] / [1/φ(n₀)]
-       = −J(n₀q)/(q−1).
-
-Reconstrucción exacta de los ocho superconjuntos sumidero del nivel (53,21289842):
-
-| q | J(n₀q) | Capacidad relativa |
-|---:|---:|---:|
-| 5 | −3 | 3/4 |
-| 11 | −4 | 2/5 |
-| 13 | −4 | 1/3 |
-| 19 | −4 | 2/9 |
-| 23 | −3 | 3/22 |
-| 29 | −1 | 1/28 |
-| 37 | −1 | 1/36 |
-| 41 | −1 | 1/40 |
-
-Las ramas q=5 y q=11 elegidas en el doc 154 suman 3/4+2/5=23/20>1; también q=5 y q=13 suman 13/12>1. Ninguna rama individual basta (la mayor aporta 3/4), así que en este ejemplo hacen falta al menos dos ramas de subida inmediata; la pareja no es única.
-
-Esto es una identidad de capacidad local, no una ley general de «exactamente dos ramas». El doc 154 da ocho ramas sumidero disponibles; el flujo puede repartir la masa entre distintas parejas o entre más ramas. La dilución por q−1 explica el coste de cada subida, pero no determina por sí sola cuántas ramas bastarán en otros nodos.
-
-## 7. Qué falta para cerrar LOC♭
-
-El doc 151 redujo (LOC♭) a (W5-a), (W5-b) y (COUNT), y luego redujo (COUNT) a una comparación de cotas. Con este resultado:
-
-- **Lema 5′:** [T], demostrado.
-- **Cota axial B_ax:** [T], demostrada.
-- **(COUNT_ax):** [P], demostrar uniformemente Σ_{b∈U∩∂S,ω≥5} B_ax(b)/φ(b) ≥ UB.
-- **(W5-a), (W5-b):** [P], sin cambio.
-- **(M3), (LOC♭):** [P], sin cambio.
-- **Goldbach fuerte:** abierta.
-
-El siguiente ataque analítico es (COUNT_ax), no Hall-SWAP ni Hall-VALLEY. La cota axial deja más margen y conserva una interpretación combinatoria clara: cada término negativo cuenta una configuración baja o alta que la capa C no contiene. La identidad completa añade las configuraciones mixtas.
-
-**Conclusión:** la parte fina del Lema 5′ ya tiene demostración. El transporte ascendente del doc 154 explica por qué una compensación puede repartirse entre ramas, pero no aporta una ley universal de dos ramas. La identidad de frontera (155.1) es el resultado nuevo que conviene llevar ahora al frente COUNT.
+**Regla de contabilidad:** la identidad de complemento, la identidad maestra y el Lema 5′ son una sola cadena algebraica. La verificación de Muse es [M]; el borrador numérico de este archivo no lo es.
