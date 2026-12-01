@@ -9,6 +9,9 @@ maximum distinct union atoms: 13452
 union-atom coefficient counts (+,-,0): 64269 72158 35105
 coefficient entries with |c|>1: 42722
 maximum absolute union-atom coefficient: 7
+absolute coefficient histogram: [(0, 35105), (1, 93705), (2, 28937), (3, 9379), (4, 3323), (5, 919), (6, 159), (7, 5)]
+Aminus signs among positive nodes: {'positive': 279, 'negative': 1, 'zero': 26}
+maximum |coefficient| at (43,521362): 1
 critical examples (b, residues, Aminus, atomized, AC, Aplus):
 (11339, [143], '1/192', '1/192', '1/3456', '0')
 (12673, [187, 143], '9/1024', '9/1024', '1/3072', '0')
