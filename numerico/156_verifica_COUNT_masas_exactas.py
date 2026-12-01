@@ -81,6 +81,7 @@ def main():
         if npos and nu5:
             assert neg_u5 >= pos
             assert lb5 <= neg_u5
+            assert lb5 >= pos
             rows.append((z, L, npos, nu5, pos, neg_u5, lb5,
                          neg_u5 / pos, lb5 / pos, lb5 / neg_u5))
         elif npos:
