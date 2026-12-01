@@ -46,7 +46,7 @@ y se suma
 
     LB′ = Σ_{b∈U∩∂S,ω≥5} peso_5′(b)/φ(b).
 
-Así, si LB′≥m⁺, COUNT se sigue en ese nivel por la demostración [T] del Lema 5′. El script comprueba además directamente m⁻_U5≥m⁺.
+Así, si LB′≥m⁺, COUNT se sigue en ese nivel por la demostración [T] del Lema 5′. El script contiene asertos racionales para las tres desigualdades: el peso puntual no supera −κ♭, LB′ no supera m⁻_U5 y LB′ no es menor que m⁺. Comprueba además directamente m⁻_U5≥m⁺.
 
 ## 2. Nivel crítico (43,521362)
 
@@ -84,7 +84,7 @@ Archivos:
 - numerico/156_verifica_COUNT_masas_exactas.py — driver de esta verificación.
 - numerico/156_resultado_COUNT_masas_exactas.txt — salida completa de la ejecución.
 
-Entorno de ejecución: PC Lumina, Windows, Python 3.14.10, NumPy 2.5.5. Runtime medido: 31,46 s.
+Entorno de ejecución: PC Lumina, Windows, Python 3.14.10, NumPy 2.5.5. Runtime medido en la ejecución final con los asertos reforzados: 31,19 s.
 
 El driver fue escrito y ejecutado en el PC; usa Fraction para las masas, los pesos y las comparaciones. Reutiliza la maquinaria de frontera numerico/149_maquinaria.py, descargada de la rama main durante la prueba, y vuelve a implementar la fórmula de peso del Lema 5′. Por tanto, es un driver independiente de los scripts COUNT2 de Muse, pero no una segunda implementación independiente de la construcción de frontera.
 
