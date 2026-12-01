@@ -109,6 +109,9 @@ def main():
     coeff_positive = coeff_negative = coeff_zero = 0
     coeff_abs_gt1 = 0
     max_abs_coeff = 0
+    coeff_abs_hist = {}
+    aminus_signs = {"positive": 0, "negative": 0, "zero": 0}
+    critical_max_abs = 0
     critical_examples = []
 
     for z, L in LEVELS:
@@ -124,6 +127,12 @@ def main():
             am, residues, coeffs = atomized_aminus(niv, fr, b)
             assert am == fr.Aminus[b]
             aminus_checks += 1
+            if am > 0:
+                aminus_signs["positive"] += 1
+            elif am < 0:
+                aminus_signs["negative"] += 1
+            else:
+                aminus_signs["zero"] += 1
             ac = atomized_ac(niv, b)
             assert ac == fr.AC[b]
             ac_checks += 1
@@ -148,6 +157,9 @@ def main():
             max_atoms = max(max_atoms, len(coeffs))
             for value in coeffs.values():
                 max_abs_coeff = max(max_abs_coeff, abs(value))
+                coeff_abs_hist[abs(value)] = coeff_abs_hist.get(abs(value), 0) + 1
+                if (z, L) == (43, 521362):
+                    critical_max_abs = max(critical_max_abs, abs(value))
                 if abs(value) > 1:
                     coeff_abs_gt1 += 1
                 if value > 0:
@@ -175,6 +187,9 @@ def main():
     print("union-atom coefficient counts (+,-,0):", coeff_positive, coeff_negative, coeff_zero)
     print("coefficient entries with |c|>1:", coeff_abs_gt1)
     print("maximum absolute union-atom coefficient:", max_abs_coeff)
+    print("absolute coefficient histogram:", sorted(coeff_abs_hist.items()))
+    print("Aminus signs among positive nodes:", aminus_signs)
+    print("maximum |coefficient| at (43,521362):", critical_max_abs)
     print("critical examples (b, residues, Aminus, atomized, AC, Aplus):")
     for row in critical_examples:
         print(row)
