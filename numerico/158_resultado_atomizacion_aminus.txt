@@ -1,0 +1,17 @@
+positive boundary nodes: 306
+Aminus atomization exact: 306 / 306
+AC atomization exact: 306 / 306
+Aplus direct high-subset exact: 306 / 306
+positive nodes with Aplus nonzero: 0
+minimal low-residue count histogram: [(0, 26), (1, 10), (2, 20), (3, 9), (4, 4), (5, 3), (6, 15), (7, 9), (8, 10), (9, 8), (10, 12), (11, 15), (12, 9), (13, 9), (14, 3), (15, 15), (16, 7), (17, 1), (18, 5), (19, 1), (20, 4), (21, 5), (22, 13), (23, 19), (24, 3), (25, 5), (26, 9), (27, 2), (28, 8), (29, 2), (30, 3), (32, 5), (33, 1), (35, 6), (36, 4), (38, 1), (39, 1), (41, 2), (42, 5), (43, 3), (45, 1), (46, 1), (49, 1), (50, 4), (51, 2), (54, 1), (70, 1), (71, 2), (91, 1)]
+maximum minimal residues: 91
+maximum distinct union atoms: 13452
+union-atom coefficient counts (+,-,0): 64269 72158 35105
+coefficient entries with |c|>1: 42722
+maximum absolute union-atom coefficient: 7
+critical examples (b, residues, Aminus, atomized, AC, Aplus):
+(11339, [143], '1/192', '1/192', '1/3456', '0')
+(12673, [187, 143], '9/1024', '9/1024', '1/3072', '0')
+(12121, [143], '1/192', '1/192', '23/48384', '0')
+(13547, [187, 143], '9/1024', '9/1024', '43/86016', '0')
+(15283, [143], '1/192', '1/192', '5/9504', '0')
