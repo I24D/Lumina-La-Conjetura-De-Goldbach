@@ -222,7 +222,7 @@ La comparación COUNT ya puede formularse sobre una única base de átomos:
           · Σ_{e∉E_{b,t}} π_b(e),
 
     lado positivo:
-       Σ_{b∈P₊} 1/φ(b) ·
+       Σ_{b∈𝒫} 1/φ(b) ·
           [Σ_m c_b(m)π_b(m) + A^C(b) − A⁺_Pc(b)].
 
 En los 306 positivos medidos, A⁺=0. Los coeficientes c_b(m) no son todos 1: alcanzan valor absoluto 7 y contienen signos de ambos tipos. Por eso una inyección simple entre átomos positivos y negativos no está justificada. Hace falta un emparejamiento ponderado que respete:
