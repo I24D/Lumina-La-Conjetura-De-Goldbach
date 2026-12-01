@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Doc 155 — verificación racional independiente de la identidad de frontera.
+"""BORRADOR NO EJECUTADO — verificador propuesto para la identidad de frontera.
+
+ADVERTENCIA: este archivo fue creado sin ejecutarse en la sesión en que se publicó.
+No citar sus asserts, conteos ni salidas como resultados [M] hasta correrlo
+completo y revisar independientemente su salida.
 
 Importa solo la maquinaria exacta del doc 149. Recalcula directamente:
   - la identidad completa -kappa = Pi_minus * (producto total - 1 - suma_C);
