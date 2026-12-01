@@ -192,7 +192,7 @@ def complete_bipartite_flow(LV, graph_type):
         if supply:
             edges.append((source, idxL[n], supply))
         # Local cancellation is represented by the self edge.
-        edges.append((idxL[n], idxR[n], total_supply + Phi + 1))
+        edges.append((idxL[n], idxR[n], 10 ** 200))
         if graph_type == "immediate":
             dests = (n ^ (1 << i) for i in range(len(pc)) if (n >> i) & 1)
         else:
