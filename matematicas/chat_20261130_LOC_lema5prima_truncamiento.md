@@ -68,7 +68,7 @@ Para t⊆P_+, defínase R(t)=1_{bt∈U}, f(t)=∑_{e⊆P_-: et∈C}ν(e). Tenemo
 
     κ♭(b)=A^-(b)+∑_{R(t)=0}g(t)f(t)−∑_{R(t)=1}g(t)(1−f(t)).    (FILAS)
 
-Identidad por sustitución, para todo b. Si R(t)=0 y f(t)>0, existe c=et∈C disjunto de b. Si t>1 y t>L/z^(3/2), entonces t≤c≤L/z y el truncamiento implica t∈C, contradicción a R(t)=0. Por tanto toda fila positiva no cubierta tiene t≤L/z^(3/2), y exige e no vacío cuando t no pertenece a C. Más concretamente f(t)≤Pr(producto de los primos de E > L/(z^(3/2)t)), E con distribución ν.
+Identidad por sustitución, para todo b. Si R(t)=0 y f(t)>0, existe c=et∈C disjunto de b. Si t>1 y t>L/z^(3/2), entonces t≤c≤L/z y el truncamiento implica t∈C, contradicción a R(t)=0. Por tanto toda fila positiva no cubierta tiene t=1 o t≤L/z^(3/2), y exige e no vacío cuando t no pertenece a C. En el régimen L/z^(3/2)≥1 basta la segunda desigualdad. Más concretamente f(t)≤Pr(producto de los primos de E > L/(z^(3/2)t)), E con distribución ν.
 
 En la esquina A⁺=0 y sin residuos bajos, ningún c disjunto puede ser puramente bajo o puramente alto. Si existe c=et, ambos son no vacíos y por truncamiento ambos tienen producto ≤L/z^(3/2), mientras et>L/z^(3/2). Esta es una localización necesaria, no una prueba de que no exista tal c.
 
@@ -78,7 +78,7 @@ Advertencia lógica: W5-a (A⁺=0) y W5-b (A^->0) no agotan todos los casos de W
 
 Se enumeraron las 128 capas arbitrarias (incluida vacía) sobre los 3 primos {5,7,11}, y todos los 7 b no vacíos: 896 pares generados=chequeados, 655 con b∈U, 241 con b∉U. Se calcularon A^-, A^C y A⁺ por sumas directas de fracciones y se contrastaron HOLGURA, Lema 5′, FILAS y ambas cotas altas (ℋ tomada como todos los testigos unitarios de bt∈U). Cero fallos. No se afirma que estos b sean fronteras Rosser; las identidades algebraicas son válidas en esta clase más amplia.
 
-Se reconstruyeron independientemente las capas de los 46 niveles distintos enumerados en 151_clasifica_W5b.py, mediante el predicado exacto del 148 (comparaciones enteras y fracciones); se enumeraron todos los divisores propios no triviales de cada c∈C. Hubo exactamente dos instancias de divisores en banda, ambas en (97,290818), |C|=88, ambas cumplen el lema. Coincide con el censo declarado del doc 151. La prueba no depende de esta escasa evidencia. El script de verificación separado reproduce ambas pruebas.
+Se reconstruyeron independientemente las capas de los 46 niveles distintos enumerados en 151_clasifica_W5b.py, mediante el predicado exacto del 148 (comparaciones enteras y fracciones); se enumeraron todos los divisores propios no triviales de cada c∈C. Hubo exactamente dos instancias de divisores en banda, ambas en (97,290818), |C|=88, ambas cumplen el lema. Coincide con el censo declarado del doc 151. La prueba no depende de esta escasa evidencia. El script independiente numerico/chat_20261130_verifica_frontera.py reproduce ambos contrastes.
 
 ## 6. Inventario revisado
 
