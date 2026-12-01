@@ -190,10 +190,12 @@ Estructura de las familias de residuos:
 
 - Total de residuos mínimos contados sobre los 306 positivos: **5 037**.
 - Máximo de residuos mínimos en un solo positivo: **91**.
-- Máximo de uniones distintas m con coeficiente no nulo en un positivo: **11 026**.
-- Entradas de coeficiente: **64 269 positivas**, **72 158 negativas**, **0 nulas**.
+- Máximo de máscaras de unión distintas por positivo: **13 452**; de ellas, hasta **11 026** tienen coeficiente no nulo.
+- Entradas de coeficiente: **64 269 positivas**, **72 158 negativas** y **35 105 nulas**.
 - Entradas con |c_b(m)|>1: **42 722**.
-- Máximo |c_b(m)| observado: **7**.
+- Histograma de |c_b(m)|: 0: 35 105; 1: 93 705; 2: 28 937; 3: 9 379; 4: 3 323; 5: 919; 6: 159; 7: 5.
+- Máximo |c_b(m)| observado: **7**, pero solo en cinco entradas. En el nivel crítico (43,521362), el máximo observado es **1**.
+- Signo de A⁻ entre los 306 positivos: **279 positivos**, **1 negativo** y **26 nulos**.
 
 El cálculo usa programación dinámica sobre máscaras de unión. No enumera las 2^{|R₋(b)|} subfamilias: actualiza directamente el coeficiente de cada unión distinta. Esto permitió verificar exactamente el caso con 91 residuos mínimos.
 
