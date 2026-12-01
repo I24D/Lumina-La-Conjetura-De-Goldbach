@@ -207,7 +207,7 @@ Ejemplos del nivel (43,521362):
 | 13547 | {187,143} | 9/1024 | 9/1024 | 43/86016 | 0 |
 | 15283 | {143} | 1/192 | 1/192 | 5/9504 | 0 |
 
-Runtime: 34,97 s. Python 3.14.10, NumPy 2.5.5. SHA-256 del driver ejecutado:
+Runtime: 34,97 s. Python 3.14.10, NumPy 2.5.5. La copia ejecutada de numerico/149_maquinaria.py tiene SHA-256 C3448A16E1DB1254107354BB9083487DBF6F5E6A7559892FDAA555EE07712206. SHA-256 del driver ejecutado:
 
     BA444E77CAA35991976F3ABA65D1DA59C124971203BD6B14FFCB46CDD14893A9
 
