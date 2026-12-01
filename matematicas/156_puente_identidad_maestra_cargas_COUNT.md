@@ -191,13 +191,13 @@ Así queda cerrada la relación entre ambas identidades:
 Sea
 
     N₅ = {b∈∂S∩U : ω(b)≥5},
-    P₊ = {b∈∂S : κ♭(b)>0}.
+    𝒫 = {b∈∂S : κ♭(b)>0}.
 
 La comparación COUNT es
 
     Δ_COUNT :=
        Σ_{b∈N₅} |κ♭(b)|/φ(b)
-       − Σ_{b∈P₊} κ♭(b)/φ(b)
+       − Σ_{b∈𝒫} κ♭(b)/φ(b)
        ≥ 0.                                         (156.6)
 
 Por (156.5), el primer término tiene la expresión exacta
