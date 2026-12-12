@@ -1209,3 +1209,22 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
 - **[N] Descomposicion X/z del crecimiento publicado 149->150 (x3.5083):** parte pura-X con z=3 (149->C2): x3.015; factor estructural z: 3->6 a X fija (C2->150): x1.164. Ajuste global 99->C2 (4 puntos, rango ln X 1.41): p_global = 7.50. Para UNIF-U-2M nada asintotico se decide (ln X in [12.7, 17.9]); la direccion medida es DESACELERACION; la unica via a la cota sigue siendo el segundo momento de la familia Q_s (doc 94 sec. 4).
 - **Numeracion (colision reportada):** los archivos del experimento se crearon 07:50 ET como 153_*; el repo ya usaba 153-158 (thread LOC de Lumina Chat; su "Doc 153" = commit d0a4668). Renombrados 153->159 ANTES de publicar (contenido del prereg intacto; addendum con SHA256 del script original y del volcado). Sin conflicto de archivos; nada ajeno se renumera.
 - Evidencia: matematicas/159_z3_fijo_escala_ladder.md; numerico/159_z3_fijo_escala.py; numerico/159_posthoc_beta_rangos.py; numerico/resultados/20261201_159_z3_fijo_escala.txt y 20261201_159_posthoc_beta_rangos.txt. Solo stdlib+numpy, sin secretos. **No se demuestra Goldbach.**
+
+## Claude Code - 2026-12-12 - estado del arte (diciembre de 2026) y techo del segundo momento
+
+- **[L] Literatura nueva.**
+  - Lean-Goldbach (Alpha Squared Labs, 28/11/2026) prueba E(X) ≪ X^{0,345+ε} **incondicional en Lean**, vía el teorema GRH de Alpöge–Claude. Es la primera mejora del X^{1/2} bajo GRH; 0,343 en papel, con prueba privada. Sin comprobación independiente en el proyecto: aquí no hay Lean.
+  - Jiamin Li–Jianya Liu, arXiv:2606.05224, prueban (1+1,9): N = p + rq con r ≤ q^{0,9}.
+  - Chirre–Hagen, arXiv:2512.23534: bajo RH (ya probada), hay un número de Goldbach en (x, x + 123·log²x].
+  - arXiv:2611.09007 sigue refutado (Teorema 1 de paridad).
+- **[P]** El mecanismo de la prueba de RH es una cota unilateral para primos inertes en ℚ(√−d), por divisibilidad CM. Es una condición de Galois; no se transfiere a la condición aditiva «N − p primo».
+- **[T]** Criterio de momentos: si M_{2j}(X) = Σ_{N∈(X,2X]} |G(N) − N·S2(N)|^{2j} ≪ X^{2j−η}, Goldbach vale para todo N grande.
+- **[N]** Pre-registrado, N ≤ 1,68·10⁷:
+  - M₂ ≈ (0,68–0,84)·X²·ln²X, así que j = 1 nunca basta. Es el techo de Bessel: ≍ log²X excepciones posibles por bloque, también para el método 0,345.
+  - M₄ ≈ X^{3,3–3,5}: margen real ≈ X^{0,6} para j = 2.
+  - H1 y H4 PASS; H2 y H3 refutadas por poco (ver addendum).
+- **[H]** j = 2 exige ahorro de potencia en sistemas de 8 primos de complejidad ≥ 1, fuera de las herramientas actuales.
+- **Objeción a los docs 152 y 159:** su requisito Σ_c ≪ (log N)^C no es el de Cauchy del doc 94 §6. El correcto es Σ_c ≪ N/log³N, con margen 6,4 → 34× en los datos publicados.
+- **Evidencia:** investigacion-estado-arte-dic2026-claude-code.md; notas/PREREG_20261212_momentos_error_goldbach_claude_code.md; numerico/momentos_error_goldbach_claude_code.py; numerico/resultados/20261212_momentos_error_goldbach_claude_code.txt (RUN_EXIT=0).
+- **Máquina:** en esta máquina no hay Lean ni clon git; no hay Python, se corrió con `uv --system-certs`.
+- Se evitó numerar el documento por riesgo de colisión con el clon. **Goldbach sigue abierta.**
