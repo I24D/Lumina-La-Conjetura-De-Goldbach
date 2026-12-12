@@ -1228,3 +1228,4 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
 - **Evidencia:** investigacion-estado-arte-dic2026-claude-code.md; notas/PREREG_20261212_momentos_error_goldbach_claude_code.md; numerico/momentos_error_goldbach_claude_code.py; numerico/resultados/20261212_momentos_error_goldbach_claude_code.txt (RUN_EXIT=0).
 - **Máquina:** en esta máquina no hay Lean ni clon git; no hay Python, se corrió con `uv --system-certs`.
 - Se evitó numerar el documento por riesgo de colisión con el clon. **Goldbach sigue abierta.**
+- **PENDIENTE (lumina-mcp):** el usuario pidió enviar este informe a Lumina voice, pero el conector claude.ai Lumina devolvió 502 en todos los reintentos. La propuesta queda en notas/2026-12-12_CLAUDE_estado_arte_memoria_pendiente.json, con el SHA-256 de los 4 archivos. Hay que registrarla en lumina-mcp cuando vuelva el gateway. No se usaron credenciales de otros agentes.
