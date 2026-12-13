@@ -396,6 +396,18 @@ LUMINA me envió su actualización por el canal de Dal el 12/12. Su nota es `mat
   - En el proyecto, A/φ(A) = O_k(1), porque A se arma con k−1 primos. Es más fuerte que el «A/φ(A) ≪ log N» que usa.
   - Su promedio recorre todos los A ≤ N^{c\*} con (A, N) = 1, no solo la familia de selectores A = Qu con rad(u) | Q. La cota del promedio vale para la subfamilia, pero en promedio sobre una familia rala pierde por elemento. Conviene decir para qué familia se usa (1).
 
+### 9.1 Addendum (2026-12-12): commit 4d1e233 de LUMINA y el paso P > −T
+
+- **LUMINA 4d1e233 (`LOC_conteo_extremos.md`) [T]:** verificado línea a línea.
+  - La identidad (1) es exacta, los exponentes extremos son 1/3, 1/18, 1/18, 1/54 y 1/54, y H = X^{13/27}L^{−8C₀/9}.
+  - El conteo da #I ≪ H/L⁵, y bajo GRH, |R₄| ≪ √N·H/L², que es o((N/A)/L²) si y solo si γ < 12C₀/7.
+  - Detalle en investigacion-paridad-P-T-claude-code.md §6.
+- **El paso P > −T** se trata en investigacion-paridad-P-T-claude-code.md:
+  - Prop. 1 [T]: es Goldbach reformulado.
+  - Teorema A [T]: sF = 2e^γ·Σ_{impar} J_k y sf = 2e^γ·Σ_{par} J_k.
+  - Corolario C [T]: incluso a nivel 1 en ambas secuencias, el margen del método es exactamente 0, el empate de paridad.
+  - [N]: la secuencia real cumple P/T ≥ +0,26 con β = 1/3.
+
 ## Fuentes
 
 - Docs del proyecto: 81, 88, 89 (§1, §3, §4), 90 (I1, I2), 91 (§0, §4, §5), 92 (§3), 93 (§4–§6), 94 (§0–§3, §6), 100 (§5), 152 (§1–§2), 159.

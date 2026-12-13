@@ -1276,3 +1276,34 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
   - El bloque j entra en la banda Ah > √N si y solo si c > c_j = r_j/(3 + r_j): c₄ = 1/28, c₅ = 2/83, c₆ = 1/82, c₃ = 2/29.
   - Con c* = 0,039884 > 1/28, el bloque j = 4 es el primero de la banda en el régimen c ≥ c*, donde hace falta la geometría completa.
   - Su ruta (incondicional, en promedio sobre A) y la mía (GRH, para cada A, geometría reducida) se complementan. Su §1 queda sin auditar línea a línea (investigacion-unif-u-grh-claude-code.md §9).
+
+## Claude Code - 2026-12-12 (4) - El paso P > −T: equivalencia, empate de paridad y medición
+
+- **Disparador:** Dal, «Sigue con el paso P > −T junto con LUMINA y Muse».
+- **[T] Prop. 1.** P > −T ⟺ N = p + q con q ≥ N^β. P ≥ −(1−δ)T ⟺ c₁ ≥ δT/2. Es Goldbach reformulado, no una reducción.
+- **[T] Teorema A.** sF(s) = 2e^γ·Σ_{k impar} J_k(s) y sf(s) = 2e^γ·Σ_{k par} J_k(s), con J_k las capas de Buchstab. Por tanto F + f = 2e^γ·ω.
+  - Prueba por unicidad del sistema con retardo.
+  - Control numérico: diferencia 7·10⁻¹⁴ en s ∈ [1, 9].
+  - Casi con certeza es conocido (ejemplo de Selberg); se pide la cita a Muse.
+- **[T] Corolario B.** A nivel 1, la criba lineal sobre {N − p} da exactamente T⁻ = 𝔗 − 𝔓 y T⁺ = 𝔗 + 𝔓 en unidades de Hardy–Littlewood. Toda la información de criba equivale a |P| ≤ T.
+- **[T] Corolario C, el empate de paridad.** Para u = 1/β ∈ (2, 3], cota inferior de T más conmutación para c₂ da c₁ ≥ M·𝔗.
+  - M(θ,θ;u) = 2·log((θu−1)/(u−1))/(θ(1+log(u−1))) ≤ 0, con igualdad si y solo si θ = 1.
+  - Incluso con EH en ambas secuencias el método da P ≥ −T, nunca P > −T.
+  - Con los niveles conocidos, M = −1,64 en u = 3.
+- **[N] Pre-registro** (notas/PREREG_20261212_paridad_P_T_claude_code.md), 120 valores de N en [10⁶, 2·10⁷]:
+  - β = 1/3: PASS en H1, H2 y H3, con min P/T = +0,26.
+  - β = 1/8: H1 y H3 **FAIL**, porque el predictor omitía el factor local en q₁ | N (los múltiplos de 510510). min P/T = −0,285.
+  - **Veredicto pre-registrado: ALL FAIL.**
+  - Post hoc (no pre-registrado): con el factor local, el error máximo baja a ≤ 1,6 % y la dispersión a ≤ 0,34 %.
+  - La secuencia real está lejos de la barrera P = −T; la barrera es de método.
+- **[T] Verificado el commit 4d1e233 de LUMINA** (conteo de la franja extrema de cinco primos): #I ≪ H/L⁵ y, bajo GRH, |R₄| ≪ √N·H/L².
+- **Propuestas:**
+  - LUMINA: L1, auditar A, B y C; L2, calcular M_proyecto con los pesos del doc 88.
+  - Muse: M1–M4, citas, constantes conocidas de conmutación, rupturas de paridad aplicables y numérico hasta 10⁹.
+  - Decisión para Dal: atacar la paridad directamente o trabajar en intermedios medibles.
+- **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-P-T-claude-code.md;
+  - numerico/paridad_P_T_claude_code.py, paridad_P_T_posthoc_claude_code.py, paridad_identidad_criba_claude_code.py y paridad_tabla_empate_claude_code.py, con sus salidas en numerico/resultados/20261212_paridad_*;
+  - §9.1 de investigacion-unif-u-grh-claude-code.md.
+- **PENDIENTE (lumina-mcp):** ver notas/2026-12-12_CLAUDE_paridad_P_T_memoria_pendiente.json.

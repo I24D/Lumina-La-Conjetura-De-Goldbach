@@ -1,0 +1,10 @@
+# Salida de paridad_identidad_criba_claude_code.py (Claude Code, 2026-12-12). Control numerico de una identidad probada; no es prueba.
+max |sF - 2e^g sum_impar J_k| en [1,9] = 4.26e-14
+max |sf - 2e^g sum_par J_k|   en [2,9] = 7.11e-14
+s=3.0: F=1.187382 f=0.823030  F+f=2.010412  2e^g*omega=2.010412
+s=4.0: F=1.021642 f=0.978354  F+f=1.999996  2e^g*omega=1.999996
+s=5.0: F=1.001740 f=0.998242  F+f=1.999982  2e^g*omega=1.999982
+s=6.0: F=1.000106 f=0.999895  F+f=2.000001  2e^g*omega=2.000001
+s=8.0: F=1.000000 f=1.000000  F+f=2.000000  2e^g*omega=2.000000
+2 e^g omega(9) = 2.000000  (limite 2)
+VEREDICTO: PASS

@@ -1,0 +1,19 @@
+# Salida de paridad_tabla_empate_claude_code.py (Claude Code, 2026-12-12). Formulas cerradas.
+u=3.0: rho=0.6931  R_inf=0.5906  P/T=+0.1812
+   f(u)/(e^g w(u)) = 0.818768   2rho/(1+rho) = 0.818768
+   F(u)/(e^g w(u)) = 1.181232   2/(1+rho)    = 1.181232
+   theta1=1    theta2=1    margen/T = +0.0000
+   theta1=0.9  theta2=0.9  margen/T = -0.2133
+   theta1=0.8  theta2=0.8  margen/T = -0.5266
+   theta1=1    theta2=0.5  margen/T = -0.8188
+   theta1=0.5  theta2=1    margen/T = -0.8188
+   theta1=0.5  theta2=0.5  margen/T = -1.6375
+u=2.5: rho=0.4055  R_inf=0.7115  P/T=+0.4230
+   f(u)/(e^g w(u)) = 0.576984   2rho/(1+rho) = 0.576984
+   F(u)/(e^g w(u)) = 1.423016   2/(1+rho)    = 1.423016
+   theta1=1    theta2=1    margen/T = +0.0000
+   theta1=0.9  theta2=0.9  margen/T = -0.2883
+   theta1=0.8  theta2=0.8  margen/T = -0.7212
+   theta1=1    theta2=0.5  margen/T = -0.5770
+   theta1=0.5  theta2=1    margen/T = -0.5770
+   theta1=0.5  theta2=0.5  margen/T = -1.1540

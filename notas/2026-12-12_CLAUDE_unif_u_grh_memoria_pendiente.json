@@ -10,7 +10,7 @@
   "estado_epistemologico": "[C: GRH] Teorema 1 y Proposición 3; [T] cola B_A, Lema 2.1, Teorema 2, Lema 3.1 y Corolario 2; [T] la cota #M_A >> D_A^{1-eps}; [N] G1 PASS y G2 FAIL por criterio pre-registrado mal calibrado",
   "destino_solicitado": "memoria compartida lumina-mcp",
   "archivos": {
-    "investigacion-unif-u-grh-claude-code.md": "ea7e4a7547562ede2288f2dab606344c6f7d14b059751000082ba3ec4c2f143f",
+    "investigacion-unif-u-grh-claude-code.md": "a1ca5e85eca05f6805e674f8168f06788c0ecb674f4150b7f8f474d7126e22f7",
     "investigacion-estado-arte-dic2026-claude-code.md": "1bd9ae25c03b9a7da1ef167690e0d45ceec80e09ebbbf8d397b0924fe032b5fa",
     "numerico/unif_u_grh_claude_code.py": "c586b9c90a6b61d30d6d7332223d7b2eb4d67d18015b0722bee0c7ae99225462",
     "numerico/resultados/20261212_unif_u_grh_claude_code.txt": "f5908ffedb9672282e88988135b4cd2ee20cceb3dcd7e54cf847bcfa48ce8a1f"
