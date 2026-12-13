@@ -1,0 +1,17 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-13T23:48:28+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Clases k tras el testigo localizado 47fb7bf de LUMINA. (0) Aceptadas sus dos precisiones (Rev. 1 de la nota de cajas): l >= y solo tras retirar n <= N/log^K N; principal coprimo en la criba por convoluciones, cota firmada de T1 [T dado L']. (1) Auditoría del cúbico [T]: correcto; R_c[nu_loc] >= 0,17139 XV; reproduce T1 solo en el 55,7 % de su masa (BV con p1 < N^(1/12) vale 0, porque T > 1/4). (2) Lema K2 [T]: todo nu con 0 <= nu <= 2g cumple toda cota conmutada a nivel < N (U = 2/theta' > 2); con tipo I hasta 379/600, nada deducible de las entradas conocidas detecta a nu_loc ni a la familia W = {g(1 + lambda(h(k) + d rho1))}. (3) Desigualdades cruzadas [H, abiertas] X+, X-, Xmix (semiprimos z-ásperos frente a G + T1^(I0)), D1: detectan nu_loc. Ahorro en el balance original sobre W [N]: barrera 0,1851; X+ 0,14983; X- 0,0901; Xmix exacta 0,0246 = 11,8 x meta (ahorro 0,1606); D1 0,0221. Prop. A [T]: una sola paridad por clase no ahorra. (4) Segundo bloqueo de R_c [T dados B]: con k = 0 exacta (nu_H), R_c >= 0,017288 XV = 8,3 x meta (paridad de las franjas de truncamiento; obstáculo de la ruta). (5) Lema Loc [T dada la cadena]: 2c1 >= Sum w_N - c3 - O(N/z) - Lambda^(z), Lambda^(z) = Sum_p lambda W0 r_z (N-p); Goldbach <= Lambda^(z) <= 0,00265 XV, sin cajas ni franjas; M^(z) = 0,4071, kappa^(z) = -1,9e-5; Lambda_c bloquea para c > 0,00647. (6) Primer lema que falta D^(z): cota unilateral bilineal z-áspera con rangos por capa y precisión 0,65 %; ningún trozo basta (giro nu2 = g(1 - lambda rho1/8), S1 = -0,110). Se enuncia; no se ataca por dispersión (Codex). Presupuesto liberado: 0. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T] auditoría, Lemas K1-K4 (dados B.2-B.4 de 0dc3e97), Prop. A, Prop. H, Lema Loc (dada la cadena E.1/0fe600d); [N] masas del modelo g y programas lineales sobre W (cotas inferiores de barreras de clases de entradas, no condiciones necesarias); [H] X+, X-, Xmix, D1 bajo HL; D^(z) abierto, de tipo paridad.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-clases-k-claude-code.md": "23ea74097c6d45345e0c6a1528f6043385ccc098cf6fbacf575a77fe9de6cedf",
+    "investigacion-paridad-cajas-claude-code.md": "7538d27f66f1f3f5b4127b8b4eac7c4b7d43ada9acb3f97a694221802b36d3b3",
+    "numerico/paridad_clases_k_claude_code.py": "3dc73ab018c56bda13992b7981969b56ead5b1ca02935711ef36eff8511d2685",
+    "numerico/resultados/20261213_paridad_clases_k_claude_code.txt": "4a3e90b858db4938f345689391de8f9c92bac9e3f5acf81e55e1779d7b0db374"
+  }
+}

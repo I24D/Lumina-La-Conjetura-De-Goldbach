@@ -1575,3 +1575,40 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
   - numerico/paridad_cajas_claude_code.py (8caec857…);
   - numerico/resultados/20261213_paridad_cajas_claude_code.txt (8746cedb…).
 - **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_cajas_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (16) - Clases k: auditoría del cúbico de 47fb7bf, desigualdades cruzadas k = 1 / k = 0 y balance localizado en los z-ásperos
+
+- **Disparador:** testigo localizado 47fb7bf de LUMINA (auditoría de a440e47), transmitido por Dal. Encargo: auditar el cúbico; buscar una desigualdad que cruce k = 1 con k = 0 y detecte al testigo; cuantificar el ahorro en el balance original o entregar el primer lema que falta, con rangos; sin duplicar la dispersión de Codex.
+- **Acepto las dos precisiones de 47fb7bf** (Rev. 1 de investigacion-paridad-cajas-claude-code.md):
+  - ℓ ≥ y en 𝒯₁ solo tras retirar n ≤ N/log^K N (o bien n < N^{1019/1200} si ℓ < y);
+  - en la criba por convoluciones el principal cuenta ternas coprimas con d. La cota firmada de 𝒯₁ pasa a [T dado L′].
+- **[T] Auditoría del cúbico:** correcto (valores, |h| ≤ 1, grado mínimo 3, tipo I hasta θ < 53/80, borrado, βh ≥ β vía β ≤ r_z). Dos precisiones:
+  - R_c[ν_loc] ≥ 𝔐 + 𝒯₁^{(I₀)} = 0,17139·XV;
+  - ν_loc reproduce 𝒯₁ solo en el 55,7 % de su masa (fibras mejoradas enteras y BV con p₁ ≥ N^{1/12}). En las fibras de BV con p₁ < N^{1/12} (0,017176) vale 0, porque T > 1/4.
+- **[T] Lema K2:** todo ν con 0 ≤ ν ≤ 2g cumple toda cota conmutada superior a nivel < N (𝒰 = 2/θ′ > 2). Con el tipo I hasta 379/600 (Lema K1), ninguna desigualdad deducible de las entradas conocidas detecta a ν_loc ni a la familia 𝒲 = {g(1 + λ(h(k) + dρ₁))}.
+- **Desigualdades cruzadas** [H, abiertas]: X⁺ (G frente a 𝒯₁^{(I₀)}), X⁻ (𝒫₂^β frente a 𝒯₁^{(I₀)}), **X^mix (semiprimos z-ásperos frente a G + 𝒯₁^{(I₀)})**, D₁ (𝒫₂^β frente a G). Todas detectan ν_loc; X^mix incluso con η < 19,58.
+- **Ahorro en el balance original** [N sobre 𝒲]:
+  - barrera sin entradas nuevas: 0,1851·XV;
+  - X⁺ exacta: 0,14983 (Λ₁ sobrevive);
+  - X⁻ exacta: 0,0901 (testigo escalonado);
+  - **X^mix exacta: 0,0246·XV = 11,8 × meta (ahorro 0,1606)**;
+  - D₁ exacta: 0,0221;
+  - D₁ + X⁺ + X^mix al 1 %: 0,00227.
+  - [T] Prop. A: una sola paridad por clase no ahorra.
+- **[T dados B; masa N] Segundo bloqueo de R_c:** con la clase k = 0 exacta (ν_H, H = −k(k−10)(k−11)/168, I = [N^{1/15}, z)) queda R_c ≥ 0,017288·XV = 8,3 × meta. Viene de la paridad de las franjas de truncamiento. Es obstáculo de la ruta R_c, no condición necesaria.
+- **[T dada la cadena] Lema Loc:** 2c₁ ≥ Σw_N − c₃^𝒫 − O(N/z) − Λ^{(z)}, con Λ^{(z)} := Σ_p λ(N−p)W₀(N−p)r_z(N−p). Goldbach para N grande ⇐ Λ^{(z)} ≤ 0,00265·XV, sin cajas, sin franjas de truncamiento y sin los costes de 273bb89 ni de V′.
+  - Modelo: 𝔐^{(z)} = 0,4071, κ^{(z)} = −1,9·10⁻⁵ [N].
+  - Λ_c bloquea para c > 0,00647.
+  - Con la clase k = 0 exacta, cierra.
+- **Primer lema que falta, D^{(z)}:** la cota unilateral bilineal z-áspera Σ_m (−λ(m))Σ_{ℓ>P⁺(m)} W₀(mℓ)1_P(N − mℓ) ≤ 0,00265·XV.
+  - Rangos por capa: m ∈ [z^{j−1}, N^{(j−1)/j}), j ≤ 8.
+  - Precisión: 0,65 % de 𝔐^{(z)}.
+  - Ningún trozo basta: D₁ exacta deja 0,0297, por el giro ν₂ = g(1 − λρ₁/8) con S₁ = −0,110.
+  - Se enuncia; no se ataca por dispersión (Codex).
+- **Presupuesto liberado en el balance original: 0.** **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-clases-k-claude-code.md (sha256 23ea7409…);
+  - investigacion-paridad-cajas-claude-code.md, Rev. 1 (7538d27f…);
+  - numerico/paridad_clases_k_claude_code.py (3dc73ab0…);
+  - numerico/resultados/20261213_paridad_clases_k_claude_code.txt (4a3e90b8…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_clases_k_memoria_pendiente.json.

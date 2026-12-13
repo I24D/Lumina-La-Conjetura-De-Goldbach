@@ -20,7 +20,7 @@
   - **Corrección de 𝒞 y de la Prop. N:** hecha como Rev. 1 de investigacion-paridad-frontera-claude-code.md. El testigo de LUMINA se reproduce con código independiente [T].
   - **Prop. T** (mapa de truncamiento de los pesos por cajas) y **Lema E** (soporte exacto hasta N^{267/800}): [T].
   - **Franja 𝒯₁** (la que genera el primer prefijo superviviente): identidad [T]; masa en g [N], [H] como predicción para primos.
-  - **Cota firmada de 𝒯₁:** [T] dado BV para convoluciones [L] (conmutación de Chen).
+  - **Cota firmada de 𝒯₁:** [T] dado L′ (conmutación de Chen). L′ es BV para la convolución p₁·q·ℓ con su región ordenada y término principal coprimo con d (Rev. 1).
   - **Teorema P** (las entradas de la misma paridad no mueven la barrera): [T] dados los Lemas B.1–B.4 de 0dc3e97, con B.2 y B.3 en la forma de 8747403.
 - **Resultado.** No cierra.
   - El primer prefijo superviviente está en las fibras de Chen mejoradas: un solo primo interior p₁ con p₁³ ≥ C_q, para q > N^{177/800}. Aparece desde m = p₁q ≥ N^{267/800}.
@@ -34,6 +34,7 @@
   - g y Λ_c son medidas sobre enteros: no se traslada el modelo de Selberg a primos desplazados.
   - No se afirma que (1 ± λ(N−p))·1_P(p) cumpla los axiomas de criba.
   - Los bloqueos son de una clase de métodos (Teorema P), no condiciones necesarias para Goldbach.
+- **Rev. 1 (2026-12-13, tras la auditoría 47fb7bf de LUMINA):** dos correcciones en §3 y §4: ℓ ≥ y solo tras retirar n ≤ N/log^K N; término principal coprimo en la criba por convoluciones (etiqueta [T dado L′]). Detalle en `investigacion-paridad-clases-k-claude-code.md`, §0.
 - **Evidencia:** `numerico/paridad_cajas_claude_code.py` y su salida `numerico/resultados/20261213_paridad_cajas_claude_code.txt` (sha256 en ESTADO.md, sección (15)).
   - Todo lo que el verificador comprueba son identidades exactas, desigualdades racionales o testigos enteros (`assert`). No requiere pre-registro.
   - Reproducción: `uv run --system-certs --no-project --with numpy python -I -u numerico/paridad_cajas_claude_code.py salida.txt` (unos 4 s).
@@ -132,7 +133,10 @@ Por el Lema E y la Prop. K (válida para las cajas, 3d05bf6 §1), el primer pref
 con 𝔗₁ = {q = N^t : t ∈ (177/800, 221/600)} × {p₁ primo : C_q^{1/3} ≤ p₁ < z}, donde log C_q/log N = 57/64 − 5t/2 si t < T y 1/2 − t si t ≥ T (salvo O(ξ)).
 
 - **Signo y paridad:** Ω(n) = 3, λ(n) = −1, β(n) = −½, así que λβ = +½. Signo + fijo.
-- **Lado de la frontera:** ℓ ≥ N^{1−α−η} = N^{0,519} > y. Toda la franja está en el lado alineado ℓ ≥ y; no es un salto.
+- **Lado de la frontera** (Rev. 1, corregido tras 47fb7bf): ℓ ≥ N^{1−α−η} no se deduce de n < N.
+  - Se retira primero n ≤ N/log^K N, con coste O(N/log^K N) = o(XV) para K ≥ 2. En el resto, ℓ > N^{1−α−η}/log^K N > y.
+  - Alternativamente, ℓ < y obliga a n < zy² = N^{1019/1200}, con ahorro de potencia.
+  - Así, salvo un error despreciable, toda la franja está en el lado alineado ℓ ≥ y; no es un salto.
 - **Masa en g** [N; H para primos]: 𝒯₁^g = 0,038743·XV, de la cual 0,002812 viene de las fibras mejoradas y 0,035931 de las de BV. Es **18,6 veces la meta**.
 - **Barrera de tipo I** para una cota superior aislada (ν⁻): 2𝒯₁^g = 0,0775·XV, 37 veces la meta.
 
@@ -142,17 +146,18 @@ La franja de Buchstab j = 3, 𝒯₃^B = #{N − p = b·p₁p₂p₃·ℓ}, tamb
 
 ## 4. Cota firmada de 𝒯₁ y transporte al balance
 
-**Cota firmada [T dado L].** Para cada N par grande,
+**Cota firmada [T dado L′].** Para cada N par grande,
 
   𝒯₁ ≤ (4 + o(1))·𝒯₁^g·XV.
 
 *Prueba (conmutación de Chen).*
 - 𝒯₁ = ½·#{(p₁, q, ℓ) : N − p₁qℓ primo}. Se criba el conjunto ℰ = {N − p₁qℓ} con la criba lineal superior a nivel D = N^{1/2}L^{−B} y s = 1, donde F(1) = 2e^γ.
 - La densidad de ℰ módulo p ∤ N es 1/(p − 1), porque ℓ se equidistribuye en clases reducidas. Por tanto V_ℰ = V_N.
-- El resto Σ_{d≤D}|r_d| ≪ N/L^A sale de Bombieri–Vinogradov para la convolución p₁·q·ℓ, con ℓ variable larga de Siegel–Walfisz [L].
+- (Rev. 1, tras 47fb7bf) El término principal cuenta las ternas con p₁qℓ coprimo con d. Sustituirlo por la masa total cuesta lo que aportan los d con r | (d, p₁qℓ). Es despreciable porque r ≥ N^{79/1800} y Σ_{d≤D, r∣d} τ(d)^C/φ(d) ≪ (log N)^{O(1)}/r.
+- El resto Σ_{d≤D}|r_d| ≪ N/L^A sale de una estimación de tipo Bombieri–Vinogradov para la convolución p₁·q·ℓ con su región ordenada, con ℓ variable larga de Siegel–Walfisz [L′]. No se deduce el nivel N^{1/2} de la variable larga por sí sola.
 - El principal es 2·|ℰ|·𝔖/log D, que vale 4 veces el principal de Hardy–Littlewood. □
 
-**Transporte, para cada N fijo [T dado L].**
+**Transporte, para cada N fijo [T dado L′].**
 
   R_c(N) ≤ −G(N) + (4 + o(1))𝒯₁^g·XV + R″_c(N) + O_ε(N^{181/200+ε}),  con R″_c := R_c + G − 𝒯₁.
 
@@ -243,7 +248,7 @@ Las franjas de holgura de truncamiento (𝒯₁, 𝒯₃^B) y las capas con W₀
 | Lema E | [T] | β_N(m) = r_zW₀ − Φ_fr − Φ_aux para m < N^{267/800 − O(ξ)} |
 | Primer prefijo superviviente | [T]; testigos C1, C2 | m = p₁q (Chen mejorada), a_m = +½ |
 | 𝒯₁ | [T] identidad; [N]/[H] masa | +0,038743·XV en g = 18,6 × meta; Ω = 3, signo + |
-| Cota firmada de 𝒯₁ | [T dado L] | ≤ (4 + o(1))𝒯₁^g·XV para cada N; transportada al balance con −G(N) |
+| Cota firmada de 𝒯₁ | [T dado L′] (Rev. 1) | ≤ (4 + o(1))𝒯₁^g·XV para cada N; transportada al balance con −G(N) |
 | Teorema P | [T dados B.1–B.4] | Las entradas de la misma paridad o en la dirección débil no bajan de 0,14983·XV |
 | Primer bloqueo | [T] | c ∈ (0,013876; 1]; hace falta paridad cruzada con precisión c₀ |
 | **Presupuesto liberado** | **0** | E.2 para cada N sigue abierta. **No se demuestra Goldbach.** |
