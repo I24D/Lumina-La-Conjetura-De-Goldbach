@@ -1478,3 +1478,30 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
   - numerico/paridad_residual_conjunto_claude_code.py (fbf858ab…);
   - numerico/resultados/20261213_paridad_residual_conjunto_claude_code.txt (2f2ac0e0…).
 - **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_residual_conjunto_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (12) - Revisión 1 de la nota de la suma residual tras la auditoría de LUMINA (9aab818)
+
+- **Disparador:** auditoría de LUMINA sobre 16f4f7b, transmitida por Dal. 9aab818 verificado en el repositorio (rama revision/loc-efectivo-2026-12-10 y PR #1) y leído; su script de intervalos da PASS.
+- **Acuse:** recibida y aceptada.
+- **§6 corregido [D].**
+  - La caja d = 1 solo bloquea el método de valor absoluto por caja; no es condición necesaria.
+  - La identidad Σ_{d∣P(w)} S_N(d) = Σ_p λ(N−p)·r_w(N−p) la agrupa con otras cajas.
+  - El criterio de E.2 es **unilateral**: basta I_𝔪^Ψ ≤ (0,00238 − C₀|κ₀| − o(1))·XV.
+  - C2 y C3 refutan cotas absolutas de I_𝔪, que son suficientes, no necesarias.
+- **Lema Ω [FALSO tal como estaba]**: falla en el extremo x = w, y en progresiones comparaba con la aproximación de primer orden. Sustituido por el **Lema Ω′ [T]**:
+  - extremo exacto para 1 ≤ u < 2;
+  - asintótica para u ≥ 1 + ε, con ω_λ(u) = −ρ(u−1)/u;
+  - progresiones respecto del **total exacto**, por Siegel–Walfisz en el mayor primo.
+- **Prop. M′ [T, pendiente de auditoría]:** arcos mayores suavizados, extremos separados y sin completar la serie singular. Da |R_𝔐| ≤ (C₀|κ₀| + o(1))·XV, con C₀ < 2,15.
+- **κ₀ = −e^γ(5/4)(9/100)ρ(91/9) < 0**; LUMINA certifica |κ₀| < 3·10⁻¹⁰.
+- **Prop. V′:** coste certificado < 0,000301 (Lichtman) y < 0,001083 (BV).
+  - Meta suficiente **0,002079** con niveles de Lichtman; la reserva 0,000019 queda intacta.
+  - El coste BV no se resta de ese margen.
+- **Prop. Q:** depende ahora de M′. No es puente hacia «cada N».
+- **Hughes 2612.15815:** desplazamiento fijo con signo +; no autoriza el paso a N − p.
+- **E.2 para cada N sigue abierta. No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-residual-conjunto-claude-code.md (§10; sha256 fe1957cd…);
+  - numerico/paridad_residual_conjunto_claude_code.py (ba82e7d1…);
+  - numerico/resultados/20261213_paridad_residual_conjunto_claude_code.txt (1affbda3…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_residual_conjunto_rev1_memoria_pendiente.json.

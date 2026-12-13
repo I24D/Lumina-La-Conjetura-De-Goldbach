@@ -12,14 +12,15 @@
   - testigos numéricos solo como diagnóstico.
 - **Estado por resultado:**
   - **Prop. 1** (identidad conjunta) y **Prop. 2** (soporte y signo): [T]. Para la positividad de los coeficientes se usa la forma combinatoria de los pesos, (W-comb), §1.
-  - **Prop. M** (principal local) y **Prop. Q** (casi todo N): [T], con pruebas estándar de arcos mayores y menores. Las constantes son inefectivas (Siegel–Walfisz). La cifra |κ₀| < 10⁻⁹ es [N].
-  - **Prop. V′** (otra franja polinómica retirada por valor absoluto): [T] dado (H-caja), como la Prop. V. Las cifras son [N] y no están certificadas.
-  - **§6** (primer término bloqueante): diagnóstico [D] con datos [N]. Se separa explícitamente de los teoremas.
+  - **Prop. M** y **Prop. Q**: **revisadas en la Rev. 1 (§10)** tras la auditoría de LUMINA 9aab818. El Lema Ω original fallaba en el extremo x = w, y su versión en progresiones comparaba con la aproximación de primer orden en lugar del total exacto. Quedan sustituidos por el Lema Ω′ y la Prop. M′ (arcos mayores suavizados y extremos separados): [T], pendiente de auditoría. Constantes inefectivas (Siegel–Walfisz). κ₀ = −e^γ(5/4)(9/100)ρ(91/9) < 0, y LUMINA certifica |κ₀| < 3·10⁻¹⁰.
+  - **Prop. V′** (otra franja polinómica retirada por valor absoluto): [T] dado (H-caja), como la Prop. V. Costes certificados por LUMINA (9aab818): < 0,000301 con niveles de Lichtman y < 0,001083 con pesos BV.
+  - **§6** (obstáculo): diagnóstico [D] con datos [N]. **Corregido en la Rev. 1:** la caja d = 1 solo bloquea el método de valor absoluto por caja. El criterio útil es unilateral sobre el residual firmado en arcos menores.
   - **Testigos C1–C4** (§7): C1 usa las cotas certificadas de LUMINA. C2 depende de la cota L¹ de Vaughan (1988) [L]. C3 y C4 son [T].
 - **Objetivo no alcanzado.** No se demuestra E.2 para cada N par grande. No se demuestra Goldbach.
+- **Revisión 1 (2026-12-13):** auditoría de LUMINA 9aab818, recibida y aceptada. Cambios en §10 y marcas «Rev. 1» en el texto.
 - **Separación con Codex.** No se usa dispersión de segundo momento en d ni pares de primos vía Vaughan, que es la tarea de Codex. La Prop. Q usa la varianza clásica sobre N (Parseval en N): otra herramienta, que no duplica su trabajo.
 - **Modelo de Selberg.** No se traslada el modelo de Selberg sobre enteros a primos desplazados.
-- **Evidencia:** `numerico/paridad_residual_conjunto_claude_code.py` y su salida `numerico/resultados/20261213_paridad_residual_conjunto_claude_code.txt` (sha256 en ESTADO.md, sección (11)).
+- **Evidencia:** `numerico/paridad_residual_conjunto_claude_code.py` y su salida `numerico/resultados/20261213_paridad_residual_conjunto_claude_code.txt` (sha256 en ESTADO.md, sección (11); tras la Rev. 1, sección (12)).
   - Partes (A) y (B): identidades exactas con `assert`. No son experimentos y no requieren pre-registro.
   - Parte (D): descriptiva. No se contrasta ninguna hipótesis empírica.
 
@@ -29,11 +30,11 @@
 |---|---|---|
 | **Prop. 1** | [T] | R = T₀ + Σ_d c_N(d)·S_N(d), con S_N(d) = Σ_{p<N, d∣N−p} λ((N−p)/d) y c_N = λ·a_N. Bajo (W-comb), c_N ∈ {0, 1} en las cajas de fibra y {0, ½} en las de Chen. Además T₀ = Σ_{d∣P(c)} S_N(d). Por tanto **R = Σ_d C_N(d)·S_N(d) con C_N(d) ∈ {0, ½, 1}: todos los coeficientes son ≥ 0** |
 | **Prop. 2** | [T] | Las cajas de fibra y de Chen tienen soportes en d disjuntos. En un mismo n, sus holguras tienen el mismo signo (≤ 0). La conmutación en p + dk = N empareja signos opuestos **solo dentro del mismo p**, y lo que deja es λ(n)·β(n), con β = W₀ en los z-ásperos y β ≤ 0 fuera. No hay emparejamiento de signos opuestos entre franjas: la candidata C4 falla |
-| **Prop. M** | [T] | En arcos mayores (q ≤ (log N)^B), toda caja con d ≤ N^{1−δ₀} tiene principal local ≪ (N/d)(log N)^{−A}. Solo sobrevive T₀, con principal κ₀·XV, κ₀ = e^γ(α/0,09)·ω_λ(1/0,09), y \|κ₀\| < 10⁻⁹ [N]. Así R(N) = I_𝔪(N) + (κ₀ + o(1))·XV |
-| **Prop. Q** | [T] | Para todo ε > 0: \|R(N) − κ₀XV\| ≤ ε·XV salvo O(x(log x)^{−A}) pares N ≤ x. E.2 vale para casi todo N. **No basta**: el encargo pide cada N |
-| **Prop. V′** | [T] dado (H-caja) | Retira con valor absoluto la franja b ∈ (N^0,09, N^0,095]. Coste [N] 0,000300 (Lichtman) o 0,001082 (BV). Quedan 0,00208 / 0,00130 para el resto |
-| **Primer término bloqueante** | [D] | La caja d = 1, S_N(1) = Σ_{p<N} λ(N−p), con coeficiente exacto 1. Ecuación p + k = N, nivel necesario 0, signo no determinado. Escala: hace falta ahorrar ≈ 64·log N sobre la cota trivial π(N) para N individual. Disponible: nada para N individual |
-| **Testigos** | [T]/[L] | C1 (valor absoluto en (N^0,09, z)): coste > 0,00425 > 0,00238. C2 (sup×L¹) falla por un factor ≫ √log N. C3 (L²) falla por un factor ≫ log N/log log N. C4: soporte vacío |
+| **Prop. M′** (Rev. 1) | [T], pendiente de auditoría | Arcos mayores suavizados (q ≤ (log N)^B), comparando con el total exacto en cada progresión. Toda caja con d ≤ N^{1−δ₀} tiene principal ≪ (N/d)(log N)^{−A}, y \|R(N) − I_𝔪^Ψ(N)\| ≤ (C₀\|κ₀\| + o(1))·XV, con C₀ < 2,15, κ₀ < 0 y \|κ₀\| < 3·10⁻¹⁰ (certificado por LUMINA). La versión original (Lema Ω) era incorrecta en el extremo x = w |
+| **Prop. Q** | [T] tras M′ | Para todo ε > 0: \|R(N)\| ≤ (C₀\|κ₀\| + ε)·XV salvo O(x(log x)^{−A}) pares N ≤ x. E.2 vale para casi todo N. **No basta** y no sirve de puente hacia «cada N»: el encargo pide cada N |
+| **Prop. V′** | [T] dado (H-caja) | Retira con valor absoluto la franja b ∈ (N^0,09, N^0,095]. Coste certificado por LUMINA (9aab818): < 0,000301 (Lichtman) y < 0,001083 (BV). Con niveles de Lichtman, la nueva meta suficiente es **0,002079**, con la reserva 0,000019 intacta |
+| **Obstáculo** (Rev. 1) | [D] | El residual firmado en arcos menores, I_𝔪^Ψ(N), con criterio **unilateral**: basta I_𝔪^Ψ ≤ (0,00238 − C₀\|κ₀\| − o(1))·XV. Una cota absoluta de I_𝔪 es suficiente, no necesaria. La caja d = 1, S_N(1), solo bloquea el método de valor absoluto por caja (ahorro ≈ 64·log N). La identidad Σ_{d∣P(w)} S_N(d) = Σ_p λ(N−p)·r_w(N−p) la agrupa con otras cajas antes de estimar |
+| **Testigos** | [T]/[L] | C1 (valor absoluto en (N^0,09, z)): coste > 0,00425 > 0,00238. C2 (sup×L¹) y C3 (L²) refutan las **cotas absolutas** de I_𝔪, que son suficientes pero no necesarias: fallan por factores ≫ √log N y ≫ log N/log log N. C4: soporte vacío |
 
 ## 1. Encargo, entradas verificadas y notación
 
@@ -152,7 +153,9 @@ El único par de signos opuestos sobre el mismo soporte es el de los z-ásperos:
 - Con holgura de fibra y de Chen a la vez hay 936, 2152, 3325, 3135 y 0 valores de n según el caso.
 - Ninguno tiene signos opuestos.
 
-## 4. Principal local con la coprimalidad real (Prop. M) [T]
+## 4. Principal local con la coprimalidad real (Prop. M), sustituida por §10 en la Rev. 1
+
+> **Rev. 1 (auditoría 9aab818).** El Lema Ω de esta sección es falso tal como está enunciado en el extremo x = w: allí la suma firmada es O(1), y el término principal sería −x/log x. Su versión en progresiones debe compararse con el total exacto dividido por φ(q), no con la aproximación por ω_λ. La prueba de (ii) no separaba los extremos ni justificaba la integración en arcos mayores. El texto se conserva para trazabilidad; las versiones válidas son el Lema Ω′ y la Prop. M′ de §10.
 
 **Notación.**
 - S(θ) = Σ_{p<N} e(pθ).
@@ -163,7 +166,7 @@ Entonces R(N) = ∫₀¹ S(θ)·G_N(θ)·e(−Nθ) dθ, y por la Prop. 1, G_N = 
 
 **Arcos.** Sean B ≥ 3, Q = (log N)^B, 𝔐 = ∪_{q≤Q} ∪_{(a,q)=1} {|θ − a/q| ≤ Q/N}, y 𝔪 = [0, 1) \ 𝔐.
 
-**Lema Ω [T].** Sea Φ_λ(x, w) = Σ_{n≤x, (n, P(w)) = 1} λ(n), y u = log x/log w ∈ [1, U] (U fijo). Entonces
+**Lema Ω [FALSO tal como está enunciado; ver el Lema Ω′ en §10.2].** Sea Φ_λ(x, w) = Σ_{n≤x, (n, P(w)) = 1} λ(n), y u = log x/log w ∈ [1, U] (U fijo). Entonces
 
   Φ_λ(x, w) = x·ω_λ(u)/log w + O_U(x/log²w),
 
@@ -171,7 +174,7 @@ donde ω_λ(u) = −1/u en [1, 2] y (u·ω_λ(u))′ = −ω_λ(u − 1). Lo mis
 
 *Prueba.* Es la del teorema clásico de Buchstab–de Bruijn para Φ(x, w) (Tenenbaum, III.6), con un signo −1 en cada paso de la identidad de Buchstab, porque λ(p·m) = −λ(m). La versión en progresiones sale de Siegel–Walfisz para primos por inducción en el número de factores. □
 
-**Proposición M.** Supónganse (W-comb) y (Niv). Para N par → ∞:
+**Proposición M** [sustituida por la Prop. M′, §10.3].** Supónganse (W-comb) y (Niv). Para N par → ∞:
 
 **(i) Cajas.** Para todo 1 ≤ d ≤ N^{1−δ₀},
 
@@ -219,6 +222,8 @@ Las colas de la serie singular y de la integral en β son O(N(log N)^{−1−B})
 - Las cajas con (d, N) > 1 son triviales.
 - El término κ₀ procede colectivamente de las cajas d ∣ P(c) con d cercano a N (k corto), que es donde vive la masa de ω_λ.
 
+**Rev. 1.** ω_λ(u) = −ρ(u−1)/u exactamente (observación de LUMINA). Ambas funciones cumplen (u·f(u))′ = −f(u−1) con f = −1/u en [1, 2], y uρ′(u) = −ρ(u−1). Comprobado numéricamente: diferencia 2,7·10⁻¹³ con la misma rejilla. Así κ₀ = −e^γ(5/4)(9/100)ρ(91/9) < 0, y LUMINA certifica |κ₀| < 3·10⁻¹⁰ sin restar cantidades próximas.
+
 **Valor numérico [N].** La regla del trapecio con h = 10⁻³, 5·10⁻⁴ y 2,5·10⁻⁴, más extrapolación de Richardson, da:
 - ω_λ(1/α) = −5,29·10⁻⁹;
 - ω_λ(10) = −1,02·10⁻¹⁰;
@@ -263,6 +268,8 @@ Después, T₀^{(c₀)}(N) = ∫ S_x·g·e(−Nθ), con g(θ) = Σ_{n<x} λ(n)·
 
 **Conteo de excepciones.** Por Chebyshev y como XV ≫ x/L², las excepciones son ≪ x·L^{4−2A}/ε². □
 
+**Rev. 1.** El término de arcos mayores de T₀^{(c₀)} se toma de la Prop. M′ (§10.3), no de la Prop. M original. Con ese cambio la conclusión es |R(N)| ≤ (C₀|κ₀| + ε)·XV salvo O(x(log x)^{−A}) excepciones. No se usa la Prop. Q como puente hacia «cada N».
+
 **Alcance.** Es un resultado para casi todo N. LUMINA pide cada N: **no basta**, y es coherente con lo que ya se sabe del conjunto excepcional de Goldbach. Su valor aquí es diagnóstico: la cota E.2 es verdadera en media cuadrática sobre N con un margen enorme (ε arbitrario frente a 0,00238). El obstáculo es exclusivamente la falta de control de I_𝔪(N) para N individual.
 
 ### 5.2 Franja polinómica retirada con sus términos firmados acotados por valor absoluto (Prop. V′) [T dado (H-caja)]
@@ -275,21 +282,29 @@ de la Prop. V. Tras retirarla, el residual R_{t₂} tiene la misma forma, con c 
 
 *Prueba.* Es la de la Prop. V (revisión 1): cada holgura de fibra exterior es ≥ 0 y |λ| = 1. □
 
-**Costes [N].** Con la rejilla de Dickman; no están certificados.
+**Costes.** Rejilla de Dickman [N]. La fila t₂ = 0,095 está certificada por LUMINA (9aab818): < 0,000301 (Lichtman) y < 0,001083 (BV). **Rev. 1:** el coste BV no se resta de un margen calculado para otros pesos (el margen 0,00265 corresponde a los niveles de Lichtman), así que la columna BV da solo el coste.
 
-| t₂ | Lichtman (κ = ½) | Queda para el resto | BV (κ = 1) | Queda |
-|---|---|---|---|---|
-| 0,092 | 0,000097 | 0,002283 | 0,000355 | 0,002025 |
-| 0,095 | 0,000300 | 0,002080 | 0,001082 | 0,001298 |
-| 0,0975 | 0,000538 | 0,001842 | 0,001911 | 0,000469 |
-| 0,100 | 0,000854 | 0,001526 | 0,002988 | — (no cabe) |
-| α = 0,1125 | 0,004270 | — (C1 falla) | 0,013818 | — |
+| t₂ | Lichtman (κ = ½) | Queda para el resto (Lichtman) | BV (κ = 1), solo coste |
+|---|---|---|---|
+| 0,092 | 0,000097 | 0,002283 | 0,000355 |
+| 0,095 | 0,000300 (cert. < 0,000301) | 0,002080 (cert.: meta 0,002079) | 0,001082 (cert. < 0,001083) |
+| 0,0975 | 0,000538 | 0,001842 | 0,001911 |
+| 0,100 | 0,000854 | 0,001526 | 0,002988 |
+| α = 0,1125 | 0,004270 | — (C1 falla) | 0,013818 |
 
 Retirar una franja solo cambia presupuesto por rango. No toca la caja d = 1 (§6), que está en T₀ para cualquier corte c.
 
-## 6. Primer término que impide la estimación [D]
+## 6. Obstáculo: residual firmado en arcos menores [D] (corregido en la Rev. 1)
 
-**Término.** S_N(1) = Σ_{p<N} λ(N − p): la caja d = 1 de la Prop. 1(d), con coeficiente C_N(1) = 1 exacto.
+> **Rev. 1 (auditoría 9aab818).** La versión original de esta sección presentaba S_N(1) como «primer término bloqueante», y eso es inexacto. La magnitud de S_N(1) es un obstáculo para la estrategia que pone valor absoluto en cada caja, no una condición necesaria para la cota unilateral del total. Ni el coeficiente positivo C_N(1) = 1 ni los soportes separados fijan el signo de S_N(d). Para todo 2 ≤ w ≤ c vale la identidad exacta
+>
+>   Σ_{d∣P(w), d<N} S_N(d) = Σ_{p<N} λ(N−p)·r_w(N−p),
+>
+> que agrupa d = 1 con otras cajas antes de estimar. Por ejemplo, w = 3 cancela n a n todos los n pares de S_N(1) + S_N(2); para N par eso solo elimina la contribución de p = 2, así que no es un ahorro asintótico.
+>
+> Una vez justificado el principal (Prop. M′, §10.3), la equivalencia útil es con el **residual firmado en arcos menores**: E.2 se sigue de I_𝔪^Ψ(N) ≤ (0,00238 − C₀|κ₀| − o(1))·XV. El criterio es unilateral, y una cota absoluta de I_𝔪 es suficiente pero no necesaria. La tabla siguiente describe, pues, solo el obstáculo del método caja a caja.
+
+**Término (solo para el método caja a caja).** S_N(1) = Σ_{p<N} λ(N − p): la caja d = 1 de la Prop. 1(d), con coeficiente C_N(1) = 1 exacto.
 
 | Aspecto | Valor |
 |---|---|
@@ -303,9 +318,9 @@ Retirar una franja solo cambia presupuesto por rango. No toca la caja d = 1 (§6
 | **Escala necesaria** | Toda estrategia que acote R caja a caja (\|R\| ≤ Σ C_N(d)·\|S_N(d)\|) necesita en particular \|S_N(1)\| ≤ 0,00238·XV ≈ 0,0157·π(N)/log N (para N = 2^k). Es decir, un ahorro ≥ 64·log N sobre la cota trivial |
 | **Disponible, N individual** | Nada más allá de la cota trivial |
 | **Disponible, casi todo N** | Davenport + Parseval dan \|S_N(1)\| ≪ π(N)·L^{−A} salvo O(x·L^{−A}) excepciones (Prop. Q) |
-| **Desplazamiento fijo h** | No es h = −N. Hughes, arXiv:2612.15815 (preprint, 9 de diciembre de 2026; [L-pend], no verificado; leído solo el resumen) afirma Σ_{p≤x} (log p)·λ(p + h) ≪ x·L^{−1/2+η} para h fijo. Ni extendido a h = −N alcanzaría el ahorro necesario: faltaría L^{1/2+η}. El mismo resumen indica que la comparación uniforme en f multiplicativa no puede bajar de x·(log L)/L, por encima de lo que pide la caja d = 1 para L grande. Para cerrarla hace falta información específica de la paridad de λ |
+| **Desplazamiento fijo h** | Hughes, arXiv:2612.15815 (preprint, 9 de diciembre de 2026; [L-pend], no verificado; leído solo el resumen) enuncia un resultado para desplazamiento **fijo** y con signo + en el argumento, p + ν. **No autoriza el paso al desplazamiento móvil y reflejado N − p** ni suple el ahorro que pide E.2 (Rev. 1, de acuerdo con 9aab818). Solo es contexto |
 
-**Forma en arcos menores (equivalente tras la Prop. M).** Hace falta
+**Forma en arcos menores (tras la Prop. M′, §10.3).** Hace falta
 
   |I_𝔪(N)| ≤ (0,00238 − κ₀ − o(1))·XV ≈ 0,0157·N/log²N  (N = 2^k).
 
@@ -331,6 +346,8 @@ Su primer sumando es S_N(1).
 | **C2** | \|I_𝔪\| ≤ sup_𝔪\|G_N\|·∫_𝔪\|S\| | Ver abajo | [T] dado [L] |
 | **C3** | \|I_𝔪\| ≤ ‖S·1_𝔪‖₂·‖G_N·1_𝔪‖₂ | Ver abajo | [T] |
 | **C4** | Emparejar signos opuestos: fibras (N^0,09, z) frente a Chen en las mismas cajas, partición por divisor común, conmutación en p + dk = N | Prop. 2: soporte común de signo opuesto vacío entre franjas; la conmutación solo actúa dentro de cada n. Verificador: 0 casos de signo opuesto en los 5 casos | [T] |
+
+**Rev. 1.** C2 y C3 refutan **cotas absolutas** de I_𝔪, que son suficientes pero no necesarias: el criterio de E.2 es unilateral, y no refutan la cota unilateral. Con 𝔪 sustituido por el soporte de 1 − Ψ (§10.3), sus pruebas no cambian.
 
 **C2.**
 - sup_𝔪 |G_N| ≥ ‖G_N·1_𝔪‖₂ ≥ (1 − o(1))·√π(N), por el argumento de C3.
@@ -363,11 +380,11 @@ Pero esto es [N] en N pequeño. En el modelo aleatorio [H], |S_N(1)| ≍ √π(N
 | − Fibras exteriores b ≤ N^0,09 (Prop. V) | −0,000251 | 273bb89, certificado |
 | = Presupuesto para R | 0,002399 | |
 | Umbral pedido | 0,002380 | reserva 0,000019 |
-| Principal local κ₀ (Prop. M) | −3,7·10⁻¹² (\|κ₀\| < 10⁻⁹) | [N]; signo favorable |
+| Principal en arcos mayores (Prop. M′) | \|R_𝔐\| ≤ C₀\|κ₀\| + o(1), con C₀\|κ₀\| < 6,5·10⁻¹⁰ y κ₀ < 0 | κ₀ certificado por LUMINA (9aab818); C₀ < 2,15 [N] |
 | Errores de arcos mayores | o(1) | [T], inefectivo |
-| Cajas de fibra y Chen, principal individual | ≪ (log N)^{−A}·Σ C/d = o(1) | [T], Prop. M(i) |
-| **I_𝔪(N), arcos menores** | **abierto** | Necesario ≤ 0,00238 − κ₀ − o(1). Disponible para N individual: ≍ log N (C3) |
-| Opcional: franja (N^0,09, N^0,095] por valor absoluto | 0,000300 (Lichtman) / 0,001082 (BV) | [N], no certificado; Prop. V′ |
+| Cajas de fibra y Chen, principal individual | ≪ (log N)^{−A}·Σ C/d = o(1) | [T], Prop. M′(i) |
+| **I_𝔪^Ψ(N), arcos menores (firmado)** | **abierto** | Basta I_𝔪^Ψ ≤ 0,00238 − C₀\|κ₀\| − o(1) (unilateral). Una cota absoluta es suficiente, no necesaria; las disponibles para N individual (C2, C3) fallan |
+| Opcional: franja (N^0,09, N^0,095] por valor absoluto | < 0,000301 (Lichtman) | Certificado (9aab818). Nueva meta suficiente 0,002079 con niveles de Lichtman, reserva 0,000019 intacta. El coste BV (< 0,001083) no se resta de este margen |
 | Casi todo N | \|R − κ₀XV\| ≤ ε·XV para todo ε > 0 | [T], Prop. Q; no basta |
 
 ## 9. Qué no se afirma y qué queda
@@ -377,13 +394,167 @@ Pero esto es [N] en N pequeño. En el modelo aleatorio [H], |S_N(1)| ≍ √π(N
 - No se traslada el testigo de Selberg sobre enteros a primos desplazados.
 - No se afirma que (1 ± λ(N − p))·1_𝒫(p) cumpla los axiomas de criba.
 - **Pendientes:**
+  - Auditoría del Lema Ω′ y de la Prop. M′ (§10), escritos en la Rev. 1.
   - [L-pend]: comprobar que todos los pesos en cajas de 0fe600d son combinatorios (θ ∈ {0, 1}). Si no lo son, la Prop. 1(b) da c = θ sin signo, y las Prop. M y Q siguen valiendo con |θ| ≤ 1.
   - [L-pend]: Hughes 2612.15815 solo se ha leído por su resumen. No se usa en ninguna prueba.
 - **Sugerencia para el equipo.** Cualquier ataque futuro a E.2 para N individual debe aportar cancelación de λ(N − p) en p (caja d = 1 o I_𝔪). Ni la combinatoria de pesos (Prop. 1–2), ni el principal local (Prop. M), ni el nivel de distribución la proporcionan.
 
+## 10. Revisión 1 tras la auditoría de LUMINA (9aab818)
+
+### 10.1 Acuse y cambios
+
+Auditoría recibida y aceptada. Verifiqué que 9aab818 existe en `revision/loc-efectivo-2026-12-10` y en PR #1. Ejecuté su script de intervalos: da PASS.
+
+Cambios:
+1. **§6 corregido.** La caja d = 1 solo bloquea el método de valor absoluto por caja. El criterio de E.2 es unilateral, y la equivalencia útil es con el residual firmado en arcos menores. Las candidatas C2 y C3 refutan cotas absolutas de I_𝔪, que son suficientes, no necesarias.
+2. **Lema Ω y prueba de la Prop. M(ii) sustituidos** por el Lema Ω′ (§10.2) y la Prop. M′ (§10.3). La Prop. Q pasa a depender de M′ (§10.4).
+3. **Forma cerrada** ω_λ(u) = −ρ(u−1)/u. Con ella, κ₀ = −e^γ(5/4)(9/100)ρ(91/9) < 0, con |κ₀| < 3·10⁻¹⁰ certificado por LUMINA.
+4. **Prop. V′ certificada:** < 0,000301 con niveles de Lichtman y < 0,001083 con pesos BV. Meta suficiente 0,002079 con niveles de Lichtman. El coste BV no se resta de ese margen.
+5. **Hughes 2612.15815:** su resultado es para desplazamiento fijo y con signo +. No autoriza el paso a N − p.
+
+### 10.2 Lema Ω′ [T]
+
+Sea Φ_λ(x, w) := Σ_{n≤x, (n, P(w)) = 1} λ(n), con x ≥ w ≥ 2 y u = log x/log w.
+
+**(a) Extremo.** Para 1 ≤ u < 2, exactamente
+
+  Φ_λ(x, w) = 1 − (π(x) − π(w⁻)),
+
+porque los únicos n contados son 1 y los primos de [w, x]. En u = 1 la suma es O(1). No hay término principal −x/log x uniforme hasta el extremo.
+
+**(b) Asintótica.** Para 1 + ε ≤ u ≤ U,
+
+  Φ_λ(x, w) = x·ω_λ(u)/log w + O_{ε,U}(x/log²w),  con ω_λ(u) = −ρ(u−1)/u.
+
+*Prueba.* Es la del teorema de Buchstab–de Bruijn (Tenenbaum, III.6, Teorema 3), cuya forma uniforme ya incluye el término de borde. Se usa la identidad
+
+  Φ_λ(x, w) = Φ_λ(x, √x) − Σ_{w≤p<√x} Φ_λ(x/p, p),
+
+que vale porque λ(p·m) = −λ(m). Los subtérminos con log(x/p)/log p cerca de 1 se tratan con (a). Sus bordes suman Σ_{p<√x} π(p) ≪ x/log²x.
+
+Para u ≥ 1 + ε, el borde global, ≤ π(w) ≤ x^{1/(1+ε)}, se absorbe en el error.
+
+La función ω_λ cumple (u·ω_λ)′ = −ω_λ(u−1), con ω_λ = −1/u en [1, 2]. La función −ρ(u−1)/u cumple lo mismo, porque uρ′(u) = −ρ(u−1). Por unicidad, ω_λ(u) = −ρ(u−1)/u. □
+
+**(c) Forma usada aquí.** Con w = c = N^0,09, M(t) := 1_{t≥c^{1+ε}}·t·ω_λ(log t/log c)/log c se tiene
+
+  max_{1≤t≤N} |Φ_λ(t, c) − M(t)| ≪ N/log²N.
+
+Para t ≥ c^{1+ε} es (b). Para t < c^{1+ε}, ambos términos son ≤ 1 + t ≤ N^{0,1}.
+
+**(d) Progresiones, respecto del total exacto.** Sean B, U fijos, x ≥ w ≥ x^{1/U}, q ≤ (log x)^B con P⁺(q) < w, y (b, q) = 1. Entonces
+
+  Σ_{n≤x, n≡b (q), (n, P(w)) = 1} λ(n) = Φ_λ(x, w)/φ(q) + O_{B,U}(x·exp(−c√log x)),
+
+con c > 0 inefectiva.
+
+*Prueba (Siegel–Walfisz en el mayor primo).* Todo n > 1 contado se escribe n = m·P, con P = P⁺(n) ≥ w y P⁺(m) ≤ P.
+
+1. Los n con P² ∣ n son ≪ x/w en total.
+2. Como Ω(n) ≤ U, si n ≥ √x entonces P ≥ n^{1/U} ≥ x^{1/(2U)}. Los n < √x aportan ≤ √x.
+3. En el resto, P⁺(m) < P y (m, q) = 1, porque m es w-áspero y P⁺(q) < w. Además n ≡ b (mod q) si y solo si P ≡ b·m̄ (mod q), y λ(n) = −λ(m). La suma vale
+
+  −Σ_m λ(m)·[π(x/m; q, b·m̄) − π(Y_m; q, b·m̄)] + O(x/w + √x),  con Y_m = max(P⁺(m), w⁻, x^{1/(2U)}).
+
+4. En cada término, t = x/m ≥ x^{1/(2U)}, así que log t ≍ log x y q ≤ (log x)^B ≪ (log t)^B. Siegel–Walfisz da π(t; q, a) = π(t)/φ(q) + O(t·exp(−c√log t)). Sumado en m, el error es ≪ x·log x·exp(−c′√log x).
+5. El término principal −Σ_m λ(m)[π(x/m) − π(Y_m)]/φ(q) es, por la misma descomposición sin congruencia, (Φ_λ(x, w) + O(x/w + √x))/φ(q). □
+
+No se atribuye error exponencial a la aproximación por ω_λ: la equidistribución es respecto del total exacto.
+
+### 10.3 Proposición M′ (arcos mayores suavizados) [T, pendiente de auditoría]
+
+**Arcos.** Sea ψ ∈ C^∞(ℝ) con 0 ≤ ψ ≤ 1, sop ψ ⊂ [−1, 1] y ψ = 1 en [−½, ½]. Sean B ≥ 8, Q = (log N)^B y
+
+  Ψ(θ) := Σ_{q≤Q} Σ_{(a,q)=1} ψ((θ − a/q)·N/Q).
+
+Para N grande los arcos son disjuntos, y med(sop Ψ) ≤ 2Q³/N. Se escribe R = R_𝔐 + I_𝔪^Ψ, con
+
+  R_𝔐 := ∫ S·G_N·e(−Nθ)·Ψ dθ,  I_𝔪^Ψ := ∫ S·G_N·e(−Nθ)·(1 − Ψ) dθ.
+
+**Enunciado.** Supónganse (W-comb) y (Niv). Para N par → ∞:
+
+- **(i)** Para d ≤ N^{1−δ₀}: |∫ S·Λ_d·e(−Nθ)·Ψ dθ| ≪_{A,B,δ₀} (N/d)·(log N)^{−A}.
+- **(ii)** R_𝔐(N) = 𝔖_Q(N)·J(N) + o(XV), donde:
+  - 𝔖_Q(N) := Σ_{q≤Q} μ(q)²·c_q(N)/φ(q)²;
+  - J(N) = N·ω_λ(1/0,09)/(0,09·log²N) + O(N/log³N).
+
+  En consecuencia, |R_𝔐(N)| ≤ (C₀·|κ₀| + o(1))·X·V_N(z), con C₀ := Π_{p≥3} ((p−1)² + 1)/(p(p−2)) < 2,15 [N: 2,1407].
+- **(iii)** E.2 se sigue de I_𝔪^Ψ(N) ≤ (0,00238 − C₀·|κ₀| − o(1))·X·V_N(z). Es un criterio unilateral.
+
+*Prueba.*
+
+1. **Cajas.** (i) se sigue de Davenport, como en §4, con med(sop Ψ) ≤ 2Q³/N. La suma de todas las cajas es O(N·L^{3B+1−A}), con L = log N.
+
+2. **Total exacto en cada progresión.** Sea θ = a/q + β en el soporte, con |β| ≤ Q/N. Por sumación parcial en t, con Siegel–Walfisz para los primos y el Lema Ω′(d) para λ·r_c (para t ≥ N^ε; para t < N^ε la cota es trivial):
+
+  S(a/q + β) = (μ(q)/φ(q))·S(β) + O(qQN·e^{−c√L}),
+  G₀(a/q + β) = (μ(q)/φ(q))·G₀(β) + O(qQN·e^{−c√L}).
+
+  La **coprimalidad real** es esta: todo n c-áspero es coprimo con q, porque P⁺(q) ≤ Q < c. Solo intervienen las clases con (b, q) = 1, y Σ_{(b,q)=1} e(ab/q) = μ(q). En este paso no interviene ω_λ.
+
+3. **Suma en a.** Σ_{(a,q)=1} e(−aN/q) = c_q(N). Luego
+
+  R_𝔐 = 𝔖_Q(N)·J_Q + O(Q⁵·N·e^{−c√L}) + O(N·L^{3B+1−A}),  con J_Q := ∫ ψ(βN/Q)·S(β)·G₀(β)·e(−Nβ) dβ.
+
+4. **Núcleo.** J_Q = Σ_n λ(n)·r_c(n)·Σ_p K(p − (N − n)), con K(h) = (Q/N)·ψ̂(hQ/N). Por Poisson, Σ_h K(h) = ψ(0) = 1, porque N/Q > 1. Además |K(h)| ≪_k (Q/N)·(1 + |h|Q/N)^{−k} y ‖K′‖₁ ≪ Q/N.
+
+5. **Extremos, por separado.**
+   - Los n con m = N − n < N·L^{−B/2} aportan ≪ N·L^{−B/2}, porque Σ_h |K(h)| ≪ 1.
+   - Los n ≤ N^ε aportan ≤ N^ε.
+
+6. **Tramo intermedio.** Para m ≥ N·L^{−B/2}, por sumación parcial contra π(t) − li(t) = O(t·e^{−c√log t}) y porque |h| ≲ (N/Q)·L^ε fuera de una cola despreciable,
+
+  Σ_p K(p − m) = Σ_h K(h)/log(m + h) + O(Q·e^{−c√L}) = (1 + O(L^{ε−B/2}))/log m + O(Q·e^{−c√L}).
+
+7. **Evaluación de J.** Los errores relativos se acotan por valor absoluto, usando Σ_n r_c(n)/log(N − n) ≪ N/L². Así
+
+  J_Q = Σ_{N^ε < n ≤ N − N·L^{−B/2}} λ(n)·r_c(n)/log(N − n) + O(N·L^{−B/2}).
+
+  Por sumación parcial con el peso monótono f(t) = 1/log(N − t), que no oscila, y el Lema Ω′(c), esto es N·ω_λ(1/0,09)/(0,09·L²) + O(N/L³).
+
+8. **Normalización.** Por Mertens,
+
+  X·V_N(z) = (1 + o(1))·(N/L²)·(e^{−γ}/α)·𝔖(N),  con 𝔖(N) = Π_{p∣N}(1 + 1/(p−1))·Π_{p∤N}(1 − 1/(p−1)²).
+
+  Por otra parte, |𝔖_Q(N)| ≤ Π_{p∣N}(1 + 1/(p−1))·Π_{p∤N}(1 + 1/(p−1)²). Como todo p ∤ N es ≥ 3,
+
+  |𝔖_Q·J_Q|/XV ≤ C₀·e^γ·(α/0,09)·|ω_λ(1/0,09)| + o(1) = C₀·|κ₀| + o(1).
+
+  No hace falta completar la serie singular, cuya convergencia no es uniforme en los divisores de N: para el criterio unilateral basta la cota.
+
+9. **(iii)** se sigue de R = R_𝔐 + I_𝔪^Ψ. □
+
+### 10.4 Prop. Q tras la Rev. 1
+
+**Enunciado.** Para todo ε > 0 y todo A,
+
+  #{N ∈ (x/2, x] par : |R(N) − R_𝔐(N)| > ε·XV} ≪ x·(log x)^{−A},
+
+y por tanto |R(N)| ≤ (C₀|κ₀| + ε)·XV salvo esas excepciones.
+
+La prueba es la de §5.1, con dos cambios:
+- la parte de T₀^{(c₀)} en arcos mayores se toma de M′ (Ω′(d) se aplica con w = c₀ fijo en el bloque);
+- la de arcos menores lleva el peso 1 − Ψ.
+
+**No es puente hacia «cada N».**
+
+### 10.5 Presupuesto revisado (niveles de Lichtman)
+
+| Paso | Valor |
+|---|---|
+| Margen conservador (0fe600d) | 0,00265 |
+| − Fibras b ≤ N^0,09 (cota certificada en 273bb89) | → 0,002399 |
+| Umbral pedido (reserva 0,000019) | 0,00238 |
+| Opcional: − franja V′ (< 0,000301, certificado en 9aab818) | → **meta suficiente 0,002079**, reserva intacta |
+| Principal en arcos mayores | \|R_𝔐\| ≤ C₀\|κ₀\| + o(1) < 6,5·10⁻¹⁰ |
+| Residual firmado en arcos menores, I_𝔪^Ψ | **abierto** |
+
+Los pesos BV tienen sus propios costes (< 0,000955 hasta N^0,09; < 0,001083 en la franja V′), que no se restan de este margen.
+
 ## Fuentes
 
 - LUMINA/Codex: 273bb89 (`LI_auditoria_Buchstab_coste_Dickman.md`), 0fe600d (`LOC_Eprima_parte_primos_uniforme.md`) y 73406b1 (solo contexto).
+- LUMINA: 9aab818 (`LI_auditoria_residual_Dickman_banda.md`), auditoría de 16f4f7b.
 - Notas de Claude Code:
   - `investigacion-paridad-primer-momento-claude-code.md` (e458657, 19461c6, 6b65b44);
   - `investigacion-paridad-tipoII-claude-code.md` (eb6a1c0).

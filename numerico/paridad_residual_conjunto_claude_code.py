@@ -19,6 +19,10 @@ Estado: (A), (B) [T] comprobado por ordenador en casos finitos: identidades que 
         (C) [N] cuadratura de ecuaciones con retardo; M0 y Lambda_0^HL son modelo/termino
         principal, no evidencia de la cota.  (D) [N] diagnostico descriptivo, no prueba nada
         sobre N grande; las refutaciones rigurosas de C2/C3 estan en la nota.
+Revision 1 (2026-12-13, auditoria de LUMINA 9aab818): comprobacion de la forma cerrada
+        omega_lambda(u) = -rho(u-1)/u (kappa0 < 0; LUMINA certifica |kappa0| < 3e-10) y calculo de
+        C0 = prod_(p>=3) ((p-1)^2+1)/(p(p-2)) para la Prop. M' (arcos mayores suavizados).  El Lema
+        Omega original de la nota era falso en el extremo x = w; las cifras de este archivo no dependian de el.
 Fuentes: investigacion-paridad-primer-momento-claude-code.md (rev. 1, 19461c6/6b65b44);
          LUMINA 273bb89 (coste Dickman, margen 0,002399), 0fe600d (margen 0,00265, pesos en cajas).
 Uso: uv run --system-certs --no-project --with numpy python -I -u <este archivo> [salida.txt]
@@ -407,6 +411,20 @@ def parte_C():
     M0 = G * (AL / A_C) * WL(1 / A_C)
     out(f"  kappa0 = M0 / XV = e^g (alpha/0,09) omega_lambda(1/0,09) = {M0:+.3e}   (principal local de R; solo sobrevive T0)")
     out("      (las tres rejillas y Richardson dan |kappa0| < 1e-9; el valor extrapolado es del orden de 1e-12)")
+    # Rev. 1 (auditoria 9aab818): forma cerrada u omega_lambda(u) = -rho(u-1)
+    Ud_, rho_ = dickman(2.5e-4)
+    mx = 0.0
+    for u0 in np.linspace(1.0, 8.0, 141):
+        a_ = float(np.interp(u0, U, wl))
+        b_ = -float(np.interp(u0 - 1, Ud_, rho_)) / u0
+        mx = max(mx, abs(a_ - b_))
+    out(f"  Rev. 1: max |omega_lambda(u) + rho(u-1)/u| en u en [1, 8] (misma rejilla h = 2,5e-4) = {mx:.2e}")
+    out("      => omega_lambda(u) = -rho(u-1)/u y kappa0 = -e^g (5/4) (9/100) rho(91/9) < 0 (LUMINA certifica |kappa0| < 3e-10)")
+    C0 = 1.0
+    for p_ in PRIMES[(PRIMES >= 3) & (PRIMES < 4_000_000)]:
+        p_ = float(p_)
+        C0 *= ((p_ - 1) ** 2 + 1) / (p_ * (p_ - 2))
+    out(f"  Rev. 1: C0 = prod_(p>=3) ((p-1)^2+1)/(p(p-2)) = {C0:.6f} (p < 4e6; cola < exp(2/4e6))  -> C0 |kappa0| < {2.3 * 3e-10:.1e}")
     S2 = G * (AL / A_C) * W(1 / A_C)
     out(f"  control: e^g (alpha/0,09) omega(1/0,09) = {S2:.6f} = masa de los 0,09-asperos en unidades XV(z)")
     # Presupuesto y franjas retirables por valor absoluto

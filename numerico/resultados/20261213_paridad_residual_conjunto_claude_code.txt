@@ -1,4 +1,4 @@
-Criba hasta 4000000: 1.1 s
+Criba hasta 4000000: 1.0 s
 ==============================================================================
 (A)+(B) Identidad conjunta exacta R = T0 + sum_d c(d) S_N(d) y soporte/signo [T, casos finitos]
 ==============================================================================
@@ -49,7 +49,7 @@ N = 3999998, alpha = 0.2200, eta = 0.3680, c = N^0.14 = 8.40, z = 28.34, y = 268
   OK  beta = W0 = 1 - rho1/2 en todo n z-aspero
   OK  beta <= 0 en todo n no z-aspero
   n con holgura de fibra y de Chen a la vez: 3135; de ellos con signos opuestos: 0
-  [N descriptivo] R = -2731.5, T0 = -1014, sum c S = -1717.5, S_N(1) = sum_p lambda(N-p) = +604  (0.9 s)
+  [N descriptivo] R = -2731.5, T0 = -1014, sum c S = -1717.5, S_N(1) = sum_p lambda(N-p) = +604  (0.8 s)
 
 N = 4000000, alpha = 0.1125, eta = 0.3683, c = N^0.09 = 3.93, z = 5.53, y = 270.25; niveles N^0.5/b y N^0.5977/q
   fibras b en [c, z): 1 primos; Chen q en [z, y): 54 primos; cajas d: 284 (4 de fibra, 280 de Chen); divisores d | P(c), d < N: 4
@@ -90,6 +90,9 @@ Pesos de caja arbitrarios lambda_e = mu(e) theta(e), theta en {-1,0,1,2} al azar
       (control cruzado: la tabla de masas por tipos de la nota anterior da -0,000019)
   kappa0 = M0 / XV = e^g (alpha/0,09) omega_lambda(1/0,09) = -3.693e-12   (principal local de R; solo sobrevive T0)
       (las tres rejillas y Richardson dan |kappa0| < 1e-9; el valor extrapolado es del orden de 1e-12)
+  Rev. 1: max |omega_lambda(u) + rho(u-1)/u| en u en [1, 8] (misma rejilla h = 2,5e-4) = 2.67e-13
+      => omega_lambda(u) = -rho(u-1)/u y kappa0 = -e^g (5/4) (9/100) rho(91/9) < 0 (LUMINA certifica |kappa0| < 3e-10)
+  Rev. 1: C0 = prod_(p>=3) ((p-1)^2+1)/(p(p-2)) = 2.140702 (p < 4e6; cola < exp(2/4e6))  -> C0 |kappa0| < 6.9e-10
   control: e^g (alpha/0,09) omega(1/0,09) = 1.250000 = masa de los 0,09-asperos en unidades XV(z)
 
   Presupuesto (unidades XV_N(z)):
@@ -131,4 +134,4 @@ Pesos de caja arbitrarios lambda_e = mu(e) theta(e), theta en {-1,0,1,2} al azar
     N = 2^20: ||S||_1 =     187.0, sqrt(N) =   1024.0, cociente 0.183, ||S||_1 / sqrt(N/log N) = 0.680; ||S||_2 =    286.4 = sqrt(pi(N))
     N = 2^21: ||S||_1 =     257.3, sqrt(N) =   1448.2, cociente 0.178, ||S||_1 / sqrt(N/log N) = 0.678; ||S||_2 =    394.5 = sqrt(pi(N))
 
-Tiempo total: 4.9 s
+Tiempo total: 4.8 s
