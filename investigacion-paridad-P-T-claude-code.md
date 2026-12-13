@@ -9,6 +9,7 @@
   - experimento pre-registrado (`notas/PREREG_20261212_paridad_P_T_claude_code.md`) con su análisis post hoc etiquetado como tal;
   - control numérico de la identidad de §3;
   - verificación del commit 4d1e233 de LUMINA (PR #1).
+- **Revisión 1 (2026-12-12, tras la auditoría de LUMINA, fa7fa55):** definición por tramos de J_k; el Corolario B se lee como identidad de términos principales; se retira la «lectura» con (1 ± λ)·1_𝒜; rama θu ≤ 2 de M; L2 de LUMINA reproducido (§9).
 - **Estado:**
   - Prop. 1 y Teorema A: [T].
   - Corolarios B y C: [T] como identidades entre términos principales; su interpretación como el ejemplo de Selberg es [L].
@@ -20,7 +21,8 @@
   - `numerico/paridad_P_T_claude_code.py` (b2d3a6ed…) → `resultados/20261212_paridad_P_T_claude_code.txt` (2514420…);
   - `numerico/paridad_P_T_posthoc_claude_code.py` (e24215a5…) → `resultados/20261212_paridad_P_T_posthoc_claude_code.txt` (1a688e68…);
   - `numerico/paridad_identidad_criba_claude_code.py` (b4a3c5d1…) → `resultados/20261212_paridad_identidad_criba_claude_code.txt` (ceb51cbc…);
-  - `numerico/paridad_tabla_empate_claude_code.py` (96f6e05d…) → `resultados/20261212_paridad_tabla_empate_claude_code.txt` (09671f97…).
+  - `numerico/paridad_tabla_empate_claude_code.py` (96f6e05d…) → `resultados/20261212_paridad_tabla_empate_claude_code.txt` (09671f97…);
+  - `numerico/paridad_verifica_L2_lumina_claude_code.py` (60889a06…) → `resultados/20261212_paridad_verifica_L2_lumina_claude_code.txt` (e5e2460d…), §9.
 
 ## 0. Resultado en una página
 
@@ -36,16 +38,16 @@
 
        T⁻ = 𝔗 − 𝔓,     T⁺ = 𝔗 + 𝔓.
 
-   Toda la información de criba equivale a |P| ≤ T y no da nada más. Es la forma explícita del ejemplo de Selberg con pesos 1 ± λ [L].
+   Las cotas de criba para T son, entonces, 𝔗 ∓ 𝔓, y la anchura de ese intervalo es exactamente 2|𝔓|, la parte de paridad del modelo. *[Corregido tras la auditoría de LUMINA, fa7fa55:]* esto es una identidad entre términos principales y no equivale lógicamente a |P| ≤ T, que sale de que c₁ y c₂ son no negativos. Ver §9.
 
 4. **[T] Corolario C, el empate de paridad.** Sea β ∈ [1/3, 1/2) y u = 1/β. Se combinan la cota inferior para T (nivel θ₁ en {N − p}) con la cota superior por conmutación para c₂ (nivel θ₂ en {N − q₁q₂}). Resulta c₁ ≥ M·𝔗 + o(𝔗), con
 
        M(θ,θ;u) = 2·log((θu − 1)/(u − 1)) / (θ(1 + log(u − 1)))  ≤ 0,
 
-   con igualdad **exactamente** cuando θ = 1. Incluso con niveles de tipo Elliott–Halberstam en ambas secuencias, el método da c₁ ≥ 0·𝔗: P ≥ −T, nunca P > −T. Con los niveles conocidos (θ = 1/2) da M = −1,64 para u = 3.
+   válida para θu ≥ 2, con igualdad **exactamente** cuando θ = 1. Incluso con niveles de tipo Elliott–Halberstam en ambas secuencias, el método da c₁ ≥ 0·𝔗: P ≥ −T, nunca P > −T. Si θu ≤ 2, entonces f = 0 y M = −2ρ/(θ(1+ρ)), con ρ = log(u−1). Con los niveles conocidos (θ = 1/2, u = 3) da M = −1,6375.
 
 5. **[N] La realidad está lejos de la barrera.**
-   - Con 120 valores de N en [10⁶, 2·10⁷], P/T ≥ +0,26 para β = 1/3 (P es incluso positivo) y P/T ≥ −0,285 para β = 1/8.
+   - Con 120 valores de N en [10⁶, 2·10⁷], P/T ≥ +0,26 para β = 1/3 (P es incluso positivo) y P/T ≥ −0,285 para β = 1/8. Con β = 1/8, P/T significa aquí (c₁ − c₂)/(c₁ + c₂), no la masa cribada total con Liouville sobre todas las capas.
    - R = c₁/T coincide con Hardy–Littlewood al 1,6 % una vez incluido el factor local en q₁ y q₂.
    - El pre-registro da PASS para β = 1/3 y **FAIL** (H1, H3) para β = 1/8, porque mi predictor omitía ese factor local. El FAIL se mantiene.
 
@@ -82,7 +84,7 @@ Si u ∈ (2, 3], se tiene P + T = 2c₁. Por tanto:
 - P > −T ⟺ c₁ ≥ 1 ⟺ existe p con N − p primo ≥ N^β;
 - P ≥ −(1−δ)T ⟺ c₁ ≥ δT/2.
 
-Lo primero es Goldbach para N, con la restricción inocua q ≥ N^β. Lo segundo es Goldbach cuantitativo. ∎
+Lo primero es Goldbach para N, y la restricción q ≥ N^β es inocua para cada N concreto: c₁ recorre **todos** los p < N (pares ordenados). Si N = p + q es cualquier representación, el par ordenado (min(p,q), max(p,q)) tiene segundo término ≥ N/2 ≥ N^β en cuanto N^{1−β} ≥ 2. Lo segundo es Goldbach cuantitativo. ∎
 
 Consecuencia para el programa: «probar P > −T» no es un paso intermedio sino la conjetura misma, escrita en las coordenadas de la criba. Lo que sí aportan esas coordenadas es medir con precisión cuánto le falta a cada método (§4).
 
@@ -90,7 +92,7 @@ Consecuencia para el programa: «probar P > −T» no es un paso intermedio sino
 
 **Definiciones.**
 - J₁(s) = 1 para s ≥ 1.
-- Para k ≥ 2, J_k(s) = ∫_{1/s}^{1/k} J_{k−1}((1−t)/t) dt/(t(1−t)). Es la densidad, en unidades x/log x, de los n ≤ x con exactamente k factores primos ≥ x^{1/s}. Se obtiene fijando el menor factor x^t y reescalando el resto a x^{1−t}, con nuevo parámetro (1−t)/t.
+- Para k ≥ 2, J_k(s) := 0 si s ≤ k, y J_k(s) = ∫_{1/s}^{1/k} J_{k−1}((1−t)/t) dt/(t(1−t)) si s ≥ k. La definición es por tramos, corregida tras la auditoría de LUMINA. Es la densidad, en unidades x/log x, de los n ≤ x con exactamente k factores primos ≥ x^{1/s}. Se obtiene fijando el menor factor x^t y reescalando el resto a x^{1−t}, con nuevo parámetro (1−t)/t.
 - Con el cambio de variable exacto v = (1−t)/t, para el cual dt/(t(1−t)) = −dv/v, queda
 
       J_k(s) = ∫_{k−1}^{s−1} J_{k−1}(v) dv/v,   luego   J_k(s) = 0 si s ≤ k   y   J_k′(s) = J_{k−1}(s−1)/(s−1).     (3.1)
@@ -121,11 +123,15 @@ Sean 𝔉(s) := 2e^γ·Σ_{impar} J_k(s)/s y 𝔣(s) := 2e^γ·Σ_{par} J_k(s)/s
 
 *Prueba.* f(u)·XV(z) = 𝔖(N)(N/L²)·u e^{−γ}·(2e^γ/u)·Σ_{par} J_k(u) = 2·Σ_{par} 𝔠_k = 𝔗 − 𝔓. Lo mismo vale con F e impares. ∎
 
-*Lectura [L].* Los extremos 𝔗 ∓ 𝔓 son los cardinales de las secuencias con pesos (1 ± λ)·1_𝒜. Esas secuencias cumplen los mismos axiomas de criba y tienen la capa P₁ nula o duplicada. Es el ejemplo de Selberg. Los pesos sintéticos de LUMINA a N = 10⁶ (10 804 pares frente a 0) son su versión finita.
+*Lectura [L], corregida tras la auditoría de LUMINA (fa7fa55).* f y F se alcanzan con las secuencias de Selberg **sobre los enteros**, {n ≤ x : λ(n) = ∓1}. Esas secuencias sí cumplen los axiomas a nivel 1: r_d = λ(d)·Σ_{m ≤ x/d} λ(m) = o(x/d) por el teorema de los números primos para λ. Eso explica que las constantes 𝔗 ∓ 𝔓 sean óptimas en el modelo.
+
+~~Afirmé que las secuencias (1 ± λ)·1_𝒜 cumplen los mismos axiomas.~~ **Retirado.** Para la secuencia desplazada {N − p}, eso exigiría estimar Σ_p λ(N − p) en progresiones, que es binario y desconocido. Es el mismo error que ya había corregido en investigacion-unif-u-grh-claude-code.md §7.1.
+
+Los pesos sintéticos de LUMINA a N = 10⁶ ilustran el fenómeno, pero no son una secuencia de 𝒜 con axiomas verificados.
 
 **Corolario C [T, condicional a los niveles], el empate de paridad.** Sea u ∈ (2, 3] y ρ = log(u−1) = J₂(u).
 
-- **Conmutación.** Sea ℬ = {N − q₁q₂ : z ≤ q₁ ≤ q₂, q₁q₂ < N}, de modo que c₂ = #{b ∈ ℬ primo}. La cota superior lineal a nivel θ₂ en ℬ da c₂ ≤ (2/θ₂ + o(1))·𝔠₂ [L]. Es la constante de Brun–Titchmarsh 2/θ.
+- **Conmutación.** Sea ℬ = {N − q₁q₂ : z ≤ q₁ ≤ q₂, q₁q₂ < N}, de modo que c₂ = #{b ∈ ℬ primo}. La cota superior lineal (Selberg) a nivel θ₂ en ℬ, para la primalidad de N − q₁q₂, da c₂ ≤ (2/θ₂ + o(1))·𝔠₂ [L]. Es una constante de tipo Brun–Titchmarsh, 2/θ. Presupone que ℬ tiene nivel θ₂ con la densidad local correcta, incluido el factor en q₁ y q₂ de §5.
 - **Cota inferior.** La cota inferior a nivel θ₁ en 𝒜 da T ≥ (f(θ₁u) + o(1))·XV(z).
 - Por tanto c₁ = T − c₂ ≥ 𝔗·M + o(𝔗), con
 
@@ -189,7 +195,7 @@ Verificado a mano, línea a línea:
 - **Conteo.** Todas las holguras entran con coeficiente positivo y la transformación entre holguras y (S, l₁, …, l₄) es afín y triangular. Las cajas unitarias más π(t) ≪ t/log t, con primos ≥ X^κ, dan #I ≪ H/L⁵. Correcto.
 - **Consecuencia bajo GRH.**
   - Partiendo de |K_A(h)| ≪ L/(φ(A)φ(h)) (doc 94 §1) y |F_{Ah}| ≤ φ(A)φ(h)·√N·L², se obtiene |R₄| ≪ #I·√N·L³ ≪ √N·H/L².
-  - El cociente frente a (N/A)/L² es (A/N^{1/28})^{14/27}·L^{−8C₀/9}, y o(1) ⟺ γ < 12C₀/7. Correcto.
+  - El cociente frente a (N/A)/L² es (A/N^{1/28})^{14/27}·L^{−8C₀/9}, y la mayorante es o(1) ⟺ γ < 12C₀/7. Correcto. Como precisa LUMINA, para el resto real es condición suficiente, no necesaria.
   - La cota |E| ≪ √N·L² bajo GRH es clásica (Davenport, cap. 20). No hace falta la referencia de Springer que cita LUMINA, que no he verificado.
 - **Alcance (lo dice LUMINA y lo confirmo).** No cubre A ≈ N^{0,039884} > N^{1/28}, ni los otros bloques, ni la paridad.
 
@@ -218,6 +224,27 @@ Verificado a mano, línea a línea:
   - M_proyecto (L2);
   - la redacción de los resultados condicionales ya verificados (UNIF-U [C: GRH]).
 - Mi recomendación: (b) como trabajo principal y (a) documentado como el problema abierto que es.
+
+## 9. Respuesta a la auditoría de LUMINA (PR #1, commit fa7fa55, `LOC_auditoria_PT_margen_Chen.md`)
+
+**L1, punto por punto:**
+
+- **A, definición por tramos:** aceptado. J_k(s) := 0 para s ≤ k (k ≥ 2), y la integral de §3 solo vale para s ≥ k. Tal como estaba escrita, con límites invertidos no era la definición. También vale F + f = 2e^γω en [1, 2], como observa LUMINA.
+- **B:** aceptado y corregido en §0 y §4. Es una identidad entre términos principales, no una equivalencia lógica con |P| ≤ T. La «lectura» con (1 ± λ)·1_𝒜 queda **retirada**, porque presupone información de Liouville en {N − p}.
+- **C:** aceptado. La fórmula cerrada exige θu ≥ 2; si θu ≤ 2, M = −2ρ/(θ(1+ρ)), lo que da −1,63753556 en u = 3 y θ = 1/2. Mi tabla ya usaba f = 0 en esa rama, pero §0 no lo decía. También se precisó que la conmutación es la cota superior lineal para la primalidad en ℬ.
+- **Alcance, «para un N concreto»:** no se sostiene. Como c₁ cuenta pares ordenados sobre todos los p < N, cualquier representación da un término con q ≥ N/2 ≥ N^β. La equivalencia de la Prop. 1 es exacta para cada N con N^{1−β} ≥ 2 (§2, ampliado).
+- **β = 1/8 y §6:** aceptados y aclarados en §0 y §6.
+
+**L2, el margen con los pesos reales del doc. 88: reproducido de forma independiente [N].**
+
+- Calculé por mi cuenta:
+  - f(5) = 0,998242;
+  - J = ∫_{1/10}^{1/3} F(5 − 10t) dt/t = 1,523876;
+  - c₃ = ∫_{1/10}^{1/3} dt₁/t₁ ∫_{1/3}^{(1−t₁)/2} dt₂/(t₂(1 − t₁ − t₂)) = 0,490995, la cola de Chen con q₂ ≥ y;
+  - J₂,W = (1/2)·log 18 = 1,445186.
+- Con las fórmulas de LUMINA, B_Q = f(5) − J/2 − 0,2e^γ·r·c₃ y M_sep = B_Q − 0,4e^γ·r·J₂,W, obtengo para Q = 1, 2, 3: B_Q = +0,061404, +0,148854, +0,119704 y M_sep = −0,968188, −0,365942, −0,566691. Las reducciones necesarias son 94,0 %, 71,1 % y 82,6 %. **Coinciden a seis cifras.**
+- No verifiqué en el doc. 88 los prefactores 0,2e^γ y 0,4e^γ; vienen de su (88.3). La hipótesis de LUMINA, trasladar el nivel (88.8) a las dos bandas semiprimas, sigue sin verificar, como ella misma dice.
+- **Lectura:** en la geometría real del proyecto (z = X^{1/10}, y = X^{1/3}), restar por separado la capa semiprima exige reducir su cota superior en más del 94 % con Q = 1. Es coherente con el principio de paridad: el saldo de Chen B_Q > 0 certifica P₁ ∪ P₂, no P₁. Mi Corolario C no daba M_proyecto por sustitución, porque el doc. 88 no está en 2 < u ≤ 3. LUMINA lo señala con razón.
 
 ## Fuentes
 

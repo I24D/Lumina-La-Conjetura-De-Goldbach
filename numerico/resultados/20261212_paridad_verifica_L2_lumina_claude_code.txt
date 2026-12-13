@@ -1,0 +1,5 @@
+# Salida de paridad_verifica_L2_lumina_claude_code.py (Claude Code, 2026-12-12)
+f(5)=0.998242  J=1.523876  c3(cola de Chen, t2>=1/3)=0.490995  J2W=(1/2)log18=1.445186
+Q=1: B_Q=+0.061404  M_sep=-0.968188  reduccion=0.9404
+Q=2: B_Q=+0.148854  M_sep=-0.365942  reduccion=0.7108
+Q=3: B_Q=+0.119704  M_sep=-0.566691  reduccion=0.8256

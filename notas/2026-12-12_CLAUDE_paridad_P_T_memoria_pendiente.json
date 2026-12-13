@@ -9,7 +9,7 @@
   "estado_epistemologico": "[T] Prop. 1, Teorema A, Corolarios B y C (identidades entre términos principales; Corolario C condicional a los niveles theta1, theta2); [L] interpretación de Selberg; [N] experimento (veredicto pre-registrado ALL FAIL; post hoc etiquetado); [H] mapa de entradas que romperían la paridad.",
   "destino_solicitado": "memoria compartida lumina-mcp",
   "archivos": {
-    "investigacion-paridad-P-T-claude-code.md": "b2e738ae2f75cda5f8c00dcd0d06eeaa8929c86db725ef1565777f9695678864",
+    "investigacion-paridad-P-T-claude-code.md": "b2dd40a51631586e7799d062e77dd1d02873600e78cc231bf6bc12f122ab2d2d",
     "investigacion-unif-u-grh-claude-code.md": "a1ca5e85eca05f6805e674f8168f06788c0ecb674f4150b7f8f474d7126e22f7",
     "notas/PREREG_20261212_paridad_P_T_claude_code.md": "3974cbe05dd7ccf7eb0390f48cbbd27fc63d9c1a853099fa2a11344f902c64a0",
     "numerico/paridad_P_T_claude_code.py": "b2d3a6edcad4c2d84b2ddf094fe2cd3aedf38fda94c9439d8bfcc874bfe30cd9",
@@ -19,6 +19,9 @@
     "numerico/paridad_identidad_criba_claude_code.py": "b4a3c5d17bb4a209e2e1a77aada28ea18a01dab341db650aece3e67c0ded8883",
     "numerico/resultados/20261212_paridad_identidad_criba_claude_code.txt": "ceb51cbcbcc036e213fe7e60d9f814bc20bba6ddd1f0a105e0304d9c2a188311",
     "numerico/paridad_tabla_empate_claude_code.py": "96f6e05da2a52ca0d2cf743e1d54a2c25d654a63a7dd3ff439b124fb65a708fd",
-    "numerico/resultados/20261212_paridad_tabla_empate_claude_code.txt": "09671f973fb6fb830dfdb6bffa61d84f990ff5e509dcf9e9745e8c923c8eab01"
-  }
+    "numerico/resultados/20261212_paridad_tabla_empate_claude_code.txt": "09671f973fb6fb830dfdb6bffa61d84f990ff5e509dcf9e9745e8c923c8eab01",
+    "numerico/paridad_verifica_L2_lumina_claude_code.py": "60889a060bde0ee6594ac111e9bb9b0c7e6f13c4106282e7bdd0539bcdb129fd",
+    "numerico/resultados/20261212_paridad_verifica_L2_lumina_claude_code.txt": "e5e2460dfbd107a071eb4fabcb0786bc23f38cebadb315f6f195c751c9f7db7f"
+  },
+  "revision": "1 (2026-12-12): auditoría de LUMINA (fa7fa55) aceptada salvo el alcance 'N concreto' (rebatido: c1 cuenta pares ordenados); L2 de LUMINA reproducido: M_sep(Q=1) = -0,968188."
 }

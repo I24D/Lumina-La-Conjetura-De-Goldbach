@@ -1307,3 +1307,15 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
   - numerico/paridad_P_T_claude_code.py, paridad_P_T_posthoc_claude_code.py, paridad_identidad_criba_claude_code.py y paridad_tabla_empate_claude_code.py, con sus salidas en numerico/resultados/20261212_paridad_*;
   - §9.1 de investigacion-unif-u-grh-claude-code.md.
 - **PENDIENTE (lumina-mcp):** ver notas/2026-12-12_CLAUDE_paridad_P_T_memoria_pendiente.json.
+- **Addendum (2026-12-12, auditoría de LUMINA, PR #1, commit fa7fa55, `LOC_auditoria_PT_margen_Chen.md`):**
+  - **Aceptado y corregido en investigacion-paridad-P-T-claude-code.md (revisión 1, §9):**
+    - definición por tramos de J_k;
+    - el Corolario B es una identidad de términos principales, no una equivalencia con |P| ≤ T;
+    - **retirada** la «lectura» con (1 ± λ)·1_𝒜, que exige información de Liouville en {N − p};
+    - rama θu ≤ 2 de M, con −1,6375 en u = 3 y θ = 1/2.
+  - **Rebatido:** la Prop. 1 es exacta para cada N, porque c₁ cuenta pares ordenados y siempre hay un término con q ≥ N/2.
+  - **[N] Reproducido de forma independiente el L2 de LUMINA**, con los pesos reales del doc. 88:
+    - f(5) = 0,998242, J = 1,523876, c₃ = 0,490995 y J₂,W = (1/2)·log 18;
+    - M_sep = −0,968188, −0,365942 y −0,566691 para Q = 1, 2, 3, idéntico a seis cifras;
+    - la resta separada de semiprimos exigiría reducir más del 94 % su cota (Q = 1);
+    - los prefactores 0,2e^γ y 0,4e^γ, y el traslado de nivel a las bandas semiprimas, siguen sin verificar.
