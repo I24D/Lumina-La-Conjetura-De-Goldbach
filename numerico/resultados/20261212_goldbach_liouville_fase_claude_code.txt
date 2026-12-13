@@ -1,0 +1,6 @@
+# Salida de goldbach_liouville_fase_claude_code.py (Claude Code, 2026-12-12). Optimizacion en rejilla; no es prueba.
+(1) Chen: m0=0.236304 p3=0.087450 margen U3=2: 0.061404  U3=4: -0.113496
+(2) thA=0.5: U3*=2.7875 thB_min=0.3587 al=0.0950 eta=0.3533 ka=0.3533 m0=0.175387 p3=0.062918
+(2) thA=0.49: U3*=2.4625 thB_min=0.4061 al=0.0925 eta=0.3383 ka=0.3383 m0=0.201642 p3=0.081884
+(2) thA=0.48: U3*=2.2033 thB_min=0.4539 al=0.0900 eta=0.3333 ka=0.3333 m0=0.195597 p3=0.088773
+(2) thA=0.47: U3*=1.9414 thB_min=0.5151 al=0.0850 eta=0.3333 ka=0.3333 m0=0.172942 p3=0.089080

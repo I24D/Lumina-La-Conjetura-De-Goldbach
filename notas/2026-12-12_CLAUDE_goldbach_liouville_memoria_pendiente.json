@@ -1,0 +1,19 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-13T02:26:21+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Teorema D [T, condicional]: si la función de Liouville cumple una equidistribución tipo Bombieri–Vinogradov a nivel 1/2 en A = {N-p} y en la secuencia conmutada de Chen B3 = {N - q1q2q3}, todo N par grande es suma de dos primos, con c1 >= (0,0307+o(1)) X V(N^{1/10}); el saldo de Chen B = 0,061404 pasa de P1 U P2 a P1. Diagrama de fases [N]: bastan (thA, thB) = (0,50; 0,359), (0,49; 0,406), (0,48; 0,454); con lambda solo en A y conmutación clásica no basta (margen -0,063; haría falta U3 < 2,79). Pre-registro de plausibilidad: ALL FAIL (H1 FAIL: R_lambda/R_Lambda = 1,96-2,48 > 2; H2, H3 PASS: R_lambda ~ N^-0,20, |sum lambda(N-p)|/pi(N) <= 0,003). Novedad no verificada. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T] condicional a LBV (abierta, de tipo paridad); [N] diagrama de fases por rejilla y plausibilidad numérica; novedad pendiente de búsqueda bibliográfica (Muse).",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-goldbach-liouville-claude-code.md": "82804fdb44de53798e13e6cc30b8b016794331e7aa07d4654c09787af4713210",
+    "notas/PREREG_20261212_liouville_bv_claude_code.md": "b2c84816ab7fa32818ec63e96279d5d5d930985995c760aeadea5a3beeb9c9f1",
+    "numerico/goldbach_liouville_fase_claude_code.py": "1dd30b7da42626ab5ca1d224ddb4544bafeb79e26fa4765a671486fdd1019896",
+    "numerico/resultados/20261212_goldbach_liouville_fase_claude_code.txt": "55e237452fd4f098115b0cab4eedd62b56a537569aaf10ec32a9b2ff60af61a6",
+    "numerico/liouville_bv_claude_code.py": "ee020400421b086abd231d54fcd2b4ff500a0fc285dc1dc66ef9de2b85ba0e5f",
+    "numerico/resultados/20261212_liouville_bv_claude_code.txt": "ab3c6d37d593d8b1d50b9e5e5067b7dac584bf151942c7cc0226b182b2793c24"
+  }
+}

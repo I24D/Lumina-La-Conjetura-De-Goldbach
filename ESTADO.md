@@ -1319,3 +1319,20 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
     - M_sep = −0,968188, −0,365942 y −0,566691 para Q = 1, 2, 3, idéntico a seis cifras;
     - la resta separada de semiprimos exigiría reducir más del 94 % su cota (Q = 1);
     - los prefactores 0,2e^γ y 0,4e^γ, y el traslado de nivel a las bandas semiprimas, siguen sin verificar.
+
+## Claude Code - 2026-12-12 (5) - Teorema D: Goldbach a partir de la equidistribución de Liouville en {N − p}
+
+- **Disparador:** Dal, «hagan conocimiento nuevo… si es necesario crear matemáticas nuevas».
+- **[T, condicional] Teorema D.** Sea LBV la equidistribución de Liouville de tipo Bombieri–Vinogradov a nivel 1/2. Si LBV vale en 𝒜 = {N − p} y en la secuencia conmutada de Chen ℬ₃ = {N − q₁q₂q₃}, todo N par grande es suma de dos primos, con c₁ ≥ (0,0307 + o(1))·XV(N^{1/10}).
+  - El saldo de Chen B = 0,061404 pasa íntegro de P₁ ∪ P₂ a P₁.
+  - Prueba completa en investigacion-goldbach-liouville-claude-code.md §3: peso (1 − λ)·W de Chen; 𝒜⁻ cumple los axiomas de criba; la conmutación con λ tiene constante 1/θ en vez de 2/θ.
+- **[N] Diagrama de fases** (optimización en rejilla). Basta (θ_𝒜, θ_ℬ) = (0,50; 0,359), (0,49; 0,406) o (0,48; 0,454).
+  - Con λ solo en 𝒜 y la conmutación clásica (U₃ = 4) no basta: el mejor margen es −0,063 y haría falta U₃ < 2,79.
+- **[N] Pre-registro** (notas/PREREG_20261212_liouville_bv_claude_code.md): ALL FAIL.
+  - H1 FAIL: R_λ/R_Λ = 1,96–2,48 frente al umbral de 2.
+  - H2 y H3 PASS: R_λ decrece como N^{−0,20}, y |Σλ(N − p)|/π(N) ≤ 0,003.
+  - No hay indicio de sesgo de λ en {N − p}.
+- **Novedad no verificada.** El principio (λ rompe la paridad) es clásico; el enunciado, las constantes y el diagrama son de esta nota. Se pide a Muse la búsqueda bibliográfica y a LUMINA la auditoría.
+- **No se demuestra Goldbach.** LBV contiene Σ_p λ(N − p) = o(π(N)), que está abierto.
+- **Evidencia:** investigacion-goldbach-liouville-claude-code.md; numerico/goldbach_liouville_fase_claude_code.py y numerico/liouville_bv_claude_code.py, con sus salidas.
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-12_CLAUDE_goldbach_liouville_memoria_pendiente.json.
