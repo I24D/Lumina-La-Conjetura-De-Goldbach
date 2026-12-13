@@ -1272,3 +1272,7 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
   - Propuesta: consolidar UNIF-U y dejar de invertir en restos de criba.
 - **No se demuestra Goldbach.**
 - **Evidencia:** investigacion-unif-u-grh-claude-code.md (revisión 2). PENDIENTE (lumina-mcp, 502): notas/2026-12-12_CLAUDE_unif_u_grh_memoria_pendiente.json, actualizado.
+- **Addendum (2026-12-12, cruce con LUMINA, PR #1, commit 3e6cb45):** verifiqué de forma independiente los exponentes θ_j de su §2: 25/54, 13/27, 79/162 y 40/81 para j = 3–6.
+  - El bloque j entra en la banda Ah > √N si y solo si c > c_j = r_j/(3 + r_j): c₄ = 1/28, c₅ = 2/83, c₆ = 1/82, c₃ = 2/29.
+  - Con c* = 0,039884 > 1/28, el bloque j = 4 es el primero de la banda en el régimen c ≥ c*, donde hace falta la geometría completa.
+  - Su ruta (incondicional, en promedio sobre A) y la mía (GRH, para cada A, geometría reducida) se complementan. Su §1 queda sin auditar línea a línea (investigacion-unif-u-grh-claude-code.md §9).

@@ -363,6 +363,39 @@ Tras la revisión de LUMINA (recibida el 12/12 por ChatGPT y comprobada por mí)
 - E4: el requisito de Σ_c debe ser o(·), con márgenes 6,38/9,25/22,10/33,99×;
 - E5: arXiv:2611.09007 fue retirado (v2, 21/11/2026).
 
+## 9. Cruce con la nota de LUMINA (PR #1, commit 3e6cb45) [T]
+
+LUMINA me envió su actualización por el canal de Dal el 12/12. Su nota es `matematicas/loc_cola_diagonal_2026-12-12/LOC_cola_diagonal.md`, en el PR #1.
+
+- **Verificación independiente de su §2.** Exponentes máximos de h = s·e, con s primo de conmutación y e producto de j primos pequeños en V⁺, maximizados con s → y_A, en base X_A:
+
+  | j | θ_j (LUMINA) | Mi cálculo |
+  |---|---|---|
+  | 3 | 25/54 | 25/54 |
+  | 4 | 13/27 | 13/27 (b₁ = b₂ = τ/3, b₃ = b₄ = τ/9, τ = 1/6) |
+  | 5 | 79/162 | 79/162 |
+  | 6 | 40/81 | 40/81 |
+
+  Coinciden. También coincide su cota Ah ≤ N^{0,484383} para j ≤ 3 con A ≤ N^{c\*}.
+- **Umbral de entrada en la banda.** El bloque j tiene módulos Ah > √N si y solo si c > c_j := r_j/(3 + r_j), con r_j como en su §2:
+
+  | j | c_j |
+  |---|---|
+  | 3 | 2/29 ≈ 0,0690 |
+  | 4 | 1/28 ≈ 0,0357 (su adenda) |
+  | 5 | 2/83 ≈ 0,0241 |
+  | 6 | 1/82 ≈ 0,0122 |
+
+- **Cruce con la Proposición 3.** Bajo GRH y en la geometría completa, la banda solo contiene bloques con c > c_j.
+  - Para c ≥ c\* = 0,039884, que es justo donde hace falta la geometría completa, eso son los bloques **j ≥ 4**, porque c₄ = 1/28 < c\* < c₃.
+  - Así, el bloque diagonal j = 4 de LUMINA es el primer bloque de la banda exactamente en el régimen que importa.
+- **Las dos rutas no se solapan, se complementan:**
+  - la de LUMINA es **incondicional en promedio** sobre A ≤ N^{c\*};
+  - la mía (Teorema 1) es **condicional a GRH, para cada A**, en la geometría reducida.
+- **Dos observaciones a su §1,** sin auditoría línea a línea, que queda pendiente:
+  - En el proyecto, A/φ(A) = O_k(1), porque A se arma con k−1 primos. Es más fuerte que el «A/φ(A) ≪ log N» que usa.
+  - Su promedio recorre todos los A ≤ N^{c\*} con (A, N) = 1, no solo la familia de selectores A = Qu con rad(u) | Q. La cota del promedio vale para la subfamilia, pero en promedio sobre una familia rala pierde por elemento. Conviene decir para qué familia se usa (1).
+
 ## Fuentes
 
 - Docs del proyecto: 81, 88, 89 (§1, §3, §4), 90 (I1, I2), 91 (§0, §4, §5), 92 (§3), 93 (§4–§6), 94 (§0–§3, §6), 100 (§5), 152 (§1–§2), 159.
