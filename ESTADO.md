@@ -1354,3 +1354,26 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
 - **No se demuestra Goldbach.**
 - **Evidencia:** investigacion-goldbach-liouville-claude-code.md §7; numerico/goldbach_liouville_teoremaE{,_lichtman,_variantes}_claude_code.py con sus salidas de 20261213.
 - **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_teorema_E_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (7) - Teorema E, revisión 1: compatibilidad de pesos y cola ℬ₃ con U₃ = 3,44
+
+- **Disparador:** auditoría de LUMINA (PR #1, c5a206d y 26ea43d), enviada por el canal de Dal. Recibida y verificada en el repositorio.
+- **Aceptado de la auditoría:**
+  - E.1 y E.2 se sostienen;
+  - la Prop. 6.6 de Lichtman no cubre, tal como está enunciada, la fibra con corte fijo P(z);
+  - hay que reparar el soporte en t ≥ 57/224.
+- **[N] Reproducido de forma independiente:** margen −0,016282, αe^γc₃ = 0,041529374 y U₃ crítico 3,6079 en el punto de LUMINA.
+- **[T, dado el Lema E.4] Compatibilidad de los pesos (Prop. E.5).** La prueba de la Prop. 5.4 de Lichtman 2021 es por cajas, y no usa el corte.
+  - Aplicando el Teorema 2.10 de Iwaniec directamente a 𝒜_q, con rango z, la fibra es una suma de O(1) pesos caja (Q, v).
+  - Esos pesos están en 𝐃^well si y solo si Q² < D, que es la barrera de soporte de LUMINA.
+  - Lo que falta es el Lema E.4: la estimación por cajas uniforme en a = N, para primos y para productos de 3 primos [L-pend].
+- **[T, dado el Lema E.4(ii)] Cola ℬ₃ (Prop. E.6).** Buchstab con niveles por fibra da U₃^eff = 3,4401 con Kim–Sarnak.
+  - Está por debajo del objetivo 3,608. No usa λ ni involucra la paridad.
+- **[N, modelo de niveles] Márgenes:**
+  - Kim–Sarnak con U₃^eff: **+0,01036**, con umbral Θ* = 0,5525;
+  - Ramanujan–Petersson con U₃^eff: +0,06905, con Θ* = 0,5303;
+  - Kim–Sarnak con U₃ = 4: −0,01628, no basta.
+- **Teorema E′ [T, condicional]:** (H-λ) cota puntual de Liouville, abierta, que el promedio no cubre, más (H-caja) el Lema E.4, sin paridad, implican Goldbach para todo N par grande.
+- **No se demuestra Goldbach.**
+- **Evidencia:** investigacion-goldbach-liouville-claude-code.md §8; numerico/goldbach_liouville_teoremaE_rev1_claude_code.py con su salida.
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_teorema_E_rev1_memoria_pendiente.json.

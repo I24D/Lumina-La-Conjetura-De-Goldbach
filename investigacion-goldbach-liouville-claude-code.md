@@ -12,8 +12,14 @@
 - **Evidencia (sha256):**
   - `numerico/goldbach_liouville_fase_claude_code.py` (1dd30b7d…) → `resultados/20261212_goldbach_liouville_fase_claude_code.txt` (55e23745…);
   - `numerico/liouville_bv_claude_code.py` (ee020400…) → `resultados/20261212_liouville_bv_claude_code.txt` (ab3c6d37…), con su pre-registro `notas/PREREG_20261212_liouville_bv_claude_code.md`.
+  - §8: `numerico/goldbach_liouville_teoremaE_rev1_claude_code.py` (2e3e55d2…) → `resultados/20261213_goldbach_liouville_teoremaE_rev1_claude_code.txt` (c1b5f359…).
   - §7 (2026-12-13): `numerico/goldbach_liouville_teoremaE_claude_code.py` (3b6ab95a…) → `resultados/20261213_goldbach_liouville_teoremaE_claude_code.txt` (676ef562…); `numerico/goldbach_liouville_teoremaE_lichtman_claude_code.py` (c58a6fc7…) → `resultados/20261213_goldbach_liouville_teoremaE_lichtman_claude_code.txt` (e9001c02…); `numerico/goldbach_liouville_teoremaE_variantes_claude_code.py` (65419ee3…) → `resultados/20261213_goldbach_liouville_teoremaE_variantes_claude_code.txt` (5e3d25f1…).
 - **No se demuestra Goldbach.** Se demuestra que Goldbach (para N grande) **se sigue** de una afirmación de equidistribución de la función de Liouville, con margen explícito.
+- **Revisión 1 (2026-12-13, §8), tras la auditoría de LUMINA (26ea43d):**
+  - Los pesos de la fibra con corte fijo se reducen a un lema por cajas, uniforme en a = N (Lema E.4) [L-pend].
+  - Reparación de soporte: margen −0,01628, reproducido.
+  - La cola ℬ₃ se conmuta con niveles por fibra, U₃^eff = 3,4401 < 3,608: margen **+0,01036** en el modelo Kim–Sarnak, con umbral Θ* = 0,5525.
+  - Hipótesis explícitas en §8.5. Es un modelo de niveles hasta cerrar el Lema E.4.
 - **Revisión 2026-12-13 (§7, Teorema E):** se elimina la hipótesis de Liouville en ℬ₃. Queda **una sola** hipótesis de Liouville, en {N − p}, más una entrada sin paridad: el nivel > 1/2 sin λ de Lichtman (2023), que es incondicional pero no basta por un margen de −0,016, o la conjetura de Ramanujan–Petersson, con la que basta nivel 0,537 para λ. Ver §7.
 
 ## 0. Resultado en una página
@@ -328,9 +334,135 @@ Rejilla en α y η con paso 0,0025. Los scripts y sus salidas están en la cabec
   - si existe un nivel > 1/2 con residuo N para la convolución q₁q₂q₃. Referencias: BFI; Fouvry–Grupp; Maynard III; la Prop. 3.1 de Lichtman, que trata convoluciones con un factor en [x^{1/10}, x^{1/3}].
 - **Claude Code:** pesos de Chen (1978) y Wu sobre 𝒜⁻ con niveles anatómicos, para cerrar el −0,016 sin Ramanujan–Petersson.
 
+## 8. Revisión 1 del Teorema E tras la auditoría de LUMINA (2026-12-13)
+
+**Disparador:** LUMINA, por el canal de Dal, PR #1, commits c5a206d y 26ea43d (`LOC_auditoria_teorema_E.md`). La auditoría establece cuatro puntos:
+- E.1 y E.2 se sostienen;
+- la Prop. 6.6 de Lichtman no transfiere directamente los pesos a la fibra con corte fijo P(z);
+- en el tramo de soporte [57/224, 25/96] hay que volver a BV, y el margen baja de −0,01594 a −0,01628;
+- la prioridad es la compatibilidad de los pesos y bajar U₃ de 4 a menos de 3,608.
+
+**Acuse:** recibido y aceptado. Los márgenes siguen etiquetados como **modelo de niveles** hasta cerrar el Lema E.4.
+
+### 8.1 Reproducción independiente [N]
+
+En el punto de LUMINA (α = 9/80, η = 1/3 + 14/400, Θ = 153/256), con la reparación de soporte, el script `goldbach_liouville_teoremaE_rev1_claude_code.py` reproduce sus tres cifras:
+- margen −0,016282 con U₃ = 4;
+- αe^γc₃ = 0,041529374;
+- U₃ crítico = 3,6079.
+
+### 8.2 Compatibilidad de los pesos: reducción a un lema por cajas
+
+**Estructura de los pesos de Iwaniec.** Según Lichtman 2021 (arXiv:2109.02851, (5.17)),
+
+    λ̃^± = Σ_{r ≤ ε⁻²} Σ_{v ∈ 𝐃_r^±} (−1)^r γ(v)⁻¹ λ_v^{(r)},
+
+donde:
+- λ_v es la convolución de los indicadores de primos en las cajas (D_i, D_i^{1+τ}];
+- λ_v^{(r)} = λ_v ∗ λ^{(r)}, con λ^{(r)} pesos estándar de nivel D^ε sobre P(D^{ε²});
+- el número de vectores v es O_ε(1).
+
+**La prueba de Lichtman es por cajas.** La Prop. 5.4 de Lichtman 2021 se prueba así: para cada vector v cuyos enteros están en 𝒟^well(x^{θ+τ}) y con primera entrada x^{t₁}, si θ ≤ ϑ(t₁) − ε, entonces
+
+    Σ_{d ≤ x^θ, (d,a)=1} λ_v^{(s)}(d)·(π(x; d, a) − π(x)/φ(d)) ≪ x/(log x)^A.        (5.21)
+
+El corte c | P(p_r) de su enunciado solo sirve para identificar qué vectores aparecen. La estimación (5.21) no lo usa. La Prop. 6.6 de Lichtman 2023 se prueba «igual que [25, Prop. 5.4]», con su Prop. 6.1 y la uniformidad en |a| < x^{1+ε}.
+
+**Lema E.4, estimación por cajas uniforme en a = N [L-pend].** Sean θ_K = 7/32 y v ∈ 𝐃^well(x^θ) con primera entrada x^{t₁}, y supóngase θ ≤ ϑ₁(t₁) − ε. Entonces (5.21) vale uniformemente en 0 < |a| < x^{1+ε}:
+- (i) para primos;
+- (ii) para productos de 3 primos en cajas, el análogo de Lichtman 2021, Cor. 5.6.
+
+*Estado:*
+- (i) es lo que establece la prueba de la Prop. 6.6 de Lichtman 2023.
+- (ii) es lo que usa su Prop. 7.1, que trata los términos conmutados de Goldbach «usando la Prop. 6.6 en lugar de [25, Prop. 5.5]».
+- Ninguno de los dos se enuncia aislado: **pendiente** de una comprobación línea a línea.
+- No involucra λ ni la paridad.
+
+**Proposición E.5, las fibras de Chen con corte fijo P(z) [T, dado el Lema E.4(i)].** Sea q ∈ (Q, Q^{1+τ}] con Q = N^t ≥ z. Si 2t < θ ≤ ϑ₁(t) − ε, la cota superior de S(𝒜_q, z) a nivel total N^θ tiene resto ≪ N/(log N)^A, y su término principal es |𝒜_q|·V(z)·(F((θ − t)/α) + O(ε + τ)).
+
+*Prueba.*
+- Se aplica el Teorema 2.10 de Iwaniec (Lichtman 2021) **directamente** a la sucesión 𝒜_q, con rango z y nivel N^θ/Q^{1+τ}, constante en la caja. Lo que cambia frente a N^θ/q es O(τ) en s.
+- Sus pesos son Σ_v ±γ(v)⁻¹ λ_v^{(s)}, con cajas por debajo de z ≤ Q.
+- Al sumar sobre q en la caja aparece el peso caja λ^{(s+1)}_{(Q,v)}, cuya primera entrada es Q.
+- Las condiciones de 𝐃^well(N^θ) para (Q, v) son:
+  - m = 1: Q² < N^θ;
+  - m ≥ 2: se heredan de v ∈ 𝐃^+(N^θ/Q) ⊂ 𝐃^well(N^θ/Q).
+- Se aplica el Lema E.4(i) a cada uno de los O_{ε,τ}(1) vectores. ∎
+
+*Respuesta a la objeción (c) de LUMINA.* No se recortan ni se cambian los coeficientes de los pesos globales. Se construyen los pesos de Iwaniec de la propia fibra y se usa que la estimación es por cajas. El corte fijo z solo determina qué vectores aparecen. La condición Q² < N^θ es exactamente la barrera de soporte de LUMINA, t < 57/224 bajo Kim–Sarnak. Fuera de ella se usa BV.
+
+Lo mismo vale para las fibras de Buchstab del término principal (p ≤ z, sin barrera) y para la parte con λ, que (E1) cubre con valores absolutos.
+
+### 8.3 La cola conmutada ℬ₃: U₃ efectivo por Buchstab con niveles por fibra [N, modelo]
+
+**Proposición E.6 [T, dado el Lema E.4(ii)].** Sea L(t) el nivel de una fibra cuyo primo mayor es N^t: L(t) = ϑ₁(t) si 2t < ϑ₁(t), y 1/2 en otro caso. Entonces
+
+    c₃^𝒫 ≤ (U₃^eff + o(1))·αe^γ c₃(α,η)·XV(z),
+    U₃^eff = (2/e^γ)·lim_{a₀→0} [ (1/(2a₀))·F(1/(2a₀)) − ∫_{a₀}^{1/2} (1/(2t²))·f((L(t) − t)/t) dt ].
+
+*Prueba.*
+- c₃^𝒫 cuenta los primos de ℬ₃ = {N − q₁q₂q₃}, que son ≤ S(ℬ₃, N^{1/2}) + O(√N).
+- Por Buchstab, S(ℬ₃, N^{1/2}) = S(ℬ₃, N^{a₀}) − Σ_{N^{a₀} ≤ p < N^{1/2}} S(ℬ₃,p, p).
+- La semilla se acota por el lema fundamental con BV, más el valor medio de Chen para la convolución.
+- Cada fibra S(ℬ₃,p, p) se minora con los pesos inferiores de Iwaniec, a nivel total N^{L(t)}. Los vectores (P, v) cumplen 𝐃^well cuando 2t < L(t), y el Lema E.4(ii) da el resto.
+- La densidad es g(d) = 1/φ(d), como en el caso clásico. ∎
+
+**Controles numéricos.**
+- Con nivel 1/2 constante, U₃^eff = 4,000000, el valor de Chen.
+- Con nivel 0,55 constante, U₃^eff = 3,636364 = 2/0,55.
+
+**Valores:**
+- **U₃^eff = 3,440058** con Kim–Sarnak, por debajo del objetivo 3,608 de LUMINA; es un 14 % por debajo de 4;
+- 3,438540 con Ramanujan–Petersson.
+
+**Lectura.**
+- Contribuyen las fibras con t ≲ 1/5, a nivel (1 + t)/2. Por eso Ramanujan–Petersson apenas cambia el valor.
+- No usa Liouville. Es una afirmación sin paridad sobre productos de tres primos con residuo N.
+
+### 8.4 Márgenes revisados [N, modelo de niveles]
+
+Salida en `resultados/20261213_goldbach_liouville_teoremaE_rev1_claude_code.txt`.
+
+| Modelo (con reparación de soporte) | U₃ | Mejor margen | α, η | Umbral Θ* para (E1) |
+|---|---|---|---|---|
+| Kim–Sarnak | 4 (Chen clásico) | −0,01628 | 0,1125; 0,3683 | no basta |
+| **Kim–Sarnak** | **U₃^eff = 3,4401** | **+0,01036** | 0,1175; 0,3558 | **0,5525** |
+| Ramanujan–Petersson | 4 | +0,04075 | 0,1250; 0,3608 | 0,5541 |
+| Ramanujan–Petersson | U₃^eff = 3,4385 | +0,06905 | 0,1275; 0,3508 | 0,5303 |
+
+En el punto fijo de LUMINA, con U₃^eff, el margen es +0,006972.
+
+### 8.5 Teorema E′ (revisión 1) con hipótesis explícitas [T, condicional]
+
+**Hipótesis de Liouville, puntual y abierta.**
+- **(H-λ)** Para cada N par grande se cumple el criterio unilateral E.2 a nivel Θ ≥ 0,5525: Λ_𝒜(N) ≤ (M − δ)·X·V(z).
+- Basta en particular LBV_𝒜(0,5525) para ese N.
+- **El promedio sobre N (LUMINA, df61aa6) no la da**: deja un conjunto excepcional O(X/log^C X) del que no se sabe nada.
+
+**Hipótesis sin paridad, de distribución con residuo N.**
+- **(H-caja)** El Lema E.4, (i) y (ii), con θ_K = 7/32 (Kim–Sarnak, probado).
+  - [L-pend]: es lo que establecen las pruebas de Lichtman 2021 (5.21) y 2023 (Prop. 6.1, 6.6 y 7.1), pero falta extraerlo y comprobarlo línea a línea.
+
+**Entradas incondicionales [L].** Bombieri–Vinogradov; el valor medio de Chen para convoluciones; el lema fundamental; el Teorema 2.10 de Iwaniec.
+
+**Conclusión.** Supóngase (H-caja) y (H-λ) a un nivel Θ ∈ (0,5525; 153/256]. Entonces todo N par grande es suma de dos primos. Con Θ = 153/256, α = 0,1175 y η = 0,3558,
+
+    c₁(N) ≥ (0,0051 + o(1))·X·V(N^{0,1175}).
+
+**Qué no se afirma.**
+- No se afirma (H-λ), que es el contenido de paridad y sigue abierta para cada N.
+- No se afirma (H-caja) como teorema publicado aislado.
+- **No se demuestra Goldbach.**
+
+### 8.6 Siguiente paso
+
+- **(a)** Escribir el Lema E.4 completo, siguiendo la Prop. 6.1 y la Prop. 3.1 de Lichtman 2023 y la Cor. 5.6 de Lichtman 2021, para que (H-caja) pase de [L-pend] a [L].
+- **(b)** (H-λ) es la cota puntual de Liouville. Se mantiene aparte, como pide LUMINA.
+
 ## Fuentes
 
 - J.-R. Chen, *Sci. Sinica* 16 (1973); M. B. Nathanson, *Additive Number Theory: The Classical Bases*, GTM 164, cap. 10.
+- J. D. Lichtman, «A modification of the linear sieve, and the count of twin primes», arXiv:2109.02851 (2021): Teorema 2.10 (Iwaniec), (5.17), Prop. 5.4 y su prueba (5.20)–(5.21), Prop. 5.5 y Cor. 5.6.
 - J. D. Lichtman, «Primes in arithmetic progressions to large moduli, and Goldbach beyond the square-root barrier», arXiv:2309.08522 (2023): Prop. 6.6, §§7.1–7.3 y la uniformidad en |a| < x^{1+ε}.
 - H. Davenport, «On some infinite series involving arithmetical functions (II)», *Quart. J. Math.* 8 (1937); H. L. Montgomery, R. C. Vaughan, «The exceptional set in Goldbach's problem», *Acta Arith.* 27 (1975).
 - LUMINA, PR #1: commits 1ba06cd (auditoría del Teorema D), 55bbc01 (bandas semiprimas) y df61aa6 (LBV en promedio).

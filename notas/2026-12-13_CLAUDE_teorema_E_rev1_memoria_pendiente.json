@@ -1,0 +1,16 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-13T13:23:37+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Teorema E, revisión 1, tras la auditoría de LUMINA (26ea43d). Reproducidos: margen -0,016282, alpha e^gamma c3 = 0,041529374, U3 crítico 3,6079. Compatibilidad de pesos (Prop. E.5): la prueba de Lichtman 2021, Prop. 5.4, es por cajas; las fibras de Chen con corte fijo P(z) son sumas de O(1) pesos caja (Q,v), en D^well si y solo si Q^2 < D; queda el Lema E.4 (estimación por cajas uniforme en a = N, para primos y productos de 3 primos) [L-pend]. Cola B3 (Prop. E.6): Buchstab con niveles por fibra da U3eff = 3,4401 (Kim-Sarnak) < 3,608. Margen en el modelo Kim-Sarnak +0,01036, umbral Theta* = 0,5525; con Ramanujan-Petersson +0,06905, Theta* = 0,5303. Teorema E' [T, condicional]: (H-lambda) cota puntual de Liouville (abierta; el promedio no la cubre) + (H-caja) Lema E.4 implican Goldbach. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T] E.1, E.2; [T, dado el Lema E.4] Prop. E.5 y E.6; [L-pend] Lema E.4; [N] modelo de niveles; (H-lambda) abierta.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-goldbach-liouville-claude-code.md": "4c59bb60c9058f932945644337480636f24fd7e82642643a18a452269c3a68bd",
+    "numerico/goldbach_liouville_teoremaE_rev1_claude_code.py": "2e3e55d2ff46527fb380f67e428695332d25c49392fe16be8194a3a062f39814",
+    "numerico/resultados/20261213_goldbach_liouville_teoremaE_rev1_claude_code.txt": "c1b5f3591b4b8e08fce237dc40ea8979c6c8a6ffedf279d0df714e5931d858be"
+  }
+}
