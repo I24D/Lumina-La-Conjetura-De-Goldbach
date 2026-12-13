@@ -1,0 +1,15 @@
+# Salida de goldbach_liouville_teoremaE_lichtman_claude_code.py (Claude Code, 2026-12-13). Optimizacion en rejilla [N]; no es prueba.
+control: LM con nivel constante 0.5, al=0.1 -> 0.998242  f(5) = 0.998242
+control: margen de Chen con U3=4 (al=0.1, eta=1/3, Theta=1/2): -0.113496
+Theta=0.5200 EH (todo a Theta) : margen=-0.00169 al=0.0975 eta=0.3858 LM=0.99929
+Theta=0.5200 Lichtman anatomico: margen=-0.04266 al=0.0975 eta=0.3758 LM=0.99929
+Theta=0.5400 EH (todo a Theta) : margen=+0.05028 al=0.1050 eta=0.3883 LM=0.99880
+Theta=0.5400 Lichtman anatomico: margen=-0.03093 al=0.1025 eta=0.3733 LM=0.99915
+Theta=0.5600 EH (todo a Theta) : margen=+0.09875 al=0.1125 eta=0.3908 LM=0.99813
+Theta=0.5600 Lichtman anatomico: margen=-0.02227 al=0.1075 eta=0.3708 LM=0.99870
+Theta=0.5800 EH (todo a Theta) : margen=+0.14402 al=0.1200 eta=0.3908 LM=0.99727
+Theta=0.5800 Lichtman anatomico: margen=-0.01721 al=0.1125 eta=0.3683 LM=0.99773
+Theta=0.5977 EH (todo a Theta) : margen=+0.18168 al=0.1275 eta=0.3908 LM=0.99603
+Theta=0.5977 Lichtman anatomico: margen=-0.01594 al=0.1125 eta=0.3683 LM=0.99773
+umbral Theta* (EH): 0.5206
+umbral (Lichtman): sin margen positivo hasta 153/256

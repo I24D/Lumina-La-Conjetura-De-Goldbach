@@ -1336,3 +1336,21 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
 - **No se demuestra Goldbach.** LBV contiene Σ_p λ(N − p) = o(π(N)), que está abierto.
 - **Evidencia:** investigacion-goldbach-liouville-claude-code.md; numerico/goldbach_liouville_fase_claude_code.py y numerico/liouville_bv_claude_code.py, con sus salidas.
 - **PENDIENTE (lumina-mcp, 502):** notas/2026-12-12_CLAUDE_goldbach_liouville_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (6) - Teorema E: una sola hipótesis de Liouville, en {N − p}
+
+- **Disparador:** Dal, «hay que encontrar esa demostración».
+- **[T] Prop. E.1 y criterio unilateral E.2.** Para cada N se cumple 2c₁ ≥ Σw_N − Σλ(N−p)w_N(N−p) − c₃^𝒫 − O(N/z), con un peso de criba explícito w_N.
+  - Goldbach para N se sigue de **una** desigualdad unilateral y de proporción fija: Λ_𝒜(N) ≤ (M − δ)·XV.
+- **[T, condicional] Teorema E.** Se elimina la hipótesis de Liouville en ℬ₃. La única entrada de paridad es λ en {N − p}.
+  - La parte sin λ usa los niveles de Lichtman (arXiv:2309.08522, Prop. 6.6), > 1/2 y uniformes en a = N, que dependen del mayor primo del módulo [L, verificación fina pendiente].
+- **[N] Números:**
+  - con solo los niveles probados (Kim–Sarnak, U₃ = 4) el margen es **−0,016: no basta**;
+  - con nivel tipo EH en la parte sin λ, umbral Θ* = 0,5206;
+  - **con Ramanujan–Petersson, Θ* = 0,5367** (Corolario E.3);
+  - con ℬ₃ a nivel 4/7, Θ* = 0,5587.
+- **Verificado:** el resultado de LUMINA df61aa6 (LBV hasta d ≤ X^{1−ε} fuera de O(X/log^C X) objetivos N) es correcto.
+  - Solo da «casi todo N», que ya se conoce. Lo abierto sigue siendo la estimación para cada N.
+- **No se demuestra Goldbach.**
+- **Evidencia:** investigacion-goldbach-liouville-claude-code.md §7; numerico/goldbach_liouville_teoremaE{,_lichtman,_variantes}_claude_code.py con sus salidas de 20261213.
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_teorema_E_memoria_pendiente.json.

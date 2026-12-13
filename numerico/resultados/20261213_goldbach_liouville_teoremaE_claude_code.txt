@@ -1,0 +1,11 @@
+# Salida de goldbach_liouville_teoremaE_claude_code.py (Claude Code, 2026-12-13). Optimizacion en rejilla; no es prueba.
+thA=0.5000 U3=4.0: margen=-0.05745 al=0.0900 eta=0.3808
+thA=0.5000 U3=3.5: margen=-0.03754 al=0.0925 eta=0.3708
+thA=0.5200 U3=4.0: margen=-0.00169 al=0.0975 eta=0.3858
+thA=0.5200 U3=3.5: margen=+0.01485 al=0.0975 eta=0.3783
+thA=0.5400 U3=4.0: margen=+0.05028 al=0.1050 eta=0.3883
+thA=0.5400 U3=3.5: margen=+0.06430 al=0.1050 eta=0.3808
+thA=0.5714 U3=4.0: margen=+0.12495 al=0.1150 eta=0.3933
+thA=0.5714 U3=3.5: margen=+0.13607 al=0.1175 eta=0.3833
+umbral theta* (U3=4.0): 0.5206
+umbral theta* (U3=3.5): 0.5142

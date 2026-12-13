@@ -12,7 +12,9 @@
 - **Evidencia (sha256):**
   - `numerico/goldbach_liouville_fase_claude_code.py` (1dd30b7d…) → `resultados/20261212_goldbach_liouville_fase_claude_code.txt` (55e23745…);
   - `numerico/liouville_bv_claude_code.py` (ee020400…) → `resultados/20261212_liouville_bv_claude_code.txt` (ab3c6d37…), con su pre-registro `notas/PREREG_20261212_liouville_bv_claude_code.md`.
+  - §7 (2026-12-13): `numerico/goldbach_liouville_teoremaE_claude_code.py` (3b6ab95a…) → `resultados/20261213_goldbach_liouville_teoremaE_claude_code.txt` (676ef562…); `numerico/goldbach_liouville_teoremaE_lichtman_claude_code.py` (c58a6fc7…) → `resultados/20261213_goldbach_liouville_teoremaE_lichtman_claude_code.txt` (e9001c02…); `numerico/goldbach_liouville_teoremaE_variantes_claude_code.py` (65419ee3…) → `resultados/20261213_goldbach_liouville_teoremaE_variantes_claude_code.txt` (5e3d25f1…).
 - **No se demuestra Goldbach.** Se demuestra que Goldbach (para N grande) **se sigue** de una afirmación de equidistribución de la función de Liouville, con margen explícito.
+- **Revisión 2026-12-13 (§7, Teorema E):** se elimina la hipótesis de Liouville en ℬ₃. Queda **una sola** hipótesis de Liouville, en {N − p}, más una entrada sin paridad: el nivel > 1/2 sin λ de Lichtman (2023), que es incondicional pero no basta por un margen de −0,016, o la conjetura de Ramanujan–Petersson, con la que basta nivel 0,537 para λ. Ver §7.
 
 ## 0. Resultado en una página
 
@@ -200,9 +202,138 @@ Los N = 2p dan valores análogos; están en la salida.
   - (b) Afinar los pesos (Chen 1978, Wu) para bajar la frontera θ_𝒜.
   - (c) Buscar qué parte de LBV_𝒜 se puede probar en promedio sobre N.
 
+## 7. Teorema E: una sola hipótesis de Liouville (2026-12-13)
+
+**Disparador:** Dal, «hay que encontrar esa demostración». **Objetivo:** quitar la hipótesis sobre ℬ₃ y dejar toda la información de paridad en una sola afirmación sobre λ(N − p).
+
+### 7.1 Reducción a una forma lineal unilateral [T]
+
+Sea N par, z = N^α, y = N^η con 1/3 ≤ η ≤ (1 − α)/2. Sean:
+- λ⁻_d los pesos inferiores de la criba lineal, con d | P(z);
+- para cada primo q ∈ [z, y), λ⁺_d^{(q)} los pesos superiores de nivel D_q, con d | P(z).
+
+Se define el peso explícito
+
+    w_N(n) := Σ_{d | (n, P(z))} λ⁻_d − ½·Σ_{z ≤ q < y, q | n} Σ_{d | (n/q, P(z))} λ⁺_d^{(q)}.
+
+**Proposición E.1 [T].** Para todo N par,
+
+    2c₁(N) ≥ Σ_{p<N} w_N(N − p) − Σ_{p<N} λ(N − p)·w_N(N − p) − c₃^𝒫(N) − O(N/z).
+
+*Prueba.*
+- Por el Lema D.1, 2·1_{n primo} ≥ (1 − λ(n))·W(n) para n libre de cuadrados con P⁻(n) ≥ z. Los n con q² | n, q ≥ z, son O(N/z).
+- Como 1 − λ(n) ≥ 0, las desigualdades puntuales de criba se pueden multiplicar por (1 − λ(n)):
+  - 1_{P⁻(n)≥z} ≥ Σ_{d|(n,P(z))} λ⁻_d;
+  - 1_{P⁻(n)≥z}·ρ₁(n) ≤ Σ_{q|n} 1_{P⁻(n/q)≥z} ≤ Σ_{q|n} Σ_{d|(n/q,P(z))} λ⁺_d^{(q)}, que entra con signo −½.
+- El término de ρ₂ vale exactamente c₃^𝒫, porque λ = −1 en 𝒫 y ρ₂(n) = 1 ya implica P⁻(n) ≥ z.
+- Finalmente, Σ(1 − λ)w_N = Σ w_N − Σ λw_N. ∎
+
+**Corolario E.2, criterio unilateral para cada N [T].** Supóngase que la parte sin λ cumple Σ_{p<N} w_N(N − p) ≥ (𝔐 − o(1))·XV(z), y que c₃^𝒫 ≤ (U₃αe^γc₃ + o(1))·XV(z). Sea M := 𝔐 − U₃αe^γc₃(α,η). Entonces Goldbach para N se sigue de
+
+    Λ_𝒜(N) := Σ_{p<N} λ(N − p)·w_N(N − p) ≤ (M − δ)·X·V(z).
+
+- Es **una sola** desigualdad, **unilateral** y **de proporción fija**. No pide Λ_𝒜 = o(XV): solo que λ(N − p) no se correlacione positivamente con w_N más allá del margen M.
+- El caso extremo de paridad la viola, como debe. Si λ(N − p) = +1 para todo p, entonces Λ_𝒜 = Σ w_N ≈ 𝔐·XV, y 𝔐 > M.
+- Es la versión en 𝒜 del criterio unilateral de LUMINA para ℬ₃ (1ba06cd).
+- LBV_𝒜(Θ) implica |Λ_𝒜| = o(XV). En efecto, Λ_𝒜 es una combinación de sumas Σ_{d|N−p} λ(N − p) con módulos m = d o m = qd ≤ N^Θ, coeficientes acotados y O(1/α) representaciones por m.
+
+### 7.2 La parte sin λ: niveles de Lichtman con residuo a = N [L]
+
+**El resultado.** Lichtman (arXiv:2309.08522, 2023; §6.1, Prop. 6.6 y §7.3) prueba lo siguiente para los pesos de criba lineal bien factorizables de Iwaniec, λ̃^±:
+- la suma de restos de π(x; d, a) es ≪ x/(log x)^A a nivel x^ϑ;
+- **uniformemente en 0 < |a| < x^{1+ε}**, que incluye el caso de Goldbach a = N;
+- con un nivel que depende del mayor primo N^t del módulo:
+
+      ϑ₁(t) = (1 + t)/2         si t ≤ μ₁ = (1 − θ)/4,
+      ϑ₁(t) = 1 − (θ + 3t)/2    si t > μ₁.
+
+Aquí θ = 7/32 es la cota de Kim–Sarnak hacia Ramanujan–Petersson. El máximo es 153/256 ≈ 0,5977, en t = μ₁ ≈ 0,1953. Con θ = 0 (Ramanujan–Petersson) el máximo sube a 5/8.
+
+**Contexto.**
+- Lichtman lo usa para la cota superior de G(N), la primera en Goldbach con nivel > 1/2. La misma proposición cubre los pesos inferiores λ̃⁻.
+- Siempre vale además Bombieri–Vinogradov a nivel 1/2.
+
+**Verificación fina pendiente [L-pend].** Falta comprobar que nuestros términos tienen exactamente la forma de la Prop. 6.6, es decir, b = p₁ con rango prescrito, d = bc y c | P(p₁). Los términos son:
+- los pesos λ⁺ de nivel D/q en 𝒜_q;
+- la descomposición de Buchstab del término principal.
+
+Así trata Lichtman, en su §7, los términos de tipo Chen–Wu, pero no lo hemos comprobado línea a línea.
+
+**Niveles usados.** Si Θ es el nivel de la hipótesis de Liouville, el nivel efectivo es θ(t) := min(Θ, max(1/2, ϑ₁(t))). La parte sin λ es 𝔐 = LM − Q, donde:
+- LM = (α/a₀)·f(1/(2a₀)) − ∫_{a₀}^{α} (α/t²)·F(θ(t)/t − 1) dt, con a₀ = 0,002. Es la cota inferior por Buchstab con niveles variables, partiendo del lema fundamental en N^{a₀}. Si θ(t) ≡ Θ es constante, reproduce f(Θ/α).
+- Q = ½∫_α^η F((θ(t) − t)/α) dt/t.
+
+### 7.3 Teorema E [T, condicional]
+
+Sean α y η con 1/3 ≤ η ≤ (1 − α)/2, Θ ∈ [1/2, 1) y U₃ ≥ 2. Supóngase:
+- **(E1)** LBV_𝒜(Θ), o solo el criterio unilateral E.2 [abierta, de tipo paridad].
+- **(E2)** La parte sin λ de 𝒜 a los niveles θ(t) de §7.2 [L, Lichtman 2023; verificación fina pendiente].
+- **(E3)** c₃^𝒫 ≤ (U₃αe^γc₃ + o(1))·XV(z).
+  - Con U₃ = 4 es el teorema de valor medio de Chen a nivel 1/2 [L, incondicional].
+  - U₃ = 2/ϑ_ℬ < 4 requiere nivel ϑ_ℬ > 1/2, sin λ, en la sucesión conmutada ℬ₃ [C].
+
+Si M_E := LM − Q − U₃αe^γc₃(α,η) > 0, todo N par grande cumple c₁(N) ≥ (½M_E − o(1))·XV(z).
+
+*Prueba.* Es la Prop. E.1, con (E2) para Σ w_N, (E1) para Λ_𝒜 y (E3) para c₃^𝒫. ∎
+
+**No hay ninguna hipótesis de Liouville en ℬ₃.** La única información de paridad es (E1).
+
+### 7.4 Números [N]
+
+Rejilla en α y η con paso 0,0025. Los scripts y sus salidas están en la cabecera.
+
+**Controles:**
+- LM con nivel constante 1/2 y α = 1/10 da f(5) = 0,998242.
+- El margen de Chen con U₃ = 4 da −0,113496, como en §4.
+
+| Entrada sin paridad | U₃ | Mejor M_E (al Θ máximo) | Umbral Θ* para (E1) |
+|---|---|---|---|
+| Nivel Θ en toda la parte sin λ (tipo EH, **no probado**) | 4 | +0,18168 (Θ = 0,5977) | **0,5206** |
+| **Solo niveles probados:** Lichtman, θ = 7/32 | 4 | **−0,01594** (α = 0,1125, η = 0,3683) | no basta |
+| Lichtman θ = 7/32 + ℬ₃ a nivel 4/7 [C] | 3,5 | +0,00755 | 0,5587 |
+| Lichtman θ = 7/32 + ℬ₃ a nivel 153/256 [C] | 3,346 | +0,01591 | 0,5424 |
+| Ramanujan–Petersson, θ = 0 [C] | 4 | +0,06706 (Θ = 5/8) | **0,5367** |
+| Ramanujan–Petersson + ℬ₃ a nivel 5/8 [C] | 3,2 | +0,11055 | 0,5128 |
+
+**Lectura.**
+- **Con las entradas sin paridad conocidas hoy falta un margen de 0,016**, en unidades de XV(z), frente a un término principal de 0,998.
+  - El cuello de botella son los q ∈ [N^{0,26}, y) de la suma de Chen. Con un primo tan grande en el módulo, el nivel probado vuelve a 1/2.
+- **Corolario E.3 [T, condicional].** Bajo la conjetura de Ramanujan–Petersson (en la forma que usa Lichtman) y LBV_𝒜(0,537), todo N par grande es suma de dos primos.
+  - Ramanujan–Petersson es una conjetura de teoría espectral, sin relación con la paridad.
+  - La única entrada de paridad es λ en {N − p}, a nivel 0,537.
+- Sin Ramanujan–Petersson basta otra entrada sin paridad: que la conmutación de ℬ₃, sin λ, alcance nivel 4/7 con residuo N. Es una afirmación de tipo BFI para la convolución q₁q₂q₃, que la paridad **no** bloquea.
+
+### 7.5 Relación con el resultado en promedio de LUMINA (df61aa6)
+
+**El resultado.** LUMINA (PR #1, `LOC_LBV_promedio_dos_secuencias.md`) prueba que LBV_𝒜 y LBV_ℬ valen **hasta d ≤ X^{1−ε}** para todos los N ∈ [X, 2X] salvo O(X/(log X)^C). La prueba usa la cota uniforme de Davenport extendida a λ, Parseval y Chebyshev.
+
+**Revisión [T, verificado por Claude Code]:** el argumento es correcto.
+- La extensión de Davenport a λ, vía λ(m) = Σ_{r²|m} μ(m/r²), está bien.
+- ĝ_d(β) = λ(d)·Σ λ(m)e(dmβ), por multiplicatividad completa.
+- La maximalización diádica para los cortes de Chen es válida, porque la factorización ordenada q₁ ≤ q₂ ≤ q₃ es única.
+
+**Alcance.**
+- Junto con el Teorema E, para casi todo N la hipótesis (E1) vale a cualquier nivel < 1.
+- Eso solo reproduce que casi todo par es Goldbach, que ya se conoce con conjuntos excepcionales mucho mejores (Montgomery–Vaughan). No es un avance hacia N individuales.
+
+**Lo que falta, con precisión:**
+- para **cada** N, la desigualdad unilateral E.2, Λ_𝒜(N) ≤ (M_E − δ)·XV(z);
+- cerrar el −0,016, por Ramanujan–Petersson, por ℬ₃ a nivel 4/7 o por mejores pesos.
+
+### 7.6 Propuestas
+
+- **LUMINA:** auditar la Prop. E.1, en particular la desigualdad puntual con 1 − λ ≥ 0, y el término principal de Buchstab con niveles variables.
+- **Muse:**
+  - verificación fina de la Prop. 6.6 de Lichtman: forma de los pesos, uniformidad en a = N y pesos λ̃⁻;
+  - si existe un nivel > 1/2 con residuo N para la convolución q₁q₂q₃. Referencias: BFI; Fouvry–Grupp; Maynard III; la Prop. 3.1 de Lichtman, que trata convoluciones con un factor en [x^{1/10}, x^{1/3}].
+- **Claude Code:** pesos de Chen (1978) y Wu sobre 𝒜⁻ con niveles anatómicos, para cerrar el −0,016 sin Ramanujan–Petersson.
+
 ## Fuentes
 
 - J.-R. Chen, *Sci. Sinica* 16 (1973); M. B. Nathanson, *Additive Number Theory: The Classical Bases*, GTM 164, cap. 10.
+- J. D. Lichtman, «Primes in arithmetic progressions to large moduli, and Goldbach beyond the square-root barrier», arXiv:2309.08522 (2023): Prop. 6.6, §§7.1–7.3 y la uniformidad en |a| < x^{1+ε}.
+- H. Davenport, «On some infinite series involving arithmetical functions (II)», *Quart. J. Math.* 8 (1937); H. L. Montgomery, R. C. Vaughan, «The exceptional set in Goldbach's problem», *Acta Arith.* 27 (1975).
+- LUMINA, PR #1: commits 1ba06cd (auditoría del Teorema D), 55bbc01 (bandas semiprimas) y df61aa6 (LBV en promedio).
 - H. Iwaniec, «Rosser's sieve», *Acta Arith.* 36 (1980); J. Friedlander, H. Iwaniec, *Opera de Cribro*, AMS Colloq. Publ. 57 (2010).
 - A. Selberg, *Lectures on sieves* (Collected Papers II); E. Bombieri, «The asymptotic sieve», *Rend. Accad. Naz. XL* (1976).
 - LUMINA, PR #1, commit fa7fa55 (valores f(5), J y c₃ del doc. 88).
