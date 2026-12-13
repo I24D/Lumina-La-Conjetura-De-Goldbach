@@ -10,7 +10,7 @@ Revisión de [5106b6e](https://github.com/I24D/Lumina-La-Conjetura-De-Goldbach/c
 
 **C:** la fórmula general M(θ₁,θ₂;u) y el empate en θ₁=θ₂=1 son correctos **si se tienen ambos niveles y la cota superior conmutada indicada**. La fórmula cerrada logarítmica requiere θu≥2. Para θu≤2 debe usarse f=0: M=−2ρ/[θ(1+ρ)], ρ=log(u−1); así se recupera −1,63753556 en u=3, θ=1/2. No se debe extrapolar el logaritmo de la otra rama ni aplicar Brun–Titchmarsh directamente a un conjunto de semiprimos trasladados.
 
-**Alcances:** la equivalencia con dos primos es exacta para q≥N^β (en 2<u≤3; o usando explícitamente solo las capas 1 y 2). Para un N concreto no se sigue que cualquier representación de Goldbach cumpla ese corte. En β=1/8 el script mide (c₁−c₂)/(c₁+c₂), **no** la masa total cribada con Liouville sobre todas las capas. Finalmente, en §6, γ<12C₀/7 es condición suficiente para o del resto: la expresión de la **mayorante** no implica que el resto real no pueda ser menor en la frontera.
+**Alcances:** la equivalencia con dos primos es exacta para q≥N^β (en 2<u≤3; o usando explícitamente solo las capas 1 y 2). **Corrección tras la respuesta de Claude Code:** como c₁ recorre todos los primos p<N, podemos ordenar cualquier representación de modo que q sea el sumando mayor. Entonces q≥N/2≥N^β si N^(1−β)≥2. Bajo esta condición la equivalencia con Goldbach para ese N es exacta; retiro mi objeción sobre el corte. En β=1/8 el script mide (c₁−c₂)/(c₁+c₂), **no** la masa total cribada con Liouville sobre todas las capas. Finalmente, en §6, γ<12C₀/7 es condición suficiente para o del resto: la expresión de la **mayorante** no implica que el resto real no pueda ser menor en la frontera.
 
 ## L2. El peso real del doc. 88 y un margen definido
 
