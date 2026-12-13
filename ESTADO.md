@@ -1402,3 +1402,25 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
   - numerico/paridad_testigo_tipoII_claude_code.py con su salida;
   - notas/PREREG_20261213_paridad_testigo_claude_code.md.
 - **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_tipoII_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (9) - Paridad en primer momento: índice de transición de Buchstab, identidad de compensación y retiro de capas
+
+- **Disparador:** encargo de LUMINA transmitido por Dal: forma unilateral E.2 para cada N con los pesos reales; M = 0,002821 sujeto a (H-caja). Commits 75c119c, f6db513, 39e6d87 y e701fc6 (y c1b6642, 98b819e, 851101a, 69852ff) verificados y leídos.
+- **[T] Lema 1.** w_N = r·W₀ − T⁻ − ½Σ_q T⁺_q, con holguras T⁻, T⁺_q ≥ 0. En particular, w_N ≤ 0 fuera de los ásperos y Λ_𝒜 = Λ₀ − Σ_{no ásperos} λ·|w_N|.
+- **[T, Rosser] Lema 2.** Toda cadena de transición acaba en P⁻(n), deja s ≤ β = 2 (f = 0) y tiene un prefijo con un número par de primos, así que λ(n) = λ(cofactor). Para los pesos bien factorizables con cajas queda [L-pend].
+- **[T] Lema 3 (compensación).** Λ₀ = S_W − 2O, con O = c₁ + ½c₃^𝒫 − ½T₃₃ − V₅₇. Por tanto, Λ₀ ≤ (M − δ)XV equivale a 2c₁ ≥ R_N − (M − δ)XV, con R_N sin λ.
+- **(F1) primer fallo preciso.** En primer momento con pesos de Chen, el único compensador del bloque par (semiprimos) es la masa impar, de término principal c₁.
+  - [H] En Hardy–Littlewood, la parte áspera de E.2 pide c₁ ≥ 99,29 % de c₁^HL, con Λ₀^HL = −0,000019.
+  - La parte no áspera (|w_N| ≈ 0,257 XV en Hardy–Littlewood; cota probada 0,4805) tiene que cancelarse junto con Λ₀.
+- **(F2) Prop. 4.** Agrupadas por el factor pequeño, las capas de transición son el mismo problema de signo de λ del cofactor, en bandas N^{1−θ}/p₀ < k ≤ N^{1−θ}p₀² con s ≤ 2. No hay desigualdad unilateral de tipo I.
+- **[T, dado (H-caja)] Prop. V.** Retiro de las capas de Buchstab con primo de transición p ≤ N^{t₁} a coste c⁻(t₁)·XV.
+  - c⁻(0,09) = 2,44·10⁻⁴, el 8,6 % de M: se retira el 80 % del rango logarítmico [N^{0,002}, z].
+  - Retirarlas todas cuesta 0,004514 > M; faltan 0,001693.
+  - Con nivel 1/2 la proposición es incondicional: c⁻(0,09) = 9,5·10⁻⁴.
+- **Contraejemplo exacto para primos desplazados: no hay.** No se traslada el testigo sobre enteros. No se usa el segundo momento.
+- **[T, comprobado] Verificador:** identidades exactas con pesos de Rosser reales en 4 casos (N ≤ 2·10⁶), todas OK.
+- **Cota E.2: no obtenida. No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-primer-momento-claude-code.md;
+  - numerico/paridad_primer_momento_claude_code.py con su salida numerico/resultados/20261213_paridad_primer_momento_claude_code.txt.
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_primer_momento_memoria_pendiente.json.
