@@ -35,7 +35,7 @@
 | **Lema 3** | [T] | Λ₀ = S_W − 2O, con O = c₁ + ½c₃^𝒫 − ½T₃₃ − V₅₇. Por tanto, Λ₀ ≤ (M − δ)XV equivale a 2c₁ ≥ R_N − (M − δ)XV, con R_N sin λ |
 | **(F1)** | [T] + [H] | En primer momento con pesos de Chen, el único compensador del bloque par es la masa impar, cuyo término principal es c₁. En la normalización de Hardy–Littlewood, la afirmación **aislada** Λ₀ ≤ M equivale a c₁ ≥ 99,29 % de su valor asintótico. No es necesaria para E.2 (revisión 1) |
 | **Prop. 4 / (F2)** | [T] | Agrupadas por el factor pequeño P⁻(n), las capas de transición son el mismo problema (signo de λ del cofactor áspero) en bandas nuevas k ≍ N^{1−θ}·p₀^{O(1)}. Allí la criba no tiene cota inferior (s ≤ 2), así que no hay desigualdad unilateral de tipo I |
-| **Prop. V** (rev. 1) | [T, dado (H-caja)], sin el Lema 2 | Retira la semilla y las fibras **exteriores** de Buchstab con b ≤ N^{t₁} a coste c⁻(t₁)·XV = 4αe^γρ(1/(2t₁) − κ)·XV. Con t₁ = 0,09 el coste es < 0,000251 (certificado por LUMINA). Con M conservador 0,00265 la meta residual es 0,002399. Retirarlas todas cuesta > 0,00450 > M |
+| **Prop. V** (rev. 1) | [T, dado (H-caja)], sin el Lema 2 | Retira la semilla y las fibras **exteriores** de Buchstab con b ≤ N^{t₁} a coste c⁻(t₁)·XV, con c⁻(t₁) = 4αe^γρ(1/(2t₁) − κ). La fórmula es exacta en BV; con Lichtman sobra un término de la semilla < 4αe^γ/249!. Con t₁ = 0,09 el coste es < 0,000251 (certificado por LUMINA). Con M conservador 0,00265 la meta residual es 0,002399. Retirarlas todas cuesta > 0,00450 > M |
 | **Contraejemplo** | — | No hay contraejemplo exacto para primos desplazados (§6) |
 
 ## 1. Encargo y entradas verificadas
