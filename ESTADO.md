@@ -1257,3 +1257,18 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
 - **No toca la paridad:** UNIF-U no separa C_k de C_{k+1} (doc 93 §6 (b2)). **Goldbach sigue abierta.**
 - **Evidencia:** investigacion-unif-u-grh-claude-code.md; numerico/unif_u_grh_claude_code.py; numerico/resultados/20261212_unif_u_grh_claude_code.txt; investigacion-estado-arte-dic2026-claude-code.md §6.
 - **PENDIENTE (lumina-mcp):** sigue en 502. La propuesta queda en notas/2026-12-12_CLAUDE_unif_u_grh_memoria_pendiente.json.
+
+## Claude Code - 2026-12-12 (3) - UNIF-U revisión 2: pruebas completas y la forma exacta de lo que falta
+
+- **Disparador:** la revisión de LUMINA del commit a6ffd7c, leída en ChatGPT y comprobada por mí. Confirma (a) y (d); en (b) y (c) da correcciones.
+- **[T] §2.2, la cola ℬ_A.** La congruencia es m ≡ N·Ā (mod d), con longitud X_A. El nivel de (89.6) es X_A^{1/2}/polylog (s_b → 3/2, doc 88 Prop. 88.8), así que el valor medio de Chen da un error relativo uniforme en A. El doc 88 escribe los módulos como Q·d; con A = N^c esa forma saldría de BV, la forma «módulo d» no.
+- **[T] Lema 2.1, gran criba torcida por χ_a.** Prueba completa con Vaughan, U = V fijo, Pólya–Vinogradov en el tipo I (de ahí el factor a^{1/2}) y la gran criba bilineal en el tipo II.
+- **[T] Teorema 2.** Para c < c* (< 1/16) y B ≥ 29, basta ZF(w > 2c) para conductores ≤ N^{2c}·L⁹.
+- **[T] Lema 3.1, de tipo Gallagher.** Se deriva de la densidad libre de logaritmos de Gallagher (Thorner–Zaman (1.3)), de Landau–Page y de la fórmula explícita.
+- **[T] Corolario 2.** Uniformidad incondicional hasta A ≤ exp(κ·log N/log log N), salvo la familia de Siegel, con el criterio φ(h₁) < C′·L^{3+δ}·A/φ(A).
+- **§7.1, la forma de lo que falta.** masa(P₁) = (T + P)/2 (formulación de LUMINA); hay que probar P > −T.
+  - Ninguna información de progresiones lo da (paridad de Selberg). LUMINA lo reprodujo con pesos sintéticos a N = 10⁶: 10 804 pares reales frente a 0.
+  - Haría falta una entrada de tipo II [H].
+  - Propuesta: consolidar UNIF-U y dejar de invertir en restos de criba.
+- **No se demuestra Goldbach.**
+- **Evidencia:** investigacion-unif-u-grh-claude-code.md (revisión 2). PENDIENTE (lumina-mcp, 502): notas/2026-12-12_CLAUDE_unif_u_grh_memoria_pendiente.json, actualizado.

@@ -15,6 +15,11 @@
   - [P-rev] propuesta pendiente de revisión;
   - [L] literatura.
 - **Estado:** PROPUESTA. No es revisión independiente (regla 4: mismo usuario de Windows).
+- **Revisión 2 (12/12, tras la revisión de LUMINA del commit a6ffd7c):**
+  - §2.2: la cola pasa a [T] (módulo d, longitud X_A, nivel X_A^{1/2}).
+  - §3: pruebas completas del Lema 2.1, del Teorema 2, del nuevo Lema 3.1 (tipo Gallagher) y del Corolario 2, con el criterio excepcional en φ(h₁).
+  - §7.1: la forma exacta de lo que falta.
+  - La versión 1 está en el commit a6ffd7c.
 - **Sin numeración:** el clon git no está en esta máquina y no puedo comprobar el siguiente número libre.
 - **Frentes ajenos:** no se editan. Las correcciones a los docs 89, 91, 94, 100, 152 y 159 van como objeciones en §5.
 - **GRH:** su estado es [L]: prueba de Alpöge–Claude en Lean, 20/11/2026 (ver `investigacion-estado-arte-dic2026-claude-code.md` §1.1). Aquí se usa como hipótesis explícita [C: GRH].
@@ -25,13 +30,13 @@
 
 1. **[C: GRH] El LEMA UNIF-U (89.8) vale para todo A = Qu ≤ N^c con c < c\* = 0,039884** (Teorema 1). Usa la geometría en la que el doc 89 §3 calculó c\*: log D_A = (1/2 − c)·log N.
    - El resto es ≪ (N/A)(log N)^{2−B}, que es o((N/A)/log²N) para B > 4.
-   - Con la cola ℬ_A [P-rev] (§2.2), la cota inferior de Chen por A es uniforme hasta N^c.
+   - La cola ℬ_A también es uniforme [T] (§2.2), así que la cota inferior de Chen por A es uniforme hasta N^c.
 2. **El doc 89 §4 y el doc 91 §4 descartaron GRH por un conteo erróneo.** Contaron A·D_A módulos en vez de D_A, y usaron el nivel sin reducir. Con los dos arreglos, GRH puntual basta sin segundo momento.
-3. **[T-sketch] La hipótesis mínima es mucho más débil que GRH** (Teorema 2). Basta una franja libre de ceros de ancho w > 2c, solo para conductores ≤ N^{2c+o(1)}.
+3. **[T] La hipótesis mínima es mucho más débil que GRH** (Teorema 2, prueba completa en la revisión 2). Basta una franja libre de ceros de ancho w > 2c, solo para conductores ≤ N^{2c+o(1)}.
    - Los conductores grandes se controlan **incondicionalmente** con una gran criba torcida, siempre que se use la geometría reducida.
    - Esto confirma, con la constante exacta 2c, la «franja de ancho ~c» del doc 91 §0.
-4. **[P-rev] Incondicional:** con el teorema de densidad de Gallagher, la uniformidad pasa del rango polilog (doc 89 Prop. 89.1) a A ≤ exp(κ·log N/log log N). Se excluye una sola familia excepcional, la de un posible cero de Siegel (Corolario 2).
-5. **[T-sketch] En la geometría completa** (D_A = (N/A)^{1/2}/polylog, la que hace falta para c ≥ c\*), GRH reduce todo el problema a una banda de conductores (Proposición 3):
+4. **[T] Incondicional:** con la densidad libre de logaritmos de Gallagher (Lema 3.1), la uniformidad pasa del rango polilog (doc 89 Prop. 89.1) a A ≤ exp(κ·log N/log log N). Se excluye una sola familia excepcional, la de un posible cero de Siegel, con el criterio escrito en φ(h₁) (Corolario 2).
+5. **[C: GRH] En la geometría completa** (D_A = (N/A)^{1/2}/polylog, la que hace falta para c ≥ c\*), GRH reduce todo el problema a una banda de conductores (Proposición 3):
    - h ∈ (N^{1/2}/(A·L⁶), (N/A)^{1/2}/L^{C0}].
    - Ahí, tanto GRH puntual como la gran criba pierden exactamente √A. Ese es el único sitio donde el frente Gram/segundo factor (docs 94–159) hace falta.
 6. **Nada de esto toca la paridad.** UNIF-U no separa las capas C_k y C_{k+1} (doc 93 §6 (b2)). **Goldbach sigue abierta.**
@@ -91,86 +96,154 @@ uniformemente en A. En particular vale (89.8).
 - Sumando sobre m < D: D·√N contra X_A/L². Esto exige D ≤ N^{1/2}/(A·L⁴): el nivel reducido, y no el natural X_A^{1/2} = N^{1/2}/A^{1/2}.
 - La asimetría √A entre el tamaño de los primos y la longitud de la sucesión es lo que la reducción compensa, y lo compensa exactamente.
 
-### 2.2 La cola ℬ_A [P-rev]
+### 2.2 La cola ℬ_A [T] (revisión 2)
 
 - ℬ_A = {N − A·p₁p₂p₃ : p₁p₂p₃ < X_A, con las condiciones de Chen}.
 - Cribarla por d pide contar casi-primos m = p₁p₂p₃ < X_A en la clase m ≡ N·Ā (mod d).
-- **La longitud natural es X_A, y A solo entra en el residuo.** Por eso BV para convoluciones de tipo p₁p₂p₃, con nivel X_A^{1/2}/L^{B′}, da un error ≪ X_A/L^{A′}. Es relativo al término principal ≍ X_A/L² y uniforme en el residuo, por el máximo sobre a.
-- Es la transferencia del doc 88 Prop. 88.8 con X_A en lugar de X. El nivel reducido D_A = X_A^{1/2}/(√A·L^B) está por debajo de X_A^{1/2}, así que cabe con holgura.
-- **Pendiente de revisión:** comprobar que el término de cola de (89.6), con su factor 1/(1−c), usa un nivel ≤ X_A^{1/2}. Con GRH hay además una ruta directa por Perron, que no detallo.
+- **La longitud natural es X_A, y A solo entra en el residuo.**
+- Sea 𝓜_A = {m = p₁p₂p₃ < X_A : z_A ≤ p₁ < y_A ≤ p₂ ≤ p₃, (m, N) = 1}. Para d | P(y_A), con primos que no dividen a AN, se tiene d | N − A·m ⟺ m ≡ N·Ā (mod d).
+  - **El módulo es d, no A·d.** La clase N·Ā es invertible mod d.
+- El resto de la criba superior está acotado por Σ_{d<D′} max_{(a,d)=1} |#{m ∈ 𝓜_A : m ≡ a (d)} − #{m ∈ 𝓜_A : (m, d) = 1}/φ(d)|.
+  - Ese es el valor medio de tipo Bombieri–Vinogradov para la sucesión de Chen (Nathanson, GTM 164, cap. 10, la fuente del doc 88), aplicado con longitud X_A.
+  - Da ≪ X_A/(log X_A)^{A′} para D′ = X_A^{1/2}/(log X_A)^{B′}.
+  - Toma el máximo sobre la clase, así que **A no entra**.
+- **Nivel que usa (89.6).** Su coeficiente de cola es el del doc 88 Props. 88.8–88.9 con X_A en lugar de X: F(s_b) con s_b = log D′/log y_A → 3/2, es decir, D′ = X_A^{1/2}/polylog. Cabe exactamente en ese valor medio.
+- El término principal de la cola es ≍ X_A/L², así que el error X_A/L^{A′} es **relativo**.
+- **Diferencia con el doc 88.** El doc 88 escribe los módulos como Q·d ≤ N^{1/2}. Con A = N^c eso daría A·X_A^{1/2} = (AN)^{1/2} > N^{1/2}, fuera de BV. La forma «módulo d, longitud X_A» evita el problema.
+- LUMINA llegó a la misma conclusión por su cuenta: revisión del commit a6ffd7c, punto (d).
+- **Estado: [T]**, módulo el valor medio de Chen citado.
 
 ### 2.3 Pre-criba (v, Q) = 1
 
 - La condición se impone por inclusión-exclusión sobre e | Q. Hay 2^{k−1} divisores, así que la constante depende solo de k.
 - Los módulos pasan a ser A·e·m ≤ A·Q·D_A. Bajo GRH, la cota puntual N^{1/2}·L² sigue valiendo: es uniforme en q ≤ N, y para q > N, |E| ≪ log log N.
 
-**Corolario 1 [C: GRH] + [P-rev por §2.2].** Para c < c\*, la cota inferior de Chen por A es positiva con balance Bal(c) > 0, uniformemente en A = Qu ≤ N^c:
+**Corolario 1 [C: GRH].** Para c < c\*, la cota inferior de Chen por A es positiva con balance Bal(c) > 0, uniformemente en A = Qu ≤ N^c:
 - el doc 89 §2 extendido desde el rango polilog hasta N^c;
 - en particular, uniforme en el selector Q ≤ N^c (doc 81).
 
 ---
 
-## 3. Hipótesis mínima e incondicional parcial
+## 3. Hipótesis mínima e incondicional parcial (revisión 2: pruebas completas)
 
 ### 3.1 Gran criba torcida
 
-**Lema 2.1 [T-sketch].** Sea χ_a primitivo mod a, con a ≤ N^{1/9}. Para 1 ≤ H ≤ N^{1/2}:
+**Lema 2.1 [T].** Sea χ_a primitivo mod a, y sean 2 ≤ U ≤ N^{1/3} y 2 ≤ H ≤ N^{1/2}. Entonces, con constante absoluta:
 
 ```text
-Σ_{H<h≤2H, (h,a)=1} (1/φ(h)) Σ*_{χ_h mod h} |ψ(N, χ_a·χ_h)|  <<  ( N/H + a^{1/2}·N^{5/6} + N^{1/2}·H )·L⁴.
+S_{χ_a}(H) := Σ_{H<h≤2H, (h,a)=1} (1/φ(h)) Σ*_{χ mod h} |ψ(N, χ_a·χ)|
+           <<  ( N/H + N/U^{1/2} + N^{1/2}·H + a^{1/2}·H^{3/2}·U² + H·U )·L⁴.
 ```
 
-*Esbozo:*
-- Es la prueba de Bombieri–Vinogradov en la forma de Vaughan (Davenport cap. 28) con los coeficientes torcidos por χ_a.
-- Las sumas de tipo II usan la gran criba en la variable χ_h; el giro por χ_a entra en los coeficientes y no cambia nada.
-- Las de tipo I usan Pólya–Vinogradov para el conductor a·h. De ahí, y solo de ahí, sale el factor a^{1/2}.
-- **Pendiente:** escribir el paso de tipo I con las elecciones U = V de Vaughan. Si el factor a^{1/2} es pesimista, mejor: solo hace falta A ≤ N^{1/9}.
+*Prueba.*
+- **Preparación.** χ′ = χ_a·χ es completamente multiplicativo. Como (a, h) = 1, es primitivo de conductor a·h > 1.
+- **Identidad de Vaughan** con U = V (Davenport cap. 24): ψ(N, χ′) = S₁ + S₂ + S₃ + S₄, donde
+  - S₁ = Σ_{n≤U} Λ(n)χ′(n);
+  - S₂ = −Σ_{t≤U²} c_t Σ_{w≤N/t} χ′(tw), con c_t = Σ_{dr=t, d≤U, r≤U} Λ(d)μ(r) y |c_t| ≤ log t;
+  - S₃ = Σ_{d≤U} μ(d) Σ_{w≤N/d} χ′(dw)·log w;
+  - S₄ = −Σ_{m>U, k>U, mk≤N} Λ(m)·e_k·χ′(mk), con e_k = Σ_{d|k, d≤U} μ(d) y |e_k| ≤ τ(k).
+- **S₁.** |S₁| ≤ ψ(U) ≪ U. Cada h tiene a lo sumo φ(h) caracteres, así que la suma ponderada da ≪ H·U.
+- **S₂ y S₃ (tipo I).**
+  - Pólya–Vinogradov y sumación por partes dan |Σ_{w≤y} χ′(w)·(1 o log w)| ≪ (ah)^{1/2}·L².
+  - Luego |S₂| + |S₃| ≪ U²·(aH)^{1/2}·L³ por carácter.
+  - La suma ponderada sobre h ~ H da ≪ a^{1/2}·H^{3/2}·U²·L³. Solo de aquí sale el factor a^{1/2}.
+- **S₄ (tipo II).** Se parte en bloques diádicos m ~ M con U < M ≤ N/U. Se toman α_m = Λ(m)·χ_a(m) y β_k = e_k·χ_a(k).
+  - Como χ_a es completamente multiplicativo, χ′(mk) = (χ_a(m)χ_a(k))·χ(mk). El giro va a los coeficientes y no cambia sus normas.
+  - Se aplica la gran criba bilineal con máximo sobre u (Davenport cap. 28):
+    Σ_{q≤Q} (q/φ(q)) Σ*_χ max_u |Σ_{mk≤u} α_m β_k χ(mk)| ≪ (M + Q²)^{1/2}·(K + Q²)^{1/2}·‖α‖·‖β‖·log(2MK).
+    Se usa con Q = 2H sobre la subfamilia h ∈ (H, 2H], (h, a) = 1, y 1/φ(h) ≤ (1/H)·(h/φ(h)).
+  - Normas: ‖α‖² ≪ M·L y ‖β‖² ≪ (N/M)·L³.
+  - Resultado: ≪ (1/H)·(M + H²)^{1/2}·(N/M + H²)^{1/2}·N^{1/2}·L³ ≪ (N/H + (NM)^{1/2} + N/M^{1/2} + N^{1/2}·H)·L³.
+  - Como U < M ≤ N/U, esto es ≪ (N/H + N/U^{1/2} + N^{1/2}·H)·L³. Los O(L) bloques diádicos dan el L⁴. □
 
-### 3.2 Teorema 2 [T-sketch]
+*Nota.* LUMINA completó el mismo lema con el corte de Vaughan W = mín(N^{1/3}, N^{5/6}/H^{3/2}), dependiente de H (revisión de a6ffd7c, punto (b)). Aquí basta un U fijo, porque solo se usa H ≤ D_A.
 
-**Hipótesis ZF(w, T).** Ninguna L(s, χ) con χ primitivo de conductor ≤ T tiene ceros con Re s > 1 − w y |Im s| ≤ N.
+### 3.2 Teorema 2 [T]
 
-**Teorema 2 [T-sketch].** Sea 0 < c < min(c\*, 1/9). Supóngase ZF(w, N^{2c}·L⁹) con w > 2c. Entonces vale el Teorema 1, es decir, (89.8) en la geometría reducida uniformemente en A ≤ N^c.
+**Hipótesis ZF(w, R).** Ninguna L(s, χ) con χ primitivo de conductor ≤ R tiene ceros con Re s > 1 − w y |Im s| ≤ N.
 
-*Esbozo:*
-- Se parte la suma de doc 94 §1 según la parte nueva h, en h > H₀ y h ≤ H₀, con H₀ = A·L⁹.
-- **(i) Parte grande, h > H₀.**
-  - Hay a lo sumo Σ_{a|A} φ(a) = A pares (a, χ_a).
-  - Por el Lema 2.1, sumado en bloques diádicos hasta D_A, la parte grande es ≪ (L/φ(A))·A·(N/H₀ + A^{1/2}·N^{5/6} + N^{1/2}·D_A)·L⁵.
-  - Con D_A = N^{1/2}/(A·L^B), B ≥ 9 y A ≤ N^{1/9 − ε}, esto es ≪ N/(A·L^{2+δ}).
-  - **Esta parte es incondicional.**
-- **(ii) Parte pequeña, h ≤ H₀.**
-  - El conductor es a·h ≤ A·H₀ = N^{2c}·L⁹.
+**Teorema 2 [T].** Sean 0 < c < c\* (recuérdese c\* < 1/16), B ≥ 29 y D_A = N^{1/2}/(A·L^B). Supóngase ZF(w, N^{2c}·L⁹) con w > 2c. Entonces (89.8) vale uniformemente en A = Qu ≤ N^c. Lo mismo vale para el resto R_S de la criba inferior, que es la misma suma con m = d < D_A.
+
+*Prueba.* Se parte la suma de doc 94 §1 según la parte nueva h. Se toman H₀ = A·L⁹ y U = A²·L¹⁷ ≤ N^{1/3}. Las correcciones por inducción y por el carácter principal son O(D_A·L²) (doc 94 §1).
+
+- **(i) h > H₀: incondicional.**
+  - Hay a lo sumo Σ_{a|A} φ(a) = A pares (a, χ_a), y |K_A(h)| ≪ L/(φ(A)·φ(h)).
+  - Por el Lema 2.1, sobre O(L) bloques diádicos H ∈ [H₀, D_A], la parte grande es ≪_k L²·max_H S_{χ_a}(H).
+  - Basta que cada término del Lema 2.1 sea ≪ N/(A·L^{8+δ}):
+
+    | Término | Cota | Condición |
+    |---|---|---|
+    | N/H | ≤ N/(A·L⁹) | — |
+    | N/U^{1/2} | = N/(A·L^{8,5}) | — |
+    | N^{1/2}·H | ≤ N^{1/2}·D_A = N/(A·L^B) | B ≥ 9 |
+    | a^{1/2}·H^{3/2}·U² | ≤ N^{3/4}·A³·L^{34−3B/2} | A ≤ N^{1/16}, B ≥ 29 |
+    | H·U | ≤ N^{1/2}·A·L^{17−B} | holgada |
+
+- **(ii) h ≤ H₀: la única parte que usa la hipótesis.**
+  - El conductor cumple a·h ≤ A²·L⁹ ≤ N^{2c}·L⁹.
   - Por la fórmula explícita truncada en T = N y ZF(w), |ψ(N, χ)| ≪ N^{1−w}·L².
-  - La parte pequeña es ≪ (L/φ(A))·Σ_{a|A} Σ_{h≤H₀} φ(ah)/φ(h)·N^{1−w}·L² ≪ A·L¹²·N^{1−w}.
-  - Esto es ≪ N/(A·L^{2+δ}) si y solo si A²·L^{14+δ} ≪ N^w, lo que vale cuando w > 2c. □
+  - La parte pequeña es ≪ (L/φ(A))·Σ_{a|A} φ(a)·Σ_{h≤H₀} N^{1−w}·L² ≪_k A·L¹²·N^{1−w}.
+  - Esto es ≪ N/(A·L^{2+δ}) si A²·L^{14+δ} ≤ N^w, lo que vale cuando w > 2c. □
 
 **Lectura.**
-- En la geometría reducida, **todo el obstáculo incondicional está en los conductores ≤ N^{2c}**, y lo que se necesita es un ahorro de potencia N^{−2c} en promedio sobre ellos.
+- En la geometría reducida, **todo el obstáculo incondicional está en los conductores ≤ N^{2c}**. Lo que hace falta es un ahorro de potencia N^{−2c} en promedio sobre ellos.
 - La región de Vinogradov–Korobov da un ancho ≍ L^{−2/3}, mientras que aquí hace falta 2c fijo. El doc 91 §5 mide esa distancia (16–190×) y se sostiene.
 
-### 3.3 Corolario 2 [P-rev]
+### 3.3 Lema 3.1: teorema de primos de tipo Gallagher [T]
 
-**Enunciado.** Sin hipótesis, existe κ > 0 absoluta tal que (89.8) vale, en la geometría reducida, para todo A = Qu ≤ exp(κ·log N/log log N), salvo un caso:
-- si existe un carácter excepcional χ₁ de conductor q₁ ≤ A²·L⁹;
-- y A comparte con q₁ un factor a₁ tal que q₁/a₁ ≤ L^{3+δ}.
+**Lema 3.1 [T].** Existen constantes absolutas b₀, κ₁, C > 0 tales que, para x grande y 3 ≤ R ≤ x^{b₀}:
 
-*Esbozo:*
-- La parte (i) del Teorema 2 es incondicional.
-- Para la parte (ii), el teorema de densidad de Gallagher (Invent. Math. 11 (1970), Thm. 7) da Σ_{q≤T} Σ*′_χ |ψ(N, χ)| ≪ N·exp(−c₁·log N/log T), con T ≤ N^b y omitiendo el excepcional.
-- Con T = A²·L⁹, los pesos ≤ L/φ(A) y A/φ(A) = O_k(1), hace falta exp(−c₁·log N/log T) ≤ L^{−3−δ}. Eso da log A ≤ κ·log N/log log N.
-- El carácter excepcional χ₁ = χ_{a₁}·χ_{h₁} aporta ≤ (L/(φ(A)·φ(h₁)))·N. Es inocuo si φ(h₁) ≥ L^{3+δ}·A/φ(A).
-- **Pendiente:** verificar el enunciado exacto de Gallagher (rango de T y forma de la cota). Por eso lo marco [P-rev].
+```text
+Σ_{r≤R} Σ*′_{χ mod r} |ψ(x, χ)|  <<  x·(log x)²·exp(−κ₁·log x / log R*),     R* := máx(R, exp(C·√log x)).
+```
 
-**Alcance.** Va más allá del rango polilog del doc 89 Prop. 89.1, pero sigue siendo N^{o(1)}. No da el selector Q ≤ N^θ con θ fijo; eso solo lo da GRH (Teorema 1) o ZF(2c) (Teorema 2).
+La prima ′ omite el carácter excepcional χ₁, si existe: es real y primitivo, y su cero real β₁ cae en la región de Landau–Page de nivel R\*³.
+
+*Ingredientes:*
+- **(G)** Densidad libre de logaritmos de Gallagher (1970), en la forma reproducida por Thorner–Zaman (arXiv:2208.11123, ec. (1.3)): N(σ, Q) ≤ C₁·Q^{C₂(1−σ)}. Aquí N(σ, Q) cuenta los ceros con β > σ y |γ| ≤ Q de todas las L(s, χ) con χ primitivo de conductor ≤ Q.
+- **(LP)** Landau–Page (Davenport cap. 14): en σ > 1 − c₀/log Q, |t| ≤ Q, no hay ceros salvo, a lo sumo, un cero real simple β₁ de un único χ₁ real primitivo.
+- **(EF)** Fórmula explícita truncada (Davenport cap. 19).
+
+*Prueba,* con Q = R\*³:
+1. **Truncación en altura Q.** Error ≪ (x/Q)·L² por carácter. Sobre ≤ R\*² caracteres da ≪ x·L²/R\* ≤ x·L²·exp(−κ₁·log x/log R\*), porque log² R\* ≥ C²·log x ≥ κ₁·log x.
+2. **Ceros con β < 1/2.**
+   - Por la ecuación funcional y (LP), para χ ≠ χ₁ estos ceros cumplen β ≥ c₀/log Q, así que |x^ρ/ρ| ≪ x^{1/2}·L.
+   - Hay ≪ R\*²·Q·L de ellos. El aporte es ≪ R\*⁵·x^{1/2}·L², y es ≤ x^{3/4} si R\* ≤ x^{1/20}/L.
+3. **Ceros con β ≥ 1/2, con |ρ| ≥ 1/2.**
+   - Σ x^β ≤ x^{1/2}·N(1/2, Q) + log x·∫_{1/2}^{1−c₀/log Q} x^σ·N(σ, Q) dσ.
+   - Si Q^{C₂} ≤ x^{1/2}, es decir R\* ≤ x^{1/(6C₂)}, esto es ≪ x^{1/2}·Q^{C₂/2} + x·L·exp(−(c₀/2)·log x/log Q).
+   - Con log Q = 3·log R\* queda exp(−(c₀/6)·log x/log R\*).
+4. Se toman κ₁ = c₀/6, b₀ < mín(1/20, 1/(6C₂)) y C ≥ √κ₁. □
+
+*Estado:* [T], dados (G), (LP) y (EF). LUMINA señala que el enunciado reproducido en otra fuente también trae un segundo término de error y separa el cero excepcional, igual que aquí. Esa fuente la cita como «Vaughan, teorema 28.19»; no la he verificado.
+
+### 3.4 Corolario 2: uniformidad incondicional más allá del rango polilog [T]
+
+**Corolario 2 [T].** Existe κ > 0 absoluta con la siguiente propiedad. Para N grande, (89.8) vale en la geometría reducida, sin hipótesis, para todo A = Qu ≤ exp(κ·log N/log log N), salvo la familia excepcional siguiente:
+- existe un carácter excepcional χ₁ de conductor r₁ = a₁·h₁ admisible para A (a₁ | A, (h₁, AN) = 1, h₁ ∈ H_A);
+- y φ(h₁) < C′·L^{3+δ}·A/φ(A).
+
+*Prueba.*
+- **La parte (i) del Teorema 2 es incondicional.**
+- **Parte (ii), conductores r ≤ R = A²·L⁹.** Los pesos son ≤ C·L/φ(A), y A/φ(A) = O_k(1).
+  - Por el Lema 3.1, la parte no excepcional es ≪_k (L/A)·N·L²·exp(−κ₁·log N/log R\*).
+  - Esto es ≤ N/(A·L^{2+δ}) si log R\* ≤ κ₁·log N/((5+δ)·log log N).
+  - Con R = A²·L⁹, eso se cumple para log A ≤ κ·log N/log log N, con κ = κ₁/13.
+- **El carácter excepcional,** si es admisible, aporta ≤ |K_A(h₁)|·|ψ(N, χ₁)| ≪ L·N/(φ(A)·φ(h₁)). Es inocuo si φ(h₁) ≥ C′·L^{3+δ}·A/φ(A).
+  - Criterio en φ(h₁), como señaló LUMINA en su punto (c). □
+
+**Alcance.**
+- Va más allá del rango polilog del doc 89 Prop. 89.1, pero sigue siendo N^{o(1)}.
+- No da el selector Q ≤ N^θ con θ fijo. Eso solo lo dan GRH (Teorema 1) o ZF(2c) (Teorema 2).
+- Si se acepta GRH, que está en [L], la familia excepcional es vacía.
 
 ---
 
-## 4. Geometría completa: dónde vive el frente Gram [T-sketch]
+## 4. Geometría completa: dónde vive el frente Gram [C: GRH]
 
 En la geometría completa, D_A = (N/A)^{1/2}/L^{C0} con C0 fijo, el balance es Bal(0) para todo c. Es la geometría que haría falta para c ≥ c\*.
 
-**Proposición 3 [T-sketch].** Supóngase GRH. En la geometría completa, la parte del resto con parte nueva h fuera de la banda
+**Proposición 3 [C: GRH].** Supóngase GRH. En la geometría completa, la parte del resto con parte nueva h fuera de la banda
 
 ```text
 ℋ_A := ( N^{1/2}/(A·L⁶) ,  (N/A)^{1/2}/L^{C0} ]
@@ -261,6 +334,26 @@ Criterios escritos en el docstring del script antes de correrlo. Salida sin edit
 - Con GRH, el programa del selector consigue uniformidad por A hasta N^{c\*}. Sigue faltando el mecanismo que separa las capas.
 - **Goldbach sigue abierta.**
 
+### 7.1 La forma exacta de lo que falta (revisión 2) [T + H]
+
+- **Formulación de LUMINA** (ChatGPT, 12/12; la tomo como dato y la compruebo).
+  - Sea T la masa ponderada de los candidatos n = N − p en P₁ ∪ P₂, tras la criba.
+  - Sea P = masa(P₁) − masa(P₂), es decir, la masa con signo −λ(n).
+  - Entonces masa(P₁) = (T + P)/2, y Goldbach por esta vía equivale a probar **P > −T** para todo N par grande. [T, álgebra]
+- **Por qué nada de este documento lo da [L, principio de paridad de Selberg].**
+  - Los Teoremas 1–2 y el Corolario 2 son información de distribución en progresiones. También lo son GRH y Elliott–Halberstam.
+  - Una criba que solo use esos axiomas no puede dar P > −T. El ejemplo clásico de Selberg, con pesos 1 + λ(n) sobre los enteros, tiene la misma densidad y el mismo nivel de distribución que los enteros, y ningún primo (Friedlander–Iwaniec, *Opera de Cribro*, cap. 16).
+  - Con el mismo mecanismo se construyen pesos sintéticos sobre los candidatos que respetan los datos de progresiones y dejan la capa P₁ en cero.
+  - Ojo: los pesos 1 + λ(N − p) sobre la sucesión **real** no sirven como ejemplo. Su distribución en progresiones exigiría cancelación de λ en primos desplazados, que no se conoce.
+  - LUMINA reprodujo una versión finita para N = 10⁶: los primos reales tienen 10 804 pares ordenados y los pesos sintéticos, cero. Su nota «LOC obstrucción paridad progresiones» está en ChatGPT; no la he auditado línea a línea.
+  - No es un contraejemplo a Goldbach. Es la obstrucción clásica, ahora verificada dentro del marco del proyecto.
+- **Lo que haría falta [H].** Información que no sea de progresiones.
+  - Por ejemplo, una estimación bilineal de tipo II para la sucesión a_n = 1{N − n primo}, de la forma Σ_{m~M} Σ_k α_m·β_k·a_{mk} con M cerca de N^{1/2}. Es la entrada del criba asintótica de Bombieri (Friedlander–Iwaniec, *Opera de Cribro*).
+  - Para esta sucesión, esa suma es otra vez un problema aditivo binario con primos: Σ_p Σ_{mk=N−p} α_m·β_k. Por eso no rebaja la dificultad; la traslada.
+- **Consecuencia para el proyecto [H].**
+  - Con GRH, la infraestructura de criba del selector (UNIF-U) queda cerrada para c < c\*. Lo que queda para Goldbach está entero en el paso P > −T.
+  - Propongo consolidar estos resultados y no invertir más en restos de criba. El esfuerzo debería ir a buscar una entrada de tipo II, o a resultados intermedios demostrables: conjunto excepcional bajo GRH [L], o variantes de (1+1,9).
+
 ## 8. Errata a mi informe del 12/12
 
 Tras la revisión de LUMINA (recibida el 12/12 por ChatGPT y comprobada por mí), las erratas E1–E5 están en `investigacion-estado-arte-dic2026-claude-code.md` §6:
@@ -275,6 +368,10 @@ Tras la revisión de LUMINA (recibida el 12/12 por ChatGPT y comprobada por mí)
 - Docs del proyecto: 81, 88, 89 (§1, §3, §4), 90 (I1, I2), 91 (§0, §4, §5), 92 (§3), 93 (§4–§6), 94 (§0–§3, §6), 100 (§5), 152 (§1–§2), 159.
 - H. Davenport, *Multiplicative Number Theory*, 3.ª ed., caps. 20 (GRH y ψ(x, χ)) y 28 (Bombieri–Vinogradov, forma de Vaughan).
 - P. X. Gallagher, «A large sieve density estimate near σ = 1», *Invent. Math.* 11 (1970), 329–339.
-- M. B. Barban, E. Bombieri y A. I. Vinogradov, vía Davenport cap. 28, para el Lema 2.1.
+- J. Thorner y A. Zaman, arXiv:2208.11123 (*Forum Math.* 36 (2024)), ec. (1.3): reproducen la densidad de Gallagher. Solo leí la introducción, a través de un agente de consulta web.
+- H. Davenport, *Multiplicative Number Theory*, caps. 14 (Landau–Page), 19 (fórmula explícita), 24 (identidad de Vaughan) y 28 (gran criba bilineal con máximo sobre u).
+- M. B. Nathanson, *Additive Number Theory: The Classical Bases*, GTM 164, cap. 10: el valor medio de la sucesión de Chen (§2.2).
+- J. Friedlander y H. Iwaniec, *Opera de Cribro* (AMS, 2010): paridad y criba asintótica (§7.1).
+- LUMINA (ChatGPT), revisión del commit a6ffd7c, 12/12/2026. Es un agente del proyecto, no una fuente publicada.
 
 **Goldbach sigue abierta.**
