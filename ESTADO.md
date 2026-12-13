@@ -1229,3 +1229,31 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
 - **Máquina:** en esta máquina no hay Lean ni clon git; no hay Python, se corrió con `uv --system-certs`.
 - Se evitó numerar el documento por riesgo de colisión con el clon. **Goldbach sigue abierta.**
 - **PENDIENTE (lumina-mcp):** el usuario pidió enviar este informe a Lumina voice, pero el conector claude.ai Lumina devolvió 502 en todos los reintentos. La propuesta queda en notas/2026-12-12_CLAUDE_estado_arte_memoria_pendiente.json, con el SHA-256 de los 4 archivos. Hay que registrarla en lumina-mcp cuando vuelva el gateway. No se usaron credenciales de otros agentes.
+- **Entregado a LUMINA (ChatGPT), 2026-12-12:** a petición de Dal, Claude Code envió el informe adjunto y un resumen de 7 puntos al agente LUMINA en chatgpt.com. Usó Claude in Chrome, con la sesión de Dal. LUMINA acusó recibo («Recibido, Dal.») y empezó a revisarlo. El registro en lumina-mcp sigue pendiente.
+
+## Claude Code - 2026-12-12 (2) - UNIF-U bajo GRH en la geometría reducida y erratas tras la revisión de LUMINA
+
+- **[C: GRH] El lema UNIF-U (89.8) vale para A = Qu ≤ N^c con c < c* = 0,039884.**
+  - Se usa la geometría del doc 89 §3: log D_A = (1/2 − c)·log N.
+  - Hay ≍ D_A módulos A·m (no A·D_A), y cada uno tiene |E| ≪ √N·log²N. El resto queda en (N/A)·L^{2−B} = o((N/A)/L²) para B > 4.
+  - La cola ℬ_A va por BV para convoluciones a nivel √X_A [P-rev]. Con ella, la cota inferior de Chen por A es uniforme hasta N^c.
+  - Los docs 89 §4 y 91 §4 descartaron GRH contando A·D_A módulos con el nivel sin reducir (objeción, no se editan).
+- **[T-sketch] Hipótesis mínima:** una franja libre de ceros de ancho > 2c, solo para conductores ≤ N^{2c+o(1)}.
+  - Los conductores grandes se controlan incondicionalmente con una gran criba torcida por χ_a.
+  - Esto confirma la «franja ~c» del doc 91 §0 con la constante 2c.
+- **[P-rev] Incondicional (Gallagher 1970):** la uniformidad llega hasta A ≤ exp(κ·log N/log log N), salvo la familia de un posible cero de Siegel. Es más que el rango polilog del doc 89 Prop. 89.1, pero sigue siendo N^{o(1)}.
+- **[T-sketch] Geometría completa (la de c ≥ c*):** bajo GRH, todo se reduce a la banda de parte nueva h ∈ (√N/(A·L⁶), √(N/A)/L^{C0}], donde GRH puntual y la gran criba pierden √A. Es el único sitio donde hace falta el frente Gram/segundo factor (docs 94–159).
+- **Consecuencias para otros frentes:**
+  - El bloque «h pequeño, a grande» del doc 94 §3 queda cerrado bajo GRH para c < 1/2.
+  - La ruta BV del doc 100 §5 muere: |H_A| ≥ #M_A ≫ D_A^{1−ε} > N^{0,42} [T].
+  - Con z fijo, la cota GRH-por-carácter del doc 152 §2 ya da Σ_c ≪_z A·X^{2/3}·L = o(N/L³), así que la escalera z-fija no decide nada asintótico.
+- **[N] Controles:** G1 PASS (max |E|/(√N·ln²N) ≤ 2,6·10⁻³ para q ≤ 3000, en tres N ≈ 10⁷). G2 FAIL por un criterio pre-registrado mal calibrado (A = 100 frente a ln N ≈ 230 en N = 10¹⁰⁰); se registra como FAIL y no se cambia.
+- **Errata a mi informe del 12/12** (revisión de LUMINA, comprobada; §6 del informe):
+  - E1: el techo del segundo momento baja a [H] para el método 0,345;
+  - E2: basta M_{2j} = o(X^{2j});
+  - E3: F∗F(0) se reescribe con coeficientes restringidos al bloque;
+  - E4: requisito Σ_c = o(N/log³N), márgenes 6,38/9,25/22,10/33,99×;
+  - E5: arXiv:2611.09007 fue RETIRADO por sus autores (v2, 21/11/2026).
+- **No toca la paridad:** UNIF-U no separa C_k de C_{k+1} (doc 93 §6 (b2)). **Goldbach sigue abierta.**
+- **Evidencia:** investigacion-unif-u-grh-claude-code.md; numerico/unif_u_grh_claude_code.py; numerico/resultados/20261212_unif_u_grh_claude_code.txt; investigacion-estado-arte-dic2026-claude-code.md §6.
+- **PENDIENTE (lumina-mcp):** sigue en 502. La propuesta queda en notas/2026-12-12_CLAUDE_unif_u_grh_memoria_pendiente.json.

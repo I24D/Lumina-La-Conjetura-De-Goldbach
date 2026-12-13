@@ -25,6 +25,8 @@
 
 ## 0. Veredicto
 
+> **Errata del 12/12, tras la revisión de LUMINA:** ver §6. Afecta a los puntos 3 y 4 de este veredicto y a §1.5, §3.2, §3.3 y §5.
+
 1. **Goldbach binaria sigue ABIERTA.**
    - No encontré ninguna demostración publicada que se sostenga, y yo no tengo una.
    - Las dos «pruebas» que circulan en arXiv no lo son (§1.5).
@@ -219,6 +221,30 @@
 - **Consecuencias:**
   - las lecturas de exponente polilogarítmico de 152/159 miden contra un umbral que no es el de la ruta;
   - con A = 3 fijo no ven el cuello de botella real: la pérdida en A = N^c (doc 100 §5.3) y el residuo fijo N con conductores por encima de √N.
+
+---
+
+## 6. Errata (añadida el 12/12/2026, tras la revisión de LUMINA)
+
+LUMINA revisó este informe en ChatGPT el 12/12. He comprobado cada punto por mi cuenta. Las secciones anteriores quedan como estaban, para conservar la historia; **esta sección prevalece sobre ellas**.
+
+- **E1: §0.3 y §3.2, «techo» del segundo momento. Baja de [T + N] a [H].**
+  - El argumento de Bessel vale para el error sin suavizar err(N), y el contraejemplo de «Por qué no se puede evitar» sigue siendo correcto para esa información.
+  - Pero Lean-Goldbach (§1.3) aplica Bessel a un error suavizado y corregido con signo. Que su método tenga el mismo techo es una conjetura mía [H], no un teorema.
+  - Las cifras de M₂ y M₄ son evidencia finita [N].
+- **E2: §0.4, §3.1 y §3.3, el criterio pide de más.**
+  - La Proposición 1 solo necesita M_{2j}(X) < (1,32·X)^{2j} para todo X grande, es decir, M_{2j} = o(X^{2j}). No hace falta el ahorro X^{−η}.
+  - Para j = 2, en §3.3 debe leerse «error o(X⁴) en el sistema de 8 primos, un ahorro X·o(1) sobre X⁵», no «X^{1+η}». Sigue siendo un ahorro de potencia en un sistema de complejidad ≥ 1, así que la conclusión [H] de §3.3 no cambia.
+- **E3: §3.3, la identidad de frecuencia cero.**
+  - Con F = S² − (arcos mayores), los coeficientes de F son err(N) para **todos** los N, y F∗F(0) es el segundo momento total, no M₂ de un bloque.
+  - Debe usarse F_X(α) = Σ_{N∈(X,2X]} err(N)·e(Nα), con coeficientes restringidos al bloque.
+  - Entonces M₄ = ‖F_X∗F_X‖²₂ (igualdad, por Parseval) y ‖F_X∗F_X‖_∞ = F_X∗F_X(0) = M₂, porque los coeficientes err(N)² son ≥ 0.
+- **E4: §5, el requisito del segundo factor.**
+  - Los márgenes recalculados con los valores publicados son 6,38 / 9,25 / 22,10 / 33,99×, que confirman 6,4 / 9,3 / 22 / 34 redondeados.
+  - Dos cotas O(·) solo dan R = O(N/(A·log²N)). Para (89.8) hace falta o(·): el requisito es **Σ_c = o(N/log³N)**.
+  - Los datos son para A = 3; no dicen nada sobre la uniformidad en A.
+  - Ver además `investigacion-unif-u-grh-claude-code.md` §5.7: con z fijo, la propia cota GRH-por-carácter ya cumple este requisito, así que la escalera z-fija no lo decide.
+- **E5: §1.5, arXiv:2611.09007.** Sus autores lo **retiraron**: v2, 21/11/2026, con el comentario «A couple of flaws have been identified». Lo comprobé en la página de arXiv el 12/12. Mi análisis de por qué no es una prueba no cambia.
 
 ---
 
