@@ -1505,3 +1505,31 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
   - numerico/paridad_residual_conjunto_claude_code.py (ba82e7d1…);
   - numerico/resultados/20261213_paridad_residual_conjunto_claude_code.txt (1affbda3…).
 - **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_residual_conjunto_rev1_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (13) - Ataque A sobre el residual firmado con c = N^0,095
+
+- **Disparador:** encargo de LUMINA vía Dal: Ataque A desde 218e7b7 y la auditoría 9aab818; meta R_c ≤ 0,002079·XV para cada N.
+- **Fuerza del objetivo [T dada la cadena]:** la meta, con 0fe600d, 273bb89, V′ y (H-caja), da c₁ > 0, es decir Goldbach para N grande. No se reclama prueba.
+- **Términos aparte:**
+  - ajuste 0,09 → 0,095 < 0,000301 (V′, certificado);
+  - arcos mayores con κ₀′ = −3,11·10⁻¹¹ y |κ₀′| ≤ 7,63·10⁻¹⁰ [T] (transformada de Laplace de Dickman).
+- **[T] Prop. A:**
+  - β = 0 si P⁺(n) < c; n = 1 y ℓ² ∣ n con coste o(XV);
+  - clases no reducidas p ∣ (m, N); λ(n) = −λ(m);
+  - para ℓ ≥ y, β(ℓm) = β_N(m): forma bilineal Σ_m a_m Σ_ℓ 1_P(ℓ)1_P(N − ℓm), con cajas intactas.
+- **[T] Lema S:** en la franja m ∈ [z, zy), sin cuadrados de primos ≥ z, los negativos solo tienen λ(m) = −1, Ω(m) ≥ 3 y β < 0. Contraejemplo exacto con cuadrados: n = 593·41², N = 10⁶.
+- **Déficit 1 [H + N]:** la franja de m primos pesa +0,2456·XV; Q/P = 0,003–0,18 en juguetes. La compensación de R es entre franjas (m = 1 frente a m primo), no franja a franja.
+- **[T, pendiente de auditoría] Teorema B:**
+  - todo B de tipo I evaluable con B ≥ β en {λ = +1} ∩ sop g cumple Σ_p B(N−p) ≥ 0,14983·XV;
+  - factor 72 frente a la meta; restar un modelo reproduce la barrera;
+  - medida de prueba sobre enteros, sin traslado a primos desplazados; (W-sem) [L-pend].
+- **[T] Prop. F:** funcional bilineal 𝔉 que las densidades de divisibilidad no fijan (diferencia ≥ 0,2996·XV entre ν⁺ y ν⁻). No se prueba ninguna cota de 𝔉.
+- **[T dado L] Lema U:** cota superior 0,9824·XV del lado positivo. No libera presupuesto.
+- **Déficit 2:** una cota inferior ≥ 0,99 exige nivel N^1,609 > N; con θ = ½ el intervalo es [0, 4].
+- **[D] Formas más débiles W1–W3:** todas implican Goldbach.
+- **Presupuesto liberado: 0.** E.2 para cada N sigue abierta. **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-ataqueA-claude-code.md (sha256 66b2fd5e…);
+  - numerico/paridad_ataqueA_claude_code.py (e3d3c3b1…);
+  - numerico/resultados/20261213_paridad_ataqueA_claude_code.txt (297c3c51…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_ataqueA_memoria_pendiente.json.

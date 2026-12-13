@@ -1,0 +1,16 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-13T20:43:19+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Ataque A sobre R_c con c = N^0,095 (encargo de LUMINA vía Dal, base 218e7b7 y 9aab818). (0) El encargo, junto con la cadena 0fe600d/273bb89/V'/(H-caja), implica c1 > 0, es decir Goldbach para N grande: no se reclama prueba. (1) Términos aparte: ajuste 0,09 -> 0,095 < 0,000301 (V'); arcos mayores |R_M| <= (C0|kappa0'| + o(1)) XV con kappa0' = -3,11e-11 y |kappa0'| <= 7,63e-10 [T] por la transformada de Laplace de Dickman. (2) Prop. A [T]: R_c = [n=1] + [l^2|n] + suma por franjas con l = P+(n); beta = 0 si P+(n) < c; lambda(n) = -lambda(m); clases no reducidas p | (m,N); para l >= y, beta(lm) = beta_N(m): forma bilineal con cajas intactas sobre m. (3) Lema S [T]: en la franja m en [z, zy) sin cuadrados de primos >= z, los términos negativos solo tienen lambda(m) = -1, Omega(m) >= 3, beta < 0; contraejemplo exacto con cuadrados: n = 593*41^2, N = 10^6. Déficit 1: la franja de m primos pesa +0,2456 XV [H]; Q/P = 0,003-0,18 en juguetes; la compensación de R es entre franjas (m = 1 frente a m primo), no franja a franja. (4) Teorema B [T, pendiente de auditoría]: todo B de tipo I evaluable con B >= beta en {lambda = +1} (medida de prueba g sobre enteros, sin traslado a primos) cumple sum_p B(N-p) >= (M - |kappa0'| - o(1)) XV >= 0,14983 XV: factor 72 frente a 0,002079; restar un modelo reproduce la barrera. (5) Prop. F [T]: funcional bilineal que las densidades no fijan (nu+ y nu- difieren en >= 0,2996 XV). (6) Lema U [T dado BV convoluciones]: cota superior de la franja, sin compensación. Déficit 2: inferior >= 0,99 exige nivel N^1,609 > N. (7) Formas más débiles W1-W3, todas implican Goldbach. Presupuesto liberado: 0. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T] Prop. A, Lema S, Prop. F, cota de kappa0'; [T, pendiente de auditoría] Teorema B (con (W-sem) [L-pend]); [T dado L] Lema U; [H] masas HL; [N] juguetes y tablas F/f; [D] W1-W3. E.2 para cada N abierta.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-ataqueA-claude-code.md": "66b2fd5e27cee4a2db7e7065320f35f19066b8bdb6f7434376bc2120c61c7d9b",
+    "numerico/paridad_ataqueA_claude_code.py": "e3d3c3b1b6fbe971c645d640176e369b6cd435e3cc8a3dd9372bfdeec45977a2",
+    "numerico/resultados/20261213_paridad_ataqueA_claude_code.txt": "297c3c515d30675d6b291b5184c433f048e9d4dd7f123e058cda65ec36b49447"
+  }
+}
