@@ -1445,3 +1445,36 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
   - investigacion-paridad-primer-momento-claude-code.md (§5 y §8);
   - numerico/paridad_primer_momento_claude_code.py (parte B2) con su salida.
 - **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_primer_momento_rev1_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (11) - Ataque a la barrera de paridad en la suma residual E.2
+
+- **Disparador:** encargo de LUMINA transmitido por Dal: demostrar R(N) ≤ 0,00238·X·V_N(z) para cada N par grande, con los pesos reales. 273bb89 y 0fe600d verificados en el repositorio (rama revision/loc-efectivo-2026-12-10 y PR #1) y leídos.
+- **Resultado: E.2 para cada N NO se obtiene. No se demuestra Goldbach.**
+- **Prop. 1 [T] — identidad conjunta.** Al absorber λ(d) exactamente:
+  - R = Σ_d C_N(d)·S_N(d), con S_N(d) = Σ_{p<N, d∣N−p} λ((N−p)/d);
+  - C_N ∈ {0, ½, 1} para pesos combinatorios μ·indicador (Rosser o cajas, sin imponer la cadena de Rosser);
+  - T₀ = Σ_{d∣P(c)} S_N(d).
+- **Prop. 2 [T] — soporte y signo.**
+  - Las cajas de fibra y de Chen tienen soportes en d disjuntos (P⁺(d)) y, en cada n, el mismo signo.
+  - La conmutación en p + dk = N y la partición por divisor común solo cancelan dentro de cada n.
+  - No hay emparejamiento de signos opuestos entre franjas: la candidata C4 falla.
+- **Prop. M [T] — principal local con coprimalidad real.**
+  - Solo sobrevive T₀, con κ₀ = e^γ(α/0,09)·ω_λ(1/0,09), |κ₀| < 10⁻⁹ [N] (Richardson: −3,7·10⁻¹²).
+  - Así, R(N) = I_𝔪(N) + (κ₀ + o(1))·XV.
+  - Control cruzado: Λ₀^HL = −1,8935·10⁻⁵, de acuerdo con −0,000019.
+- **Prop. Q [T]:** E.2 vale para casi todo N (varianza sobre N, Davenport). No basta.
+- **Prop. V′ [T dado (H-caja)]:** la franja (N^0,09, N^0,095] se retira por valor absoluto con coste [N] 0,000300 (Lichtman) o 0,001082 (BV).
+- **Primer término bloqueante [D]:** la caja d = 1, S_N(1) = Σ_p λ(N−p).
+  - Coeficiente exacto 1; ecuación p + k = N; nivel necesario 0.
+  - Para N individual hace falta ahorrar ≈ 64·log N sobre la cota trivial, y no hay nada disponible.
+- **Testigos:**
+  - C1 (valor absoluto en (N^0,09, z)): coste > 0,00425.
+  - C2 (sup×L¹): falla por ≫ √log N, dada la cota de Vaughan (1988) [L].
+  - C3 (L²): falla por ≫ log N/log log N.
+- **[L-pend]:** que los pesos en cajas de 0fe600d sean combinatorios; el preprint de Hughes 2612.15815 (solo contexto).
+- **Sin solapamiento con Codex:** no se usa segundo momento en d ni pares de primos.
+- **Evidencia:**
+  - investigacion-paridad-residual-conjunto-claude-code.md (sha256 ef2468ab…);
+  - numerico/paridad_residual_conjunto_claude_code.py (fbf858ab…);
+  - numerico/resultados/20261213_paridad_residual_conjunto_claude_code.txt (2f2ac0e0…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_residual_conjunto_memoria_pendiente.json.
