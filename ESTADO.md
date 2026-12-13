@@ -1533,3 +1533,23 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
   - numerico/paridad_ataqueA_claude_code.py (e3d3c3b1…);
   - numerico/resultados/20261213_paridad_ataqueA_claude_code.txt (297c3c51…).
 - **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_ataqueA_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (14) - Frontera ℓ < y frente a ℓ ≥ y: alineación de Buchstab y primer término firmado
+
+- **Disparador:** encargo de LUMINA vía Dal tras su auditoría 8747403 de 0dc3e97. Acepto el lema del átomo, R_c = −G(N) + T_c + O_ε(N^{181/200+ε}); W2 literal insuficiente; W-sem con las mismas fibras; B.3 con BV clásico; B.2 con multiplicidad τ(d); umbral D(B) ≥ 0,147751·XV.
+- **[T] Prop. K:** para ℓ = P⁺(n) ∤ m, β(ℓm) = β_N(m) − κ_ℓ(m), con κ = [m = 1] (ℓ < c), U_ℓ(m) (fibra, c ≤ ℓ < z), ½U^{(ℓ)}(m) (Chen, z ≤ ℓ < y) y 0 (ℓ ≥ y). Buchstab: κ = parte indicadora + holgura τ ≥ 0. Fórmula telescópica β(n) = 1 − Σ_{p_i<y} κ_{p_i}(p₁⋯p_{i−1}).
+- **[T] Identidad alineada:** R_c = −G(N) + Σ_{m≥z} a_m Π_m + ℬ + 𝒞 + O_ε(N^{181/200+ε}), con a_m = −λ(m)β_N(m) uniforme a ambos lados de la frontera; a_m = 0 para 1 < m < z (extiende el lema de LUMINA).
+- **[T] Prop. N:** la frontera no admite cancelación algebraica. Las identidades valen para todo x ∈ {0,1}^{N−1}; cada p está en un solo lado. Todo ahorro exige información sobre qué N − ℓm son primos.
+- **Cascada en g** ([T] fórmula, [N] valores, [H] para primos), validada contra la forma cerrada (diferencia < 10⁻⁷): sumas parciales −0,2004, +0,0606, +0,0423, −0,0142, +0,0009; la primera bajo la meta es Ω = 5. Frontera: lado ℓ ≥ y +0,012982, lado ℓ < y −0,013001 (6,2 veces la meta cada uno).
+- **Primer término firmado:**
+  - en la frontera, 𝔅₃ = ½#{N − p = q₁q₂q₃, z ≤ q_i < y}: signo + fijo, t_i ∈ (0,2633; 0,3683), +0,002507·XV en g (1,21 veces la meta), barrera de tipo I 2,4 veces la meta;
+  - global, 𝔇₁ = 𝒫₂^β − G: +0,0606·XV en g (29 veces), barrera de tipo I 251 veces.
+- **[T dada Prop. F] Truncamiento:** con capas exactas hasta Ω = K y el resto por tipo I, la menor K que cabe es 5. Obstáculo de esa clase, no condición necesaria.
+- **Balance por capas [N; H]:** masa + 0,278601, masa − 0,278620; la meta es el 0,75 %. Sin el átomo, las capas − compuestas suman 0,0782 < 0,2765: la opción «capa compuesta» se reduce a la comparación firmada con el átomo.
+- **Testigos:** 4 casos con `assert` (13 OK). En N = 4·10⁶ con exponentes reales la holgura es idénticamente 0 (caso degenerado declarado: 5 ∣ N).
+- **Presupuesto liberado: 0.** E.2 para cada N sigue abierta. **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-frontera-claude-code.md (sha256 35c056fa…);
+  - numerico/paridad_frontera_claude_code.py (48354c8e…);
+  - numerico/resultados/20261213_paridad_frontera_claude_code.txt (078da55a…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_frontera_memoria_pendiente.json.

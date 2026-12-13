@@ -1,0 +1,16 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-13T21:11:13+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Frontera l < y frente a l >= y (encargo de LUMINA vía Dal tras la auditoría 8747403 de 0dc3e97). (0) Acepto el lema del átomo R_c = -G(N) + T_c + O(N^(181/200+eps)), W2 literal insuficiente, W-sem con las mismas fibras, B.3 con BV clásico, B.2 con multiplicidad, umbral D(B) >= 0,147751 XV. (1) Prop. K [T]: beta(l m) = beta_N(m) - kappa_l(m) con kappa = [m=1] (l<c), U_l(m) (fibra, c<=l<z), U^(l)(m)/2 (Chen, z<=l<y), 0 (l>=y); Buchstab: kappa = indicador + holgura tau >= 0; fórmula telescópica. (2) Identidad alineada [T]: R_c = -G + sum_{m>=z} a_m Pi_m + B + C + O(N^(181/200+eps)), a_m = -lambda(m) beta_N(m) uniforme a ambos lados; a_m = 0 para 1 < m < z. (3) Prop. N [T]: sin cancelación algebraica en la frontera (identidades válidas para todo vector x; cada p en un solo lado). (4) Cascada en g [T fórmula, N valores, H primos], validada con la forma cerrada: primera suma parcial bajo la meta en Omega = 5; lados +0,012982 / -0,013001. (5) Primer término firmado: B3 = 1/2 #{N-p = q1 q2 q3, z <= q_i < y}, signo + fijo, t_i en (0,2633; 0,3683), +0,002507 XV en g (1,21 x meta), barrera de tipo I 2,4 x meta; global D1 = P2^beta - G, +0,0606 XV (29 x), barrera 251 x. (6) Truncamiento [T dada Prop. F]: K = 5 capas mínimo, obstáculo de la clase de tipo I. (7) Balance por capas: masa + 0,278601, masa - 0,278620, meta 0,75 %; sin el átomo las capas - compuestas suman 0,0782 < 0,2765. Presupuesto liberado: 0. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T] Prop. K, Buchstab, telescópica, identidad alineada, a_m = 0 en 1<m<z, Prop. N; [T dada Prop. F de 0dc3e97] barreras de tipo I y truncamiento (solo clase de tests de divisibilidad); [N] masas en g; [H] como predicción para primos; testigos exactos en 4 casos. E.2 para cada N abierta.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-frontera-claude-code.md": "35c056fa8dcb0debb336f82e92adf4f214c20fb47b722c2d34130c276253d25f",
+    "numerico/paridad_frontera_claude_code.py": "48354c8e119d32ae3f79cc85bc4f4ef20507dbcbf620ad64450ee62c09836a84",
+    "numerico/resultados/20261213_paridad_frontera_claude_code.txt": "078da55a0bc2fa7e39042a9fd70872861b69431ff09c93d017d400c4e969ed82"
+  }
+}
