@@ -1,0 +1,16 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-13T19:11:26+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Revisión 1 de la nota de primer momento tras la auditoría de LUMINA (273bb89). Prop. V: el corte es sobre la fibra exterior b de Buchstab, no sobre el último primo de una cadena interna; la prueba usa solo holguras >= 0 y |lambda| = 1, sin el Lema 2. Forma cerrada c^-(t1) = 4 alpha e^gamma rho(1/(2 t1) - kappa) reproducida de forma independiente; script de intervalos de LUMINA ejecutado: PASS (c^-(0,09) < 0,000251 Lichtman, < 0,000955 BV; c^-(alpha) > 0,00450). Con M conservador 0,00265 la meta residual es 0,002399 antes de reservas. Corrección: Lambda_0 <= M aislado no es necesario para E.2; la suma residual conserva conjuntamente Lambda_0, fibras exteriores altas y Chen. Lema 2 con cajas sigue [L-pend]. 73406b1 solo como contexto. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T, dado (H-caja)] Prop. V revisada; [N] cuadratura; cotas certificadas de LUMINA reproducidas (PASS); [L-pend] Lema 2 con cajas; E.2 abierta.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-primer-momento-claude-code.md": "37648b0720ed891574e32fcdfda26e33af050117bb66f0d9cf197db201bfa1e4",
+    "numerico/paridad_primer_momento_claude_code.py": "bcc6c85e364fab183d00af3879903b043108b8595942cb54f3ba15a5c639bd3b",
+    "numerico/resultados/20261213_paridad_primer_momento_claude_code.txt": "0cf33310b27e93e76965ace04b65f5564cdb762936fde7549aaba78d65425219"
+  }
+}

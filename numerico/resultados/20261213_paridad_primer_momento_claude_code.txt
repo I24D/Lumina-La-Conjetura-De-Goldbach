@@ -113,6 +113,27 @@ Modelo: BV, nivel 1/2 (incondicional)
   M envolvente: solo capas de Chen, q <= N^0.1225 (coste 0.006979)
 
 ==============================================================================
+(B2) Revision 1: comprobacion independiente de s(F-f) = 2e^gamma rho(s-1) y de c^- cerrado [N]
+==============================================================================
+  max |s(F-f)(s) - 2e^g rho(s-1)| en s en [1,2; 20] = 7.01e-14 (en s = 12.126)
+    s = 2.0     s(F-f) = 3.562145e+00   2e^g rho(s-1) = 3.562145e+00
+    s = 3.0     s(F-f) = 1.093054e+00   2e^g rho(s-1) = 1.093054e+00
+    s = 4.31    s(F-f) = 8.872334e-02   2e^g rho(s-1) = 8.872334e-02
+    s = 5.0     s(F-f) = 1.749314e-02   2e^g rho(s-1) = 1.749314e-02
+    s = 5.3125  s(F-f) = 7.950959e-03   2e^g rho(s-1) = 7.950958e-03
+  Modelo Lichtman (kappa = 1/2): rho(S-1), rho(S-kappa) con S = 250 son < 1/249! (despreciables)
+    t1 = 0.0800  cerrado 4 alpha e^g rho(1/(2t1) - kappa) = 3.313962e-05   cuadratura = 3.316715e-05
+    t1 = 0.0900  cerrado 4 alpha e^g rho(1/(2t1) - kappa) = 2.436206e-04   cuadratura = 2.439985e-04
+    t1 = 0.1000  cerrado 4 alpha e^g rho(1/(2t1) - kappa) = 1.098067e-03   cuadratura = 1.098264e-03
+    t1 = 0.1125  cerrado 4 alpha e^g rho(1/(2t1) - kappa) = 4.513948e-03   cuadratura = 4.513970e-03
+  Modelo BV (kappa = 1): rho(S-1), rho(S-kappa) con S = 250 son < 1/249! (despreciables)
+    t1 = 0.0800  cerrado 4 alpha e^g rho(1/(2t1) - kappa) = 1.410769e-04   cuadratura = 1.411139e-04
+    t1 = 0.0900  cerrado 4 alpha e^g rho(1/(2t1) - kappa) = 9.482270e-04   cuadratura = 9.495605e-04
+    t1 = 0.1000  cerrado 4 alpha e^g rho(1/(2t1) - kappa) = 3.935956e-03   cuadratura = 3.936563e-03
+    t1 = 0.1125  cerrado 4 alpha e^g rho(1/(2t1) - kappa) = 1.476627e-02   cuadratura = 1.476629e-02
+  Margen conservador M = 0.00265: tras retirar las fibras exteriores b <= N^0,09 quedan 0.002406 (con la cota certificada de LUMINA, < 0,000251: quedan > 0.002399)
+
+==============================================================================
 (C) Modelo de Hardy-Littlewood: masas por tipo de N - p aspero, en unidades de XV(z) [H]
 ==============================================================================
  Omega rho1  #grandes   W0    lambda*W0   masa      aporte a Lambda_0
@@ -139,4 +160,4 @@ Modelo: BV, nivel 1/2 (incondicional)
   masa HL de |w_N| fuera de los asperos = 0.257140; masa |w_N| total = 0.664118
   sum w_N^HL = 0.149839  (control: Mfrak = 0.149838)
 
-Tiempo total: 146.1 s
+Tiempo total: 145.7 s

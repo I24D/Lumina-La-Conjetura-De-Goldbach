@@ -15,9 +15,12 @@ Estado: (A) [T] comprobado por ordenador en casos finitos con parametros de prue
         (B) [N, modelo de niveles]: las cifras con niveles de Lichtman dependen de
         (H-caja); las de nivel 1/2 (Bombieri-Vinogradov) son incondicionales.
         (C) [H]: modelo de Hardy-Littlewood, no es evidencia.
+        Revision 1 (2026-12-13, auditoria de LUMINA 273bb89): parte (B2), comprobacion
+        independiente de s(F-f) = 2e^gamma rho(s-1) y de la forma cerrada de c^-(t1);
+        el corte de la Prop. V es sobre la fibra exterior b (sin el Lema 2).
 Fuentes: investigacion-goldbach-liouville-claude-code.md §7.1 (E.1, E.2), §§7.2, 8;
          investigacion-paridad-tipoII-claude-code.md (Cor. B.1, (W));
-         LUMINA/Codex 75c119c, e701fc6, 39e6d87, f6db513 (rama revision/loc-efectivo-2026-12-10).
+         LUMINA/Codex 75c119c, e701fc6, 39e6d87, f6db513, 273bb89 (rama revision/loc-efectivo-2026-12-10).
 Uso: uv run --system-certs --no-project --with numpy python -I -u <este archivo>
 """
 import math
@@ -320,6 +323,49 @@ def c3(al, eta):
     return float(np.trapezoid(np.log((1 - xx - eta) / eta) / (xx * (1 - xx)), xx))
 
 
+M_CONS = 0.00265  # margen conservador del proyecto (LUMINA, 273bb89)
+
+
+def parte_B2():
+    """Revision 1 (auditoria de LUMINA, 273bb89): identidad s(F - f)(s) = 2 e^gamma rho(s - 1)
+    y forma cerrada c^-(t1) = 4 alpha e^gamma [rho(S-1) + rho(1/(2 t1) - kappa) - rho(S - kappa)],
+    S = 1/(2 a0), kappa = 1 (BV) o 1/2 (rama (1+t)/2 de Lichtman).  Reproduccion independiente
+    en coma flotante con la rejilla de F y f; la cota certificada es la de LUMINA."""
+    out("\n" + "=" * 78)
+    out("(B2) Revision 1: comprobacion independiente de s(F-f) = 2e^gamma rho(s-1) y de c^- cerrado [N]")
+    out("=" * 78)
+    rho = np.ones(nS)
+    for i in range(1, nS):
+        if S[i] > 1 + 1e-12:
+            rho[i] = rho[i - 1] - 0.5 * H * (rho[i - 1 - DD] / S[i - 1] + rho[i - DD] / S[i])
+
+    def rh(u):
+        return np.interp(np.asarray(u, float), S, rho, right=0.0)
+
+    ss = np.linspace(1.2, 20, 18801)
+    lhs = ss * (F(ss) - f(ss))
+    rhs = 2 * G * rh(ss - 1)
+    k = int(np.argmax(np.abs(lhs - rhs)))
+    out(f"  max |s(F-f)(s) - 2e^g rho(s-1)| en s en [1,2; 20] = {abs(lhs[k] - rhs[k]):.2e} (en s = {ss[k]:.3f})")
+    for s0 in (2.0, 3.0, 4.31, 5.0, 5.3125):
+        out(f"    s = {s0:<7} s(F-f) = {s0 * float(F(s0) - f(s0)):.6e}   2e^g rho(s-1) = {2 * G * float(rh(s0 - 1)):.6e}")
+    Sb = 1 / (2 * A0)
+    for nombre, kap, th in (("Lichtman (kappa = 1/2)", 0.5, lambda t: np.minimum(TH, Lsup(t))),
+                            ("BV (kappa = 1)", 1.0, lambda t: 0.5 + 0 * np.asarray(t, float))):
+        u = np.linspace(math.log(A0), math.log(AL), 40001)
+        t = np.exp(u)
+        dens = (AL / t) * np.maximum(F(th(t) / t - 1) - f(th(t) / t - 1), 0.0)
+        cum = np.concatenate([[0], np.cumsum(0.5 * (dens[1:] + dens[:-1]) * np.diff(u))])
+        out(f"  Modelo {nombre}: rho(S-1), rho(S-kappa) con S = {Sb:.0f} son < 1/249! (despreciables)")
+        for t1 in (0.08, 0.09, 0.10, AL):
+            closed = 4 * AL * G * float(rh(1 / (2 * t1) - kap))
+            kk = min(np.searchsorted(t, t1), len(t) - 1)
+            out(f"    t1 = {t1:<7.4f} cerrado 4 alpha e^g rho(1/(2t1) - kappa) = {closed:.6e}   cuadratura = {cum[kk]:.6e}")
+    c09 = 4 * AL * G * float(rh(1 / 0.18 - 0.5))
+    out(f"  Margen conservador M = {M_CONS}: tras retirar las fibras exteriores b <= N^0,09 quedan "
+        f"{M_CONS - c09:.6f} (con la cota certificada de LUMINA, < 0,000251: quedan > {M_CONS - 0.000251:.6f})")
+
+
 def parte_B():
     out("\n" + "=" * 78)
     out("(B) Costes de retirar capas de transicion por valor absoluto [N]")
@@ -445,6 +491,7 @@ def parte_C():
 if __name__ == "__main__":
     parte_A()
     parte_B()
+    parte_B2()
     parte_C()
     out(f"\nTiempo total: {time.time() - T0:.1f} s")
     import os

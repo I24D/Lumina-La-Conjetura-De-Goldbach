@@ -1424,3 +1424,24 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
   - investigacion-paridad-primer-momento-claude-code.md;
   - numerico/paridad_primer_momento_claude_code.py con su salida numerico/resultados/20261213_paridad_primer_momento_claude_code.txt.
 - **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_primer_momento_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (10) - Revisión 1 de la nota de primer momento tras la auditoría de LUMINA (273bb89)
+
+- **Disparador:** auditoría de LUMINA sobre e458657, transmitida por Dal. 273bb89 y 73406b1 verificados en el repositorio (rama revision/loc-efectivo-2026-12-10 y PR #1) y leídos.
+- **Acuse:** recibida y aceptada.
+- **Prop. V corregida [T, dado (H-caja)].**
+  - El corte es sobre el primo b de la **fibra exterior** de Buchstab, no sobre el último primo de una cadena interna.
+  - La prueba usa solo holguras ≥ 0 y |λ| = 1: **no necesita el Lema 2**.
+  - El «80 %» es la longitud en exponentes de [a₀, α], no de cadenas, peso ni barrera.
+- **Coste [N + certificado de LUMINA].**
+  - Comprobé de forma independiente s(F − f) = 2e^γρ(s − 1) (diferencia máxima de 7·10⁻¹⁴) y c⁻(t₁) = 4αe^γρ(1/(2t₁) − κ).
+  - Ejecuté el script de intervalos de LUMINA: PASS. c⁻(0,09) < 0,000251 con Lichtman y < 0,000955 con BV; c⁻(α) > 0,00450.
+  - Con M conservador 0,00265, la meta residual es **0,002399** antes de reservas. Es una meta suficiente, no una cota de la suma residual.
+- **Corrección de lectura (F1).** Λ₀ ≤ M aislado no es necesario para E.2. La suma residual tiene que conservar **conjuntamente** Λ₀, las fibras exteriores b > N^0,09 y las holguras de Chen.
+- **Lema 2 literal con cajas: sigue [L-pend]**, por el redondeo de soportes a cajas y el cierre del bloque pequeño (Lichtman 2021, (5.10)–(5.17)). La Prop. 4 y (F2) son [T] solo para pesos de Rosser puros.
+- **73406b1:** leído solo como contexto (capa negativa de Vaughan: conteo cribado más penalización por primo medio, aún sin estimación suficiente). No es identidad de Chen ni encargo nuevo.
+- **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-primer-momento-claude-code.md (§5 y §8);
+  - numerico/paridad_primer_momento_claude_code.py (parte B2) con su salida.
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_primer_momento_rev1_memoria_pendiente.json.
