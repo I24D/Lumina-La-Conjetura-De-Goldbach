@@ -1377,3 +1377,28 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
 - **No se demuestra Goldbach.**
 - **Evidencia:** investigacion-goldbach-liouville-claude-code.md §8; numerico/goldbach_liouville_teoremaE_rev1_claude_code.py con su salida.
 - **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_teorema_E_rev1_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (8) - Paridad: Lema B (cola ℬ₃ con residuo N), testigo exacto y núcleo tipo II
+
+- **Disparador:** encargo de investigación de Dal transmitido por LUMINA («atacar la barrera de paridad… un lema demostrable o un contraejemplo exacto»). Commits 1cc846f, 44a87bc, 7e2c4f1, ec0ec39 y a141611 verificados en el repositorio y leídos. df61aa6 no se usa.
+- **[T, auditoría pendiente] Lema B.** Estimación por cajas para ℬ₃ = {q₁q₂q₃}, uniforme en el residuo N, a nivel ϑ₁(t₁) − ε, para cada vector v ∈ 𝐃^well.
+  - La variable corta es q₁ < N^{1−2η} < N^{1/3}.
+  - Ingredientes: Lichtman 2023, Prop. 6.1 con A = N₁x^{−δ} (partición fija tomada en el tope de la caja), Prop. 5.2 (supremo en a) y Lema 4.2; Lichtman 2021, Lema 5.3 (la parte auxiliar μ(b) va en el tercer factor).
+  - Cierra el Lema E.4(ii). Cinco puntos de auditoría en la nota, §2.4.
+- **[T, dado B] Corolario B.1.** c₃^𝒫(N) ≤ (U₃αe^γc₃ + o(1))XV para **todo** N par grande, con U₃ < 3,54 (Δ certificado por LUMINA).
+  - Margen sin λ: **+0,002821** certificado, frente a −0,016282 con U₃ = 4; +0,006972 con la envolvente [N].
+  - (H-caja) queda resuelta salvo auditoría, y el Teorema E′ depende solo de (H-λ).
+- **[T, clásico especializado] Teorema P.** El testigo ã_N = (1 + λ(n))κ_N(n), sobre los enteros, cumple tipo I a todo nivel < 1 y hace fallar E.2 al máximo.
+  - (H-λ) no se sigue de ningún trabajo de nivel ni de ninguna entrada sin λ.
+  - En cada bloque del testigo, a_N(d)μ(b)λ(c) = a_N(d).
+- **Lema T2.** Núcleo tipo II exacto, con el coeficiente β = −γ(·, U) de FI y la coprimalidad verdadera. Los bloques con cxy ≤ N^{1/2}L^{−C} salen por BV [esbozo]; el resto es Möbius en primos desplazados.
+- **FI:** lo que rompe la paridad es (B). Su análogo para N − cm se reduce, tras Cauchy–Schwarz, a pares de primos: falla localizada. Además, (R) a nivel 2/3 con valores absolutos tampoco se conoce.
+- **TT:** no se traslada.
+- **(W):** E.2 equivale a W⁻(N) ≥ (0,0735 + δ)XV, una cuota de λ = −1 ≥ 49,06 %. Antes del Lema B hacía falta el 55,43 %, más que la equidistribución.
+- **[N] Pre-registro:** H1–H5 y H7 PASS. **H6 FAIL**: no excluí 16 pares degenerados con (c, N) > 1; post hoc, 44/44.
+- **Objetivo de paridad (cota unilateral para cada N): no alcanzado.** Falla localizada en §3.4 de la nota. **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-tipoII-claude-code.md;
+  - numerico/paridad_testigo_tipoII_claude_code.py con su salida;
+  - notas/PREREG_20261213_paridad_testigo_claude_code.md.
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_tipoII_memoria_pendiente.json.
