@@ -19,15 +19,25 @@ Se tiene
 
     Σ_{A≤N^0.039884,(A,N)=1} ||U_A−V_A||²_{A,I} ≪_M N²/(log N)^M.    (1)
 
-Prueba para la parte F baja. Aplique Cauchy en k|h, luego escriba h=kj. El factor τ(h) se acota por τ(k)τ(j); φ(h)=φ(k)φ(j). De este modo la suma sobre salidas h se amplía sin exigir Ah≤Y; el sumando de entrada todavía exige Ak≤Y. Sumando j≤D_A/k, se usa Σ τ(j)/φ(j)≪(log N)^3. La contribución para A queda acotada por
+Prueba para la parte F baja. Aplique Cauchy en k|h, luego escriba h=kj. Como h es cuadrado libre, (k,j)=1, de modo que φ(h)=φ(k)φ(j) y τ(h)=τ(k)τ(j). De este modo la suma sobre salidas h se amplía sin exigir Ah≤Y; el sumando de entrada todavía exige Ak≤Y. Sumando j≤D_A/k, se usa Σ τ(j)/φ(j)≪(log N)^3. La contribución para A queda acotada por
 
     (log N)^3 Σ_{k≤Y/A,(k,AN)=1} τ(k) [A/φ(A)] φ(Ak)|E_{Ak}|².
 
-Sumar A y reindexar d=Ak introduce a lo sumo Σ_{k|d}τ(k)=τ₃(d), y A/φ(A)≪log N. Para completar, |E_d|≪N log N/φ(d); Cauchy acota Στ₃(d)|E_d| mediante (Σ|E_d|)^(1/2) (Στ₃(d)^2|E_d|)^(1/2). La primera suma ahorra cualquier potencia logarítmica por [Bombieri–Vinogradov](https://doi.org/10.1112/S0025579300005313) al elegir C, y la segunda es O(N(log N)^11) por τ₃²≤τ₉ y Σ_{d≤N} τ₉(d)/d≪(log N)^9. La normalización por ψ(N) también es admisible por la estimación del módulo 1.
+Sumar A y reindexar d=Ak introduce a lo sumo Σ_{k|d}τ(k)=τ₃(d), y A/φ(A)≪log N. Para completar, |E_d|≪N log N/φ(d); Cauchy acota Στ₃(d)|E_d| mediante (Σ|E_d|)^(1/2) (Στ₃(d)^2|E_d|)^(1/2). La primera suma ahorra cualquier potencia logarítmica por [Bombieri–Vinogradov](https://doi.org/10.1112/S0025579300005313) al elegir C. Para la segunda, τ₃²≤τ₉ da O(N log N · Σ_{d≤N} τ₉(d)/φ(d)) = O(N(log N)^10). En efecto, para ℓ fijo y x≥2,
+    
+    Σ_{d≤x} τ_ℓ(d)/φ(d)
+    ≤ Σ_{e≤x} μ²(e)τ_ℓ(e)/(eφ(e)) · Σ_{m≤x/e} τ_ℓ(m)/m
+    ≪_ℓ (log x)^ℓ.
 
-Corrección C en toda la salida. Como |C_d|/φ(d)≪(log N)^2, su transformación es ≪φ(A)φ(h)τ(h)(log N)^2. Así, su norma cuadrada para cada A es ≪A D_A²(log N)^7≤N(log N)^7, por τ²≤τ₄ y Σ_{h≤D}τ₄(h)≪D(log(2D))³. Sumar A≤N^0.039884 da un término despreciable. Esto prueba (1).
+Aquí se expande d/φ(d)=Σ_{e|d} μ²(e)/φ(e), se usa τ_ℓ(em)≤τ_ℓ(e)τ_ℓ(m) y se acota la última suma armónica por (1+log x)^ℓ al desarrollar τ_ℓ. La suma exterior converge por el producto ∏_p(1+ℓ/[p(p−1)]). En particular, esta misma cota con ℓ=2 también permite usar O((log N)^2) en la suma sobre j. La normalización por ψ(N) es admisible por el término del módulo 1 en Bombieri–Vinogradov.
 
-La comparación (1) es de norma (se usa Minkowski al pasar a los momentos), no de signo puntual. También permite reemplazar U por V en el resto firmado de este tramo en promedio: el Gram crudo Σ_hφ(h)|K_A(h)|²≪(log N)^3/φ(A)^2, del lema anterior, y Cauchy dan Σ_{A∼Q}|Σ_h K_A(h)(U−V)(h)|≪_B N/(log N)^B para cualquier B, con C adecuado. No se descarta el término firmado de un selector prescrito.
+Corrección C en toda la salida. Como |C_d|/φ(d)≪(log N)^2, su transformación es ≪φ(A)φ(h)τ(h)(log N)^2. Así, su norma cuadrada para cada A es ≪A D_A²(log N)^7≤N(log N)^7, por τ²≤τ₄ y Σ_{h≤D}τ₄(h)≪D(log(2D))³. Al sumar A≤N^0.039884 se obtiene O(N^1.039884(log N)^7), que es o(N²/(log N)^M) para cada M fijo. Esto prueba (1).
+
+La comparación (1) es de norma (se usa Minkowski al pasar a los momentos), no de signo puntual. También permite reemplazar U por V en el resto firmado de este tramo en promedio. De la definición de K_A(h) en el [doc. 94, §3](https://github.com/I24D/Lumina-La-Conjetura-De-Goldbach/blob/517d9cdf388fc3b088c75c466292f5c487690bee/matematicas/94_unif_u_cond_conductores_grama.md), se tiene
+
+    |K_A(h)| ≤ 1/[φ(A)φ(h)] · Σ_{j≤D_A/h} 1/φ(j) ≪ log N/[φ(A)φ(h)].
+
+Aquí m=hj es cuadrado libre y |b_A(m)|≤1 en el soporte original: el primo de conmutación es el mayor factor de m, por lo que no hay multiplicidad al recuperar la pareja (s,d). Al sumar sobre h y usar de nuevo la cota armónica con ℓ=1, resulta Σ_hφ(h)|K_A(h)|²≪(log N)^3/φ(A)^2. Dos aplicaciones de Cauchy, primero en h y luego en A, junto con Σ_{A∼Q}1/A≪1 y (1), dan Σ_{A∼Q}|Σ_h K_A(h)(U−V)(h)|≪_B N/(log N)^B para cualquier B, con C adecuado. No se descarta el término firmado de un selector prescrito.
 
 ### 2. La primera franja alta carece de cancelación de Möbius interna
 
@@ -64,4 +74,4 @@ Con el nivel completo D_A≤√X/(log X)^C₀ se gana además (log X)^(−8C₀/
 
 donde la constante depende de C₀ y del rango de A. Estas son condiciones de soporte, no estimaciones del error directo para los selectores restantes. El testigo de §2 cae por encima de este umbral; no hay contradicción.
 
-Reproducción externa al cálculo original, comunicada el 12 de diciembre: el script dio PASS para 64 cortes, 17.419 identidades exactas y 5.038 salidas diagonales mínimas. También reprodujo el exponente racional de §2. Esta reproducción no certifica la prueba analítica de §1, que sigue en auditoría.
+Reproducción externa al cálculo original, comunicada el 12 de diciembre: el script dio PASS para 64 cortes, 17.419 identidades exactas y 5.038 salidas diagonales mínimas. También reprodujo el exponente racional de §2. Esta reproducción solo verifica la parte algebraica. Una auditoría posterior revisó §1; la presente revisión incorpora la justificación del peso 1/φ(d), la coprimalidad y el argumento completo del Gram crudo.
