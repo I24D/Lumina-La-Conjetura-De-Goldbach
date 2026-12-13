@@ -1553,3 +1553,25 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
   - numerico/paridad_frontera_claude_code.py (48354c8e…);
   - numerico/resultados/20261213_paridad_frontera_claude_code.txt (078da55a…).
 - **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_frontera_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (15) - Pesos por cajas: primer prefijo de truncamiento superviviente, franja 𝒯₁ y Teorema P
+
+- **Disparador:** auditoría 3d05bf6 de LUMINA sobre 4b85cee, transmitida por Dal. Acepto: orden ℓ > P⁺(m) en 𝒞 (testigo exacto reproducido); Prop. N con bloques de error; soporte exacto de Rosser puro hasta N^{11/40}; corte congelado separado con E_f ≤ 0,33ρ·XV, sin margen nuevo; las cifras de 4b85cee son del modelo g y de un método.
+- **Rev. 1 de investigacion-paridad-frontera-claude-code.md:** 𝒞 con ℓ > P⁺(m); Prop. N como identidad de formas lineales con cuatro bloques de error uniformes en x ∈ [0,1]^{N−1}.
+- **[T] Prop. T (pesos por cajas de 0fe600d, exponentes reales):**
+  - Buchstab: j = 1 nunca (α < 1/7), j = 3 activo para toda b ∈ [c, z), desde m ≥ N^{733/2000};
+  - Chen mejorada: j = 1 activo ⇔ q > N^{177/800}, desde m ≥ N^{267/800};
+  - Chen de BV: j = 1 en toda la banda, desde m ≥ N^{0,3363}.
+- **[T] Lema E:** β_N(m) = r_zW₀ − Φ_fr − Φ_aux para 1 < m < N^{267/800 − O(ξ)}. Con las cajas, a_m en 1 < m < z son solo los bloques congelado y auxiliar (corrige el «a_m = 0» de 4b85cee, que era para los pesos de juguete).
+- **Primer prefijo superviviente:** m = p₁q en las fibras de Chen mejoradas, con β_N = −½ y a_m = +½. Testigos enteros a exponentes reales: C1 (N = 10¹², n = 19·601·87573041) y C2 (Buchstab j = 3, N = 10¹⁸).
+- **Franja genuina 𝒯₁** = ½#{N − p = p₁qℓ}: Ω = 3, signo + fijo, lado ℓ ≥ y; +0,038743·XV en g (18,6 veces la meta) [N; H]. La franja de Buchstab j = 3 pesa 0,000086.
+- **[T dado L] Cota firmada:** 𝒯₁ ≤ (4 + o(1))𝒯₁^g·XV para cada N (conmutación de Chen + BV para convoluciones), transportada al balance con −G(N).
+- **[T dados B.1–B.4] Teorema P:** con Λ_c = g(1 + cλ), toda cota de R_c obtenida con mayorantes de tipo I, comparaciones homogéneas de la misma paridad válidas para g, cotas superiores de franjas impares o inferiores de franjas pares es ≥ 0,14983·XV (72 veces la meta). La comparación 𝒯₁ ≤ κG está en esa clase.
+- **Primer bloqueo:** c ∈ (0,013876; 1]. Λ_c cumple todas esas entradas y da R_c > 0,002079·XV. Romperlo exige paridad cruzada: cota superior de una franja par ≤ 1,0139 × g, inferior de una impar ≥ 0,9861 × g, o razón par/impar dentro del 2,8 %. Las franjas útiles son las de β > 0 (𝒫₂^β, el átomo G), es decir 𝔇₁.
+- **Presupuesto liberado: 0.** E.2 para cada N sigue abierta. **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-cajas-claude-code.md (sha256 834ebe0b…);
+  - investigacion-paridad-frontera-claude-code.md, Rev. 1 (aa9ffaea…);
+  - numerico/paridad_cajas_claude_code.py (8caec857…);
+  - numerico/resultados/20261213_paridad_cajas_claude_code.txt (8746cedb…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_cajas_memoria_pendiente.json.

@@ -32,6 +32,10 @@
   - No se traslada el modelo de Selberg sobre enteros a primos desplazados: g y ν± son medidas sobre enteros.
   - No se afirma que (1 ± λ(N−p))·1_P(p) cumpla los axiomas de criba.
   - Las barreras de tipo I son obstáculos de esa clase de métodos, no condiciones necesarias para Goldbach.
+- **Revisión 1 (2026-12-13), tras la auditoría 3d05bf6 de LUMINA:**
+  - §3: la suma interior de 𝒞 lleva ahora la restricción ℓ > P⁺(m), igual que Π_m. LUMINA dio un testigo exacto de que sin ella la fórmula impresa suma +½ de más (N = 1011410452338, n = 19·20011·30011); el verificador recorría cada n por su mayor primo, así que los números no cambian.
+  - §3: la Prop. N se reformula como identidad de formas lineales con bloques de error explícitos y cota uniforme para 0 ≤ x_n ≤ 1.
+  - El resto de la nota no cambia. Continuación: investigacion-paridad-cajas-claude-code.md.
 - **Evidencia:** `numerico/paridad_frontera_claude_code.py` y su salida `numerico/resultados/20261213_paridad_frontera_claude_code.txt` (sha256 en ESTADO.md, sección (14)).
   - Parte (A): identidades exactas con `assert`. No son experimentos y no requieren pre-registro.
   - Partes (B), (C) y (D): cálculos de masas en g e intervalos de tipo I. No se contrasta ninguna hipótesis empírica.
@@ -123,7 +127,7 @@ Sumando sobre p, con Π_m(N) := #{ℓ primo, ℓ > P⁺(m), ℓm < N : N − ℓ
 con
 - a_m := −λ(m)β_N(m), el **coeficiente alineado**, igual a ambos lados de la frontera;
 - ℬ := ½Σ_{m>1, m z-áspero} λ(m)·Π_m^{[z,y)}, el **salto algebraico** (parte indicadora), donde Π_m^{[z,y)} restringe ℓ a [z, y);
-- 𝒞 := Σ_{m≥z} λ(m) Σ_{c≤ℓ<y} τ_ℓ(m)·1_P(ℓ)·1_P(N − ℓm), el **salto de holgura**.
+- 𝒞 := Σ_{m≥z} λ(m) Σ_{c≤ℓ<y, ℓ>P⁺(m)} τ_ℓ(m)·1_P(ℓ)·1_P(N − ℓm), el **salto de holgura** (Rev. 1: con el orden canónico ℓ > P⁺(m), como en Π_m).
 
 *Prueba.*
 - El átomo m = 1 tiene a₁ = −β_N(1) = −1 y Π₁ = G(N).
@@ -143,11 +147,18 @@ En los 4 casos, el verificador encuentra 0 términos con a_m ≠ 0 y c ≤ m < z
 
 **Coeficientes alineados no nulos.** El primero es m = q primo ≥ z, con a_q = β_N(q) = 1 − ½·[q < y]: vale ½ en [z, y) y 1 en [y, N^{1/2}).
 
-**Prop. N (no hay cancelación algebraica en la frontera) [T].** Escríbase R_c = Σ_{1≤n<N} c_n x_n, con c_n = λ(n)β(n) y x_n = 1_P(N − n).
+**Prop. N (no hay cancelación algebraica en la frontera) [T]** (Rev. 1: enunciado como identidad con bloques de error explícitos). Para x ∈ [0,1]^{N−1} escríbase R(x) := Σ_{1≤n<N} c_n x_n, con c_n = λ(n)β(n); el caso de los primos es x_n = 1_P(N − n).
 - La aplicación n ↦ (ℓ, m) es una biyección de {n > 1} sobre los pares con ℓ primo y P⁺(m) ≤ ℓ.
+- Con G(x) := Σ_{ℓ primo} x_ℓ, Π_m(x) := Σ_{ℓ primo, ℓ>P⁺(m), ℓm<N} x_{ℓm}, y ℬ(x), 𝒞(x) definidos como en la identidad alineada con x_{ℓm} en lugar de 1_P(N − ℓm), vale la identidad exacta de formas lineales
+  R(x) = −G(x) + Σ_{m≥z} a_m Π_m(x) + ℬ(x) + 𝒞(x) + E₁(x) + E₂(x) + E₃(x) + E₄(x),
+  con los bloques de error
+  - E₁: el término n = 1;
+  - E₂: los n con ℓ² ∣ n;
+  - E₃: los saltos de m = 1 (ℓ < y);
+  - E₄: los términos con 1 < m < z (a_m = 0; solo saltos, con n < zy).
+- Cada bloque se acota sumando |c_n| sobre su soporte entero, sin usar x: |E₁| ≤ 1, |E₂| ≪_ε N^{181/200+ε} (8747403, §1), |E₃| ≤ y, |E₄| ≪_ε N^{0,481+ε}. Las cotas son uniformes en x ∈ [0,1]^{N−1}.
 - La Prop. K, la descomposición de Buchstab y la identidad alineada son identidades entre los coeficientes c_n: reescriben c_{ℓm} = a_m + λ(m)κ_ℓ(m). Ninguna x_n aparece dos veces.
-- Por tanto valen para todo vector x ∈ {0,1}^{N−1}, no solo para el de los primos.
-- Un término del lado ℓ < y no puede cancelar uno del lado ℓ ≥ y: son variables x_n distintas. Cada p está en un solo lado.
+- Un término del lado ℓ < y no puede cancelar uno del lado ℓ ≥ y: son coordenadas x_n distintas. Cada p está en un solo lado.
 
 **Separación pedida.**
 - **(i) Parte algebraica (exacta).** La alineación da a x_{ℓm} el coeficiente a_m, que no depende de ℓ, salvo los saltos ℬ + 𝒞, cuyo soporte es ℓ < y. Así Σ_m a_m Π_m es una forma bilineal en (m, ℓ) con coeficientes uniformes a través de la frontera. Esta es la comparación firmada entre capas con el mismo N en forma exacta. No produce ahorro: solo reagrupa.

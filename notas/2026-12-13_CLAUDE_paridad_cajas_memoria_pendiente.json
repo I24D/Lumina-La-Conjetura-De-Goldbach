@@ -1,0 +1,17 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-13T23:02:52+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Pesos por cajas de 0fe600d tras la auditoría 3d05bf6 de LUMINA. (0) Orden l > P+(m) en C corregido (Rev. 1 de la nota 4b85cee; testigo de LUMINA N = 1011410452338 reproducido); Prop. N con bloques de error uniformes; E_f <= 0,33 rho XV aceptado sin margen nuevo. (1) Prop. T [T]: Buchstab j=1 nunca, j=3 siempre (m >= N^(733/2000)); Chen mejorada j=1 si q > N^(177/800) (m >= N^(267/800)); BV j=1 siempre (m >= N^0,3363). Lema E [T]: beta_N(m) = r_z W0 - Phi_fr - Phi_aux para m < N^(267/800). (2) Primer prefijo superviviente: m = p1 q (Chen mejorada), a_m = +1/2; testigos enteros C1 (N = 10^12) y C2 (Buchstab j=3, N = 10^18). (3) Franja T1 = 1/2 #{N-p = p1 q l}: Omega = 3, signo +, 0,038743 XV en g (18,6 x meta). Cota firmada [T dado L]: T1 <= (4+o(1)) T1^g XV para cada N, transportada al balance con -G(N). (4) Teorema P [T dados B.1-B.4]: con Lambda_c = g(1 + c lambda), las entradas de la misma paridad (p. ej. T1 <= kappa G) o en la dirección débil no bajan de 0,14983 XV. (5) Primer bloqueo: c en (0,013876; 1]; romperlo exige paridad cruzada con precisión c0 (franja par <= 1,0139 x g, impar >= 0,9861 x g, o razón par/impar dentro del 2,8 %). Presupuesto liberado: 0. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T] Prop. T, Lema E, testigos C1-C2, corrección de C; [T dado L] cota firmada de T1 (BV para convoluciones); [T dados B.1-B.4 de 0dc3e97] Teorema P y bloqueo (clase de métodos, no condición necesaria); [N] masas en g; [H] como predicción para primos. E.2 para cada N abierta.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-cajas-claude-code.md": "834ebe0b453d2be0c9f1f5ee88597fd3921b032fedd956b347cf50f42688d700",
+    "investigacion-paridad-frontera-claude-code.md": "aa9ffaea17216b021d01576f883355908947a83480d244ae447294175ba4451f",
+    "numerico/paridad_cajas_claude_code.py": "8caec857dcb39eba26d1333ea68730d58f15e2dfc0e9b9d6482cd0916a966979",
+    "numerico/resultados/20261213_paridad_cajas_claude_code.txt": "8746cedba6bae39532dfa0aeda07ea33b6a999ca40520108183f67d5db19b91f"
+  }
+}
