@@ -18,9 +18,19 @@
   - **Herramienta (§1):** el LP de minorante es una herramienta de **suficiencia** [T]. Su dual es una desigualdad puntual válida en cada entero.
   - **Mapa κ\* (§2):** [N]. Por qué cada valor es una cota en un sentido o en el otro: §1.3.
   - **Teorema T1 (§3.1):** [T dados K1–K2 y la cadena de 0fe600d]. Es el criterio localizado de 323036d escrito como hipótesis de Chowla torcida. Lo nuevo es su **optimalidad** [N]: en los niveles demostrados ningún otro test lo mejora.
-  - **Teorema T2 (§3.2):** [T dados EH(3/4) para primos con residuo fijo y H_λ(s)]. Las constantes son [N] y el certificado está comprobado en las 1759 clases.
+  - **Teorema T2 (§3.2):** [T dados EH(3/4) para primos con residuo fijo y H_λ(s)]. El lado izquierdo del certificado es exacto en las 1759 clases y la holgura de Buchstab está certificada (LUMINA). Los segundos miembros, y con ellos las constantes, siguen siendo [N].
   - **Idea nueva (§4):** propagación del sesgo de paridad entre N vecinos [H]. **Muere** por dos razones, con testigo explícito.
 - **No se demuestra Goldbach.** Las dos hipótesis de T2 están abiertas. Para un N individual no conozco ningún resultado del tipo H_λ(s) con s < 1.
+
+### Correcciones tras la auditoría de LUMINA (b75309e, 2026-12-14)
+
+- **Aceptado:**
+  - la holgura de Buchstab está certificada (< 1/4000 para u ≥ 5,3);
+  - la enumeración exacta da 1759 clases y 32 tests;
+  - los ceros del LP describen ese modelo y esa familia de restricciones, no una necesidad de Goldbach.
+- **Errata 1 (T1):** G_w = G + O(y), no G. Los primos de [z, y) tienen W₀ = ½. Es o(XV) y no cambia el enunciado.
+- **Errata 2 (§4.3):** un N excepcional no implica λ(N − p) = +1, porque un compuesto puede tener Ω impar. La igualdad que escribí vale solo para el testigo extremo. La suma de dos puntos conserva el factor λ(N − p) después de sumar en h. La idea sigue muriendo, ahora por el motivo correcto.
+- **Nuevo:** lado izquierdo del certificado de T2 en aritmética exacta (§3.2). Los segundos miembros siguen siendo [N].
 
 ---
 
@@ -165,7 +175,7 @@ que es positivo si s < 0,001695.
 - Por la Prop. I de 342af0a, Λ_* = B − 2G_w.
 - Λ_* = Λ^{(z)} − S_odd, con S_odd ≥ 0 término a término; luego Λ_* ≤ Λ^{(z)} = T₁ − ½T_ρ.
 - La cadena de 0fe600d da B ≥ m₀ − o(1).
-- Como G_w = G (W₀ = 1 en los primos), sale G ≥ (m₀ − T₁ + ½T_ρ)/2. □
+- G_w = G + O(y): los primos N − p ≥ y tienen W₀ = 1; los de [z, y) tienen W₀ = ½, pero son O(y) = o(XV). Corrección de LUMINA (b75309e). Sale G ≥ (m₀ − T₁ + ½T_ρ)/2 − o(1). □
 
 **Alcance.**
 - Es el criterio de 323036d. Basta la versión unilateral.
@@ -186,8 +196,13 @@ Por tanto G(N) > 0 si s < 0,0564.
 
 *Prueba.*
 - Bajo EH(3/4), la criba lineal de Jurkat–Richert, aplicada a {(N − p)/d} con nivel N^{3/4}/d, da para cada test m las cotas de H_I(3/4). Se toma el peor s en cada tipo: f es creciente y F decreciente. Los n divisibles por q² con q ≥ z aportan O(N/z).
-- La holgura 10⁻³ cubre la diferencia entre el término principal de la criba y la masa del modelo, e^γω(u) − 1 con u > 5,3.
+- La holgura 10⁻³ cubre la diferencia entre el término principal de la criba y la masa del modelo, e^γω(u) − 1 con u > 5,3. LUMINA la certificó con aritmética entera: |e^γω(u) − 1| < 1/4000 para todo u ≥ 5,3 (b75309e).
 - El dual del LP en s = 0,03 da 64 multiplicadores z_r ≤ 0 con Σ z_r A_r(v) ≤ 1_primo(v) en las 1759 clases. La violación antes de corregir es 3,6·10⁻¹⁵, absorbida en el multiplicador de la cota superior de la constante.
+- **Lado izquierdo exacto** (parte (H) del verificador, como propuso LUMINA):
+  - los multiplicadores se redondean hacia −∞ a enteros/10¹⁵;
+  - la desigualdad puntual se comprueba con enteros en las 1759 clases;
+  - la peor violación exacta resultó negativa (−986/10¹⁵), así que no hizo falta corregir;
+  - quedan 65 multiplicadores no nulos, en `numerico/resultados/certificado_T2_exacto_claude_code.json`.
 - La cota resultante es afín en s, porque solo dependen de s los segundos miembros de las filas λ. □
 
 **Alcance.**
@@ -216,13 +231,18 @@ Por tanto G(N) > 0 si s < 0,0564.
 
 ### 4.3 Intento B: promedio en intervalos cortos (Matomäki–Radziwiłł)
 
-- Si N es excepcional, entonces T(N + h) = Σ_p λ(N − p)·λ(N − p + h). Promediando en h ≤ H:
+- **Corrección (LUMINA, b75309e).** La versión publicada decía «si N es excepcional, T(N + h) = Σ_p λ(N − p)·λ(N − p + h)». Es falso en general:
+  - un N excepcional no implica λ(N − p) = +1, porque un compuesto puede tener Ω impar;
+  - esa igualdad solo vale para el testigo extremo ν₀;
+  - para un N excepcional cualquiera, T1 da solo un sesgo ≥ s₁.
+- **Forma correcta.** Lo que se puede promediar es la suma ponderada de dos puntos
 
-  Σ_h T(N+h) = Σ_p Σ_{h≤H} λ(N − p + h).
+  Σ_p λ(N − p)·Σ_{h≤H} λ(N − p + h).
 
   Por Matomäki–Radziwiłł, la suma interior es o(H) salvo en un conjunto excepcional de intervalos de densidad o(1).
-- **Muere:** solo prueba que **el promedio de los vecinos** es pequeño, y eso es compatible con un único N excepcional. No da ninguna información sobre T(N).
-- Sería necesario controlar la correlación de dos puntos Σ_p λ(N−p)·λ(N−p+h) en primos desplazados para un N individual. Ese es el mismo problema.
+- **Muere:** el factor λ(N − p) sigue ahí después de sumar en h. El promedio solo acota esa correlación de dos puntos, no T(N) = Σ_p λ(N − p), y es compatible con un único N excepcional.
+- Haría falta controlar la correlación Σ_p λ(N−p)·λ(N−p+h) en primos desplazados para un N individual: es el mismo problema.
+- La objeción del solapamiento pequeño (§4.2) es independiente y sigue en pie.
 
 ### 4.4 Balance
 
@@ -236,7 +256,9 @@ Las dos vías chocan con la paridad en otro sitio: en los primos gemelos y en Ch
 - No se afirma que H_λ(s) ni EH(3/4) valgan. Las dos están abiertas para un N individual.
 - Los ceros del LP (λ·1; sin Chen en ϑ ≤ 0,6) son insuficiencias **de esas entradas como restricciones lineales**, no condiciones necesarias.
 - Los valores s\* y κ\* dependen de la familia de tests. Con más tests, s\* puede subir; con los 53 de 12+4 sube a 0,0715.
-- La holgura 10⁻³ de T2 y las masas del modelo son numéricas [N]. Su verificación independiente queda abierta (LUMINA).
+- En T2 ya están certificadas la holgura de Buchstab (LUMINA, < 1/4000) y el lado izquierdo del certificado (exacto).
+- Siguen numéricos [N] los segundos miembros: f, F y las masas S_m^g, T_m^g de los 32 tests. Por eso C₀ = 0,058025, C_β = 1,0280 y el umbral 0,0564 no están certificados.
+- LUMINA propone encerrarlos integrando directamente en dimensión ≤ 3 con e^γω y e^γω_λ del cofactor.
 - No he duplicado la dispersión de Codex. E1 y E2 de 342af0a siguen sin atacar.
 
 ---

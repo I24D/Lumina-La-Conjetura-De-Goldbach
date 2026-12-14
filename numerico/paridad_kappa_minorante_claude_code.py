@@ -15,7 +15,8 @@ Objetivo: min G[μ] (masa de primos). Por dualidad, todo valor óptimo positivo 
 Partes:
   (A) funciones f, F de la criba lineal; (B) clases y masas del modelo g; (C) tipo I ideal: familias de tests λ;
   (D) régimen demostrado (ϑ ≤ 153/256): s₁ en forma cerrada y optimalidad; (E) frontera s*(ϑ);
-  (F) certificado del Teorema T2 (ϑ = 3/4) verificado punto por punto; (G) robustez por refinamiento.
+  (F) certificado del Teorema T2 (ϑ = 3/4) verificado punto por punto; (H) el mismo certificado en aritmética
+  exacta (lado izquierdo); (G) robustez por refinamiento.
 No hay experimento empírico sobre primos: integrales del modelo y programas lineales.
 Uso: uv run --system-certs --no-project --with numpy --with scipy python -I -u paridad_kappa_minorante_claude_code.py [salida.txt]
 """
@@ -230,6 +231,46 @@ say(f"  certificado: G ≥ C₀ − C_β·s con C₀ = {C0:.6f} ({C0 / Gg:.4f}·
 say(f"  comprobado en las {len(g)} clases alcanzables: Σ_r z_r·A_r(v) ≤ 1_primo(v); multiplicadores no nulos: {int(np.sum(np.abs(z) > 1e-10))}")
 assert C0 > 0.055 and C0 / Cb > 0.05
 assert abs((C0 - S0 * Cb) - v) < 1e-6
+
+# ---------------------------------------------------------------- (H)
+say("== (H) Certificado de T2 en aritmética exacta (sugerencia de LUMINA, b75309e)")
+# La matriz es entera (monomios binomiales y signos). z se redondea hacia −∞ a enteros/D, se comprueba
+# Σ_r z_r·A_r(v) ≤ 1_primo(v) con enteros de Python en las 1759 clases y la peor violación exacta se
+# absorbe en la fila superior del test constante (entrada 1 en toda clase).
+import json, os
+D = 10 ** 15
+Aint = np.rint(Amat).astype(np.int64)
+assert np.array_equal(Aint.astype(float), Amat)
+zi = [int(math.floor(x * D)) for x in z]
+assert all(x <= 0 for x in zi)
+cols_nz = [r for r in range(len(zi)) if zi[r] != 0]
+worst = None
+for v in range(Aint.shape[1]):
+    lhs_ex = sum(zi[r] * int(Aint[r, v]) for r in cols_nz)
+    viol_ex = lhs_ex - D * int(S["Gc"][v])
+    worst = viol_ex if worst is None else max(worst, viol_ex)
+if worst > 0:
+    zi[idx_up_const] -= worst
+for v in range(Aint.shape[1]):
+    lhs_ex = sum(zi[r] * int(Aint[r, v]) for r in range(len(zi)) if zi[r] != 0)
+    assert lhs_ex <= D * int(S["Gc"][v])
+zr = np.array(zi, dtype=float) / D
+C0x = float(bvec @ zr - S0 * (zr[lam_rows] @ sc)); Cbx = float(-(zr[lam_rows] @ sc))
+say(f"  denominador D = 10^15; peor violación exacta antes de corregir = {worst}/D; multiplicadores no nulos = {sum(1 for x in zi if x)}")
+say(f"  desigualdad puntual exacta en las {Aint.shape[1]} clases: OK.  Con los segundos miembros numéricos: C₀ = {C0x:.6f}, C_β = {Cbx:.4f}, umbral s < {C0x / Cbx:.4f}")
+assert abs(C0x - C0) < 1e-9 and abs(Cbx - Cb) < 1e-9
+if len(sys.argv) > 1:
+    outj = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), "certificado_T2_exacto_claude_code.json")
+    tipos = []
+    for (kd, _), Rk in zip(kinds, R):
+        tipos += [kd] * Rk.shape[0]
+    json.dump({"denominador": D, "theta": TH2, "configuracion": {"cortes_A": CA, "cortes_B": CB, "grado": 3},
+               "monomios": [list(m) for m in S["mons"]],
+               "filas": [{"fila": r, "tipo": tipos[r], "numerador": zi[r]} for r in range(len(zi)) if zi[r] != 0],
+               "nota": "Filas: λ+ (0..31), λ− (32..63), I− (64..95), I+ (96.. sobre los tests con F finita). z_r = numerador/D ≤ 0. "
+                       "Comprobado: Σ_r z_r·A_r(v) ≤ 1_primo(v) en aritmética exacta en las 1759 clases. Los segundos miembros "
+                       "(f, F, S_m^g, T_m^g) siguen siendo numéricos [N]."},
+              open(outj, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 # ---------------------------------------------------------------- (G)
 say("== (G) Robustez por refinamiento de tipos (tipo I ideal, λ·todos)")

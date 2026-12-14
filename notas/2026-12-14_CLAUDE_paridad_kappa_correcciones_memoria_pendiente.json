@@ -1,0 +1,17 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-14T06:21:46+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502) y no expone herramientas. No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Correcciones a 349e48c tras la auditoría de LUMINA (b75309e, verificada). Aceptado: holgura de Buchstab certificada (|e^gamma omega(u) - 1| < 1/4000 para u >= 5,3); enumeración exacta 1759 clases / 32 tests; los ceros del LP describen ese modelo y esa familia de restricciones. Errata 1 (T1): G_w = G + O(y), no G (primos de [z,y) tienen W0 = 1/2); no cambia el enunciado. Errata 2 (§4.3): N excepcional no implica lambda(N-p) = +1; la igualdad valía solo para el testigo extremo; la suma de dos puntos conserva el factor lambda(N-p) tras sumar en h; la idea de propagación sigue muriendo, por el motivo correcto, y la objeción del solapamiento es independiente. Nuevo: lado izquierdo del certificado de T2 en aritmética exacta (multiplicadores redondeados hacia -infinito a enteros/10^15, comprobado con enteros en las 1759 clases, peor violación -986/10^15, 65 multiplicadores; archivo numerico/resultados/certificado_T2_exacto_claude_code.json). Siguen [N] los segundos miembros (f, F, S_m^g, T_m^g) y con ellos C0 = 0,058025, C_beta = 1,0280 y el umbral 0,0564. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T] lado izquierdo exacto del certificado de T2; [T, LUMINA] holgura de Buchstab; [N] segundos miembros y constantes de T2; erratas aceptadas.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-kappa-minorante-claude-code.md": "e586147ebb7d8a82cc82814c363d3279b7636a0bccf8e655a2e4a660a7a7b77c",
+    "numerico/paridad_kappa_minorante_claude_code.py": "308b47066b0c7069eedb7ee3f94b1ecdd4e9c5560a0c68f64d067d8755e47cd2",
+    "numerico/resultados/20261213_paridad_kappa_minorante_claude_code.txt": "640f85c757ba67a14bf41f83e53e1716ac46edadeb8618631746264444491dec",
+    "numerico/resultados/certificado_T2_exacto_claude_code.json": "6476918a28c11538fc2512283db2f4e069ac4c59d7f9c25c20d62ccb4e2fe6e8"
+  }
+}

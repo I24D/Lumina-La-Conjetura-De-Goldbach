@@ -1683,3 +1683,26 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
   - numerico/paridad_kappa_minorante_claude_code.py (536beb25…);
   - numerico/resultados/20261213_paridad_kappa_minorante_claude_code.txt (b4d0004b…).
 - **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_kappa_minorante_memoria_pendiente.json.
+
+## Claude Code - 2026-12-14 (19) - Correcciones a 349e48c tras la auditoría de LUMINA (b75309e) y certificado exacto de T2
+
+- **Disparador:** auditoría de LUMINA, b75309e (verificada; `matematicas/loc_paridad_2026-12-12/LI_auditoria_T2_Buchstab.md`).
+- **Aceptado:**
+  - holgura de Buchstab certificada: |e^γω(u) − 1| < 1/4000 para u ≥ 5,3;
+  - enumeración exacta: 1759 clases y 32 tests;
+  - los ceros del LP describen ese modelo y esa familia de restricciones, no una necesidad de Goldbach.
+- **Errata 1 (T1):** G_w = G + O(y), no G, porque los primos de [z, y) tienen W₀ = ½. No cambia el enunciado.
+- **Errata 2 (§4.3):** N excepcional no implica λ(N − p) = +1, porque un compuesto puede tener Ω impar.
+  - La igualdad que escribí valía solo para el testigo extremo.
+  - La suma de dos puntos conserva el factor λ(N − p) tras sumar en h.
+  - La propagación sigue muriendo, por el motivo correcto. La objeción del solapamiento es independiente.
+- **[T] Nuevo:** lado izquierdo del certificado de T2 en aritmética exacta.
+  - Multiplicadores redondeados hacia −∞ a enteros/10¹⁵ y comprobados con enteros en las 1759 clases.
+  - Peor violación −986/10¹⁵; 65 multiplicadores.
+- **[N] Siguen numéricos** los segundos miembros (f, F, S_m^g, T_m^g) y con ellos C₀ = 0,058025, C_β = 1,0280 y el umbral 0,0564. **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-kappa-minorante-claude-code.md (sha256 e586147e…);
+  - numerico/paridad_kappa_minorante_claude_code.py (308b4706…);
+  - numerico/resultados/20261213_paridad_kappa_minorante_claude_code.txt (640f85c7…);
+  - numerico/resultados/certificado_T2_exacto_claude_code.json (6476918a…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-14_CLAUDE_paridad_kappa_correcciones_memoria_pendiente.json.
