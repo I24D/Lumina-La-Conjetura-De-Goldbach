@@ -1,0 +1,47 @@
+== (A) Criba lineal: sF(s) = 2e^γ (0 < s ≤ 3), sf(s) = 0 (s ≤ 2), (sF)' = f(s−1), (sf)' = F(s−1)
+  s = 2.0: f = 0.00000, F = 1.78107
+  s = 3.0: f = 0.82303, F = 1.18738
+  s = 4.0: f = 0.97835, F = 1.02164
+  s = 4.444: f = 0.99268, F = 1.00746
+  s = 5.333: f = 0.99929, F = 1.00070
+== (B) Clases y masas del modelo g (configuración 9+3 tipos, grado ≤ 3)
+  clases alcanzables = 1759; tests cortos (con la constante) = 32; masa total = 1.000000; G^g = 0.200371
+  B^g = 0.365481; Σλg = -7.83e-08; Λ^(z),g = -1.89e-05
+== (C) Tipo I ideal (τ = 0): ¿qué tests λ hacen falta?
+  λ·1               : min G(s = 0) = 0.0000·G^g;  s* = 0.0000  (κ* = 1 − s* = 1.0000)
+  λ·(1 + lineales)  : min G(s = 0) = 0.1340·G^g;  s* = 0.0276  (κ* = 1 − s* = 0.9724)
+  λ·(grado ≤ 2)     : min G(s = 0) = 0.3503·G^g;  s* = 0.0682  (κ* = 1 − s* = 0.9318)
+  λ·todos           : min G(s = 0) = 0.3505·G^g;  s* = 0.0682  (κ* = 1 − s* = 0.9318)
+  sin hipótesis de paridad: min G = 0.00e+00 (ν₀ = g(1 + λ) es admisible)
+  tipo I con error relativo τ = 0.001: min G(s = 0) = 0.3454·G^g; s* = 0.0672
+  tipo I con error relativo τ = 0.01: min G(s = 0) = 0.2991·G^g; s* = 0.0582
+  tipo I con error relativo τ = 0.03: min G(s = 0) = 0.1964·G^g; s* = 0.0382
+  tipo I con error relativo τ = 0.1: min G(s = 0) = 0.0243·G^g; s* = 0.0058
+== (D) Régimen demostrado (ϑ = 1/2 y 153/256, con B ≥ m₀ de 0fe600d)
+  Σgρ₁ = 1.185809; s₁ = (m₀ − Λ^(z),g)/(1 + ½Σgρ₁) = 0.001695
+  ϑ = 0.5000, λ·1                 : min G(s = 0) = 0.0000·G^g; s* = 0.000000
+  ϑ = 0.5000, λ·{1, ρ₁ por tipos} : min G(s = 0) = 0.0067·G^g; s* = 0.001695
+  ϑ = 0.5000, λ·todos             : min G(s = 0) = 0.0067·G^g; s* = 0.001695
+  ϑ = 0.5000, sin B ≥ m₀ (sin conmutación de Chen), λ·todos exacta: min G = 0.00e+00
+  ϑ = 0.5977, λ·1                 : min G(s = 0) = 0.0000·G^g; s* = 0.000000
+  ϑ = 0.5977, λ·{1, ρ₁ por tipos} : min G(s = 0) = 0.0067·G^g; s* = 0.001695
+  ϑ = 0.5977, λ·todos             : min G(s = 0) = 0.0067·G^g; s* = 0.001695
+  ϑ = 0.5977, sin B ≥ m₀ (sin conmutación de Chen), λ·todos exacta: min G = 0.00e+00
+== (E) Frontera s*(ϑ): tolerancia de paridad según el nivel del tipo I (λ·todos, con B ≥ m₀)
+  ϑ = 0.60: min G(s = 0) = 0.0067·G^g;  s* = 0.00170;  κ* = 0.9983
+  ϑ = 0.62: min G(s = 0) = 0.0230·G^g;  s* = 0.00550;  κ* = 0.9945
+  ϑ = 0.64: min G(s = 0) = 0.0428·G^g;  s* = 0.01022;  κ* = 0.9898
+  ϑ = 0.66: min G(s = 0) = 0.1007·G^g;  s* = 0.01975;  κ* = 0.9802
+  ϑ = 0.68: min G(s = 0) = 0.1639·G^g;  s* = 0.03204;  κ* = 0.9680
+  ϑ = 0.70: min G(s = 0) = 0.2130·G^g;  s* = 0.04151;  κ* = 0.9585
+  ϑ = 0.75: min G(s = 0) = 0.2898·G^g;  s* = 0.05644;  κ* = 0.9436
+  ϑ = 0.80: min G(s = 0) = 0.3246·G^g;  s* = 0.06319;  κ* = 0.9368
+  ϑ = 1.00: min G(s = 0) = 0.3452·G^g;  s* = 0.06717;  κ* = 0.9328
+== (F) Teorema T2: certificado dual en ϑ = 3/4 (sin B), comprobado clase a clase
+  LP en s = 0.03: min G = 0.027184; violación máxima del dual antes de corregir: 3.6e-15
+  certificado: G ≥ C₀ − C_β·s con C₀ = 0.058025 (0.2896·G^g), C_β = 1.0280; G > 0 si s < 0.0564
+  comprobado en las 1759 clases alcanzables: Σ_r z_r·A_r(v) ≤ 1_primo(v); multiplicadores no nulos: 64
+== (G) Robustez por refinamiento de tipos (tipo I ideal, λ·todos)
+  5+1, grado 1: clases = 193, tests = 7; ideal: min G = 0.1340·G^g, s* = 0.0276; ϑ = 153/256: min G = 0.0067·G^g
+  12+4, grado 3: clases = 4682, tests = 53; ideal: min G = 0.3688·G^g, s* = 0.0715; ϑ = 153/256: min G = 0.0067·G^g
+FIN: todas las comprobaciones pasaron.

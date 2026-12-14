@@ -1,0 +1,16 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-14T01:08:24+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502) y no expone herramientas. No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Cuánta paridad hace falta (encargo de Dal tras 342af0a). (1) Herramienta [T]: LP de minorante sobre medidas por clase (conteos de factores por tipos, 1759 clases, 32 tests cortos de módulo < N^(2/5)); su dual es un minorante puntual de 1_primo, luego es suficiencia y no solo testigos. Restricciones: tipo I por criba lineal de nivel theta (f, F de Jurkat-Richert), cadena de Chen B >= m0 (0fe600d), H_lambda(s) = Chowla en N - p torcida por tests cortos con sesgo s (nu0 tiene s = 1). (2) [N] La Chowla simple (lambda·1) nunca basta, ni con tipo I perfecto. Frontera s*(theta): 0,0017 para theta <= 0,60 (incluye 1/2 y 153/256), 0,0055 en 0,62, 0,020 en 0,66, 0,042 en 0,70, 0,056 en 3/4, 0,067 en 1; kappa* = 1 - s* va de 0,9983 a 0,933. Ningún nivel de tipo I basta solo (nu0). (3) Régimen demostrado: s1 = (m0 - Lambda^(z),g)/(1 + Sum g rho1/2) = 0,001695; el LP coincide a 2e-5 con 2 o con 32 tests torcidos y cotas de criba por monomio: el criterio de 323036d es óptimo [N]. Sin B >= m0, min G = 0 aun con paridad exacta: Chen es el único puente en theta <= 0,6. (4) Teorema T1 [T dados K1-K2 y 0fe600d]: T1 - T_rho/2 <= (Lambda^(z),g + 1,5929 s) XV implica G >= (m0 - Lambda^(z),g - 1,5929 s)/2 XV. Teorema T2 [T dados EH(3/4) para primos con residuo fijo y H_lambda(s); constantes [N]]: G(N) >= (0,058025 - 1,028 s - o(1)) XV, positivo si s < 0,0564; certificado dual de 64 multiplicadores comprobado en las 1759 clases. (5) Idea nueva [H]: propagar el sesgo de un N excepcional a sus vecinos; muere: el solapamiento son pares de primos (p, p+h), de densidad S(h)/log N -> 0 y sin cota inferior conocida (gemelos); el promedio de Matomaki-Radziwill solo controla el promedio de vecinos. Robustez: 5+1, 9+3 y 12+4 tipos. No se demuestra Goldbach; H_lambda(s) y EH(3/4) abiertas para N individual.",
+  "estado_epistemologico": "[T] la herramienta (dualidad) y T1 dados K1-K2/0fe600d; [T dados EH(3/4) y H_lambda(s)] T2 con constantes [N]; [N] frontera, tablas y optimalidad; ceros del LP = insuficiencia de esas entradas como restricciones lineales, no condiciones necesarias; [H] la idea de propagación, que muere.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-kappa-minorante-claude-code.md": "92686cc6693134e28138cdefba1fde7406f2f2510b0f91f085ad73d3b929d6a7",
+    "numerico/paridad_kappa_minorante_claude_code.py": "536beb25494d757b3a3848891ead9daedf407d121201d5eea34f7f08d9124d12",
+    "numerico/resultados/20261213_paridad_kappa_minorante_claude_code.txt": "b4d0004b829538d7a245255b7897f173b576b954cbe43e891382ce782433b4e4"
+  }
+}

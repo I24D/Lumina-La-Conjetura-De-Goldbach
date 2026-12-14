@@ -1653,3 +1653,33 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
   - numerico/paridad_lambda_estrella_claude_code.py (06d2daa9…);
   - numerico/resultados/20261213_paridad_lambda_estrella_claude_code.txt (322332bb…).
 - **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_lambda_estrella_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (18) - Cuánta paridad hace falta: LP de minorante, frontera nivel–paridad y teoremas T1/T2
+
+- **Disparador:** encargo directo de Dal tras 342af0a: concentrarse en la demostración. Tres tareas autorizadas: medir cuánta ruptura de paridad basta (κ\*), un teorema condicional limpio y una idea nueva probada contra los testigos.
+- **[T] Herramienta nueva:** LP de minorante sobre **medidas por clase**:
+  - las clases son conteos de factores primos por tipos de tamaño: 1759 clases y 32 tests cortos de módulo < N^{2/5};
+  - el dual es un minorante puntual de 1_primo, válido en cada entero, así que es **suficiencia**, no un LP de testigos;
+  - restricciones: tipo I por criba lineal de nivel ϑ (f, F de Jurkat–Richert), cadena de Chen B ≥ m₀ (0fe600d) y H_λ(s);
+  - H_λ(s) es Chowla en N − p torcida por los tests, con sesgo s; ν₀ tiene s = 1.
+- **[N] Resultados:**
+  - la Chowla simple (λ·1) nunca basta, ni con tipo I perfecto;
+  - frontera s\*(ϑ): 0,0017 para ϑ ≤ 0,60 (incluye 1/2 y 153/256), 0,0055 en 0,62, 0,020 en 0,66, 0,042 en 0,70, 0,056 en 3/4 y 0,067 en 1, es decir κ\* = 1 − s\* entre 0,9983 y 0,933;
+  - ningún nivel de tipo I basta solo.
+- **[N] Régimen demostrado:**
+  - s₁ = (m₀ − Λ^{(z),g})/(1 + ½Σgρ₁) = 0,001695. El LP coincide a 2·10⁻⁵ con 2 o con 32 tests torcidos y con las cotas de criba por monomio: **el criterio de 323036d es óptimo**;
+  - sin B ≥ m₀, min G = 0 aun con paridad exacta: en ϑ ≤ 0,6 la conmutación de Chen es el único puente.
+- **[T dados K1–K2 y 0fe600d] Teorema T1:** si T₁ − ½T_ρ ≤ (Λ^{(z),g} + 1,5929·s)·XV, entonces G ≥ ½(m₀ − Λ^{(z),g} − 1,5929·s)·XV.
+- **[T dados EH(3/4) para primos con residuo fijo y H_λ(s); constantes [N]] Teorema T2:**
+  - G(N) ≥ (0,058025 − 1,028·s − o(1))·XV, positivo si s < 0,0564;
+  - certificado dual de 64 multiplicadores, comprobado en las 1759 clases.
+- **[H] Idea nueva, propagar el sesgo de un N excepcional a sus vecinos: muere.**
+  - El solapamiento son pares de primos (p, p + h), de densidad 𝔖(h)/log N → 0 y sin cota inferior conocida (primos gemelos).
+  - Matomäki–Radziwiłł solo controla el promedio de los vecinos.
+- **Robustez:** 5+1, 9+3 y 12+4 tipos. El régimen demostrado no cambia; el ideal sube s\* de 0,068 a 0,0715.
+- **Primer insumo exterior:** sigue siendo la paridad en el N concreto, ahora cuantificada: 99,83 % hoy; 94 % con nivel 3/4. **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-kappa-minorante-claude-code.md (sha256 92686cc6…);
+  - numerico/paridad_kappa_minorante_claude_code.py (536beb25…);
+  - numerico/resultados/20261213_paridad_kappa_minorante_claude_code.txt (b4d0004b…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_kappa_minorante_memoria_pendiente.json.
