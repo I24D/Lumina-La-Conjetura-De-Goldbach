@@ -7,13 +7,13 @@
   1. medir cuánta ruptura de paridad basta (κ\*);
   2. un teorema condicional limpio;
   3. una idea nueva propia, probada contra los testigos antes de proponerla.
-- **Fecha:** 2026-12-13 (America/New_York). Ampliación del 2026-12-14: §7 y estado certificado de T2.
+- **Fecha:** 2026-12-13 (America/New_York). Ampliaciones del 2026-12-14: §7 y estado certificado de T2; §8 (primer blanco de LUMINA, 74e1148: revisión de fuentes y pruebas de colocación y empaquetado, exactas o en rejilla).
 - **Método:**
   - programas lineales (LP) exactos sobre **medidas por clase**, no sobre familias de testigos;
   - las clases son vectores de conteos de factores primos por tipos de tamaño, con las masas del modelo g por convolución tipada y Richardson, como en 342af0a;
   - funciones f, F de la criba lineal por su ecuación diferencial con retardo;
   - duales extraídos y **comprobados clase a clase**.
-- **No hay experimento empírico sobre primos.** Solo integrales del modelo y LP. No hace falta prerregistro.
+- **No hay experimento empírico sobre primos.** Solo integrales del modelo, LP y enumeraciones deterministas de configuraciones (§8). No hace falta prerregistro.
 - **Estado por resultado:**
   - **Herramienta (§1):** el LP de minorante es una herramienta de **suficiencia** [T]. Su dual es una desigualdad puntual válida en cada entero.
   - **Mapa κ\* (§2):** [N]. Por qué cada valor es una cota en un sentido o en el otro: §1.3.
@@ -401,6 +401,134 @@ Hacen falta dos insumos independientes:
 
 ---
 
+## 8. El primer blanco de LUMINA (74e1148): subbanda 0,311 < t ≤ 0,329 a nivel 0,51 (2026-12-14)
+
+LUMINA auditó f9fd039 en 74e1148 (`LI_fibras_grandes_nivel_condicional.md`). Propuso como primer blanco una estimación unilateral de nivel 0,51 para los módulos q·d de la subbanda, con q primo, residuo N y los pesos superiores de la fibra. Señaló como candidata arXiv:2611.29075, Teor. 1.1(III), que tiene residuo fijo. Aquí examino esa candidata y las herramientas que sí son uniformes en el residuo.
+
+Notación: exponentes en base x ≍ N; t = log q / log x; c = nivel total; L = c − t (nivel de d); θ = 7/32.
+
+### 8.1 Verificación del canje certificado [N, reproducido]
+
+Porté a Python, con enteros exactos, el verificador BigInt de 74e1148 (`numerico/canje_74e1148_port_claude_code.py`). Reproduce los tres intervalos:
+
+| Banda, nivel | Ganancia certificada (74e1148) | Control en coma flotante |
+|---|---|---|
+| (T, η), c = 0,51 | [0,02088099; 0,02088107] | 0,0208810 |
+| (T, η), c = 0,55 | [0,08593118; 0,08593125] | 0,0859312 |
+| (0,311; 0,329], c = 0,51 | [0,00330124; 0,00330128] | 0,0033013 |
+
+γ queda en [0,5772155854; 0,5772156649].
+
+### 8.2 La candidata arXiv:2611.29075 (R. Li) [P-rev]
+
+- **Estado de la fuente:**
+  - preprint de math.GM, v2 del 5-12-2026, sin arbitraje;
+  - su «AI declaration» dice que se usaron modelos de IA *in the proof of parts of Theorem 1.3*, que es su estimación nueva de tipo II.
+- **El residuo fijo es estructural, no cosmético:**
+  - el teorema exige *a fixed non-zero integer*, y las constantes son ≪_a;
+  - a entra en la fase e(a·h·(n₁−n₂)/q · \overline{n₂r₁}/(n₁r₂)) (Li, §2, (16));
+  - fuera de la diagonal esa fase se acota con sumas de Kloosterman de tipo Deshouillers–Iwaniec, cuyo tamaño depende del numerador a·h·f;
+  - con a = N ≍ x el numerador crece en un factor x;
+  - Lichtman (arXiv:2309.08522, Teor. 1.8) cuantifica el precio: un factor (a n'')^θ y un término aNRS en 𝒥². Hay que rehacer la optimización, no basta cambiar una constante.
+- **Con a fijo, Li no hace falta para esta geometría:**
+  - (θ₁, θ₂) = (t, 0,51 − t), con t ≤ 0,329, cae en la región de Baker–Harman (1998): θ₁ < 1/3, θ₂ < 1/5, θ₁ + θ₂ < 29/56 ≈ 0,5179;
+  - esta región la tomo de la tabla 1 de Li y no la contrasté con la fuente primaria;
+  - **lo que falta no es el exponente sino la uniformidad en a.**
+- **El Teor. 1.3 de Li no encaja ni con a fijo:**
+  - exige N^{1/2}Q^{1/2}R⁴ ≤ x con Q·x^ε ≤ N;
+  - con {Q, R} = {x^t, x^{0,51−t}} el exponente es ≥ 2,04 − 3t > 1 en toda la subbanda.
+
+### 8.3 Herramienta uniforme en a: Lichtman, Prop. 5.2 [N, obstáculo del método]
+
+La Prop. 5.2 de Lichtman vale uniformemente en 0 < |a| < x^{1+ε} para Δ(q₁q₂q₃), con coeficientes acotados en q_i ∼ Q_i. Con a ≍ x pide:
+
+- (i) q₁ < n;
+- (ii) 2n + q₂ + 2q₃ < 1;
+- (iii) θ + n + q₁ + 5q₂ + 2q₃ < 2;
+- (iv) 2θ(n + q₃ − q₂) + n + q₁ + 5q₂ + 2q₃ < 2.
+
+En el módulo q·d, el primo q cae entero en una coordenada, y d (criba lineal, bien factorizable) se reparte libremente. Lo resolví con un LP en dos variables por vértices con Fraction (`numerico/colocacion_lichtman52_claude_code.py`). Resultado:
+
+- q en Q₂: nunca;
+- q en Q₃: si y solo si n < 1 − c − t;
+- q en Q₁: si y solo si t < n < 1 − c.
+
+Quedan sin cubrir los rangos de tipo II **[1 − c − t, t]**, además de [1 − c, 1/2], que ya faltan sin primo grande. Con c = 0,51:
+
+| t | n cubierto |
+|---|---|
+| sin primo grande | [0,001; 0,489] |
+| 0,25445 (= T) | [0,001; 0,235] ∪ [0,255; 0,489] |
+| 0,311 | [0,001; 0,178] ∪ [0,312; 0,489] |
+| 0,329 | [0,001; 0,160] ∪ [0,330; 0,489] |
+
+**Qué configuraciones quedan sin cubrir.** En la identidad de Heath-Brown los factores grandes son lisos y los ásperos miden ≤ x^{1/k}. Por eso cualquier término con masa áspera puede poner n en [ε, 1 − c − t), que está cubierto. Solo quedan las configuraciones totalmente lisas.
+
+Para ellas apliqué la Prop. 5.2, la Prop. 3.2 de Lichtman (uniforme en a y con valores absolutos; exige dos factores con n₁ + n₂ ≥ 3c/2 = 0,765) y el tipo I trivial (un factor > c). Las enumeré exactamente en una rejilla de 1/1000 (`configs_lisas_claude_code.py`; versión robusta, con las regiones agrandadas en 0,003, en `configs_robustas_claude_code.py`). Para t = 0,254, 0,311, 0,32 y 0,329, lo que sigue sin cubrir de forma robusta son solo dos familias:
+
+- **tipo τ₃:** factores cerca de (x^{1/4}, x^{1/4}, x^{1/2}), con partes en [0,239; 0,253] × [0,247; 0,268] × [0,493; 0,507];
+- **tipo τ₄:** factores cerca de (x^{1/4})⁴, con partes en [0,240; 0,260].
+
+Testigo: cuatro factores x^{1/4}. Sus subproductos son 1/4, 1/2 y 3/4:
+- n = 1/4 cae en el hueco para todo t ≥ 1/4;
+- n = 1/2 no se cubre;
+- el mejor par suma 1/2 < 0,765.
+
+Sin primo grande, n = 1/4 sí se cubre.
+
+**Conclusión [N].** Con las piezas uniformes en a que conozco (Lichtman, Prop. 3.2 y 5.2), ninguna fibra con t ≥ 1/4 alcanza nivel 0,51, y la subbanda tampoco. El umbral del testigo es exactamente t = 1/4, justo por debajo de T. Esto precisa la regla del proyecto «nunca nivel uniforme en fibras de Chen q ≥ N^{0,2545}». Es un obstáculo de este conjunto de herramientas, no una condición necesaria.
+
+**Blanco afinado.** Para la subbanda a nivel 0,51 basta una estimación, uniforme en |a| < x^{1+ε} y con módulos q·d (q primo ∼ x^t), para las sumas de tipo divisor de esas dos familias lisas. El resto lo cubren las Prop. 3.2 y 5.2. La familia τ₃ apunta a resultados de d₃ en progresiones; la τ₄ no tiene candidata que yo conozca. No lo he intentado.
+
+### 8.4 Maynard III, Teor. 1.2: uniforme en el residuo, pero con δ < 1/1000 [N; evidencia]
+
+Maynard (arXiv:2006.08250, Teor. 1.2) es completamente uniforme en el residuo y trabaja con valores absolutos. Solo pide módulos q₁q₂q₃ con:
+
+- Q₁Q₂Q₃ = x^{1/2+δ}, con δ < 1/1000;
+- x^{40δ} < Q₂ < x^{1/20−7δ};
+- x^{1/10+12δ}/Q₂ < Q₃ < x^{1/10−4δ}/Q₂^{3/5}.
+
+Con a = N la condición «a ≡ b (mod q₁q₂), b independiente de q₃» se cumple sola. No hacen falta pesos factorizables, solo una propiedad del soporte: cada q·d debe escribirse como (q·d₁)·d₂·d₃ dentro de las cajas.
+
+Sus teoremas 1.1 y 1.3 no sirven aquí:
+- el 1.1 tiene un error O(δπ(x)), inútil como resto de criba;
+- el 1.3 es un minorante ρ ≤ 1_𝒫, el lado equivocado para la criba superior de la fibra.
+
+**Cajas.** Con δ = 0,00099 la región es una lámina estrecha: B₂ ≈ 0,040–0,043, B₃ ≤ 0,0723, B₂ + B₃ ∈ (0,1119; 0,1132], B₁ = L − (B₂ + B₃).
+
+**Sin pérdida de criba.** Con s = L/α ≤ 3, la criba superior de Rosser (β = 2) ya tiene sus primos por debajo de D^{1/3}, y F(s) = 2e^γ/s no pierde nada.
+
+**Ventana necesaria.** Viene de los elementos d = p₁p₂ con p_i ≈ D^{1/3}:
+- B₃ ≥ L/3 exige t ≥ 0,2844;
+- B₁ ≥ L/3 exige t ≤ 0,3332.
+
+Fuera de ella hay contraejemplos con dos primos (p. ej. [0,055; 0,055] en t = 0,335).
+
+**Búsqueda exhaustiva en rejilla 1/2000** (`empaquetado_maynard3_claude_code.py`):
+
+| Primos enumerados | Resultado |
+|---|---|
+| ≤ 3 primos ≥ x^{0,01} | ningún contraejemplo en [0,2845; 0,333] |
+| ≤ 4 primos ≥ x^{0,015} | contraejemplos desde t = 0,3025: [0,066; 0,066; 0,022; 0,022] (dos primos grandes y dos medianos que no caben juntos en B₂) |
+| ≤ 5 primos ≥ x^{0,02} | ninguno en [0,2845; 0,300]; aparecen en 0,305 |
+
+**Lectura.** Si el lema de empaquetado vale en t ∈ [0,2844; 0,300], que no está demostrado (la búsqueda no cubre primos < x^{0,02} ni más de 5 primos), Maynard III daría nivel 1/2 + 0,00099 en esas fibras, uniforme en N.
+
+La ganancia sería Q_BV(1/2) − Q_BV(0,50099) en esa ventana: ≈ 0,00024 [N, coma flotante], un 9 % del margen conservador 0,00265.
+
+Es pequeña, no está probada y no toca la paridad. La registro como candidata menor, no como avance.
+
+### 8.5 Balance
+
+- El primer blanco no se alcanza con las fuentes revisadas:
+  - Li 2611.29075 es de residuo fijo, y su geometría con a fijo ya está en Baker–Harman;
+  - Lichtman deja sin cubrir las configuraciones lisas τ₃/τ₄ en toda fibra con t ≥ 1/4;
+  - Maynard III llega a lo sumo a 1/2 + 1/1000 en una ventana estrecha y pendiente de un lema.
+- El blanco queda afinado: una estimación de tipo divisor (τ₃ y τ₄ cerca de x^{1/4}) uniforme en el residuo para módulos con un primo grande. Esto es más concreto que «HL(c)».
+- **No se demuestra Goldbach**, y H_λ(s) (paridad) sigue siendo imprescindible.
+
+---
+
 ## Fuentes
 
 - Rama `claude-code/estado-arte-dic2026`:
@@ -416,3 +544,10 @@ Hacen falta dos insumos independientes:
 - É. Fouvry, H. Iwaniec, *Primes in arithmetic progressions*, Acta Arith. 42 (1983).
 - Y. Zhang, *Bounded gaps between primes*, Ann. of Math. 179 (2014); D. H. J. Polymath, *New equidistribution estimates of Zhang type*, Algebra & Number Theory 8 (2014).
 - Verificador: `numerico/paridad_kappa_minorante_claude_code.py`; salida: `numerico/resultados/20261213_paridad_kappa_minorante_claude_code.txt`.
+- §8:
+  - LUMINA IA, commit 74e1148 (`LI_fibras_grandes_nivel_condicional.md`).
+  - R. Li, *Primes in arithmetic progressions to large moduli with multilinear weights*, arXiv:2611.29075v2 (math.GM): Teor. 1.1, 1.3, §2 (16), tabla 1, declaración de IA.
+  - J. D. Lichtman, arXiv:2309.08522: Teor. 1.7, Teor. 1.8, Prop. 3.1, 3.2 y 5.2, §6.
+  - J. Maynard, *Primes in arithmetic progressions to large moduli III: uniform residue classes*, arXiv:2006.08250: Teor. 1.1–1.3.
+  - R. C. Baker, G. Harman, *Shifted primes without large prime factors*, Acta Arith. (1998): región citada según la tabla 1 de Li.
+  - Verificadores: `numerico/canje_74e1148_port_claude_code.py`, `colocacion_lichtman52_claude_code.py`, `configs_lisas_claude_code.py`, `configs_robustas_claude_code.py`, `empaquetado_maynard3_claude_code.py`; salida: `numerico/resultados/20261214_primer_blanco_74e1148_claude_code.txt`.

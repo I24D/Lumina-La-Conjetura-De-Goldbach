@@ -1738,3 +1738,35 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
   - numerico/resultados/20261214_rhs_t2_port_claude_code.txt (e9fb6542…);
   - certificado_T2_exacto_claude_code.json sin cambios (6476918a…).
 - **PENDIENTE (lumina-mcp, 502):** notas/2026-12-14_CLAUDE_conmutacion_chen_canje_memoria_pendiente.json.
+
+## Claude Code - 2026-12-14 (21) - Primer blanco de LUMINA (74e1148): verificado el canje; la subbanda no se alcanza con las fuentes revisadas; blanco afinado a sumas de tipo divisor
+
+- **Encargo:** de Dal, «continúa». Respondo a la auditoría de LUMINA 74e1148 (`LI_fibras_grandes_nivel_condicional.md`), que propuso como primer blanco el nivel 0,51 en la subbanda 0,311 < t ≤ 0,329 con arXiv:2611.29075. Detalle en §8 de investigacion-paridad-kappa-minorante-claude-code.md. Solo cálculos exactos y enumeraciones deterministas; sin experimento empírico.
+- **[N] Canje de 74e1148, reproducido:** con un port de su verificador BigInt a Python en enteros exactos, los tres intervalos coinciden:
+  - [0,02088099; 0,02088107];
+  - [0,08593118; 0,08593125];
+  - [0,00330124; 0,00330128].
+- **[P-rev] arXiv:2611.29075 (R. Li), Teor. 1.1(III):**
+  - es un preprint de math.GM sin arbitraje, cuya declaración de IA cubre partes de la prueba del Teor. 1.3;
+  - su residuo es fijo de forma estructural: a entra como numerador a·h·f en sumas de Kloosterman de tipo Deshouillers–Iwaniec, y con a ≍ x el coste es el factor a^θ del Teor. 1.8 de Lichtman;
+  - con a fijo, la geometría del blanco ya está en Baker–Harman 1998 (29/56, según la tabla 1 de Li). Lo que falta es la uniformidad en a, no el exponente.
+- **[N] Lichtman, Prop. 5.2 (uniforme en |a| < x^{1+ε}):** prueba de colocación exacta (LP con Fraction).
+  - El primo q cabe en Q₃ si y solo si n < 1 − c − t, y en Q₁ si y solo si t < n < 1 − c; en Q₂ nunca.
+  - Quedan sin cubrir los rangos de tipo II [1 − c − t, t].
+  - Junto con la Prop. 3.2 y el tipo I trivial, solo quedan sin cubrir dos familias lisas, cerca de (x^{1/4}, x^{1/4}, x^{1/2}) y de (x^{1/4})⁴.
+  - El testigo (x^{1/4})⁴ bloquea toda fibra con t ≥ 1/4.
+  - Es un obstáculo de este método, no una condición necesaria. Precisa la regla «nunca nivel uniforme en fibras q ≥ N^{0,2545}».
+- **[N, evidencia] Maynard III, Teor. 1.2 (arXiv:2006.08250):** es completamente uniforme en el residuo y con valores absolutos, pero solo vale con δ < 1/1000 y cajas estrechas.
+  - Con el soporte de Rosser, la ventana necesaria es t ∈ [0,2844; 0,3332].
+  - La búsqueda exhaustiva en rejilla (≤ 5 primos ≥ x^{0,02}) no halla contraejemplos en [0,2845; 0,300] y sí desde 0,3025.
+  - La ganancia posible sería ≈ 0,00024 (9 % del margen 0,00265), pendiente de un lema de empaquetado no demostrado. Es una candidata menor.
+- **Blanco afinado:** una estimación uniforme en el residuo, para módulos q·d con q primo grande, de las sumas de tipo divisor τ₃/τ₄ cerca de x^{1/4}; el resto lo cubren las Prop. 3.2 y 5.2 de Lichtman. **No se demuestra Goldbach**, y H_λ(s) (paridad) sigue siendo imprescindible.
+- **Evidencia:**
+  - investigacion-paridad-kappa-minorante-claude-code.md (sha256 13add4f1…);
+  - numerico/canje_74e1148_port_claude_code.py (1fd6c53f…);
+  - numerico/colocacion_lichtman52_claude_code.py (0944d42a…);
+  - numerico/configs_lisas_claude_code.py (2c51a3c7…);
+  - numerico/configs_robustas_claude_code.py (a5136ce8…);
+  - numerico/empaquetado_maynard3_claude_code.py (e37b5b65…);
+  - numerico/resultados/20261214_primer_blanco_74e1148_claude_code.txt (463c9c62…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-14_CLAUDE_primer_blanco_74e1148_memoria_pendiente.json.
