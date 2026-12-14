@@ -1,0 +1,16 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-14T00:28:01+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502) y no expone herramientas. No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Lambda_* de LUMINA (43319928) y banda de semiprimos (e3706da). (0) Acepto los alcances de LUMINA: K2 solo para cotas conmutadas superiores con f >= 0, principal Sum fg y U >= 2; Prop. A para relaciones homogéneas con una paridad por clase en k = 0, 1; Loc aceptado. (1) Lema de 43319928 correcto [T]; la desigualdad puntual es igualdad (2W 1_primo). Proposición I [T]: Lambda_* = Sum r_z W0 eps (eps = lambda si rho1 <= 1, 1 si rho1 >= 2) = Sum r_z W0 - c3 - 2G_w = P2beta - G_w - c3/2 - R_{>=3}, salvo O(N/z). Lambda_* <= c equivale a 2G_w >= B - c (cota relativa de G frente al recuento de Chen B; con B en su modelo pide G_w >= 0,906 G^g). La paridad solo entra por rho1 <= 1. (2) e3706da correcto [T dada la cita]: Teorema 3.2 de Liu-Park-Song (RNT 3 (2017), art. 26) comprobado; P2beta = (P_alpha + P_eta)/2 salvo O(N/z); por K2 no elimina testigos. (3) Modelo [N]: Lambda_*^g = -0,0353 (antes kappa^(z) = -1,9e-5); Lambda_c sobrevive solo si c > 0,0858 (antes 0,00647). Prop. S [T dados K1-K2]: Lambda_*[nu] = B[nu] - 2G_w[nu] >= m0 - 2G_w[nu]; sobreviven todos los testigos sin representaciones (nu0 = g(1+lambda), nu_loc, nu_st en 0,4069 XV); mueren nu2 (-0,0418) y nu_H; en W, Xmix y D1 exactas ya no dejan testigos. (4) Familia W'' de tests cortos (modulo < N^(2/5)) y lema de rigidez [T dado B.2]; barrera sin entradas 0,4083; D1 cierra hasta eta = 0,0605; la razón P2beta/[G_w + c3/2 + R] cierra hasta K = 1,0085 (modelo 0,881). (5) La comparación pedida coincide con el criterio: Lambda_* <= c sii P2beta <= G_w + c3/2 + R_{>=3} + c. Criba: necesitaría cota inferior separada de G. Conmutación: K >= 15,3; nu0 impide bajar de 4,54. Por rebanadas alcanza [T] con E1 + E2. (6) Primer insumo exterior E1 [H, paridad]: L01 = (P20 - G_w) + (P21 - c3)/2 <= (0,0398 + tau) XV, bilineal en m en {1, q, q1q2} con l > P+(m); nu0 da 0,522. Segundo insumo E2 [H]: R_{>=3} >= (0,0372 + tau) XV (49,5 % del modelo; W'' llega al 46,5 %). Se enuncian; no se atacan por dispersión (Codex). Presupuesto liberado: 0. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T] lema de 43319928, Proposición I, Prop. C (suficiencia de E1+E2), lema de rigidez; [T dados K1-K2/B.2] Prop. S e insuficiencias sobre W y W''; [T dada la cita] e3706da; [N] masas del modelo g y programas lineales (cotas inferiores de barreras de clases de entradas, no condiciones necesarias); [H] E1 y E2 abiertas.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-lambda-estrella-claude-code.md": "4ec68f9fb70f0f89f7601e2f8cc879dc7fee36e0b46758922e34373664fb790d",
+    "numerico/paridad_lambda_estrella_claude_code.py": "06d2daa9ad99da114b59e433b295f3c2f85aa2f786c45e1e9f2ca20430dab4e3",
+    "numerico/resultados/20261213_paridad_lambda_estrella_claude_code.txt": "322332bb6a9a6df5f78b7fb3baf32852db4dd93ca77637a68ba1cf6452b152ee"
+  }
+}

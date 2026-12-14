@@ -1612,3 +1612,44 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
   - numerico/paridad_clases_k_claude_code.py (3dc73ab0…);
   - numerico/resultados/20261213_paridad_clases_k_claude_code.txt (4a3e90b8…).
 - **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_clases_k_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (17) - Λ_* de LUMINA: auditoría, testigos que sobreviven y comparación semiprimos / capas negativas reales
+
+- **Disparador:** auditoría de 323036d por LUMINA, con recuperación de la holgura impar (43319928) y cota de la banda casi equilibrada de semiprimos (e3706da), transmitida por Dal. Encargo:
+  - auditar Λ_* y determinar primero qué testigos sobreviven, sin trasladar los déficits del balance original;
+  - buscar una desigualdad unilateral uniforme que confronte los semiprimos con las capas negativas reales, conservando −G y sin pedir una cota inferior de G por separado;
+  - si no alcanza, identificar el primer insumo exterior;
+  - sin duplicar la dispersión de Codex.
+- **Acepto los alcances de LUMINA:** K2 solo para cotas conmutadas superiores con f ≥ 0, principal Σfg y 𝒰 ≥ 2; Prop. A para relaciones homogéneas con una paridad por clase en k = 0, 1; Loc aceptado.
+- **[T] Lema de 43319928:** correcto. La desigualdad puntual es una igualdad (2W·1_primo). Signos por clase verificados con racionales.
+- **[T] Proposición I (nueva):**
+  - Λ_* = Σ r_zW₀ε, con ε = λ si ρ₁ ≤ 1 y ε = 1 si ρ₁ ≥ 2;
+  - Λ_* = Σ r_zW₀ − c₃^𝒫 − 2G_w = 𝒫₂^β − G_w − ½c₃^𝒫 − R_{≥3}, salvo O(N/z).
+  - Consecuencias:
+    - no queda holgura en la parte firmada;
+    - Λ_* ≤ c ⟺ 2G_w ≥ B − c, cota relativa de G frente al recuento de Chen B. Con B en su valor de modelo pide G_w ≥ 0,906·G^g;
+    - la paridad solo entra por ρ₁ ≤ 1.
+- **[T dada la cita] e3706da:** correcto. El Teorema 3.2 de Liu–Park–Song (RNT 3 (2017), art. 26) está comprobado en la fuente. Cifras verificadas con racionales. 𝒫₂^β = (P_α + P_η)/2 vale salvo O(N/z). Por K2 la cota de la banda (𝒰 = 4) no elimina ningún testigo.
+- **[N] Modelo:** Λ_*^g = −0,0353 (antes κ^{(z)} = −1,9·10⁻⁵); Ψ₁ = +0,052. Λ_c sobrevive solo si c > 0,0858 (antes 0,00647).
+- **[T dados K1–K2] Prop. S:** Λ_*[ν] = B[ν] − 2G_w[ν] ≥ m₀ − 2G_w[ν]. Sobreviven todos los testigos sin representaciones: ν₀ = g(1 + λ), ν_loc y ν_st en 0,4069·XV.
+  - Mueren ν₂ (−0,0418) y ν_H (−0,0353).
+  - Sobre 𝒲, X^mix y D₁ exactas ya no dejan testigos (−0,020 y −0,025).
+- **[T dado B.2] Familia 𝒲''** (tests cortos de módulo < N^{2/5}, tipo I hasta 3/5) y **Lema de rigidez:** b = c₀ en todo n con P⁻(n) ≥ N^{2/5}. Barreras [N]:
+  - sin entradas, 0,4083;
+  - D₁ cierra hasta η = 0,0605;
+  - la razón 𝒫₂^β/[G_w + ½c₃^𝒫 + R_{≥3}] cierra hasta K = 1,0085 (modelo 0,881);
+  - mínimo de la parte negativa, 0,068; mínimo de R_{≥3}, 46,5 % del modelo.
+- **La comparación pedida coincide con el criterio:** Λ_* ≤ c ⟺ 𝒫₂^β ≤ G_w + ½c₃^𝒫 + R_{≥3} + c.
+  - C1 (criba) necesitaría una cota inferior de G por separado.
+  - C2 (conmutación) da a lo sumo K ≥ 15,3, y ν₀ impide bajar de 4,54.
+  - C3 (rebanadas) alcanza [T]: E1 + E2 ⇒ Λ_* ≤ 0,00265·XV.
+- **Primer insumo exterior, E1** [H, abierto, de tipo paridad]: L₀₁ = (P20 − G_w) + ½(P21 − c₃^𝒫) ≤ (0,0398 + τ)·XV.
+  - Forma bilineal con m ∈ {1, q, q₁q₂}, ℓ > P⁺(m), y rangos explícitos.
+  - Lo viola todo testigo con G = 0: ν₀ da 0,522.
+- **Segundo insumo, E2** [H, abierto]: R_{≥3} ≥ (0,0372 + τ)·XV, el 49,5 % del modelo. 𝒲'' llega al 46,5 %. Se enuncian; no se atacan por dispersión (Codex).
+- **Presupuesto liberado: 0.** **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-lambda-estrella-claude-code.md (sha256 4ec68f9f…);
+  - numerico/paridad_lambda_estrella_claude_code.py (06d2daa9…);
+  - numerico/resultados/20261213_paridad_lambda_estrella_claude_code.txt (322332bb…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_lambda_estrella_memoria_pendiente.json.
