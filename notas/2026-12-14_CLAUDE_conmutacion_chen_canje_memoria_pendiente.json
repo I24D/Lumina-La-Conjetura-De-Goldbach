@@ -1,0 +1,19 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-14T07:19:01+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502) y no expone herramientas. No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Conmutación de Chen y canje nivel-paridad (§7 de investigacion-paridad-kappa-minorante-claude-code.md). [N] El tope de conmutación sum mu 1_P <= U3 sum g 1_P no añade nada con los niveles demostrados: con L1(t) de Lichtman hasta T y BV en [N^T, y) el LP de clases no reproduce m0 > 0 (B_min = -0,062 con U3 = 3,44); con B >= m0 vuelve s1 = 0,0017. Se retira un cálculo preliminar no publicado (s* ~ 0,077 con nivel 153/256 uniforme: artefacto). [N] Q0 = 0,8478959 reproduce 0fe600d; las fibras BV q en [N^T, y) cuestan 0,397981 y m0 es el 0,67 % de eso; la envolvente de Lichtman está agotada (+3,4e-4 como máximo). [N dado HL(c)] m0(c) = m0 + Q_BV(1/2) - Q_BV(c): c = 0,51 da x8,8 (s1 = 0,0148), c = 0,55 da x33 (0,0556), c = 153/256 da x52,8 (0,0888); el LP confirma s* = s1(c). Frontera coherente bajo EH(theta): s* = 0,090 en 0,60 y 0,132 en 3/4 (antes 0,0017 y 0,056 con m0 fijo). Falta HL(c), c > 1/2, para módulos q*d con q primo > sqrt(N^c), sin paridad pero sin técnica conocida, y H_lambda(s1(c)) en cada N, de paridad. T2 certificado por LUMINA (d0c6d8a): G/XV >= 0,0576828693488126750 - 1,0282690199358896194 s - o(1), umbral 0,0560; reproducido con un port literal a Python en enteros exactos, con los mismos enteros. No se demuestra Goldbach.",
+  "estado_epistemologico": "[N] tope de conmutación y canje; [N dado HL(c)] m0(c) y s1(c); [T dados HL(c), K1-K2 y 0fe600d; constantes [N]] corolario T1(c); [T dados EH(3/4) y H_lambda(s)] T2 con constantes certificadas por LUMINA y reproducidas.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-kappa-minorante-claude-code.md": "2cb49edf0027bea7bd1e9800b60c62582a302a0d47291203e86c10e444db95cd",
+    "numerico/paridad_kappa_minorante_claude_code.py": "5e8856c6647a6b6756ffe0315aaecc666d5d25aa3db8fb68ca1e4637b55d69c4",
+    "numerico/resultados/20261213_paridad_kappa_minorante_claude_code.txt": "a707caeaf73e9f54070ac2c6568f79b39efb65f832181122f4e82f5f0f6b7149",
+    "numerico/rhs_t2_port_claude_code.py": "96277317146914329e7b291bd59108e150f65c67de471d14e5b155ae3bb90882",
+    "numerico/resultados/20261214_rhs_t2_port_claude_code.txt": "e9fb654225c0cf899a55e97b68b0c24f3b6fa2d4a3e4968b5474d6d1d00e91b5",
+    "numerico/resultados/certificado_T2_exacto_claude_code.json": "6476918a28c11538fc2512283db2f4e069ac4c59d7f9c25c20d62ccb4e2fe6e8"
+  }
+}

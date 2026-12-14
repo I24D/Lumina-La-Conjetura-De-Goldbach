@@ -1706,3 +1706,35 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
   - numerico/resultados/20261213_paridad_kappa_minorante_claude_code.txt (640f85c7…);
   - numerico/resultados/certificado_T2_exacto_claude_code.json (6476918a…).
 - **PENDIENTE (lumina-mcp, 502):** notas/2026-12-14_CLAUDE_paridad_kappa_correcciones_memoria_pendiente.json.
+
+## Claude Code - 2026-12-14 (20) - Conmutación de Chen y canje nivel–paridad en las fibras grandes; T2 certificado por LUMINA (d0c6d8a), reproducido
+
+- **Encargo:** de Dal, «continúa… encuentra la solución». Seguí la propuesta de 4d3290d: buscar desigualdades de conmutación de tipo Chen que suban m₀. Detalle en §7 de investigacion-paridad-kappa-minorante-claude-code.md. Solo integrales del modelo y LP; sin experimento empírico.
+- **[N] Negativo:** el tope de conmutación Σμ1_𝒫 ≤ U₃·Σg1_𝒫 no añade nada con los niveles demostrados.
+  - Con L₁(t) de Lichtman hasta T y BV en [N^T, y), el LP de clases no reproduce siquiera m₀ > 0: B_min = −0,062 con U₃ = 3,44.
+  - Con B ≥ m₀ vuelve exactamente s₁ = 0,0017.
+  - Retiro un cálculo preliminar mío, no publicado: s\* ≈ 0,077 con nivel 153/256 uniforme. Era un artefacto, porque ese nivel no está demostrado para q ≥ N^T.
+- **[N] Dónde vive el margen:**
+  - reproduzco Q₀ = 0,8478959 de 0fe600d;
+  - las fibras BV q ∈ [N^T, y) cuestan 0,397981, y m₀ es el 0,67 % de eso;
+  - la envolvente de Lichtman está agotada: usarla hasta (1 − κ)/3 sin L₁ ≥ 2t daría solo +3,4·10⁻⁴.
+- **[N dado HL(c)] Canje:** con nivel c en las fibras grandes de Chen, m₀(c) = m₀ + Q_BV(1/2) − Q_BV(c).
+  - c = 0,505 → ×5; c = 0,51 → ×8,8 (s₁ = 0,0148); c = 0,55 → ×33 (0,0556); c = 153/256 → ×52,8 (0,0888).
+  - El LP confirma s\* = s₁(c): el criterio T1 sigue siendo óptimo.
+  - Frontera coherente bajo EH(ϑ), que implica HL(ϑ): s\* = 0,090 en ϑ = 0,60 y 0,132 en ϑ = 3/4, frente a 0,0017 y 0,056 con m₀ fijo.
+- **Qué falta:**
+  - HL(c) con c > 1/2 para módulos q·d con q primo > √(N^c). No es un problema de paridad, pero todas las técnicas conocidas más allá de 1/2 necesitan factorizar el módulo, y no conozco ningún resultado así.
+  - Además, H_λ(s₁(c)) en cada N: paridad, imprescindible siempre.
+  - **No se demuestra Goldbach.**
+- **T2 certificado (LUMINA, d0c6d8a; verificado):** G/XV ≥ 0,0576828693488126750 − 1,0282690199358896194·s − o(1), con umbral 0,0560.
+  - Reproducido con un port literal a Python, en enteros exactos, de su verificador JS (en esta máquina no hay Node.js): mismos enteros.
+  - Comprobé aparte ω_λ(u) = −ρ(u − 1)/u y los sentidos de redondeo.
+  - El 0,0564 en coma flotante no queda certificado.
+- **Evidencia:**
+  - investigacion-paridad-kappa-minorante-claude-code.md (sha256 2cb49edf…);
+  - numerico/paridad_kappa_minorante_claude_code.py (5e8856c6…), con la nueva parte (I);
+  - numerico/resultados/20261213_paridad_kappa_minorante_claude_code.txt (a707caea…);
+  - numerico/rhs_t2_port_claude_code.py (96277317…);
+  - numerico/resultados/20261214_rhs_t2_port_claude_code.txt (e9fb6542…);
+  - certificado_T2_exacto_claude_code.json sin cambios (6476918a…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-14_CLAUDE_conmutacion_chen_canje_memoria_pendiente.json.

@@ -16,7 +16,9 @@ Partes:
   (A) funciones f, F de la criba lineal; (B) clases y masas del modelo g; (C) tipo I ideal: familias de tests λ;
   (D) régimen demostrado (ϑ ≤ 153/256): s₁ en forma cerrada y optimalidad; (E) frontera s*(ϑ);
   (F) certificado del Teorema T2 (ϑ = 3/4) verificado punto por punto; (H) el mismo certificado en aritmética
-  exacta (lado izquierdo); (G) robustez por refinamiento.
+  exacta (lado izquierdo); (G) robustez por refinamiento;
+  (I) [2026-12-14] conmutación de Chen: el LP no reproduce m₀ con los niveles reales; canje entre el nivel c de las
+      fibras grandes q ∈ [N^T, y) y la tolerancia de paridad s₁(c); frontera s*(ϑ) coherente con m₀(ϑ).
 No hay experimento empírico sobre primos: integrales del modelo y programas lineales.
 Uso: uv run --system-certs --no-project --with numpy --with scipy python -I -u paridad_kappa_minorante_claude_code.py [salida.txt]
 """
@@ -121,7 +123,7 @@ def setup(cuts_A, cuts_B, deg=3):
     return dict(Ty=Ty, NB=NB, mons=mons, V=V, g=g, Om=Om, lam=lam, rho=rho, W0=W0, Mon=Mon, th=th, dg=dg,
                 Bv=W0 - isP, Gc=(Om == 1).astype(float))
 
-def rows_for(S, s, cols, theta, use_B, ideal_tau=None):
+def rows_for(S, s, cols, theta, use_B, ideal_tau=None, m0=None):
     g, Mon, lam = S["g"], S["Mon"], S["lam"]
     P = Mon.T; Pg = P @ g
     L = (Mon[:, cols] * lam[:, None]).T; Lg = L @ g; sc = Mon[:, cols].T @ g
@@ -134,19 +136,19 @@ def rows_for(S, s, cols, theta, use_B, ideal_tau=None):
         hi = np.array([fF(x)[1] for x in sm]) * (1 + OMEGA_SLACK)
     fin = np.isfinite(hi)
     R += [-P, P[fin]]; b += [-lo * Pg, hi[fin] * Pg[fin]]; kinds += [("I−", None), ("I+", None)]
-    if use_B: R.append(-S["Bv"][None, :]); b.append(np.array([-M0])); kinds.append(("B", None))
+    if use_B: R.append(-S["Bv"][None, :]); b.append(np.array([-(M0 if m0 is None else m0)])); kinds.append(("B", None))
     return R, b, kinds
-def minG(S, s, cols, theta=1.0, use_B=True, ideal_tau=None, want_res=False):
-    R, b, _ = rows_for(S, s, cols, theta, use_B, ideal_tau)
+def minG(S, s, cols, theta=1.0, use_B=True, ideal_tau=None, want_res=False, m0=None):
+    R, b, _ = rows_for(S, s, cols, theta, use_B, ideal_tau, m0)
     res = linprog(S["Gc"], A_ub=np.vstack(R), b_ub=np.concatenate(b), bounds=[(0, None)] * len(S["g"]), method="highs")
     if res.status != 0: return (None, res) if want_res else None
     return (float(res.fun), res) if want_res else float(res.fun)
-def sstar(S, cols, theta=1.0, use_B=True, ideal_tau=None, hi_s=1.0, it=28):
+def sstar(S, cols, theta=1.0, use_B=True, ideal_tau=None, hi_s=1.0, it=28, m0=None):
     lo_s = 0.0
-    v0 = minG(S, 0.0, cols, theta, use_B, ideal_tau)
+    v0 = minG(S, 0.0, cols, theta, use_B, ideal_tau, m0=m0)
     if v0 is None or v0 <= 1e-9: return 0.0
     for _ in range(it):
-        mid = (lo_s + hi_s) / 2; w = minG(S, mid, cols, theta, use_B, ideal_tau)
+        mid = (lo_s + hi_s) / 2; w = minG(S, mid, cols, theta, use_B, ideal_tau, m0=m0)
         if w is not None and w > 1e-9: lo_s = mid
         else: hi_s = mid
     return lo_s
@@ -284,5 +286,69 @@ for name, ca, cb, deg in [("5+1, grado 1", [0.16, 0.21, C2, 0.316], [], 1),
     say(f"  {name}: clases = {len(S2['g'])}, tests = {len(cols)}; ideal: min G = {v0 / G2:.4f}·G^g, s* = {st:.4f};"
         f" ϑ = 153/256: min G = {v6 / G2:.4f}·G^g")
     assert abs(v6 - (M0 - Lz) / 2) < 5e-5
+# ---------------------------------------------------------------- (I)
+say("== (I) Conmutación de Chen y canje nivel–paridad en las fibras grandes de Chen (2026-12-14)")
+KAP, MU1, TST, TCUT = 7 / 32, 25 / 128, 57 / 224, 5089 / 20000
+def L1(t): return (1 + t) / 2 if t <= MU1 else 1 - (KAP + 3 * t) / 2
+Ty_, mons_, Mon_, th_ = S["Ty"], S["mons"], S["Mon"], S["th"]
+isP = ((Om == 3) & (rho == 1)).astype(float)               # clases p1·p2·p3 de Chen (un primo en [z, y))
+def lev_test(i, modo):                                     # nivel total usado para el test i (0 = constante)
+    if i == 0: return 0.5
+    m = mons_[i - 1]
+    if len(m) > 1: return 0.5
+    if modo == "uniforme 153/256": return 153 / 256
+    lo_, hi_ = Ty_[m[0]][0], Ty_[m[0]][1]
+    if modo == "BV" or hi_ > TCUT + 1e-12: return 0.5
+    return max(0.5, min(L1(lo_), L1(hi_)))
+def lp_conm(obj, modo, U, extra=([], [])):
+    P = Mon_.T; Pg = P @ g
+    levs = [lev_test(i, modo) for i in range(nm)]
+    lo = np.array([fF((levs[i] - th_[i]) / A)[0] for i in range(nm)]) * (1 - OMEGA_SLACK)
+    hi = np.array([fF((levs[i] - th_[i]) / A)[1] for i in range(nm)]) * (1 + OMEGA_SLACK)
+    fin = np.isfinite(hi)
+    R = [-P, P[fin], isP[None, :]] + extra[0]; b = [-lo * Pg, hi[fin] * Pg[fin], np.array([U * (isP @ g)])] + extra[1]
+    r = linprog(obj, A_ub=np.vstack(R), b_ub=np.concatenate(b), bounds=[(0, None)] * len(g), method="highs")
+    return float(r.fun) if r.status == 0 else None
+Lx = (Mon_[:, iA] * lam[:, None]).T; par_exacta = ([Lx, -Lx], [Lx @ g, -(Lx @ g)])
+say("  (I.1) Cota inferior de B = Σμ(W₀ − 1_𝒫) que da la criba lineal del propio LP, con tope de conmutación Σμ1_𝒫 ≤ U₃·Σg1_𝒫:")
+BM = {}
+for modo in ["uniforme 153/256", "Lichtman real", "BV"]:
+    for U in [4.0, 3.44]:
+        BM[modo, U] = lp_conm(S["Bv"], modo, U)
+        say(f"    niveles {modo:17s}, U₃ = {U}: B_min = {BM[modo, U]:+.5f}")
+vpar = lp_conm(S["Gc"], "Lichtman real", 3.44, par_exacta)
+say(f"    niveles reales, U₃ = 3,44, paridad exacta en λ·1 y λ·ρ₁ por tipos, sin B ≥ m₀: min G = {vpar:.2e}")
+assert BM["uniforme 153/256", 3.44] > 0.1 and BM["Lichtman real", 3.44] < -0.05 and BM["BV", 4.0] < -0.1 and vpar < 1e-9
+Fup = lambda s_: fF(s_)[1]
+def integ(fun, a, b_, n):
+    t = a + (np.arange(n) + 0.5) * (b_ - a) / n
+    return float(np.sum([fun(x) for x in t])) * (b_ - a) / n
+Q0 = integ(lambda t: 0.5 * Fup(((L1(t) if t < TST else 0.5) - t) / A) / t, A, ETA, 400000)
+say(f"  (I.2) Reproducción del conmutador de 0fe600d (corte ideal en t* = 57/224): Q₀ = {Q0:.7f}  [0fe600d: 0,84789507 < Q₀ < 0,84789674]")
+assert 0.84789507 - 1e-6 < Q0 < 0.84789674 + 1e-6
+QBV = lambda c: integ(lambda t: 0.5 * Fup((c - t) / A) / t, TCUT, ETA, 100000)
+q05 = QBV(0.5); cf = 2 * A * EG * (math.log(ETA / (0.5 - ETA)) - math.log(TCUT / (0.5 - TCUT)))
+say(f"    fibras BV q ∈ [N^T, y): Q_BV(1/2) = {q05:.6f} (forma cerrada {cf:.6f}); m₀ = {M0} es el {100 * M0 / q05:.2f} % de ese coste")
+assert abs(q05 - cf) < 2e-6
+t3 = (1 - KAP) / 3
+hol = integ(lambda t: 0.5 * (Fup((0.5 - t) / A) - Fup((L1(t) - t) / A)) / t, TCUT, t3, 40000)
+say(f"    holgura de la envolvente de Lichtman: L₁ > 1/2 solo hasta (1 − κ)/3 = {t3:.5f}; usarla en [T, (1−κ)/3] sin L₁ ≥ 2t daría Δm₀ = {hol:.2e}")
+assert 0 < hol < 5e-4
+say("  (I.3) Canje: con nivel c en las fibras q ∈ [N^T, y) [hipótesis HL(c)], m₀(c) = m₀ + Q_BV(1/2) − Q_BV(c); s₁(c) = (m₀(c) − Λ^(z),g)/(1 + ½Σgρ₁)")
+M0c = {}
+for c in [0.5, 0.505, 0.51, 0.52, 0.53, 0.55, 4 / 7, 153 / 256]:
+    M0c[c] = M0 + q05 - QBV(c)
+    say(f"    c = {c:.4f}: m₀(c) = {M0c[c]:.5f} ({M0c[c] / M0:5.1f}·m₀); s₁(c) = {(M0c[c] - Lz) / (1 + 0.5 * Sr):.5f}")
+for c in [0.51, 0.55, 153 / 256]:
+    st = sstar(S, ALL, theta=0.5, hi_s=0.3, it=26, m0=M0c[c]); v0 = minG(S, 0.0, ALL, theta=0.5, m0=M0c[c])
+    s1c = (M0c[c] - Lz) / (1 + 0.5 * Sr)
+    say(f"    LP de clases, tipo I a ϑ = 1/2 (BV), λ·todos, B ≥ m₀({c:.4f}): s* = {st:.5f} = s₁(c); min G(s = 0) = {v0 / Gg:.4f}·G^g")
+    assert abs(st - s1c) < 2e-5 and abs(v0 - (M0c[c] - Lz) / 2) < 2e-5
+say("  (I.4) Frontera s*(ϑ) coherente: EH(ϑ) con residuo N da también HL(ϑ), así que B ≥ m₀(ϑ) en lugar de m₀ fijo")
+for th2 in [0.60, 0.66, 0.70, 0.75, 1.0]:
+    m0t = M0 + q05 - QBV(th2)
+    st = sstar(S, ALL, theta=th2, hi_s=0.3, it=24, m0=m0t); v0 = minG(S, 0.0, ALL, theta=th2, m0=m0t)
+    say(f"    ϑ = {th2:.2f}: m₀(ϑ) = {m0t:.4f}; min G(s = 0) = {v0 / Gg:.4f}·G^g; s* = {st:.5f} (con m₀ fijo: {FR.get(th2, (0, float('nan')))[1]:.5f})")
+    assert st > FR[th2][1] + 0.05 and abs(st - (m0t - Lz) / (1 + 0.5 * Sr)) < 5e-5   # el criterio T1 sigue siendo óptimo
 say("FIN: todas las comprobaciones pasaron.")
 if OUT: OUT.close()

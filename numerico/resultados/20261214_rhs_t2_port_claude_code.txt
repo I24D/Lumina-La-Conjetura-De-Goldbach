@@ -1,0 +1,4 @@
+C0 (x 10^-19) = 576828693488126750
+Cbeta (x 10^-19) = 10282690199358896194
+coincide con LUMINA (d0c6d8a): C0 = 0,0576828693488126750; Cbeta = 1,0282690199358896194
+umbral 0,0560 certificado (10000·C0 > 560·Cbeta); cero de C0 − Cbeta·s en s = 0.056097

@@ -47,4 +47,34 @@
 == (G) Robustez por refinamiento de tipos (tipo I ideal, λ·todos)
   5+1, grado 1: clases = 193, tests = 7; ideal: min G = 0.1340·G^g, s* = 0.0276; ϑ = 153/256: min G = 0.0067·G^g
   12+4, grado 3: clases = 4682, tests = 53; ideal: min G = 0.3688·G^g, s* = 0.0715; ϑ = 153/256: min G = 0.0067·G^g
+== (I) Conmutación de Chen y canje nivel–paridad en las fibras grandes de Chen (2026-12-14)
+  (I.1) Cota inferior de B = Σμ(W₀ − 1_𝒫) que da la criba lineal del propio LP, con tope de conmutación Σμ1_𝒫 ≤ U₃·Σg1_𝒫:
+    niveles uniforme 153/256 , U₃ = 4.0: B_min = +0.11548
+    niveles uniforme 153/256 , U₃ = 3.44: B_min = +0.13879
+    niveles Lichtman real    , U₃ = 4.0: B_min = -0.08513
+    niveles Lichtman real    , U₃ = 3.44: B_min = -0.06183
+    niveles BV               , U₃ = 4.0: B_min = -0.14468
+    niveles BV               , U₃ = 3.44: B_min = -0.12137
+    niveles reales, U₃ = 3,44, paridad exacta en λ·1 y λ·ρ₁ por tipos, sin B ≥ m₀: min G = 0.00e+00
+  (I.2) Reproducción del conmutador de 0fe600d (corte ideal en t* = 57/224): Q₀ = 0.8478959  [0fe600d: 0,84789507 < Q₀ < 0,84789674]
+    fibras BV q ∈ [N^T, y): Q_BV(1/2) = 0.397981 (forma cerrada 0.397981); m₀ = 0.0026817 es el 0.67 % de ese coste
+    holgura de la envolvente de Lichtman: L₁ > 1/2 solo hasta (1 − κ)/3 = 0.26042; usarla en [T, (1−κ)/3] sin L₁ ≥ 2t daría Δm₀ = 3.43e-04
+  (I.3) Canje: con nivel c en las fibras q ∈ [N^T, y) [hipótesis HL(c)], m₀(c) = m₀ + Q_BV(1/2) − Q_BV(c); s₁(c) = (m₀(c) − Λ^(z),g)/(1 + ½Σgρ₁)
+    c = 0.5000: m₀(c) = 0.00268 (  1.0·m₀); s₁(c) = 0.00170
+    c = 0.5050: m₀(c) = 0.01341 (  5.0·m₀); s₁(c) = 0.00843
+    c = 0.5100: m₀(c) = 0.02356 (  8.8·m₀); s₁(c) = 0.01480
+    c = 0.5200: m₀(c) = 0.04231 ( 15.8·m₀); s₁(c) = 0.02657
+    c = 0.5300: m₀(c) = 0.05923 ( 22.1·m₀); s₁(c) = 0.03720
+    c = 0.5500: m₀(c) = 0.08861 ( 33.0·m₀); s₁(c) = 0.05564
+    c = 0.5714: m₀(c) = 0.11487 ( 42.8·m₀); s₁(c) = 0.07212
+    c = 0.5977: m₀(c) = 0.14147 ( 52.8·m₀); s₁(c) = 0.08883
+    LP de clases, tipo I a ϑ = 1/2 (BV), λ·todos, B ≥ m₀(0.5100): s* = 0.01480 = s₁(c); min G(s = 0) = 0.0588·G^g
+    LP de clases, tipo I a ϑ = 1/2 (BV), λ·todos, B ≥ m₀(0.5500): s* = 0.05564 = s₁(c); min G(s = 0) = 0.2212·G^g
+    LP de clases, tipo I a ϑ = 1/2 (BV), λ·todos, B ≥ m₀(0.5977): s* = 0.08883 = s₁(c); min G(s = 0) = 0.3531·G^g
+  (I.4) Frontera s*(ϑ) coherente: EH(ϑ) con residuo N da también HL(ϑ), así que B ≥ m₀(ϑ) en lugar de m₀ fijo
+    ϑ = 0.60: m₀(ϑ) = 0.1436; min G(s = 0) = 0.3584·G^g; s* = 0.09017 (con m₀ fijo: 0.00170)
+    ϑ = 0.66: m₀(ϑ) = 0.1853; min G(s = 0) = 0.4624·G^g; s* = 0.11634 (con m₀ fijo: 0.01975)
+    ϑ = 0.70: m₀(ϑ) = 0.2008; min G(s = 0) = 0.5022·G^g; s* = 0.12607 (con m₀ fijo: 0.04151)
+    ϑ = 0.75: m₀(ϑ) = 0.2100; min G(s = 0) = 0.5352·G^g; s* = 0.13188 (con m₀ fijo: 0.05644)
+    ϑ = 1.00: m₀(ϑ) = 0.2157; min G(s = 0) = 0.5563·G^g; s* = 0.13546 (con m₀ fijo: 0.06717)
 FIN: todas las comprobaciones pasaron.
