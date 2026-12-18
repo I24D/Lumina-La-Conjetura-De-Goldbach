@@ -35,3 +35,14 @@ Candidata final sum U_F U_G=sum T_F T_G+O_A(NL^{-A}). No se reclama cota de masa
 Contraejemplo algebraico a positividad: terna equilibrada H_R=−2, quíntupla equilibrada H_R=6, todos los factores >B, producto U_F(n)U_G(q)=−12log n log q. Estas celdas pueden tener masa principal para infinitos N. Falta compensación cuantitativa, no otra clasificación de signos.
 ## 5. Evidencia y alcance
 Registros internos de comprobaciones finitas: Fourier 500 factorizaciones; multimarca 32560 desigualdades; extracción semiprima 20500 controles algebraicos; bilateral 5760; inversión general 100366 identidades. No sustituyen auditoría de estimaciones. No se reejecutaron durante esta sincronización. Goldbach abierta, desigualdad decisiva y umbral efectivo pendientes.
+
+## Adenda — fórmula cuantitativa del coste bilateral (18-12)
+
+[P, pendiente de auditoría independiente] Con las definiciones de §3, para j,k en {0,1} se propone la evaluación completa
+
+sum_{n∈J} W_{j,F}(n)W_{k,G}(N−n)
+= jk S(N) integral_J B_F(t)B_G(N−t)dt + O_{A,delta,F,G,K}(NL^(−A)),
+
+donde B_F(t)=sum_{p∈P} A_F(p,t)/(p log(t/p)). El término principal de j=k=1 es (NS(N)/3) I_delta(F) I_delta(G)+o(NS), con I_delta(F)=integral_delta^(1/2−delta) [u/(1−u)+F(u)]du/u>0. Ambos términos mixtos y el caso j=k=0 son despreciables. No se presume que la corrección elimine toda masa negativa.
+
+En la expansión CRT, el momento interior tras invertir el gcd de los dos divisores cortos es Q_j(v,m)=sum_{x,(x,vN)=1}mu(x)rho(x)K(log(vx)/L)[1−j(log v+log x)/log m]/x. Para v≤N^(delta/8), los momentos S0 y S1 y sumación parcial dan Q_j=j C_z(vN)/log m+O_A(L^(−A)); para v mayor se usa la cota armónica y 1/v². El producto Euler restante es Z_N C_z(N)^2 prod_{p>z,p∤N}(1−1/(p−1)^2)=S(N)prod_{p>z,p|N}(1−1/p)^(-1), con Z_N=prod_{p≤z,p|N}(1−1/p)prod_{p≤z,p∤N}(1−2/p). El último factor es 1+O(L/z). La identidad de principal de corte ancho y la ortogonalidad con máximo interior siguen siendo insumos candidatos para la aplicación final. Sin GRH. No hay prueba de Goldbach ni cambio de la gráfica.
