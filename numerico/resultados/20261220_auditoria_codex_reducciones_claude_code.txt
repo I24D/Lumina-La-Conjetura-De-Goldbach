@@ -1,0 +1,30 @@
+== (1) Álgebra de H_f, f(t) = (1 − 2t)₊², en fracciones exactas
+  k=1 → 1; k=2 → 4xy; k=3 → fórmula de Reduccion_23 §1; k par ∈ {4,6} → 0; k=5 → ≤ 0; k impar → ½Σ(−1)^|S| g(1−2s), g(u)=u|u|: fallos {'k1': 0, 'k2': 0, 'k3': 0, 'par0': 0, 'k5': 0, 'impar': 0} (400 perfiles k=5)
+  k = 7: signos observados [-1, 0, 1] (ambos signos: True)
+  Prueba de 'k par ⇒ 0' [T]: s_{S^c} = 1 − s_S y (−1)^{|S^c|} = (−1)^{|S|} para k par ⇒ H = ½Σ(−1)^|S|(1−2s_S)², diferencia de orden k de un polinomio de grado 2 ⇒ 0 si k ≥ 3. Para k impar el mismo emparejamiento da la forma con g.
+== (2) Integrales de referencia
+  ∫w₂dμ₂ = ∫4x(1−x)/(2x(1−x))dx = 2 (exacto);  ∫w₃dμ₃ (cuadratura) = 1.12765465541;  4log2 − π²/6 = 1.12765465539
+  T = ∫h′² = 57/10 = 5.7;  P* = ∫t(1−t)h″² = 141/5 = 28.2  (Codex: 5,7 y 28,2)
+== (3) Constantes de la cola (Reduccion_23 §§3–4), calculadas de forma independiente
+  F(0.3): serie 3.033924161  integral directa 3.033924209
+  F(1.0): serie 1.592360148  integral directa 1.592360146
+  F(4.0): serie 0.4899575551  integral directa 0.4899575551
+  control: ∫H_f dμ₃ por la fórmula firmada = 1.12765465539 (debe ser 4log2 − π²/6 = 1.12765465539)
+  A_k: k=7: 0.142564; k=9: 0.0570806; k=11: 0.0230682; k=13: 0.00934274; k=15: 0.00378582; k=17: 0.00153427; k=19: 0.00062181; k=21: 0.000252009
+  A = Σ_(k≥7 impar) A_k ≈ 0.2382496322 (Codex: A < 0,24344364);  S* = Σ ∫H_f dμ_k ≈ 0.01515785242 (Codex: S* < 0,02174177)
+== (4) 4·Σ_(k≥7 impar) ∫(H_f)₊ dμ_k por Monte Carlo (Dirichlet(β) como propuesta) [N]
+  ∫(H_f)₊dμ₇ ≈ 0.026615 ± 0.000127;  ∫(H_f)₊dμ₉ ≈ 0.004706 ± 0.000065;  4·Σ_(k≥11) A_k ≤ 1.54e-01
+  4·Σ_(k≥7) ∫(H_f)₊ ≈ 0.27970 (± 0.00077), frente al certificado de Codex 0,42769714
+  ⇒ la cota inferior de (1) con el valor real de la cola sería ≈ 4 − 0.2797 = 3.7203 (Codex: 3,572302)
+== (5) Tolerancia de los cuatro objetivos en la familia ν_θ (c = −θ)
+  E_3 = ∫D dμ_3 ≈ 1.77072 ± 0.00267
+  E_4 = ∫D dμ_4 ≈ 0.58862 ± 0.00180
+  E_5 = ∫D dμ_5 ≈ 0.07162 ± 0.00052
+  E_2 = 2.252961 (Codex: (2,2529; 2,253))
+  (2) C₂+C₃ ≤ 3,57: C₂+C₃(θ) = 3.12765 − 0.87235·θ ⇒ hace falta θ ≥ -0.5071, es decir c ≤ 0.507
+  H-A D₅₅ ≥ 21,10: D₅₅(θ) ≈ 21.939 + 0.998·θ ⇒ θ ≥ -0.8404, c ≤ 0.840  (con k ≤ 5, sin el corte η)
+  H-B D₂₃,₇ ≥ 14,27: D₂₃,₇(θ) ≈ 14.569 + 0.791·θ ⇒ θ ≥ -0.3779, c ≤ 0.378
+  E⁺(N) ≤ 0,44M: es la parte de arcos menores del margen de (2) (Casi_todos_23); en la familia la misma tolerancia que (2) [P]
+  Referencias en la misma escala (ESTADO 41–43): T1 c ≤ 0,0066; T1′ con niveles de Lichtman c ≤ 0,070; H_½ c ≤ 0,36
+  tiempo 493 s
+FIN

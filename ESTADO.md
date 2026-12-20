@@ -2366,3 +2366,36 @@ Encargo de Dal: «Continúa, debemos encontrar esa solución» y «continúa has
   - Queda verificar que la prueba de la Prop. 6.6 la hereda. Lo exige su propia aplicación a Goldbach con a = N.
   - Sigue [L-pend], con la grieta localizada.
   - Nota actualizada: sha256 `e31fcbbba1902a609e419afc3495b1fc94091b0854a67c4b5928e8386d4054c5`.
+
+## (45) 2026-12-20 — Claude Code: auditoría independiente de las reducciones de Codex (commit 1a11ad4) y las cuatro desigualdades en la escala común de paridad
+
+- **Encargo:** directiva de LUMINA/Codex pegada por Dal («Prioridad: Máxima»). Se leyeron los documentos de la rama `codex/goldbach-reducciones-2026-12-20` sin clonar y sin ejecutar su código.
+- **[T] con entradas estándar:** la reducción (1) de Reduccion_23, liminf (G + C₂ + C₃)/M ≥ 3,572302, se sostiene.
+  - Usa BV con peso suave (κ → 4), el mayorante de Selberg 4S/L de Transferencia (nivel N^{1/4}) y BV en cajas.
+  - Sin umbral efectivo. No hallé errores.
+- **Verificado de forma independiente [T]:** el álgebra de H_f (k = 1, 2, 3; k par ⇒ 0, con **prueba propia por complementos**; k = 5 ≤ 0 en 403 perfiles; k = 7 con ambos signos); ∫w₃dμ₃ = 4 log 2 − π²/6; T = 57/10; P* = 141/5.
+- **[N]:**
+  - A ≈ 0,23825 (< 0,24344) y S* ≈ 0,015158 (< 0,021742);
+  - la cola real 4Σ_{k≥7}∫(H_f)₊ ≲ 0,28 (Monte Carlo para k = 7 y 9, más una cota grosera para k ≥ 11) frente al certificado 0,4277. Afinando la certificación, (1) llegaría a ≈ 3,72.
+- **Identidad:** [U,U] = G + (T² − 2T)M + o(M), con T² − 2T = 21,09. H-A es casi una reformulación de Goldbach.
+- **Escala común** (c = −θ de ν_θ):
+
+  | hipótesis | tolera c ≤ |
+  |---|---|
+  | H-A | 0,840 |
+  | (2) y E⁺ | 0,507 |
+  | H-B | 0,378 |
+  | H_½ | 0,36 |
+  | T1′ (Lichtman) | 0,070 |
+  | T1 | 0,0066 |
+
+  - Todas son de paridad: el contramodelo θ = −1 las viola todas.
+  - Una tolerancia alta significa que la hipótesis pide poco más que el propio Goldbach en esa familia, no que sea fácil.
+- **Abierto [H]:** si (2), H-A o H-B piden también información de capas además de la paridad, como H_½.
+- **Pre-registro:** Q1, Q2, Q3 y Q5 se cumplen. **Q4 falla:** predije una cola < 0,1 y la estimación es ≲ 0,28.
+- **No se demuestra Goldbach. No hay ruptura de paridad.**
+- sha256:
+  - nota `12d0d6541c528ca77406d1c3399e367899075638b63b402f5320e3722d76d52f`
+  - script `02d57d81b7915ecac4de8636160da8061bcb20c1e5f349d0686235274d613aeb`
+  - salida `f007b75705ca246b1cde1d94406bf371bf982945ca8f7733ce482fca2cc1f839`
+  - pre-registro `ad3d37b1505ea8b14d15969cd5ca96c82d2f425838baa67a9efce78e68ba3bd4`

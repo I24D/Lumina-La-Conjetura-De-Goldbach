@@ -1,0 +1,14 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha": "2026-12-20",
+  "tema": "auditoría independiente de las reducciones de Codex (1a11ad4) y escala común de paridad",
+  "estado": "[T] álgebra de H_f y reducción (1) con entradas estándar; [N] constantes, cola y tolerancias; objetivos [H] de paridad",
+  "resumen": "La reducción liminf (G+C2+C3)/M ≥ 3,572302 se sostiene (BV con peso suave, Selberg 4S/L, BV en cajas); álgebra de H_f verificada en exacto (prueba propia de k par ⇒ 0); A≈0,2383<0,2434, S*≈0,0152<0,0217; la cola real ≲0,28 frente a 0,4277, así que (1) podría subir a ≈3,72. Identidad [U,U] = G + 21,09M: H-A es casi una reformulación de Goldbach. Tolerancias c en ν_θ: H-A 0,84; (2) y E+ 0,51; H-B 0,38 (H_½ 0,36; T1′ 0,07; T1 0,0066). Todas de paridad. Abierto: ¿piden información de capas? No se demuestra Goldbach.",
+  "archivos": [
+    "notas/2026-12-20_CLAUDE_auditoria_codex_reducciones.md",
+    "notas/PREREG_20261220_auditoria_codex_reducciones_claude_code.md",
+    "numerico/auditoria_codex_reducciones_claude_code.py",
+    "numerico/resultados/20261220_auditoria_codex_reducciones_claude_code.txt"
+  ],
+  "estado_md": "ESTADO.md (45)"
+}
