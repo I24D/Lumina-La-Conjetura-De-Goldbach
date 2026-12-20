@@ -1,0 +1,21 @@
+k 1 neg cero pos 0 0 1
+k 2 neg cero pos 0 0 24
+k 3 neg cero pos 0 0 192
+k 4 neg cero pos 0 816 0
+k 5 neg cero pos 1516 717 0
+k 6 neg cero pos 0 4494 0
+k 7 neg cero pos 1660 1714 3816
+k 8 neg cero pos 0 9749 0
+k 9 neg cero pos 5913 2001 3734
+k 10 neg cero pos 0 12690 0
+k 11 neg cero pos 5031 1489 6346
+perfiles 61903
+47 casos finitos. Extremos de la muestra:
+G/M (0.836658485, 10000) (1.098641458, 16384)
+C2/M (0.746681158, 30030) (1.736022838, 9999998)
+C3/M (0.015155264, 30030) (0.756517677, 9999998)
+C23/M (0.761836421, 30030) (2.492540515, 9999998)
+P_distintos/M (0.761951639, 30030) (2.687873415, 9999998)
+P_todos/M (0.775416727, 30030) (2.718870685, 9999998)
+(G+C23)/M (1.753279464, 30030) (3.481058496, 8388608)
+OK

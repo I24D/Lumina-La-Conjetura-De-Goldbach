@@ -1,0 +1,8 @@
+T P 57/10 141/5 E2 in (2.2529,2.253)
+U_odd 1/40 U_even 103/4000 marked loss 9/1562500
+W >= 58115553/12500000 W^2 >= 3377417500495809/156250000000000 threshold 2109/100
+mesh 8 four exact moments OK
+mesh 12 four exact moments OK
+mesh 19 four exact moments OK
+mesh 27 four exact moments OK
+mesh 32 four exact moments OK
