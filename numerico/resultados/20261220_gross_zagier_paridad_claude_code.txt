@@ -1,0 +1,15 @@
+== (G0) pruebas: |J(−7,−8)| = 11375 (esperado 11375); |J(−7,−11)| = 29393 (esperado 29393)
+  N = 4002: 252 pares  [1 s]
+  N = 5002: 253 pares  [1 s]
+  N = 6002: 297 pares  [1 s]
+  N = 7002: 417 pares  [2 s]
+  N = 8002: 382 pares  [2 s]
+== Resultados agrupados (1601 pares, 5 valores de N)
+  G1 Q_par = (−1)^Ω(J):  r = +0.0120, z = +0.48
+  G1 Q_log residualizado: r = +0.0276, z = +1.11  (R² de la regresión: 0.801)
+  G1 Q_dist = (−1)^ω(J): r = +0.0032, z = +0.13
+  G2 control de géneros (−1)^v₂(h(−n)): r = -0.5622, z = -22.49
+  (informativo) log|J| sin residualizar: r = +0.0167, z = +0.67
+  control con λ permutada, Q_par: z = -1.02
+  tiempo 6 s
+FIN

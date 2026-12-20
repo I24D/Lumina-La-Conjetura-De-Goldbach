@@ -1,0 +1,16 @@
+== Constantes de la expansión en v pequeño
+  C ∈ [1.49054469, 1.49103686] (Codex: 1,489 < C < 1,493);  δ′ ≤ 0.113021 (Codex: δ = 0,115)
+== S_k = ∫H_f dμ_k exactos (intervalos)
+  control k = 3: [1.12231192260992548369549845204, 1.12231192260992548369549845204] … [1.13519032186691573593313961025, 1.13519032186691573593313961025] (4log2 − π²/6 = 1.1276546554)
+  k=7: [1.641573e-02, 1.646851e-02]; k=9: [-1.365766e-03, -1.360600e-03]; k=11: [8.239878e-05, 8.276344e-05]; k=13: [-3.788591e-06, -3.769471e-06]; k=15: [1.343394e-07, 1.351090e-07]; k=17: [-3.852527e-09, -3.828067e-09]
+== A_k rigurosos (cota superior)
+  k=7: 0.143562; k=9: 0.057484; k=11: 0.023233; k=13: 0.009411; k=15: 0.003814; k=17: 0.001547;  cola k > 41: ≤ 2.45e-08
+  A ≤ 0.24011190 (Codex: < 0,24344364);  S* = Σ S_k ∈ [0.01512868, 0.01518706] (Codex: < 0,02174177)
+  D ≥ 0.05144177 (fórmula de Codex con C₋ = cota inferior rigurosa de C; Codex: D > 0,05133682)
+== Cota de la cola y consecuencia para (1)
+  4·Σ_(k≥7) ∫(H_f)₊ dμ_k ≤ 2(A + S* − D) ≤ 0.40771437   (certificado de Codex: 0,42769714)
+  ⇒ liminf (G + C₂ + C₃)/M ≥ 4 − 0.407714 = 3.592286   (Codex: 3,572302)
+  objetivo (2) suficiente: C₂+C₃ ≤ 3.59229·M;  tolerancia en ν_θ: θ ≥ -0.5326 (c ≤ 0.533; antes 0,507)
+  [N] cola con Monte Carlo (k = 7, 9) + 2(A_k + S_k) rigurosa para k ≥ 11: ≈ 0.2036 ⇒ (1) ≈ 3.7964
+  tiempo 10 s
+FIN

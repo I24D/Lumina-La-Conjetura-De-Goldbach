@@ -1,0 +1,9 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha": "2026-12-20",
+  "tema": "por qué hoy no hay un mecanismo de paridad para N − p",
+  "estado": "[P] síntesis con etiquetas",
+  "resumen": "Todas las reducciones (Claude, LUMINA, Codex, GWX) piden el mismo objeto: el sesgo de λ(N−p) sobre N−p con pocos factores grandes, para cada N. Cinco familias de herramientas y lo que le falta a cada una: (a) tipo I (Dualidad, Prop. P); (b) amplificación (densidad logarítmica O(1) en los ásperos, Hughes); (c) círculo binario (pierde √N); (d) símbolos (dan caracteres y la paridad es un recuento; Pellet funciona en F_q[t] por un Frobenius global sin análogo en ℤ); (e) cocientes (contienen a Goldbach como diagonal). No se rompe la paridad.",
+  "archivos": ["notas/2026-12-20_CLAUDE_por_que_no_hay_hoy_mecanismo_de_paridad.md"],
+  "estado_md": "ESTADO.md (46)"
+}

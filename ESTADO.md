@@ -2399,3 +2399,47 @@ Encargo de Dal: «Continúa, debemos encontrar esa solución» y «continúa has
   - script `02d57d81b7915ecac4de8636160da8061bcb20c1e5f349d0686235274d613aeb`
   - salida `f007b75705ca246b1cde1d94406bf371bf982945ca8f7733ce482fca2cc1f839`
   - pre-registro `ad3d37b1505ea8b14d15969cd5ca96c82d2f425838baa67a9efce78e68ba3bd4`
+
+## (46) 2026-12-20 — Claude Code: por qué hoy no hay un mecanismo de paridad para N − p (cinco familias de herramientas y la propiedad que falta)
+
+- **Encargo:** Dal, «encuentra la forma de romper la paridad… Hazlo».
+- **Respuesta honesta: no tengo esa forma.** Todas las reducciones del proyecto (Claude, LUMINA, Codex y GWX) llevan al mismo objeto: el sesgo de λ(N − p) sobre N − p con pocos factores grandes, para cada N, binario y en un conjunto delgado.
+- **Cinco familias de herramientas, cada una con su propiedad que falta:**
+  - (a) tipo I: Dualidad y Prop. P;
+  - (b) amplificación: densidad logarítmica O(1) en los ásperos, y Hughes;
+  - (c) círculo binario: pierde √N;
+  - (d) símbolos: dan caracteres y la paridad es un recuento [P]. Pellet funciona en F_q[t] por un Frobenius global sin análogo en ℤ;
+  - (e) cocientes y funciones L: contienen a Goldbach como diagonal.
+- **Lo útil que queda:**
+  - certificar T1′ (c ≤ 0,07);
+  - Lichtman §7;
+  - afinar la cola de Codex;
+  - la prueba de Gross–Zagier, que espero ciega.
+- **No se rompe la paridad. No se demuestra Goldbach.**
+- sha256: nota `a0aea93bd8d5392d2a73a225d0a4cc6f1e7fe0a2142f5cabd428e25d98b91fed`.
+
+## (47) 2026-12-20 — Claude Code: tareas 1–4. Teorema T1′ certificado (c ≤ 0,071); uniformidad de Lichtman [L]; cola de Codex rigurosa (3,5923); Gross–Zagier ciega
+
+- **Encargo:** Dal, «desarrolla 1, 2, 3 y 4».
+- **(1) Teorema T1′ [T dadas BV, la criba lineal, Lichtman (L) y Chen m₀; certificado exacto].**
+  - Enunciado: G(N) ≥ (0,0137492941 − 0,649984·K − o(1))·XV, si Σ_p r_z λ(N−p)Ψ(N−p) ≤ K·XV con K < 0,02115329.
+  - Certificado: 16 multiplicadores racionales; desigualdad puntual verificada en las 1759 clases con fracciones exactas; excepcionales con déficit ≤ 1,31 y coste o(XV).
+  - Tolerancia en ν_c: c ≤ 0,0712. T1 con BV solo daba 0,0066.
+  - Aviso: confirmar con LUMINA la normalización de m₀.
+- **(2) Lichtman 2309.08522:** la uniformidad en |a| < x^α con α ≤ 1 + ε la **afirma el autor** en §2 y la exige su Teorema 1.2 (G(a) ≲ 3,3907·Π_a(a) para todo par grande). La ec. (6.12) está escrita con a fijo.
+  - El Lema E.4(i) pasa a **[L, afirmado por el autor]**; falta la comprobación línea a línea.
+  - Corrección de ESTADO 43: la mejor constante superior de Goldbach es 3,39 (Lichtman), no la 3,91 de Wu.
+- **(3) Cola de Codex, rigurosa:**
+  - A ≤ 0,240112; S* ∈ [0,015129; 0,015187] exacto por capa; D ≥ 0,051442 (fórmula de Codex) ⇒ 4Σ∫(H_f)₊ ≤ **0,407714**.
+  - La reducción (1) queda en **≥ 3,592286**; antes era 3,572302. La tolerancia de (2) sube a c ≤ 0,533.
+  - [N] La cola real es ≈ 0,204, que llevaría (1) a ≈ 3,80 si se certificara.
+- **(4) Gross–Zagier (pre-registro 75640e7e):**
+  - Implementación verificada: J(−7,−8) = 11375 y J(−7,−11) = 29393.
+  - Resultado (1601 pares): z = +0,48 para (−1)^{Ω(J)}, +1,11 para log|J| residualizado y +0,13 para (−1)^{ω(J)}. El control de géneros da −22,5.
+  - **Ciega: pista cerrada**, como se predijo.
+- **No se rompe la paridad. No se demuestra Goldbach.**
+- sha256:
+  - nota `9675b78f862b655d884edfe4e240f94008114795ef8d0112635cd4fe96861eea`
+  - certificado T1′: script `5c3f156ed7dcaa806a0a0e861157fd88193bac08657610d0b2969350dba3314d`, salida `98a27e9d497885f948ec54b78ab7394da7c236c080b6c3b90367575d38215be3`, JSON `0becd5410034a630d515b500b4251dd377d60e3b4ea25b2ef1f4a94db5a2c470`
+  - cola: script `94f7f4f176fafdf8bd500c4c56622375026222f6c02d7d9e8c52aeb70bee1acf`, salida `b3dce3c1caffd3ad7395bd26125b5ceef28b46a56768fa3c7b2400ec4a05f91c`
+  - Gross–Zagier: script `ba525e584bfc4899df63c7cddc7bba8969c56bd1d05422b4783391a934252c22`, salida `ab69238f2cce607e6f3cc1a0212f64b3fcce3254de5fb5e91322644e2edaa334`, pre-registro `75640e7e08d7d2550a4cce24c657407195984a062506c80bc3b28f09e301dc6e`
