@@ -1,0 +1,17 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-19T01:30:00+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se uso REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Q1d (pre-registrado). La Proposicion R2 de LUMINA (Lema A.1 de LWW con fase {Hc/(eu)} y f mod m, sin (H,u)=1) es correcta en estructura [P]: levantamientos m | a+tHS, Weil con gcd^{1/2}, sum sqrt(gcd(n,u)) <= 16A tau(n), Erdos-Turan-Koksma en 3 coordenadas, cambio a d/v si B<A con Hc/(mu) = Hd/(mv) - H/(muv); los u con gcd(H,u) grande quedan absorbidos uniformemente en H. El ensamblaje sobre caminos (equidistribucion conjunta mas positividad de §§4.6-4.7) sigue en [H]. Auditoria de BIL: anulacion semiprima e identidad de Euler exactas [T]; BIL plausible [P]; pero sum (T_F+W0)(T_G+W0) = sum T_F T_G + O(N L^-A): la correccion es neutra en el total y no da ninguna desigualdad. Numerico: N1, N3, N4 con 0 fallos; N2 fallo en parte (cota asintotica mal calibrada); exploratorio coherente con R2 tras excluir los u degenerados. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T] identidades; [P] R2 y BIL; [H] ensamblaje sobre caminos; [N] inconclusivo a esta escala.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "notas/PREREG_20261218_Q1d_LemaA1_fase_multiplicada_claude_code.md": "d125a8b7c76ab9b3488d3f0b77e70a72c6297991aefa4340d45ece51e01b21d6",
+    "notas/2026-12-18_CLAUDE_Q1d_LemaA1_fase_y_auditoria_ZIP_LUMINA.md": "0f0d0c362bb23110c1a5157541585b038d8c3c4f683a9999a9574a33b6217601",
+    "numerico/verificacion_Q1d_claude_code.py": "29f3a25be2488b5164b8be7d3a36cd319cd5f97c9b7c2fbbbce34d95cbf9ac81",
+    "numerico/verificacion_Q1d_exploratorio_claude_code.py": "832caea85a31664c06d163a26f1ab0032729b4ff76a54d28b466bfd7d7df8d70"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-19T02:30:00+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se uso REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Revision nov-dic 2026. Gou-Wang-Xu arXiv:2611.18825: GRH + conjetura de cocientes RC_D(omega) para L de Dirichlet primitivas (2/2, omega>0 fijo e independiente de eta) implica Goldbach con error N^(1-omega+eps); Goldbach incondicional sobre F_q[t] para q impar fijo grande. Prop. R1 [P]: bajo GRH, S = sum_chi chi(-1)(L'/L)(s1,chi)(L'/L)(s2,chibar) << N^(1-eta+eps) en Re=1/2+eta (la diagonal torcida se anula truncando en N/2), mientras el termino principal vive en N^(1-2eta): hace falta omega > 2 eta y GRH da omega = eta. Otras novedades: Li-Shen 1+2 global; (1+1,699998); Lichtman F_q[t] [L-pend]. No se demuestra Goldbach.",
+  "estado_epistemologico": "[L] literatura; [P] Prop. R1; [H] lectura estrategica.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "notas/2026-12-18_CLAUDE_ruta_cocientes_GWX_y_novedades_dic2026.md": "f4a6b266e2dac51d1e639b0c7e3571d6e971406c04ed630fe1e8b3e2fe6c1182"
+  }
+}

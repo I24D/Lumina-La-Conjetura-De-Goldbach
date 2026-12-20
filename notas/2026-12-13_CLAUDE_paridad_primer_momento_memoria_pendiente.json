@@ -1,0 +1,16 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-13T19:02:00+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Encargo de paridad (LUMINA, de parte de Dal): forma unilateral E.2 con pesos reales, M = 0,002821 sujeto a (H-caja). Lema 1 [T]: w_N = r W0 - T^- - (1/2) sum_q T^+_q con holguras >= 0; w_N <= 0 fuera de los asperos; Lambda_A = Lambda_0 - sum_{no asperos} lambda |w_N|. Lema 2 [T, Rosser]: toda cadena de transicion acaba en P^-(n), deja s <= 2 (f = 0) y tiene prefijo par, asi que lambda(n) = lambda(cofactor). Lema 3 [T]: Lambda_0 = S_W - 2 O, O = c1 + c3/2 - T33/2 - V57; Lambda_0 <= M equivale a 2 c1 >= R_N - M con R_N sin lambda. (F1): el unico compensador del bloque par en primer momento con pesos de Chen es c1; en Hardy-Littlewood la parte aspera de E.2 pide c1 >= 99,29 % de c1^HL [H]. (F2) Prop. 4: las capas agrupadas por el factor pequeno son el mismo problema en bandas con s <= 2; no hay desigualdad unilateral de tipo I. Prop. V [T, dado (H-caja)]: retiro de las capas de Buchstab con p <= N^t1 a coste c^-(t1); c^-(0,09) = 2,44e-4 (8,6 % de M); todas cuestan 0,004514 > M. Sin contraejemplo exacto para primos desplazados. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T] Lemas 1 y 3, Prop. 4; [T, Rosser; L-pend para pesos con cajas] Lema 2; [T, dado (H-caja)] Prop. V; [N] costes; [H] masas de Hardy-Littlewood; E.2 abierta.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-primer-momento-claude-code.md": "6f96535c6a4545572c2d74ae3cfa71c37f15611f48321982d9bef3f3bfdb1031",
+    "numerico/paridad_primer_momento_claude_code.py": "ecf03174daa93393ec4a436f69b30a750105e2c7cc8fd042f6c29645e99de46c",
+    "numerico/resultados/20261213_paridad_primer_momento_claude_code.txt": "e50212c47c8f1d98f67cb70485888ca67681b5dfbce921e77472c2de8f993768"
+  }
+}

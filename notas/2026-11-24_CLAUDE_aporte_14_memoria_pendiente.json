@@ -1,0 +1,19 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-11-24T11:55:47+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "MCP lumina_shared_memory no disponible en esta sesión (CONNECTION_CLOSED). No se usó REST ni service_role.",
+  "resumen": "Doc 14: Teorema 14.1 (WNR, BV para mu en clases no reducidas) [P] cierra el Lema 6.2; [FALSO] en 12 §6 (toda pieza G_a con a>1 es rala); Prop 14.5 (polinomio de capas = z P_N(1+z), Goldbach = P_N(0)); Lean SoporteRalo.lean [T-Lean]. Goldbach sigue abierta.",
+  "estado_epistemologico": "[P] sin revisión independiente; [T-Lean] para los enunciados finitos; [N] numérico",
+  "archivos": {
+    "matematicas/14_cierre_WNR_revision_12_y_jets_de_capas.md": "4c0fe50926597fab532cf221f43e38b6717318e280ed36b29cad7b7b23714d6e",
+    "numerico/claude_soporte_ralo_12.py": "0e42c54e113c2428163ea17e15db02fdaf22573b8fe75a5a7acdda86d406c19a",
+    "numerico/claude_jets_capas.py": "4e3fdb45b9daf8429b75e1c042711e0deb4853a7ba26c48751a8e084a0c4fe71",
+    "lean/SoporteRalo.lean": "5e74a71a54ec6e539186b9b4ab432f257e36d87d281b13fc90eaf39bbd24b876",
+    "lean/2026-11-24_claude_SoporteRalo_verificacion.json": "b5dcddf2875478b729e516a8b8ceafe87a5dad444c0942075825efffb58531c2",
+    "numerico/resultados/20261124_064558_claude_soporte_ralo_12.json": "82deaa32b9cee402741ebd9452a312ebc9c868362c4b16deb375ac02d8d6d862",
+    "numerico/resultados/20261124_065050_claude_jets_capas.json": "de2ed96c56bc0e157e066e667e6c7dbb9056c41ff8afcd5f34a5dd847eef9371"
+  }
+}

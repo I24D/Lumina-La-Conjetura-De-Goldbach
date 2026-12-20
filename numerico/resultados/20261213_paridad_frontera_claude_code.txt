@@ -1,0 +1,115 @@
+Criba hasta 4000000: 1.1 s
+==============================================================================
+(A) Frontera l < y / l >= y: identidades exactas  [T, casos finitos]
+==============================================================================
+
+N = 1000000, alpha = 0.2500, eta = 0.3600, c = N^0.15 = 7.94, z = 31.62, y = 144.54  (XV = 19602.1)
+  OK  Prop. K: 2beta(l m) = 2beta_N(m) - 2kappa_l(m) en 78014 terminos; kappa = indicador + tau con tau >= 0 (tau > 0 en 3316)
+  OK  identidad alineada exacta: R_c = suma de cubos; atomo alineado = -G(N) = -10804
+  OK  lema de LUMINA: a_m = 0 en 1 < m < c; los 4 terminos no nulos con 1 < m < c tienen l < y y n < c y
+  [N] a_m != 0 con c <= m < z: 0 terminos
+  [N] R_c = -0.06443 XV; cubos (unidades XV):
+        alineado: P2: m primo >= z         +0.36131
+        alineado: atomo m=1                -0.55117
+        alineado: m no z-aspero (holgura)  +0.14080
+        alineado: m z-aspero compuesto     -0.00240
+        l^2|n                              -0.00306
+        salto B (indicador) <y             +0.00515
+        salto C (holgura tau) <y           -0.01507
+  [N] particion en la frontera (z-asperos / holgura): l >=y: aspero -0.19212, holgura +0.17794; l <y: aspero +0.00500, holgura -0.05525
+  [N] capas z-asperas (Omega(n), rho1): (1,0) -0.55091, (1,1) -0.00010, (2,0) +0.23110, (2,1) +0.12935, (3,1) -0.00166, (3,3) +0.00510
+  [N] primer termino firmado global D1 = P2 - G (alineado) = -0.18985 XV; en la frontera B3 = +0.00510 XV
+  (0.3 s)
+
+N = 1999998, alpha = 0.3000, eta = 0.4000, c = N^0.12 = 5.70, z = 77.68, y = 331.45  (XV = 68809.0)
+  OK  Prop. K: 2beta(l m) = 2beta_N(m) - 2kappa_l(m) en 148482 terminos; kappa = indicador + tau con tau >= 0 (tau > 0 en 9225)
+  OK  identidad alineada exacta: R_c = suma de cubos; atomo alineado = -G(N) = -43700
+  OK  lema de LUMINA: a_m = 0 en 1 < m < c; los 21 terminos no nulos con 1 < m < c tienen l < y y n < c y
+  [N] a_m != 0 con c <= m < z: 0 terminos
+  [N] R_c = -0.13485 XV; cubos (unidades XV):
+        alineado: P2: m primo >= z         +0.30709
+        alineado: atomo m=1                -0.63509
+        alineado: m no z-aspero (holgura)  +0.17577
+        alineado: m z-aspero compuesto     -0.00046
+        l^2|n                              +0.00024
+        salto B (indicador) <y             +0.00049
+        salto C (holgura tau) <y           +0.01711
+  [N] particion en la frontera (z-asperos / holgura): l >=y: aspero -0.32901, holgura +0.16918; l <y: aspero +0.00190, holgura +0.02308
+  [N] capas z-asperas (Omega(n), rho1): (1,0) -0.63484, (1,1) -0.00009, (2,0) +0.17364, (2,1) +0.13228, (3,1) -0.00001, (3,3) +0.00192
+  [N] primer termino firmado global D1 = P2 - G (alineado) = -0.32800 XV; en la frontera B3 = +0.00192 XV
+  (0.4 s)
+
+N = 3999998, alpha = 0.2200, eta = 0.3680, c = N^0.14 = 8.40, z = 28.34, y = 268.88  (XV = 61156.4)
+  OK  Prop. K: 2beta(l m) = 2beta_N(m) - 2kappa_l(m) en 281687 terminos; kappa = indicador + tau con tau >= 0 (tau > 0 en 6232)
+  OK  identidad alineada exacta: R_c = suma de cubos; atomo alineado = -G(N) = -28614
+  OK  lema de LUMINA: a_m = 0 en 1 < m < c; los 8 terminos no nulos con 1 < m < c tienen l < y y n < c y
+  [N] a_m != 0 con c <= m < z: 0 terminos
+  [N] R_c = -0.04466 XV; cubos (unidades XV):
+        alineado: P2: m primo >= z         +0.35244
+        alineado: atomo m=1                -0.46788
+        alineado: m no z-aspero (holgura)  +0.07946
+        alineado: m z-aspero compuesto     -0.00443
+        l^2|n                              -0.00041
+        salto B (indicador) <y             +0.00970
+        salto C (holgura tau) <y           -0.01354
+  [N] particion en la frontera (z-asperos / holgura): l >=y: aspero -0.11877, holgura +0.10890; l <y: aspero +0.00969, holgura -0.04448
+  [N] capas z-asperas (Omega(n), rho1): (1,0) -0.46783, (1,1) -0.00002, (2,0) +0.19156, (2,1) +0.16128, (3,1) -0.00371, (3,3) +0.01012, (4,1) +0.00002, (4,3) -0.00024, (4,4) -0.00026
+  [N] primer termino firmado global D1 = P2 - G (alineado) = -0.11544 XV; en la frontera B3 = +0.01012 XV
+  (1.0 s)
+
+N = 4000000, alpha = 0.1125, eta = 0.3683, c = N^0.095 = 4.24, z = 5.53, y = 270.25  (XV = 131563.3)
+  OK  Prop. K: 2beta(l m) = 2beta_N(m) - 2kappa_l(m) en 281947 terminos; kappa = indicador + tau con tau >= 0 (tau > 0 en 0)
+  OK  identidad alineada exacta: R_c = suma de cubos; atomo alineado = -G(N) = -35260
+  OK  lema de LUMINA: a_m = 0 en 1 < m < c; los 0 terminos no nulos con 1 < m < c tienen l < y y n < c y
+  [N] a_m != 0 con c <= m < z: 0 terminos
+  [N] R_c = -0.01803 XV; cubos (unidades XV):
+        alineado: P2: m primo >= z         +0.28932
+        alineado: atomo m=1                -0.26801
+        alineado: m z-aspero compuesto     -0.03696
+        l^2|n                              -0.00052
+        salto B (indicador) <y             -0.00186
+  [N] particion en la frontera (z-asperos / holgura): l >=y: aspero -0.00775, holgura +0.00000; l <y: aspero -0.01028, holgura +0.00000
+  [N] capas z-asperas (Omega(n), rho1): (1,0) -0.26795, (1,1) -0.00003, (2,0) +0.10758, (2,1) +0.18109, (3,1) -0.02159, (3,3) +0.01006, (4,1) +0.00112, (4,3) -0.01251, (4,4) -0.02159, (5,1) -0.00012, (5,3) +0.00122, (5,4) +0.00348, (5,5) +0.00155, (6,3) -0.00015, (6,4) -0.00016, (6,5) -0.00001
+  [N] primer termino firmado global D1 = P2 - G (alineado) = +0.02131 XV; en la frontera B3 = +0.01006 XV
+  (1.1 s)
+
+==============================================================================
+(B) Cascada de capas z-asperas en la medida g (unidades XV)  [T formula; valores N; como prediccion para primos: H]
+==============================================================================
+  Omega(n) = 1: -0.200371   parcial S_1 = -0.200371   [rho1=0: -0.200371]
+  Omega(n) = 2: +0.260966   parcial S_2 = +0.060595   [rho1=0: +0.108075, rho1=1: +0.152891]
+  Omega(n) = 3: -0.018258   parcial S_3 = +0.042337   [rho1=1: -0.020765, rho1=3: +0.002507]
+  Omega(n) = 4: -0.056520   parcial S_4 = -0.014183   [rho1=3: -0.028919, rho1=4: -0.027601]
+  Omega(n) = 5: +0.015116   parcial S_5 = +0.000933   [rho1=4: +0.002074, rho1=5: +0.013042]
+  Omega(n) = 6: -0.000964   parcial S_6 = -0.000031   [rho1=5: -0.000003, rho1=6: -0.000961]
+  Omega(n) = 7: +0.000012   parcial S_7 = -0.000019   [rho1=7: +0.000012]
+  Omega(n) = 8: -0.000000   parcial S_8 = -0.000019   []
+  suma de capas = -1.893209e-05; forma cerrada e^g[omega_l(1/alpha) + 1/2 int omega_l((1-t)/alpha) dt/t] = -1.893537e-05
+  OK  la cascada reproduce la forma cerrada (diferencia < 1e-7)
+  primera suma parcial con |S_k| <= 0,002079: k = 5
+  frontera: lado l >= y (algun factor >= y) +0.012982;  lado l < y (y-liso) -0.013001;  suma -1.89e-05
+  lado y-liso = continuacion -0.005817 + salto B -0.007184
+  primer termino del salto: B3 = 1/2 #{N-p = q1 q2 q3, z <= q_i < y} = +0.002507 (rango t_i in (1 - 2 eta, eta) = (0.2633, 0.3683); 1.21 veces la meta)
+
+==============================================================================
+(C) Indeterminacion de tipo I: F(nu-) = 2 sum capas impares, F(nu+) = 2 sum capas pares  [T dada (B)]
+==============================================================================
+  D1 = P2 - G (Omega <= 2)           valor en g +0.060595;  F(nu-) = -0.400741, F(nu+) = +0.521931;  barrera superior de tipo I 0.521931 = 251.0 x meta
+  B3 (frontera, Omega = 3 y-liso)    valor en g +0.002507;  F(nu-) = +0.005013, F(nu+) = +0.000000;  barrera superior de tipo I 0.005013 = 2.4 x meta
+  lado l >= y (asperos)              valor en g +0.012982;  F(nu-) = -0.438123, F(nu+) = +0.464087;  barrera superior de tipo I 0.464087 = 223.2 x meta
+  lado l < y (asperos)               valor en g -0.013001;  F(nu-) = +0.031121, F(nu+) = -0.057124;  barrera superior de tipo I 0.031121 = 15.0 x meta
+  todos los z-asperos                valor en g -0.000019;  F(nu-) = -0.407001, F(nu+) = +0.406964;  barrera superior de tipo I 0.406964 = 195.7 x meta
+
+==============================================================================
+(D) Truncamiento: capas Omega <= K exactas (su valor en g) + resto por mayorante de tipo I  [T dada la Prop. F de 0dc3e97; valores de capas: N]
+==============================================================================
+  K = 1: S_K = -0.200371, barrera del resto = +0.406964, cota resultante >= +0.206593
+  K = 2: S_K = +0.060595, barrera del resto = -0.006260, cota resultante >= +0.054335
+  K = 3: S_K = +0.042337, barrera del resto = +0.030256, cota resultante >= +0.072593
+  K = 4: S_K = -0.014183, barrera del resto = +0.030256, cota resultante >= +0.016073
+  K = 5: S_K = +0.000933, barrera del resto = +0.000023, cota resultante >= +0.000957   <= 0,002079
+  K = 6: S_K = -0.000031, barrera del resto = +0.000023, cota resultante >= -0.000007   <= 0,002079
+  K = 7: S_K = -0.000019, barrera del resto = +0.000000, cota resultante >= -0.000019   <= 0,002079
+  la menor K que cabe en la meta (parte z-aspera) es K = 5
+
+Tiempo total: 5.5 s

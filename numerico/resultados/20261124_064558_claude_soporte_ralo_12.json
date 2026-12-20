@@ -1,0 +1,2943 @@
+{
+  "script": "claude_soporte_ralo_12.py",
+  "script_sha256": "0e42c54e113c2428163ea17e15db02fdaf22573b8fe75a5a7acdda86d406c19a",
+  "fecha_utc": "2026-11-24T11:45:58+00:00",
+  "agente": "Claude Code (claude-opus-5-5)",
+  "estado_epistemologico": "EVIDENCIA NUMÉRICA — no es demostración (prueba en matematicas/14 §2)",
+  "verificacion_12_5": {
+    "casos": 562499,
+    "fallos": 0,
+    "N_max": 1500
+  },
+  "piezas_G_a": [
+    {
+      "N": 30030,
+      "rad_primos": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "R(N)": 156342.3531612488,
+      "G_1(N)": 156342.3531612487,
+      "sum_n Λ(n)Q_N(N-n)": -155953.38010610366,
+      "izq + R(N)  (debe ser O(log^3 N))": 388.9730551451212,
+      "log^3 N": 1095.8975357661873,
+      "max_{a>1} G_a": 79.59411969720117,
+      "a>1 compuestos con G_a != 0": 0,
+      "a primos con G_a > log^2 N": 0,
+      "piezas_a_impar>1": [
+        {
+          "a": 3,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 69.2770048964935,
+          "terminos_no_nulos": 7
+        },
+        {
+          "a": 5,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 41.79139658290479,
+          "terminos_no_nulos": 3
+        },
+        {
+          "a": 7,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 79.59411969720117,
+          "terminos_no_nulos": 5
+        },
+        {
+          "a": 11,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 74.16676944328299,
+          "terminos_no_nulos": 4
+        },
+        {
+          "a": 13,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 71.51167329967143,
+          "terminos_no_nulos": 4
+        },
+        {
+          "a": 15,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 21,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 33,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 39,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 35,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 55,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 65,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 77,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 91,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 143,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 105,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 165,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 195,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 231,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 273,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 429,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 385,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 455,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 715,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1001,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1155,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1365,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 2145,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 3003,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 5005,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 15015,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        }
+      ]
+    },
+    {
+      "N": 60060,
+      "rad_primos": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "R(N)": 309664.4271170587,
+      "G_1(N)": 309664.4271170594,
+      "sum_n Λ(n)Q_N(N-n)": -309425.874226759,
+      "izq + R(N)  (debe ser O(log^3 N))": 238.552890299703,
+      "log^3 N": 1332.1253780031127,
+      "max_{a>1} G_a": 75.08663063920375,
+      "a>1 compuestos con G_a != 0": 0,
+      "a primos con G_a > log^2 N": 0,
+      "piezas_a_impar>1": [
+        {
+          "a": 3,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 39.02219516501832,
+          "terminos_no_nulos": 4
+        },
+        {
+          "a": 5,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 75.08663063920375,
+          "terminos_no_nulos": 5
+        },
+        {
+          "a": 7,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 35.167975837946216,
+          "terminos_no_nulos": 2
+        },
+        {
+          "a": 11,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 40.59391610482211,
+          "terminos_no_nulos": 2
+        },
+        {
+          "a": 13,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 41.53588136359028,
+          "terminos_no_nulos": 2
+        },
+        {
+          "a": 15,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 21,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 33,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 39,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 35,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 55,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 65,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 77,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 91,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 143,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 105,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 165,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 195,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 231,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 273,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 429,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 385,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 455,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 715,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1001,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1155,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1365,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 2145,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 3003,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 5005,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 15015,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        }
+      ]
+    },
+    {
+      "N": 90090,
+      "rad_primos": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "R(N)": 458164.32503069774,
+      "G_1(N)": 458164.32503069803,
+      "sum_n Λ(n)Q_N(N-n)": -457896.87760692945,
+      "izq + R(N)  (debe ser O(log^3 N))": 267.447423768288,
+      "log^3 N": 1484.8856168190648,
+      "max_{a>1} G_a": 67.00411575303717,
+      "a>1 compuestos con G_a != 0": 0,
+      "a primos con G_a > log^2 N": 0,
+      "piezas_a_impar>1": [
+        {
+          "a": 3,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 11.326603555195147,
+          "terminos_no_nulos": 1
+        },
+        {
+          "a": 5,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 44.006820912331555,
+          "terminos_no_nulos": 3
+        },
+        {
+          "a": 7,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 36.76696297027999,
+          "terminos_no_nulos": 2
+        },
+        {
+          "a": 11,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 50.234824489779214,
+          "terminos_no_nulos": 3
+        },
+        {
+          "a": 13,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 67.00411575303717,
+          "terminos_no_nulos": 3
+        },
+        {
+          "a": 15,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 21,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 33,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 39,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 35,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 55,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 65,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 77,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 91,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 143,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 105,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 165,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 195,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 231,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 273,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 429,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 385,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 455,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 715,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1001,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1155,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1365,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 2145,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 3003,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 5005,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 15015,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        }
+      ]
+    },
+    {
+      "N": 102102,
+      "rad_primos": [
+        2,
+        3,
+        7,
+        11,
+        13,
+        17
+      ],
+      "R(N)": 420061.9419893586,
+      "G_1(N)": 420061.94198936026,
+      "sum_n Λ(n)Q_N(N-n)": -419748.9147215588,
+      "izq + R(N)  (debe ser O(log^3 N))": 313.0272677997709,
+      "log^3 N": 1534.2957062230266,
+      "max_{a>1} G_a": 68.16717539099325,
+      "a>1 compuestos con G_a != 0": 0,
+      "a primos con G_a > log^2 N": 0,
+      "piezas_a_impar>1": [
+        {
+          "a": 3,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 45.77561600733412,
+          "terminos_no_nulos": 4
+        },
+        {
+          "a": 7,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 37.26120841538646,
+          "terminos_no_nulos": 2
+        },
+        {
+          "a": 11,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 65.3174399558844,
+          "terminos_no_nulos": 3
+        },
+        {
+          "a": 13,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 68.16717539099325,
+          "terminos_no_nulos": 3
+        },
+        {
+          "a": 17,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 44.333785140490036,
+          "terminos_no_nulos": 2
+        },
+        {
+          "a": 21,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 33,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 39,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 51,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 77,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 91,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 119,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 143,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 187,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 221,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 231,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 273,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 357,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 429,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 561,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 663,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1001,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1309,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1547,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 2431,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 3003,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 3927,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 4641,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 7293,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 17017,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 51051,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        }
+      ]
+    },
+    {
+      "N": 510510,
+      "rad_primos": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17
+      ],
+      "R(N)": 2775990.946827134,
+      "G_1(N)": 2775990.946827132,
+      "sum_n Λ(n)Q_N(N-n)": -2775532.138881601,
+      "izq + R(N)  (debe ser O(log^3 N))": 458.8079455331899,
+      "log^3 N": 2270.3872035354534,
+      "max_{a>1} G_a": 116.30592024273761,
+      "a>1 compuestos con G_a != 0": 0,
+      "a primos con G_a > log^2 N": 0,
+      "piezas_a_impar>1": [
+        {
+          "a": 3,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 25.996364330658924,
+          "terminos_no_nulos": 2
+        },
+        {
+          "a": 5,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 108.76545137657676,
+          "terminos_no_nulos": 6
+        },
+        {
+          "a": 7,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 64.79149058311165,
+          "terminos_no_nulos": 3
+        },
+        {
+          "a": 11,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 50.62263716420587,
+          "terminos_no_nulos": 2
+        },
+        {
+          "a": 13,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 23.799754153247367,
+          "terminos_no_nulos": 1
+        },
+        {
+          "a": 17,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 116.30592024273761,
+          "terminos_no_nulos": 4
+        },
+        {
+          "a": 15,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 21,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 33,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 39,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 51,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 35,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 55,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 65,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 85,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 77,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 91,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 119,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 143,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 187,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 221,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 105,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 165,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 195,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 255,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 231,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 273,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 357,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 429,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 561,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 663,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 385,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 455,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 595,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 715,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 935,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1105,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1001,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1309,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1547,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 2431,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1155,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1365,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1785,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 2145,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 2805,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 3315,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 3003,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 3927,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 4641,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 7293,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 5005,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 6545,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 7735,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 12155,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 17017,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 15015,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 19635,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 23205,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 36465,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 51051,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 85085,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 255255,
+          "omega(a)": 6,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        }
+      ]
+    },
+    {
+      "N": 510510,
+      "rad_primos": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17
+      ],
+      "R(N)": 2775990.946827134,
+      "G_1(N)": 2775990.946827132,
+      "sum_n Λ(n)Q_N(N-n)": -2775532.138881601,
+      "izq + R(N)  (debe ser O(log^3 N))": 458.8079455331899,
+      "log^3 N": 2270.3872035354534,
+      "max_{a>1} G_a": 116.30592024273761,
+      "a>1 compuestos con G_a != 0": 0,
+      "a primos con G_a > log^2 N": 0,
+      "piezas_a_impar>1": [
+        {
+          "a": 3,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 25.996364330658924,
+          "terminos_no_nulos": 2
+        },
+        {
+          "a": 5,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 108.76545137657676,
+          "terminos_no_nulos": 6
+        },
+        {
+          "a": 7,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 64.79149058311165,
+          "terminos_no_nulos": 3
+        },
+        {
+          "a": 11,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 50.62263716420587,
+          "terminos_no_nulos": 2
+        },
+        {
+          "a": 13,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 23.799754153247367,
+          "terminos_no_nulos": 1
+        },
+        {
+          "a": 17,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 116.30592024273761,
+          "terminos_no_nulos": 4
+        },
+        {
+          "a": 15,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 21,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 33,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 39,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 51,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 35,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 55,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 65,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 85,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 77,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 91,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 119,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 143,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 187,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 221,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 105,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 165,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 195,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 255,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 231,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 273,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 357,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 429,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 561,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 663,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 385,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 455,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 595,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 715,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 935,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1105,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1001,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1309,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1547,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 2431,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1155,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1365,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1785,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 2145,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 2805,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 3315,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 3003,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 3927,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 4641,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 7293,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 5005,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 6545,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 7735,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 12155,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 17017,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 15015,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 19635,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 23205,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 36465,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 51051,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 85085,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 255255,
+          "omega(a)": 6,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        }
+      ]
+    },
+    {
+      "N": 570570,
+      "rad_primos": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        19
+      ],
+      "R(N)": 3085329.952485717,
+      "G_1(N)": 3085329.9524857183,
+      "sum_n Λ(n)Q_N(N-n)": -3084842.2067354326,
+      "izq + R(N)  (debe ser O(log^3 N))": 487.7457502842881,
+      "log^3 N": 2328.5166501731096,
+      "max_{a>1} G_a": 104.0624714975087,
+      "a>1 compuestos con G_a != 0": 0,
+      "a primos con G_a > log^2 N": 0,
+      "piezas_a_impar>1": [
+        {
+          "a": 3,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 37.11797709454083,
+          "terminos_no_nulos": 3
+        },
+        {
+          "a": 5,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 93.65348728214603,
+          "terminos_no_nulos": 5
+        },
+        {
+          "a": 7,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 22.00526405754285,
+          "terminos_no_nulos": 1
+        },
+        {
+          "a": 11,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 104.0624714975087,
+          "terminos_no_nulos": 4
+        },
+        {
+          "a": 13,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 79.5455036219029,
+          "terminos_no_nulos": 3
+        },
+        {
+          "a": 19,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 91.03350296525643,
+          "terminos_no_nulos": 3
+        },
+        {
+          "a": 15,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 21,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 33,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 39,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 57,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 35,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 55,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 65,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 95,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 77,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 91,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 133,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 143,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 209,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 247,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 105,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 165,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 195,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 285,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 231,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 273,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 399,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 429,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 627,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 741,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 385,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 455,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 665,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 715,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1045,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1235,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1001,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1463,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1729,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 2717,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1155,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1365,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1995,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 2145,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 3135,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 3705,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 3003,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 4389,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 5187,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 8151,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 5005,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 7315,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 8645,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 13585,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 19019,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 15015,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 21945,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 25935,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 40755,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 57057,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 95095,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 285285,
+          "omega(a)": 6,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        }
+      ]
+    },
+    {
+      "N": 690690,
+      "rad_primos": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        23
+      ],
+      "R(N)": 3708556.2023225776,
+      "G_1(N)": 3708556.2023225892,
+      "sum_n Λ(n)Q_N(N-n)": -3708158.105189352,
+      "izq + R(N)  (debe ser O(log^3 N))": 398.09713322576135,
+      "log^3 N": 2430.668176177327,
+      "max_{a>1} G_a": 111.8294839841443,
+      "a>1 compuestos con G_a != 0": 0,
+      "a primos con G_a > log^2 N": 0,
+      "piezas_a_impar>1": [
+        {
+          "a": 3,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 54.25696192903999,
+          "terminos_no_nulos": 4
+        },
+        {
+          "a": 5,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 36.75657472928226,
+          "terminos_no_nulos": 2
+        },
+        {
+          "a": 7,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 111.8294839841443,
+          "terminos_no_nulos": 5
+        },
+        {
+          "a": 11,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 13,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 55.81517172454343,
+          "terminos_no_nulos": 2
+        },
+        {
+          "a": 23,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 95.29577483175831,
+          "terminos_no_nulos": 3
+        },
+        {
+          "a": 15,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 21,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 33,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 39,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 69,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 35,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 55,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 65,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 115,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 77,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 91,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 161,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 143,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 253,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 299,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 105,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 165,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 195,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 345,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 231,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 273,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 483,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 429,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 759,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 897,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 385,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 455,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 805,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 715,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1265,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1495,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1001,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1771,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 2093,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 3289,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1155,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1365,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 2415,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 2145,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 3795,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 4485,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 3003,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 5313,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 6279,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 9867,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 5005,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 8855,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 10465,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 16445,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 23023,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 15015,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 26565,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 31395,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 49335,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 69069,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 115115,
+          "omega(a)": 5,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 345345,
+          "omega(a)": 6,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        }
+      ]
+    },
+    {
+      "N": 999990,
+      "rad_primos": [
+        2,
+        3,
+        5,
+        41,
+        271
+      ],
+      "R(N)": 3634020.8124908167,
+      "G_1(N)": 3634020.812490833,
+      "sum_n Λ(n)Q_N(N-n)": -3633849.1276268456,
+      "izq + R(N)  (debe ser O(log^3 N))": 171.68486397108063,
+      "log^3 N": 2636.9377295378995,
+      "max_{a>1} G_a": 63.027811939814114,
+      "a>1 compuestos con G_a != 0": 0,
+      "a primos con G_a > log^2 N": 0,
+      "piezas_a_impar>1": [
+        {
+          "a": 3,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 5,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 58.903310049153845,
+          "terminos_no_nulos": 3
+        },
+        {
+          "a": 41,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 49.75374199740983,
+          "terminos_no_nulos": 2
+        },
+        {
+          "a": 271,
+          "omega(a)": 1,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 15,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 123,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 813,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 205,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 1355,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 11111,
+          "omega(a)": 2,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 615,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 4065,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 33333,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 55555,
+          "omega(a)": 3,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        },
+        {
+          "a": 166665,
+          "omega(a)": 4,
+          "impar": true,
+          "G_a": 0.0,
+          "terminos_no_nulos": 0
+        }
+      ]
+    }
+  ]
+}

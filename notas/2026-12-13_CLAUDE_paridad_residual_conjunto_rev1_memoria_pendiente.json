@@ -1,0 +1,16 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-13T20:02:35+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Revisión 1 de la nota de la suma residual tras la auditoría de LUMINA 9aab818 (aceptada; su script de intervalos da PASS). (1) §6 corregido: la caja d = 1 solo bloquea el método de valor absoluto por caja; el criterio de E.2 es unilateral y la equivalencia útil es con el residual firmado en arcos menores; C2 y C3 refutan cotas absolutas (suficientes, no necesarias). (2) El Lema Omega era falso en el extremo x = w y comparaba en progresiones con la aproximación de primer orden; sustituido por el Lema Omega' (extremo exacto; asintótica para u >= 1 + eps; progresiones respecto del total exacto por Siegel-Walfisz en el mayor primo) y la Prop. M' (arcos mayores suavizados, extremos separados): |R_M| <= (C0 |kappa0| + o(1)) XV con C0 < 2,15. (3) omega_lambda(u) = -rho(u-1)/u; kappa0 < 0, |kappa0| < 3e-10 (certificado por LUMINA). (4) V' certificada: < 0,000301 (Lichtman), < 0,001083 (BV); meta suficiente 0,002079 con niveles de Lichtman, reserva intacta; el coste BV no se resta de ese margen. (5) Hughes 2612.15815: desplazamiento fijo con signo +, no autoriza N - p. Prop. Q depende de M' y no es puente hacia cada N. E.2 para cada N abierta. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T] Prop. 1, 2; [T] Lema Omega'; [T, pendiente de auditoría] Prop. M', Prop. Q tras M'; [T dado (H-caja)] Prop. V' (coste certificado por LUMINA); [D] obstáculo unilateral en arcos menores; [FALSO tal como estaba] Lema Omega original; E.2 para cada N abierta.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-residual-conjunto-claude-code.md": "fe1957cd2f332e061ce2fc820cde78eccbf32e61e93c22d7d85632c7e4831c74",
+    "numerico/paridad_residual_conjunto_claude_code.py": "ba82e7d1f1024ca9a635c0f18d4dd55f069f4244054ac06f4f044237ea4646ee",
+    "numerico/resultados/20261213_paridad_residual_conjunto_claude_code.txt": "1affbda37d97f3aa044fd27d063545ce2686a782124bc8e56c64b2a501be03b5"
+  }
+}

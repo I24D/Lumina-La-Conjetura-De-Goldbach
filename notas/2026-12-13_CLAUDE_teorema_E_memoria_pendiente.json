@@ -1,0 +1,20 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-13T13:00:37+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Teorema E [T, condicional]: se elimina la hipótesis de Liouville en B3. Prop. E.1: 2c1 >= sum w_N - sum lambda(N-p) w_N(N-p) - c3P - O(N/z), con un peso de criba explícito w_N; Goldbach para N se sigue de una desigualdad unilateral de proporción fija. La parte sin lambda usa los niveles de Lichtman (arXiv:2309.08522, Prop. 6.6), > 1/2, uniformes en a = N y dependientes de la anatomía del módulo. Con solo niveles probados (Kim-Sarnak, U3 = 4) el margen es -0,016: no basta. Con nivel tipo EH, Theta* = 0,5206; con Ramanujan-Petersson, Theta* = 0,5367 (Corolario E.3); con B3 a nivel 4/7, Theta* = 0,5587. Verificado: LUMINA df61aa6 (LBV en promedio sobre N) es correcto, pero solo da casi todo N. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T] Prop. E.1; [T, condicional] Teorema E y Corolario E.3; [L] Lichtman, con verificación fina pendiente; [N] márgenes por rejilla.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-goldbach-liouville-claude-code.md": "01d513e17133aa51c70497a723e9efdc07891a05360eea2c1b50d572bf1501b4",
+    "numerico/goldbach_liouville_teoremaE_claude_code.py": "3b6ab95ae6e85a86e4abdb79323d444a42719acd50a480bb234df1f5efa81efd",
+    "numerico/resultados/20261213_goldbach_liouville_teoremaE_claude_code.txt": "676ef5621d95f26de7f43d909a62025cf4618c0e4672f6cb560fc0bef53d3a12",
+    "numerico/goldbach_liouville_teoremaE_lichtman_claude_code.py": "c58a6fc7922425ea9dd9be17d2849a56a4263bb28ddaf6e3a7e139298a86f67c",
+    "numerico/resultados/20261213_goldbach_liouville_teoremaE_lichtman_claude_code.txt": "e9001c029de6be6a45e550665acb1c744dd19cba6d788cc36ca1744054dd72a5",
+    "numerico/goldbach_liouville_teoremaE_variantes_claude_code.py": "65419ee337ad29f75a1c44f020dcab5a5ff4180a60a68f01e3dd87630e641fe9",
+    "numerico/resultados/20261213_goldbach_liouville_teoremaE_variantes_claude_code.txt": "5e3d25f1127e8aedbb520f3f25cea039dfcc4cd132904823b0e42bd556e57955"
+  }
+}

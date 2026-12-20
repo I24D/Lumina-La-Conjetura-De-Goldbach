@@ -1,0 +1,17 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-15T22:00:00+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se uso REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Seccion 9.9 de investigacion-paridad-kappa-minorante-claude-code.md. Mayorante de las fibras de Chen D* = R_{D'} U {d en R_D con prefijo p1p2 en A}; A = anclas de dos primos (p1 en la caja 3, p2 en la caja 2 de Maynard III, margen mu = 1e-5, e en R_{D'}, s <= 3); fuera de las anclas, poda en el primer prefijo impar prohibido por el nivel BV (siempre impar). Lemas [T]: A, poda (frontera impar, criba superior, termino principal exacto); B, evaluacion: BV hasta N^{1/2}/log^B N y Maynard III con delta_M = delta + rho (rho = 2e-6) por encima, franja incluida; la reserva rho permite una rejilla finita de cajas; asignacion unica, multiplicidad <= 1, residuo a = N; C, anclaje: todo d bajo un ancla empaqueta; D, asintotica Rosser-Iwaniec del subarbol con F = 2e^gamma/s explicita para 1,41 <= s <= 3. Teorema: con delta = 1/2000, en t en [0,268; 0,318], Delta m0 >= 1,9321e-5 - o(1) (m0 x1,0072), certificado en aritmetica racional exacta (49886 cajas; control en coma flotante 2,287e-5). Desglose: ganancia de nivel [4,0210; 4,0213]e-4, coste de poda <= 3,8281e-4, neta >= 1,9321e-5 > 0 (4,8 %). Familia que consume el margen: subarboles sin ancla de dos primos (sobre todo y1 < 0,06); sin certificar, anclas de 3-4 primos recuperarian el 30-48 % por fibra. Podar en el nodo que no empaqueta seria log-divergente (nodos de entrada con ultimo primo diminuto, peso alpha/y). No se demuestra Goldbach; NO es ruptura de paridad (s1 0,001695 -> ~0,001707).",
+  "estado_epistemologico": "[T] lemas A-D dados BV, Maynard III Teor. 1.2 y Rosser-Iwaniec; [T] certificado exacto de la integral; [N] estimacion de anclas de 3-4 primos; observacion analitica no cuantificada sobre la poda alternativa.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-kappa-minorante-claude-code.md": "0d8ac95de829d15caa57703c5b1f6ec1ef77e10c7293c191e2e8eac534af1cef",
+    "numerico/certificado_poda_anclaje_claude_code.py": "501fd683478d7173b7bbac5b3c726ca1392f45c74d8ffcb08b72359d45b09e99",
+    "numerico/resultados/20261215_certificado_poda_anclaje_claude_code.txt": "916fef626cc7e09150ed2eec6b2c1856558f84f255244d66d6d044d043bb7677",
+    "numerico/anclaje_exploracion_claude_code.py": "c06b5ce8b43c1f7762632da41f77467be9d04b33d1cd84cd76d0c2f3c7430483"
+  }
+}

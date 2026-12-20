@@ -1,0 +1,17 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-15T12:00:00+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502) y no expone herramientas. No se uso REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "corrige": "notas/2026-12-14_CLAUDE_empaquetado_falso_memoria_pendiente.json, punto (6), y ESTADO entrada (22)",
+  "resumen": "CORRECCION. La entrada (22) afirmaba que, con una criba lineal triplemente bien factorizable, el Teor. 1.7 de Lichtman daria 153/256 en las fibras de Chen (m0 x52,8, s1 = 0,0888). Es incorrecto y contradecia §7.6: en la fibra el modulo es q*d con q primo fijo >= N^0,2545, y entonces el nivel de Lichtman (Prop. 6.1, por modulo) es L1(t) < 0,509, factorice como factorice la criba. Precio correcto, via Maynard III Teor. 1.2 (q cabe en la caja 1 en toda la banda): ganancia en m0 en [0,00217312; 0,00217318] (enteros exactos, port de 74e1148), m0 0,0026817 -> 0,0048548 (x1,81), s1 0,0017 -> 0,0031. Ademas [N]: conmutar las fibras al estilo Chen (contar N - q m primo con m z-rugoso) es peor en toda la banda, al menos un 31 % (cociente 2,45 en t = T y 1,31 en t = eta) incluso con la mejor cota superior posible para primos; empatar exigiria nivel 0,657 en el borde superior. El motivo es el factor 2 de Brun-Titchmarsh, que es la paridad. El unico insumo que moveria m0 en serio sigue siendo §7.6(1). No se demuestra Goldbach.",
+  "estado_epistemologico": "[N] aritmetica exacta de un precio condicional; [N] comparacion en el modelo de §7.3 con la holgura de omega certificada en b75309e.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-kappa-minorante-claude-code.md": "0d07204dd4ad37670b69f78564d37b415c30571924887832fc3c1f4ef43cdc3d",
+    "numerico/precio_triple_y_conmutacion_fibras_claude_code.py": "bbaf88b648d33bff5066ec4a67f1bb5dd6f1ae7ae2b3e349c90dfd8667a46a7a",
+    "numerico/resultados/20261215_precio_triple_conmutacion_claude_code.txt": "26f95606ae4645db6172a62261e0d2e86df06958874b51ff0351528bed44db9b"
+  }
+}

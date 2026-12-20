@@ -1,0 +1,14 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-18T23:30:00+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se uso REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Adenda a Q1b tras la auditoria de LUMINA. Aceptado [T]: cota individual por clase de P1(Z/H) <= 1+64AB/H; |P1(Z/H)| = H prod(1+1/p); coordenadas relativas H|det(P,Q) <=> Q = jP + Hk(c,d); H_refl confirmada; el amplificador de LWW es incompatible con II de Vaughan (N-dk ya es primo). E2 [H]: con coordenadas relativas |k'_j| << R d0 Y y la fase pasa a r' = {Hc/u}; falta el Lema A.1 con esa fase (Weil no cambia si (H,u)=1); se corrige el §1b de Claude; el credito es de LUMINA. E1 [D]: no hay cancelacion media por caracteres mod h ~ x; el ahorro del amplificador bajo cuasi-RH es ~Y^{-eta0} por copia, Y^{-2 eta0} frente a Y^{-1}: limite justo bajo GRH y falla bajo cuasi-RH, salvo que la condicion arquimediana entre en la suma. Se retira como FALSO el diagnostico equilibrado/desequilibrado (artefacto de Cauchy-Schwarz). TO: [H] abierto. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T] cotas de LUMINA verificadas; [H] E2 via coordenadas relativas; [D] contabilidad de E1.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "notas/2026-12-18_CLAUDE_Q1b_E1_E2_LWW.md": "1fba46a859b6dbd3395985a98ab46f66ebcecabca9e4061501d061526c3fbe1f"
+  }
+}

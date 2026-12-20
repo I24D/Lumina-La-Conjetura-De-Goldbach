@@ -1,0 +1,137 @@
+Criba hasta 4000000: 1.0 s
+==============================================================================
+(A)+(B) Identidad conjunta exacta R = T0 + sum_d c(d) S_N(d) y soporte/signo [T, casos finitos]
+==============================================================================
+
+N = 1000000, alpha = 0.2500, eta = 0.3600, c = N^0.15 = 7.94, z = 31.62, y = 144.54; niveles N^0.5/b y N^0.5500/q
+  fibras b en [c, z): 7 primos; Chen q en [z, y): 23 primos; cajas d: 94 (28 de fibra, 66 de Chen); divisores d | P(c), d < N: 16
+  OK  soporte: P+(d) = b en [c,z) para fibras, = q en [z,y) para Chen; ningun d repetido (disjuntos)
+  OK  c(d) = lambda(d) a(d) = 1 en toda caja de fibra y 1/2 en toda caja de Chen (ningun signo negativo)
+  OK  R = T0 + sum_d c(d) S_N(d), con S_N(d) calculado recorriendo k (independiente de la suma por n)
+  OK  T0 = sum_{d | P(c)} S_N(d)  =>  R = sum_d C(d) S_N(d) con C(d) en {0, 1/2, 1}
+  OK  forma conmutada R - T0 = sum_k lambda(k) A_k(N), A_k >= 0 (23846 valores de k)
+  OK  beta = W0 = 1 - rho1/2 en todo n z-aspero
+  OK  beta <= 0 en todo n no z-aspero
+  n con holgura de fibra y de Chen a la vez: 936; de ellos con signos opuestos: 0
+  [N descriptivo] R = -1263.0, T0 = -458, sum c S = -805.0, S_N(1) = sum_p lambda(N-p) = -224  (0.2 s)
+
+N = 2000000, alpha = 0.2500, eta = 0.3600, c = N^0.15 = 8.81, z = 37.61, y = 185.51; niveles N^0.5/b y N^0.5500/q
+  fibras b en [c, z): 8 primos; Chen q en [z, y): 30 primos; cajas d: 128 (36 de fibra, 92 de Chen); divisores d | P(c), d < N: 16
+  OK  soporte: P+(d) = b en [c,z) para fibras, = q en [z,y) para Chen; ningun d repetido (disjuntos)
+  OK  c(d) = lambda(d) a(d) = 1 en toda caja de fibra y 1/2 en toda caja de Chen (ningun signo negativo)
+  OK  R = T0 + sum_d c(d) S_N(d), con S_N(d) calculado recorriendo k (independiente de la suma por n)
+  OK  T0 = sum_{d | P(c)} S_N(d)  =>  R = sum_d C(d) S_N(d) con C(d) en {0, 1/2, 1}
+  OK  forma conmutada R - T0 = sum_k lambda(k) A_k(N), A_k >= 0 (46439 valores de k)
+  OK  beta = W0 = 1 - rho1/2 en todo n z-aspero
+  OK  beta <= 0 en todo n no z-aspero
+  n con holgura de fibra y de Chen a la vez: 2152; de ellos con signos opuestos: 0
+  [N descriptivo] R = -1572.0, T0 = -547, sum c S = -1025.0, S_N(1) = sum_p lambda(N-p) = -265  (0.4 s)
+
+N = 1999998, alpha = 0.3000, eta = 0.4000, c = N^0.12 = 5.70, z = 77.68, y = 331.45; niveles N^0.55/b y N^0.6000/q
+  fibras b en [c, z): 18 primos; Chen q en [z, y): 46 primos; cajas d: 242 (96 de fibra, 146 de Chen); divisores d | P(c), d < N: 8
+  OK  soporte: P+(d) = b en [c,z) para fibras, = q en [z,y) para Chen; ningun d repetido (disjuntos)
+  OK  c(d) = lambda(d) a(d) = 1 en toda caja de fibra y 1/2 en toda caja de Chen (ningun signo negativo)
+  OK  R = T0 + sum_d c(d) S_N(d), con S_N(d) calculado recorriendo k (independiente de la suma por n)
+  OK  T0 = sum_{d | P(c)} S_N(d)  =>  R = sum_d C(d) S_N(d) con C(d) en {0, 1/2, 1}
+  OK  forma conmutada R - T0 = sum_k lambda(k) A_k(N), A_k >= 0 (22326 valores de k)
+  OK  beta = W0 = 1 - rho1/2 en todo n z-aspero
+  OK  beta <= 0 en todo n no z-aspero
+  n con holgura de fibra y de Chen a la vez: 3325; de ellos con signos opuestos: 0
+  [N descriptivo] R = -9279.0, T0 = -2860, sum c S = -6419.0, S_N(1) = sum_p lambda(N-p) = -1599  (0.4 s)
+
+N = 3999998, alpha = 0.2200, eta = 0.3680, c = N^0.14 = 8.40, z = 28.34, y = 268.88; niveles N^0.5/b y N^0.5977/q
+  fibras b en [c, z): 5 primos; Chen q en [z, y): 47 primos; cajas d: 256 (28 de fibra, 228 de Chen); divisores d | P(c), d < N: 16
+  OK  soporte: P+(d) = b en [c,z) para fibras, = q en [z,y) para Chen; ningun d repetido (disjuntos)
+  OK  c(d) = lambda(d) a(d) = 1 en toda caja de fibra y 1/2 en toda caja de Chen (ningun signo negativo)
+  OK  R = T0 + sum_d c(d) S_N(d), con S_N(d) calculado recorriendo k (independiente de la suma por n)
+  OK  T0 = sum_{d | P(c)} S_N(d)  =>  R = sum_d C(d) S_N(d) con C(d) en {0, 1/2, 1}
+  OK  forma conmutada R - T0 = sum_k lambda(k) A_k(N), A_k >= 0 (93528 valores de k)
+  OK  beta = W0 = 1 - rho1/2 en todo n z-aspero
+  OK  beta <= 0 en todo n no z-aspero
+  n con holgura de fibra y de Chen a la vez: 3135; de ellos con signos opuestos: 0
+  [N descriptivo] R = -2731.5, T0 = -1014, sum c S = -1717.5, S_N(1) = sum_p lambda(N-p) = +604  (0.8 s)
+
+N = 4000000, alpha = 0.1125, eta = 0.3683, c = N^0.09 = 3.93, z = 5.53, y = 270.25; niveles N^0.5/b y N^0.5977/q
+  fibras b en [c, z): 1 primos; Chen q en [z, y): 54 primos; cajas d: 284 (4 de fibra, 280 de Chen); divisores d | P(c), d < N: 4
+  OK  soporte: P+(d) = b en [c,z) para fibras, = q en [z,y) para Chen; ningun d repetido (disjuntos)
+  OK  c(d) = lambda(d) a(d) = 1 en toda caja de fibra y 1/2 en toda caja de Chen (ningun signo negativo)
+  OK  R = T0 + sum_d c(d) S_N(d), con S_N(d) calculado recorriendo k (independiente de la suma por n)
+  OK  T0 = sum_{d | P(c)} S_N(d)  =>  R = sum_d C(d) S_N(d) con C(d) en {0, 1/2, 1}
+  OK  forma conmutada R - T0 = sum_k lambda(k) A_k(N), A_k >= 0 (123427 valores de k)
+  OK  beta = W0 = 1 - rho1/2 en todo n z-aspero
+  OK  beta <= 0 en todo n no z-aspero
+  n con holgura de fibra y de Chen a la vez: 0; de ellos con signos opuestos: 0
+  [N descriptivo] R = -2371.5, T0 = -563, sum c S = -1808.5, S_N(1) = sum_p lambda(N-p) = -556  (0.9 s)
+
+Pesos de caja arbitrarios lambda_e = mu(e) theta(e), theta en {-1,0,1,2} al azar (semilla 20261213), N = 1000000:
+  OK  R = T0 + sum_d lambda(d) a(d) S_N(d) sigue valiendo; c(d) = theta(e) y es negativo en 17 de 77 cajas
+      (el signo de c no esta determinado sin la estructura combinatoria mu(e) * indicador)
+
+==============================================================================
+(C) omega_lambda, principal local M0, control cruzado y presupuesto [N]
+==============================================================================
+  control Buchstab: omega(30) = 0.5614594845  vs  e^-gamma = 0.5614594836
+  control: e^gamma omega(1/alpha) = 1.000000  (la tabla por tipos de la nota anterior daba 1,000089: error de su rejilla h = 2e-5 en convoluciones)
+  omega_lambda(u):  u      h=1e-3          h=5e-4          h=2.5e-4        Richardson(5e-4, 2.5e-4)
+      2.0000  -5.000000e-01  -5.000000e-01  -5.000000e-01  -5.000000e-01  (con 1e-3/5e-4: -5.000000e-01)
+      2.5000  -2.378139e-01  -2.378140e-01  -2.378140e-01  -2.378140e-01  (con 1e-3/5e-4: -2.378140e-01)
+      3.0000  -1.022843e-01  -1.022843e-01  -1.022843e-01  -1.022843e-01  (con 1e-3/5e-4: -1.022843e-01)
+      4.0000  -1.215207e-02  -1.215209e-02  -1.215210e-02  -1.215210e-02  (con 1e-3/5e-4: -1.215210e-02)
+      5.0000  -9.821687e-04  -9.821810e-04  -9.821841e-04  -9.821851e-04  (con 1e-3/5e-4: -9.821851e-04)
+      6.0000  -5.911005e-05  -5.911810e-05  -5.912011e-05  -5.912078e-05  (con 1e-3/5e-4: -5.912078e-05)
+      7.0000  -2.799784e-06  -2.805271e-06  -2.806642e-06  -2.807099e-06  (con 1e-3/5e-4: -2.807099e-06)
+      8.0000  -1.040263e-07  -1.079972e-07  -1.089900e-07  -1.093209e-07  (con 1e-3/5e-4: -1.093209e-07)
+      8.8889  -1.157051e-09  -4.256391e-09  -5.031228e-09  -5.289507e-09  (con 1e-3/5e-4: -5.289505e-09)
+     10.0000  +3.050860e-09  +6.864962e-10  +9.540383e-11  -1.016270e-10  (con 1e-3/5e-4: -1.016249e-10)
+     11.1111  +2.484282e-09  +6.198274e-10  +1.537127e-10  -1.658932e-12  (con 1e-3/5e-4: -1.657267e-12)
+     12.0000  +2.094651e-09  +5.236212e-10  +1.308627e-10  -5.680486e-14  (con 1e-3/5e-4: -5.540060e-14)
+  control exacto: omega_lambda(2.5) = (log 1.5 - 1)/2.5 = -2.378140e-01
+  Lambda_0^HL / XV = e^g [omega_l(1/alpha) + (1/2) int omega_l((1-t)/alpha) dt/t] = -1.893537e-05
+      (control cruzado: la tabla de masas por tipos de la nota anterior da -0,000019)
+  kappa0 = M0 / XV = e^g (alpha/0,09) omega_lambda(1/0,09) = -3.693e-12   (principal local de R; solo sobrevive T0)
+      (las tres rejillas y Richardson dan |kappa0| < 1e-9; el valor extrapolado es del orden de 1e-12)
+  Rev. 1: max |omega_lambda(u) + rho(u-1)/u| en u en [1, 8] (misma rejilla h = 2,5e-4) = 2.67e-13
+      => omega_lambda(u) = -rho(u-1)/u y kappa0 = -e^g (5/4) (9/100) rho(91/9) < 0 (LUMINA certifica |kappa0| < 3e-10)
+  Rev. 1: C0 = prod_(p>=3) ((p-1)^2+1)/(p(p-2)) = 2.140702 (p < 4e6; cola < exp(2/4e6))  -> C0 |kappa0| < 6.9e-10
+  control: e^g (alpha/0,09) omega(1/0,09) = 1.250000 = masa de los 0,09-asperos en unidades XV(z)
+
+  Presupuesto (unidades XV_N(z)):
+    margen conservador 0fe600d ............................ 0.002650
+    - fibras exteriores b <= N^0,09 (cota certificada 273bb89) -0.000251
+    = presupuesto para R ................................... 0.002399
+    umbral pedido ............................................ 0.002380  (reserva 0.000019)
+    |M0| (principal local, Prop. M) ......................... 3.69e-12
+  Franja b en (N^0,09, N^t2] retirada por valor absoluto (Prop. V', coste Dickman, modelo Lichtman kappa=1/2 / BV kappa=1):
+    Lichtman t2 = 0.0920: coste 0.000097; queda para el resto +0.002283
+    Lichtman t2 = 0.0950: coste 0.000300; queda para el resto +0.002080
+    Lichtman t2 = 0.0975: coste 0.000538; queda para el resto +0.001842
+    Lichtman t2 = 0.1000: coste 0.000854; queda para el resto +0.001526
+    Lichtman t2 = 0.1050: coste 0.001793; queda para el resto +0.000587
+    Lichtman t2 = 0.1125: coste 0.004270; queda para el resto -0.001890
+    BV       t2 = 0.0920: coste 0.000355; queda para el resto +0.002025
+    BV       t2 = 0.0950: coste 0.001082; queda para el resto +0.001298
+    BV       t2 = 0.0975: coste 0.001911; queda para el resto +0.000469
+    BV       t2 = 0.1000: coste 0.002988; queda para el resto -0.000608
+    BV       t2 = 0.1050: coste 0.006085; queda para el resto -0.003705
+    BV       t2 = 0.1125: coste 0.013818; queda para el resto -0.011438
+  Candidata C1 (toda la franja (N^0,09, z) por valor absoluto): coste Lichtman 0.004270 > 0.00238 -> FALLA (LUMINA certifica c^-(alpha) > 0,00450)
+
+==============================================================================
+(D) Testigos de las candidatas C2 (sup x L1) y C3 (L2) [N, diagnostico]
+==============================================================================
+  X = N/log N.  C3: |I_m| <= ||S||_2 ||G||_2 >= sqrt(pi(N) (pi(N) - pi(y)))  (cota inferior del producto)
+      N          pi(N)   XV(z)      S_N(1)   S_N(1)/pi(N)  sqrt(pi(pi-pi(y)))/(0,00238 XV)
+     100000      9592     4342.9       -30   -0.0031            927.1
+     300000     25997    23787.7       -69   -0.0027            459.0
+    1000000     78498    36191.2      -224   -0.0029            911.1
+    2000000    148933    68924.4      -265   -0.0018            907.8
+    3999998    283146    98672.4      +604   +0.0021           1205.6
+  (la ultima columna crece como ~0,2 log N / 0,00238: C3 falla para todo N grande; prueba en la nota)
+
+  C2: int_0^1 |S(theta)| d theta (FFT, rejilla 4N) frente a sqrt(N)  [Vaughan 1988, con pesos log p: >> sqrt(N); sin pesos se deduce >> sqrt(N)/log N]
+    N = 2^16: ||S||_1 =      53.1, sqrt(N) =    256.0, cociente 0.207, ||S||_1 / sqrt(N/log N) = 0.691; ||S||_2 =     80.9 = sqrt(pi(N))
+    N = 2^18: ||S||_1 =      99.2, sqrt(N) =    512.0, cociente 0.194, ||S||_1 / sqrt(N/log N) = 0.684; ||S||_2 =    151.7 = sqrt(pi(N))
+    N = 2^20: ||S||_1 =     187.0, sqrt(N) =   1024.0, cociente 0.183, ||S||_1 / sqrt(N/log N) = 0.680; ||S||_2 =    286.4 = sqrt(pi(N))
+    N = 2^21: ||S||_1 =     257.3, sqrt(N) =   1448.2, cociente 0.178, ||S||_1 / sqrt(N/log N) = 0.678; ||S||_2 =    394.5 = sqrt(pi(N))
+
+Tiempo total: 4.8 s

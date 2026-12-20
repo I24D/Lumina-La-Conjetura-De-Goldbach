@@ -1,0 +1,13 @@
+=== 20261215 Certificado de ganancia neta con poda por anclaje - Claude Code ===
+=== Certificado de ganancia neta (familia de anclas de dos primos, s <= 3) ===
+delta = 1/2000 ; delta_M = delta + rho = 251/500000 (rho = 1/500000) ; mu = 1/100000 ; alpha = 9/80
+banda t en [67/250, 159/500] = [0.2680, 0.3180] ; rejilla 40 x 128 x 128 ; cajas dentro: 49886
+e^gamma en [1.781072276443299, 1.781072417990212]
+COTA INFERIOR CERTIFICADA de la ganancia neta (unidades de m0): 1.9321406128e-05
+   fracción exacta: numerador de 273 bits / denominador de 289 bits
+   > 0: True ; relativa a m0 = 0,0026817: +0.7205%
+--- desglose en la banda (unidades de m0) ---
+   ganancia de nivel 1/2 -> 1/2 + delta (todas las fibras de la banda): [4.02100353e-04; 4.02126678e-04]
+   coste de poda = nivel - retenida  <=  3.82805272e-04   (subárboles no anclados por dos primos con s <= 3: revierten a nivel BV)
+   NETA = retenida >= 1.93214061e-05 > 0   (4.80% de la ganancia de nivel)
+(9 s). No se demuestra Goldbach. No es ruptura de paridad.

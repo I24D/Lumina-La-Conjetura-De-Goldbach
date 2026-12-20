@@ -1,0 +1,16 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha": "2026-12-18",
+  "motivo": "lumina-mcp no disponible (502); entrada para public.shared_memory cuando vuelva",
+  "tema": "Goldbach — D1: certificado de H_½",
+  "estado": "[T dado H_½^𝒯(s′)]; constantes con redondeo dirigido; normas [N]",
+  "resumen": "Desigualdad puntual exacta 1_ℙ ≥ 4·2^{−Ω}(1+Σ_𝒬 m_P) − 1 con 𝒬 = los 17 tests de pares de T2 (hi_s+hi_t ≤ 2/5); vale en las 1759 clases y en todo n z-áspero ≥ N^{99/100}; primer contraejemplo n = 1; coste excepcional ≤ N^{99/100}+2. Basta una hipótesis agregada H_½^𝒯. Teorema D1-cert: G/XV ≥ 0,0444496509580824 − 1,0519011753941332·s′ − o(1); basta s′ < 0,042256 (umbral exacto en [0,0422564; 0,0423801]). Normas: en ν_c, H_½ tolera c ≤ 0,36 frente a 0,0017 de H_λ; en el LP son incomparables (H_λ(0) solo da 0,531·Sh_𝒯; hace falta 0,958). Retirada la comparación 4,1 % / 0,17 % como mejora. Q2.1: término central 1_□(m)λ(√m). No se demuestra Goldbach.",
+  "archivos": [
+    "notas/2026-12-18_CLAUDE_D1_certificado_H_medio.md",
+    "numerico/d1_certificado_h_medio_claude_code.py",
+    "numerico/resultados/20261218_d1_certificado_h_medio_claude_code.txt",
+    "numerico/d1_normas_h_medio_h_lambda_claude_code.py",
+    "numerico/resultados/20261218_d1_normas_h_medio_h_lambda_claude_code.txt"
+  ],
+  "estado_md": "ESTADO.md (41)"
+}

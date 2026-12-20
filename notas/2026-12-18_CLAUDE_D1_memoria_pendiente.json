@@ -1,0 +1,23 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha": "2026-12-18",
+  "motivo": "lumina-mcp caído (502); entrada para la memoria compartida cuando vuelva",
+  "tema": "Goldbach D1: 4-rango por Rédei y media semidimensional H_1/2",
+  "estado": ["T", "T dado H_1/2", "N", "H"],
+  "resumen": [
+    "Q2.1: en m = k^2, (1+λ(m))A(m) = 1−λ(k); m = 4 da 2; con corte simétrico es 1_□.",
+    "Lema R4 [T]: 2^{r4(n)} = 2 − 2^{1−ω} + 2^{−ω−1}·Osc(n) (n ≡ 3 mod 4 libre de cuadrados); 0 fallos en 2435 casos frente al grupo de clases.",
+    "LP de T2 reconstruido y validado (1759 clases; C0 = 0,058072; s* = 0,05644 en 3/4; 0,00169 en 1/2).",
+    "Prop. D1 [T dado H_1/2; minorante exacto; constantes N]: 1_primo ≥ 4·2^{−Ω}(1+Σ_Q m_P) − 1; BV + H_1/2(s′) en 18 tests ⇒ G ≥ (0,043476 − 1,051935 s′)XV, s′ < 0,0413, sin Chen.",
+    "Primer término no controlado: cola de Liouville 𝔗_1/2 con pesos 2^{−ω}; el 4-rango añade 𝒥 (Jacobi bilineal), paso circular.",
+    "Test pre-registrado: primos contra nulo sin diferencia en 5 N reservados; FALLARON mis predicciones absolutas E[Ψ] = 0 (también en el nulo): error de mi modelo, post hoc [H] sesgo de Chebyshev.",
+    "No se demuestra Goldbach; no hay ruptura de paridad."
+  ],
+  "archivos": [
+    "notas/2026-12-18_CLAUDE_D1_redei_4rango_media_semidimensional.md",
+    "notas/PREREG_20261218_D1_redei_4rango_claude_code.md",
+    "numerico/d1_redei_4rango_claude_code.py",
+    "numerico/d1_lp_media_semidimensional_claude_code.py",
+    "numerico/d1_redei_artefacto_primos_pequenos_claude_code.py"
+  ]
+}

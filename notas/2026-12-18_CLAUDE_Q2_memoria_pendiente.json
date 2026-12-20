@@ -1,0 +1,15 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-19T03:30:00+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). Ademas Dal pidio no enviar nada por ahora. No se uso REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Q2. Sobre F_q[t] (GWX §1.5 y §7) Goldbach sale de (I) nivel > 1/2 con modulos individuales (Sawin 2024) y (II) Mobius de dos puntos con ahorro de potencia via homologia con signo (Pellet: mu(F) = (-1)^deg chi2(disc F)). Es la arquitectura de nuestro T2: (I) <-> EH(theta), (II) <-> H_lambda(s). Prop. Q2.1 [T]: (1+lambda(m))A(m) = 0 para m no cuadrado, con A(m) = sum_{e|m, e<sqrt m} lambda(e); las identidades de lambda*1 = 1_cuadrado son neutras, igual que BIL ([N] 0 fallos hasta 3e5). Ninguna estructura propia de lambda conocida sobre Z rebasa el muro uniforme de Hughes ni el muro raiz. Teorema minimo que falta: H_lambda(0,0017), o RC_D con omega > 2 eta. No se demuestra Goldbach.",
+  "estado_epistemologico": "[L] mecanismo F_q[t]; [T] Prop. Q2.1; [P] correspondencia e inventario; [H] direcciones D1-D3.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "notas/2026-12-18_CLAUDE_Q2_por_que_Fq_t_si_y_Z_no.md": "3b02f9a1bd6bdd168ee062222f10b61ab1fcf07af29cb1a6682c2523fddb1082",
+    "numerico/verificacion_Q2_identidad_lambda_claude_code.py": "8992842e28e58ad3b09e8d84b8bc8223f04eba34c9d03d92bff372a62ab25123"
+  }
+}

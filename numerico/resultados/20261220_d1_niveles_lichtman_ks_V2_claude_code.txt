@@ -1,0 +1,29 @@
+== Tests: todos los monomios con Σhi < 0,6: 134
+== θ = 7/32 (Kim–Sarnak, probado), modo V2: nivel máximo usado 0.5850; tests con nivel > 1/2: superior 6, inferior 0
+     mayor primo en A0 = [0.1125, 0.1300): nivel 0.5563
+     mayor primo en A1 = [0.1300, 0.1500): nivel 0.5650
+     mayor primo en A2 = [0.1500, 0.1700): nivel 0.5750
+     mayor primo en A3 = [0.1700, 0.1900): nivel 0.5850
+     mayor primo en A4 = [0.1900, 0.2100): nivel 0.5756
+     mayor primo en A5 = [0.2100, 0.2350): nivel 0.5381
+     mayor primo en A6 = [0.2350, 0.2633): nivel 0.5000
+     mayor primo en A7 = [0.2633, 0.3000): nivel 0.5000
+     mayor primo en A8 = [0.3000, 0.3350): nivel 0.5000
+     mayor primo en A9 = [0.3350, 0.3683): nivel 0.5000
+   sin paridad: G₀ = 0.0;  con H_λ(0): G₀ = 0.014490 = 0.0723·G^g;  s* = 0.01012
+   filas de criba activas en s*/2 (test, tipo de cota, nivel, s, multiplicador):
+     f 1              nivel 0.5000  s = 4.444  y = 0.1500
+     F A0             nivel 0.5563  s = 3.789  y = 0.1500
+     F A2             nivel 0.5750  s = 3.600  y = 0.1500
+     F A3             nivel 0.5850  s = 3.511  y = 0.1500
+     F A4             nivel 0.5756  s = 3.250  y = 0.1500
+     F A5             nivel 0.5381  s = 2.694  y = 0.1500
+     F A1             nivel 0.5650  s = 3.689  y = 0.1500
+     F A6             nivel 0.5000  s = 2.104  y = 0.0750
+     f A0·A0          nivel 0.5000  s = 2.133  y = 0.0667
+   filas de paridad activas: 125
+   UNA fila agregada Σμλ·Ψ ≤ T_Ψ + s·Σ|c|S: G₀ = 0.014447; s*_agg = 0.01005 (norma Σ|c|S = 1.4375); holgura 0.014446 XV; en ν_c excluye c > 0.0702 (Σc·S = +0.2058)
+   pesos principales de Ψ: 1: +0.6500; A0: -0.5500; A2: -0.5500; A3: -0.5500; A5: -0.5500; A4: -0.5500; A1: -0.5500; A6: -0.4750; A8: -0.4000; A9: -0.4000
+   referencias (mismo LP, nivel uniforme): ϑ = 1/2 → s* = 0,0017; ϑ = 0,55 → 0,0018; ϑ = 0,6 (EH, no probado) → 0,0257
+  tiempo 2 s
+FIN

@@ -1,0 +1,14 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-18T20:00:00+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se uso REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Lectura de literatura 2026 [T-lit, preprints]: Lu-Wang-Wu arXiv:2610.20242 prueban sum_{p<=x} mu(p+2) = o(pi(x)) (caso modelo de paridad); OpenAI cierra Chowla binario no logaritmico y la ley PD de predecesores de primos; Lichtman arXiv:2611.28392: mu(n)mu(n+1) << x/(log x)^{1-eps}, sum_p mu(p+2) << pi/(log)^{1/2-eps}, desplazamiento fijo arbitrario; Hughes arXiv:2612.15815: sum_p lambda(p+nu) << pi L^{-1/2+eta}, y Prop. 4: ninguna cota uniforme en f baja de x(log L)/L. [P-rev] No da H_lambda(s) de T2: (a) desplazamiento fijo y pendiente + frente a N-p; (b) ahorro (log)^{1/2} frente a ~64 log N en la caja d=1 (factor ~970 en N=10^100); (c) para f = lambda*1_{z-rugoso}, z = x^alpha, el Teor. 3 es vacio y la Prop. 4 impide toda mejora uniforme en f; (d) [D] la dilatacion lleva N a pN (segmentos finitos a+b=N frente a rectas a-b=h). Nucleo reformulado: Hardy-Littlewood-Chowla en reflexion, puntual en N y torcido por criba. Preguntas: Q1 mapa de uso de h en LWW 4.2-4.7 (pre-registro H_unif), Q2 ley PD para N-p uniforme en N, Q3 exponente especifico de lambda > 1/2. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T-lit] resultados ajenos sin revision por pares; [P-rev] distancias (a)-(c); [D] diagnostico (d).",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "notas/2026-12-18_CLAUDE_paridad_2026_primos_desplazados_y_Goldbach.md": "db742362ac91827daa34a1cf148e19d2c2cb70464152b29d4ffa1c6ff1e1406b"
+  }
+}

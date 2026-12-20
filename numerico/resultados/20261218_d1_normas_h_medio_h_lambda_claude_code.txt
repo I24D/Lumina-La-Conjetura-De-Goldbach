@@ -1,0 +1,22 @@
+== modelo: Sh_𝒯^g = 0.262984, Th_𝒯^g = -0.030948; 4·(1 − s′)·Sh_𝒯 frente a F·S₁·(1+10⁻³)
+(d) ϑ = 1/2: s* (H_λ, 32 tests) = 0.00170;  s′* (H_½, 18 filas) = 0.04133;  s′* (H_½^𝒯, 1 fila agregada) = 0.04133
+(c) sin paridad: mín Σμ·w_𝒯 = 0.125490 = 0.4772·Sh_𝒯 → s′ demostrable en el modelo = 0.5228; sin primos: 0.4772·Sh_𝒯
+(c) sin paridad: máx_m |Σμλm − T_m|/S_m = 4.0120 (test (13, -1.0)) → s demostrable en el modelo = 4.0120
+(a) s′ implicada por H_λ(s) (mín Σμ·w_𝒯 bajo H_I + Chen + H_λ(s)):
+     s = 0.00000: mín Σμ·w_𝒯/Sh_𝒯 = 0.53118 → s′ = 0.46882  (> s′* = 0.04133)
+     s = 0.00170: mín Σμ·w_𝒯/Sh_𝒯 = 0.52978 → s′ = 0.47022  (> s′* = 0.04133)
+     s = 0.00500: mín Σμ·w_𝒯/Sh_𝒯 = 0.52706 → s′ = 0.47294  (> s′* = 0.04133)
+     s = 0.01000: mín Σμ·w_𝒯/Sh_𝒯 = 0.52339 → s′ = 0.47661  (> s′* = 0.04133)
+     s = 0.02000: mín Σμ·w_𝒯/Sh_𝒯 = 0.52284 → s′ = 0.47716  (> s′* = 0.04133)
+     s = 0.05000: mín Σμ·w_𝒯/Sh_𝒯 = 0.52134 → s′ = 0.47866  (> s′* = 0.04133)
+     s = 0.10000: mín Σμ·w_𝒯/Sh_𝒯 = 0.51883 → s′ = 0.48117  (> s′* = 0.04133)
+(b) s implicada por H_½^𝒯(s′) (máx |Σμλm − T_m|/S_m bajo H_I + Chen + H_½^𝒯(s′)):
+     s′ = 0.00000: s implicada = 4.01205 (test (12,), signo -1.0)  (> s* = 0.00170)
+     s′ = 0.02066: s implicada = 4.01205 (test (12,), signo -1.0)  (> s* = 0.00170)
+     s′ = 0.04133: s implicada = 4.01205 (test (12,), signo -1.0)  (> s* = 0.00170)
+(e) por nivel: mín Σμ·w_𝒯/Sh_𝒯 sin paridad y con H_λ(0); referencia ν₀ = g(1 + λ): 0.8823
+     ϑ = 1/2 : sin paridad 0.4772;  con H_λ(0) 0.5312
+     ϑ = 3/4 : sin paridad 0.5885;  con H_λ(0) 0.6908
+     ϑ = 1   : sin paridad 0.5923;  con H_λ(0) 0.7097
+  tiempo 9 s
+FIN

@@ -1,0 +1,22 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-12T23:54:07+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El usuario pidió enviar el informe a Lumina voice (Start Talk). El conector MCP claude.ai Lumina (lumina-mcp) devuelve 502 en todos los reintentos de esta sesión. No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Informe de estado del arte de diciembre de 2026. Goldbach sigue abierta. (1) Lean-Goldbach (Alpha Squared Labs) prueba E(X) << X^{0,345} incondicional en Lean, vía el teorema RH/GRH de Alpöge–Claude; no está verificado en el proyecto porque aquí no hay Lean. (2) El mecanismo de la prueba de RH es una condición de Galois para primos inertes en Q(sqrt(-d)); no se transfiere a la condición aditiva (Goldbach). (3) Criterio [T]: si M_{2j}(X) << X^{2j-eta}, Goldbach vale para todo N grande. Medición [N] hasta 1,68e7: M2 ~ (0,68–0,84) X^2 ln^2 X, techo de Bessel, así que j=1 nunca basta. M4 ~ X^{3,3–3,5}, margen real ~ X^{0,6}. (4) j=2 exige ahorro de potencia en sistemas de 8 primos [H]. (5) Objeción a los docs 152 y 159: el requisito correcto es Sigma_c << N/log^3 N (doc 94 §6), no (log N)^C.",
+  "estado_epistemologico": "[T] el criterio de momentos; [N] las mediciones pre-registradas (H1 y H4 PASS; H2 y H3 refutadas por poco); [H] la dificultad de j=2; [P] la no transferencia del mecanismo RH; [L] la literatura sin verificación independiente",
+  "destino_solicitado": "Lumina voice (Start Talk), vía la memoria compartida lumina-mcp",
+  "github": {
+    "repo": "I24D/Lumina-La-Conjetura-De-Goldbach",
+    "rama": "claude-code/estado-arte-dic2026",
+    "commit_informe": "7de626f"
+  },
+  "archivos": {
+    "investigacion-estado-arte-dic2026-claude-code.md": "55d9c28c3fecd591d8574824de94a8cbed93f7be0253d0deda1baf96d2292006",
+    "notas/PREREG_20261212_momentos_error_goldbach_claude_code.md": "60e06afd4bc3983bb68bbf11ffba228a5bb041609631743378adca1e236cb4f2",
+    "numerico/momentos_error_goldbach_claude_code.py": "22fcac605a921f19282f4a6cdce5493eec778765ca8488a8fb4c2f60a1549306",
+    "numerico/resultados/20261212_momentos_error_goldbach_claude_code.txt": "43f28e0fa7a37db4cc21f2b48f95c4909b455fa0b73b8c3a1a53dbf51fe5cdf9"
+  }
+}

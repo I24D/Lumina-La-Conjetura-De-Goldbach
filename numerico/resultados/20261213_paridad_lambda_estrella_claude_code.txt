@@ -1,0 +1,89 @@
+== (A) Auditoría exacta de Λ_*
+  clases (Ω, ρ₁) alcanzables: 17 ; positivas: [(2, 0), (2, 1)]
+  OK: D.1; desigualdad puntual = 2W·1_primo (igualdad); Λ_* = Σ W₀ε con ε = λ si ρ₁ ≤ 1 y ε = 1 si ρ₁ ≥ 2;
+      Λ_* = Σ r_zW₀ − c₃^𝒫 − 2G_w + O(N/z); signos de Ω = 3, 5, 7 y pares ≥ 4 como en 43319928
+== (B) Masas del modelo g por clase (Ω, ρ₁), unidades de XV
+  (Ω, ρ₁): masa ± error de Richardson
+   (1, 0): 0.200371 ± 0.0e+00
+   (2, 0): 0.108039 ± 1.1e-04
+   (2, 1): 0.305818 ± 1.1e-04
+   (3, 1): 0.041487 ± 1.3e-04
+   (3, 2): 0.242344 ± 9.3e-05
+   (3, 3): 0.005025 ± 3.6e-05
+   (4, 2): 0.000221 ± 4.2e-06
+   (4, 3): 0.057820 ± 5.4e-05
+   (4, 4): 0.027620 ± 5.8e-05
+   (5, 4): 0.002072 ± 5.0e-06
+   (5, 5): 0.008697 ± 5.0e-06
+   (6, 5): 0.000002 ± 1.7e-08
+   (6, 6): 0.000480 ± 2.0e-08
+   (7, 7): 0.000005 ± 1.2e-10
+   (8, 8): 0.000000 ± 3.3e-13
+  capas Ω=1..7, masa g:    [np.float64(0.200371), np.float64(0.413857), np.float64(0.288856), np.float64(0.085661), np.float64(0.010769), np.float64(0.000482), np.float64(5e-06)]
+  capas Ω=1..7, masa W₀g:  [np.float64(0.200371), np.float64(0.260948), np.float64(0.018231), np.float64(-0.05653), np.float64(-0.015117), np.float64(-0.000964), np.float64(-1.2e-05)]
+  formas cerradas: G^g = 0.200371; P20 = 0.108075; P21 (sin ½) = 0.305782; c₃^𝒫,g = 0.041529
+  contraste con 323036d: 𝔐^(z) = 0.40693, κ^(z) = -1.9e-05, S₁ = -0.11047
+== (C) Λ_* en el modelo y testigos que sobreviven
+  Λ_*^g = -0.035302 (independiente: 𝔐^(z) − c₃ − 2G = -0.035171);  Ψ₀ = 0.442209;  Ψ₁ = 0.051793
+  𝒫₂^β = 0.260948; G = 0.200371; ½c₃ = 0.020743; R_≥3 = 0.075136 (parte par 0.057494)
+  rebanadas: ρ₁=0: P20 − G = -0.092332;  ρ₁=1: ½(P21 − c₃) = 0.132166;  ρ₁≥3: −R = -0.075136
+  semiprimos con q₁ ∈ [N^(79/300), y) (sin terna de Chen como pareja), peso ½: 0.049025
+  Λ_c = g(1 + cλ) en los z-ásperos: Λ_* = Λ_*^g + cΨ₀; sobrevive si c > c₀* = 0.08582 (con Λ^(z): 0,00647)
+  ν₀ = g(1+λ), ν_loc, ν_st (h₀ = 1, d = 0): Λ_* = 0.406907 = 2·Σ_par W₀g = 0.406907  → sobreviven
+  ν_H (clase k = 0 igual a g): Λ_* = Λ_*^g = -0.035302  → muere (antes κ^(z) ≈ 0, también muere)
+  ν₂ = g(1 − λρ₁/8): Λ_* = Λ_*^g − Ψ₁/8 = -0.041776  → muere (con Λ^(z): +0,0137)
+  Prop. S: Λ_*[ν] = B[ν] − 2G_w[ν] ≥ m₀ − 2G_w[ν]; sobrevive todo ν admisible con G_w[ν] < (m₀ − 0,00265)/2 = 1.58e-05
+== (D) Programas lineales sobre 𝒲 (323036d) con objetivo Λ_* = Λ_*^g + cΨ₀ + dΨ₁
+  entradas             |  𝒲 (d≤0, K4) |  𝒲± (libre) | testigo óptimo en 𝒲± (1/a, c, h(1), d)
+  ninguna              |     0.406907 |    0.406907 | (9.5, 1.0000, 1.0000, -0.0000)
+  X⁺ exacta            |     0.406907 |    0.406907 | (9.5, 1.0000, 1.0000, -0.0000)
+  X⁻ exacta            |     0.171062 |    0.196748 | (12.0, 0.5248, -0.5248, -0.0000)
+  X^mix exacta         |    -0.020080 |   -0.018628 | (12.0, 0.0471, -0.3588, -0.0802)
+  D₁ exacta            |    -0.025215 |   -0.025215 | (11.0, 0.0380, 0.0380, -0.1298)
+  clase k=0 exacta     |    -0.035302 |   -0.035302 | (9.5, 0.0000, 0.0000, -0.0000)
+  D₁+X⁺+X^mix 1 %      |    -0.032337 |   -0.023050 | (9.5, 0.0430, 0.5195, -0.1304)
+== (E) Familia 𝒲'': ν = g(1 + λb), b = c₀ + tests cortos (lineales, cuadráticos y cúbicos) en primos de [z, N^{2/5})
+  [lineal, 5+1 tipos] monomios = 6, vectores con masa = 186, restricciones |b| ≤ 1 = 249
+     Λ_*^g = -0.035261; 𝒫₂^β = 0.261001; G = 0.200371; c₃ = 0.041615; R = 0.075084; κ_Y = 0.88098
+     ninguna                                              +0.407077
+     D₁ exacta (𝒫₂^β ≤ (𝒫₂^g/G^g)·G)                      -0.011015
+     Y exacta (𝒫₂^β ≤ κ_Y·[G + ½c₃ + R])                  -0.031550
+     U₂: 𝒫₂^β ≤ 1,05·modelo                               +0.045844
+     L: c₃ ≥ modelo y R ≥ modelo                          +0.245972
+     U₂ = 1 y L = 1 (sin G; rigidez)                      -0.029863
+     rebanadas ρ₁ ≤ 1 en el modelo (R libre)              -0.032118
+     mínimo de [G + ½c₃ + R] sin entradas: 0.070760 (modelo 0.296262)
+     L₀₁ = (P20 − G) + ½(P21 − c₃): modelo 0.039823, máximo 0.522003;  R_≥3: modelo 0.075084, mínimo 0.035242
+     umbrales: D₁ cierra hasta η = 0.0646; Y hasta η = 0.1449 (suficiencia exacta: η ≤ 1/κ_Y − 1 = 0.1351); (P20 − G) + ½(P21 − c₃) ≤ modelo + τ hasta τ = 0.0125
+  [lineal+cuadr.+cúbico, 9+3 tipos] monomios = 31, vectores con masa = 1600, restricciones |b| ≤ 1 = 3150
+     Λ_*^g = -0.035261; 𝒫₂^β = 0.261001; G = 0.200371; c₃ = 0.041615; R = 0.075084; κ_Y = 0.88098
+     ninguna                                              +0.408276
+     D₁ exacta (𝒫₂^β ≤ (𝒫₂^g/G^g)·G)                      -0.010116
+     Y exacta (𝒫₂^β ≤ κ_Y·[G + ½c₃ + R])                  -0.031139
+     U₂: 𝒫₂^β ≤ 1,05·modelo                               +0.052571
+     L: c₃ ≥ modelo y R ≥ modelo                          +0.322728
+     U₂ = 1 y L = 1 (sin G; rigidez)                      -0.029474
+     rebanadas ρ₁ ≤ 1 en el modelo (R libre)              -0.030126
+     mínimo de [G + ½c₃ + R] sin entradas: 0.068145 (modelo 0.296262)
+     L₀₁ = (P20 − G) + ½(P21 − c₃): modelo 0.039823, máximo 0.522003;  R_≥3: modelo 0.075084, mínimo 0.034882
+     umbrales: D₁ cierra hasta η = 0.0605; Y hasta η = 0.1448 (suficiencia exacta: η ≤ 1/κ_Y − 1 = 0.1351); (P20 − G) + ½(P21 − c₃) ≤ modelo + τ hasta τ = 0.0088
+  razón K = (1+η)κ_Y en el umbral de 𝒲'': 1.0085
+  reparto Λ_* = L₀₁ − R_≥3: con L₀₁ ≤ L₀₁^g + τ hace falta R_≥3 ≥ 0.037173 + τ = 49.5% del modelo + τ; en 𝒲'' R_≥3 baja hasta 0.034882 (46.5%)
+  sin c₃ (L₀₁ + ½c₃ ≤ ...): R_≥3 ≥ 77.2% del modelo; sin R: el modelo ya viola (L₀₁^g = 0.0398 > 0,00265)
+  ν₀ viola Y(η) para η < 4.15 (y cumple todas las entradas conocidas: K1–K2)
+  curva de la barrera de 𝒲'' bajo Y(η):
+     η = 0.0000: max Λ_* = -0.031139  (-11.8 × 0,00265)
+     η = 0.1351: max Λ_* = -0.000000  (-0.0 × 0,00265)
+     η = 0.1448: max Λ_* = +0.002650  (+1.0 × 0,00265)
+     η = 0.2500: max Λ_* = +0.030120  (+11.4 × 0,00265)
+     η = 0.5000: max Λ_* = +0.086894  (+32.8 × 0,00265)
+     η = 1.0000: max Λ_* = +0.174056  (+65.7 × 0,00265)
+     η = 2.0000: max Λ_* = +0.286494  (+108.1 × 0,00265)
+     η = 4.0000: max Λ_* = +0.401342  (+151.4 × 0,00265)
+== (F) e3706da: números con racionales
+  δ = 0.0001: coste ≤ 0.0003208 < 0.000321; masa del modelo de la banda = 8.01e-05 (máximo en 𝒲: 1.60e-04)
+  δ = 0.0006: coste ≤ 0.0019246 < 0.001925; masa del modelo de la banda = 4.81e-04 (máximo en 𝒲: 9.62e-04)
+  capa completa: 2αe^γ(J(α) + J(η)) = 1.043862 = 4·(P20 + ½P21) en forma cerrada
+  43319928, opción intermedia (Ω ∈ {5, 7}): 0.030258 (LUMINA: 0,030302)
+  lectura de la identidad: si B = Σr_zW₀ − c₃^𝒫 está en su valor de modelo, Λ_* ≤ 0,00265 pide G_w ≥ 0.906·G^g
+FIN: todas las comprobaciones pasaron.

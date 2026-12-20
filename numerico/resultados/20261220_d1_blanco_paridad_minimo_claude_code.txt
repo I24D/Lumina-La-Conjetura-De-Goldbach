@@ -1,0 +1,64 @@
+== (A) Reproducción: H_λ(s) bilateral en los 32 tests, ϑ = 1/2
+  G₀(s = 0) = 0.001350 = 0.0067·G^g;  s* = 0.00170  (T2: 0,0067·G^g; 0,0017)
+  sin paridad: G₀ = 0.000000
+== (B) Dual en s = s*/2: filas de paridad activas
+  G(s*/2) = 0.000675; filas activas: 12 (11 de paridad de 64 unilaterales)
+     paridad ≤ en test 1         : y = 0.50000;  y·S_k = 0.50000
+     paridad ≥ en test A7        : y = 0.25000;  y·S_k = 0.03267
+     paridad ≥ en test A5        : y = 0.25000;  y·S_k = 0.02812
+     paridad ≥ en test A6        : y = 0.25000;  y·S_k = 0.02838
+     paridad ≥ en test A8        : y = 0.25000;  y·S_k = 0.02759
+     paridad ≥ en test A3        : y = 0.25000;  y·S_k = 0.02781
+     paridad ≥ en test A4        : y = 0.25000;  y·S_k = 0.02502
+     paridad ≥ en test A0        : y = 0.25000;  y·S_k = 0.03615
+     paridad ≥ en test A2        : y = 0.25000;  y·S_k = 0.03129
+     paridad ≥ en test A9        : y = 0.25000;  y·S_k = 0.02366
+     paridad ≥ en test A1        : y = 0.25000;  y·S_k = 0.03578
+  otras activas: Chen[] y=0.5000
+== (C) Subconjuntos y una sola fila agregada unilateral (ϑ = 1/2)
+  solo la constante (bilateral): G₀(s = 0) = 0.0; s* = 0.00000
+  constante + grado 1 (bilateral): G₀(s = 0) = 0.0013502995147195726; s* = 0.00170
+  solo las filas activas del dual: G₀(s = 0) = 0.001350299514719544; s* = 0.00170
+  funcional agregado (coeficientes netos c_k por test, solo los no nulos):
+     1         : c = +0.50000;  c·S_k = +0.500000;  T_k = -9.374e-09
+     A7        : c = -0.25000;  c·S_k = -0.032670;  T_k = +4.487e-06
+     A5        : c = -0.25000;  c·S_k = -0.028119;  T_k = +7.535e-07
+     A6        : c = -0.25000;  c·S_k = -0.028380;  T_k = +1.594e-06
+     A8        : c = -0.25000;  c·S_k = -0.027587;  T_k = +9.796e-06
+     A4        : c = -0.25000;  c·S_k = -0.025021;  T_k = +3.550e-07
+     A3        : c = -0.25000;  c·S_k = -0.027806;  T_k = +2.237e-07
+     A0        : c = -0.25000;  c·S_k = -0.036145;  T_k = +5.303e-08
+     A9        : c = -0.25000;  c·S_k = -0.023658;  T_k = +2.028e-05
+     A2        : c = -0.25000;  c·S_k = -0.031291;  T_k = +1.419e-07
+     A1        : c = -0.25000;  c·S_k = -0.035775;  T_k = +9.096e-08
+  32 tests: UNA fila Σμ·λ·Ψ ≤ T_Ψ + s·Σ|c|S, Ψ = Σ c_k m_k: G₀(s = 0) = 0.001350; s*_agg = 0.00170 (norma Σ|c_k|S_k = 0.79645); holgura absoluta 0.001350 XV; en ν_c excluye c > 0.0066 (Σc_kS_k = +0.20355)
+  referencia en la misma escala: H_λ(s*) bilateral en 32 tests excluye c > s* = 0.0017; H_½^𝒯 excluye c > 0,3588–0,3604 (ESTADO 41)
+== (D) Todos los monomios de tipo I con Σhi < 1/2 (ϑ = 1/2)
+  tests: 64 (grados: Counter({2: 34, 3: 16, 1: 13, 0: 1}))
+  sin paridad: G₀ = 0.000000;  con H_λ(0) en todos: G₀ = 0.001350 = 0.0067·G^g; s* = 0.00170
+  dual en s*/2: 12 filas de paridad activas; principales:
+     1             : c = +0.50000; c·S_k = +0.500000
+     A9            : c = -0.25000; c·S_k = -0.023658
+     A8            : c = -0.25000; c·S_k = -0.027587
+     A7            : c = -0.25000; c·S_k = -0.032670
+     A4            : c = -0.25000; c·S_k = -0.025021
+     A3            : c = -0.25000; c·S_k = -0.027806
+     A6            : c = -0.25000; c·S_k = -0.028380
+     A5            : c = -0.25000; c·S_k = -0.028119
+  todos los monomios: UNA fila Σμ·λ·Ψ ≤ T_Ψ + s·Σ|c|S, Ψ = Σ c_k m_k: G₀(s = 0) = 0.001350; s*_agg = 0.00170 (norma Σ|c_k|S_k = 0.79652); holgura absoluta 0.001350 XV; en ν_c excluye c > 0.0066 (Σc_kS_k = +0.20361)
+  ¿H_λ(0) en todos los monomios implica H_½? mín Σμ·w_𝒯 = 0.5616·Sh_𝒯 (hace falta 0,9577); sin paridad: 0.4772·Sh_𝒯
+== (E) Frontera nivel-paridad con TODOS los monomios de tipo I con Σhi < ϑ
+   [N, y para ϑ > 1/2 + 1/1000 condicional a un EH(ϑ) uniforme en a = N que no está probado]
+   ϑ | tests | G₀ sin paridad | G₀ con H_λ(0) | s* | mín Σμw_𝒯/Sh_𝒯 con H_λ(0) (H_½ pide 0,9577)
+   0.50 |    64 |       0.000000 |       0.001350 | 0.0017 | 0.5616   [1 s]
+   0.55 |    93 |       0.000000 |       0.001552 | 0.0018 | 0.6404   [182 s]
+   0.60 |   134 |       0.000000 |       0.039589 | 0.0257 | 0.7213   [62 s]
+   0.65 |   193 |       0.000000 |       0.074611 | 0.0477 | 0.7893   [65 s]
+   0.70 |   265 |       0.000000 |       0.110374 | 0.0928 | 0.8539   [7 s]
+   0.75 |   374 |       0.000000 |       0.156122 | 0.1252 | 0.9292   [670 s]
+   0.80 |   521 |       0.000000 |       0.175520 | 0.1427 | 0.9651   [2111 s]
+   0.90 |   942 |       0.000000 |       0.191935 | 0.1645 | 0.9880   [2009 s]
+   1.00 |  1675 |       0.000000 |              — | 0.0000 | —   [4 s]
+   LP que no terminaron ni con símplex dual ni con punto interior: 20 [(0.8, 521, 1), (0.8, 521, 1), (0.8, 521, 1), (0.8, 521, 1), (0.8, 521, 1)] (en la bisección cuentan como «G no positivo»: sesgan s* hacia abajo)
+  tiempo 5119 s
+FIN

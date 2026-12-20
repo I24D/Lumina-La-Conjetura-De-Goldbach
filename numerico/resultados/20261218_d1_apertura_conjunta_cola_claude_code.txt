@@ -1,0 +1,60 @@
+== (E1) Tipos y 𝒬 (idénticos al certificado)
+  14 tipos, 𝒬 = 17 pares con hi_s + hi_t ≤ 2/5
+== (E2) Identidad de clases (apertura conjunta, enteros exactos)
+  w_𝒯(v) = Σ_(u≤v) C(v,u)·(−1)^|u|·w_𝒯(u) en los 3434 vectores con Σv·lo ≤ 1: 0 fallos
+  (para n libre de cuadrados: w_𝒯(n) = Σ_(m|n) μ(m)·w_𝒯(m); el coeficiente del módulo real m es μ(m)·w_𝒯(m))
+== (E3) Comprobación en enteros: N de juguete, todos los n z-ásperos en [1, N)
+  N = 100000, z = N^(9/80) = 3.652: 33333 n z-ásperos, 30398 libres de cuadrados, 2935 no libres
+  coeficiente conjunto (18 funcionales en el mismo módulo real m = mcm(d, b) = b·d): 0 fallos
+  w = 𝔅 + 𝔗 (corte en √N), 𝔗 = λ(n)Σ_(e|n, e<n/√N) μ(e)w(n/e) = Σ_(m|n, m>√N) λ(m)w(m): 0 fallos
+  n > √N: (1 − λ(n))·w(n) = 𝔅(n) + 𝔗_(e>1)(n) (análogo de Q2.1, término central e = 1): 0 fallos; n = 1: 𝔅 = 1, 𝔗 = 0
+  no libres de cuadrados: Σ_(m|rad n) μ(m)w(m) = w(rad n) (0 fallos); máx |w(n) − w(rad n)| = 7/16 ≤ 1
+== (F) F(s), f(40/9) en forma cerrada con redondeo dirigido
+  F(40/9) ∈ [1.007451524436, 1.007451524437];  f(40/9) = (9e^γ/20)(log(31/9) + J) ∈ [0.992684504434, 0.992685875914]  (J ∈ [0.001797659, 0.001799372])
+== (R) Dickman ρ riguroso, paso δ = 1/5400 en [0, 71/9]
+  ρ(3) ∈ [0.0485927482, 0.0486240278] (forma cerrada 0.0486083882911);  ρ(4) ∈ [0.00490792425, 0.00491392806];  ρ(7) ∈ [8.730771e-07, 8.760590e-07];  ρ(71/9) ∈ [4.692069e-08, 4.711511e-08]
+  (tabla clásica: ρ(4) = 0,004910925648, ρ(7) = 8,7457·10⁻⁷, ρ(8) = 3,2321·10⁻⁸)
+  identidad usada: Z_λ(y) := Σ_(k≥1) (−1)^k K^{*k}(y)/k! = −ρ(y/α − 1)/y  (de y·K^{*k} = k·K^{*(k−1)}*(tK), tK = 1_[α,1]); Z(y) = ω(y/α)/α (Buchstab)
+== (M) Envolventes (malla h = 1/48000, como el certificado)
+  S₁ = e^γω(80/9) ∈ [0.999918330, 1.000144480];  Sh_𝒯 ∈ [0.262975293, 0.263009216];  Th_𝒯 ∈ [-0.030964477, -0.030930554]
+  presupuesto normalizado β = Sh_𝒯 − F(40/9)/4 = s′*·Sh_𝒯 ∈ [0.011112412, 0.011146335] XV  (mismo que en ESTADO 41)
+== (S) Bloque BV separado con la criba lineal: pérdida ℓ(θ) frente a β [T-lit + encierres]
+  bloque m = 1 (coef. +1, s = 40/9): ℓ₀ = S₁ − f(40/9) ∈ [0.007232454, 0.007459976] XV = [0.6488, 0.6714]·β
+  θ = 49/400 = 0.1225: ½∫F(s_ν)dν/ν ∈ [0.046012550, 0.046013899];  ½M_q(θ) ∈ [0.042572847, 0.042587732];  ℓ(θ) ∈ [0.010657273, 0.010901027]  (β ∈ [0.011112412, 0.011146335])
+  θ = 1/8 = 0.1250: ½∫F(s_ν)dν/ν ∈ [0.057030041, 0.057031749];  ½M_q(θ) ∈ [0.052672765, 0.052691180];  ℓ(θ) ∈ [0.011571316, 0.011818958]  (β ∈ [0.011112412, 0.011146335])
+  ⇒ la cota separada del bloque BV agota β entre q = N^0,1225 y q = N^0,125: bloque de un primo, coef. −1/2, dentro del tipo A0 = [9/80, 13/100), con s_q ∈ (3,333; 3,444]
+== (P) Amplitudes de paridad por escala del módulo real (familia ν_c = g(1 + cλ), Selberg sobre enteros)
+  θ = 1/2 = 0.5000: Λ(θ) ∈ −[0.000606, 0.000609] XV  (|Λ|/β ∈ [0.054, 0.055])
+  θ = 16/25 = 0.6400: Λ(θ) ∈ −[0.010762, 0.010778] XV  (|Λ|/β ∈ [0.965, 0.970])
+  θ = 129/200 = 0.6450: Λ(θ) ∈ −[0.011804, 0.011821] XV  (|Λ|/β ∈ [1.059, 1.064])
+  θ = 71/80 = 0.8875: Λ(θ) ∈ −[0.293862, 0.294011] XV  (|Λ|/β ∈ [26.364, 26.458])
+  control independiente: |Λ(1 − α)| debe ser Sh_𝒯 − Th_𝒯 ∈ [0.293905, 0.293974] (todos los e > 1): OK
+  bloque BV (m ≤ √N): Λ_𝔅 ∈ −[0.000606, 0.000609];  cola (m > √N): Λ_𝔗 = Th_𝒯 − Λ_𝔅 ∈ [-0.030358, -0.030322] (|Λ_𝔗|/β ∈ [2.720, 2.732]);  término central e = 1: amplitud Sh_𝒯 = [23.59, 23.67]·β
+  ⇒ amplitud de paridad acumulada por módulo real creciente: < β hasta m = N^0,640, > β desde m = N^0,645 (cofactor e ≈ N^0,36); el bloque BV entero lleva < 6 % de β
+  tolerancia de H_½ en la familia: c ≤ c* = β/|Th_𝒯| ∈ [0.3588, 0.3604] < 1
+== (N) [N] coma flotante (scipy, Richardson h = 1/12000 y 1/24000)
+  masas del modelo: bloque BV (m ≤ √N) M_𝔅 = +0.428326;  cola M_𝔗 = -0.165339;  total Sh_𝒯 = 0.262987
+  amplificación de la cancelación: Σ_m |μ(m)w(m)|·A_m (modelo) = 2.8664 XV = 10.90·Sh_𝒯
+  cola conmutada por ω(e) [modelo, amplitud de paridad, |amplitud|/β]:
+     ω(e) = 0: -0.030949  +0.262987   23.63·β
+     ω(e) = 1: -0.087037  -0.457832   41.14·β
+     ω(e) = 2: -0.043649  +0.177205   15.92·β
+     ω(e) = 3: -0.003699  -0.012720    1.14·β
+     ω(e) = 4: -0.000006  +0.000018    0.00·β
+     ω(e) = 5: -0.000000  -0.000000    0.00·β
+     suma: -0.165339  -0.030341  (= M_𝔗 y Λ_𝔗)
+  ℓ(θ) del bloque BV separado (todas las m con ν(m) ≤ θ), nivel 1/2, forma H:
+     θ=0.15: 0.0224; θ=0.2: 0.0557; θ=0.25: 0.1098; θ=0.3: 0.2117; θ=0.4: 0.5580; θ=0.45: 0.8821; θ=0.49: 1.6702; θ=0.499: 2.8108
+     (diverge como log log N cuando θ → 1/2: F(s) = 2e^γ/s con s = (1/2 − ν)/α → 0)
+  sensibilidad al nivel ϑ (bloque BV con módulos ≤ N^ϑ y criba del cofactor con nivel N^ϑ/m) → θ_s donde ℓ = β:
+     ϑ = 1/2 (BV, uniforme en N)     : θ_s = 0.1235 (forma H);  0.1331 (fusionada con −S(𝒜,z) a nivel G)
+     ϑ = 1/2 + 1/1000 (Maynard III)  : θ_s = 0.1241 (forma H);  0.1336 (fusionada con −S(𝒜,z) a nivel G)
+     ϑ = 4/7 (BFI, a fijo)           : θ_s = 0.1862 (forma H);  0.1896 (fusionada con −S(𝒜,z) a nivel G)
+     ϑ = 0,6                         : θ_s = 0.2188 (forma H);  0.2207 (fusionada con −S(𝒜,z) a nivel G)
+     ϑ = 2/3                         : θ_s = 0.2893 (forma H);  0.2896 (fusionada con −S(𝒜,z) a nivel G)
+     ϑ = 3/4                         : θ_s = 0.3725 (forma H);  0.3725 (fusionada con −S(𝒜,z) a nivel G)
+     ϑ = 0,9                         : θ_s = 0.5373 (forma H);  0.5373 (fusionada con −S(𝒜,z) a nivel G)
+  factibilidad de ν_{±1} frente a las cotas f/F de cada A_m, m ≤ N^(1/2) (cociente torcido/no torcido frente a holgura):
+     mín (holgura de criba)/(cociente de paridad) = 135.98 ≥ 1: ν_c factible para |c| ≤ 1 en todos los A_m
+  tiempo 39 s
+FIN

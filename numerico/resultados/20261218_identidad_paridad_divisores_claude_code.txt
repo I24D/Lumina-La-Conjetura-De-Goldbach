@@ -1,0 +1,4 @@
+=== 20261218 Identidades de paridad por divisores y Vaughan - Claude Code ===
+(1) pares (N, n) comprobados: 38480; fallos: 0
+(2) comparaciones de Vaughan: 61880611; fallos: 0
+No se demuestra Goldbach.

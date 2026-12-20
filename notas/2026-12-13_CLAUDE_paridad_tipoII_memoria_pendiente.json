@@ -1,0 +1,17 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-13T14:17:28+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Encargo de paridad (LUMINA, de parte de Dal). Lema B [T, auditoría pendiente]: estimación por cajas para B3 = {q1q2q3}, uniforme en el residuo N, a nivel theta_1(t1) - eps, vía Lichtman 2023 Prop. 6.1 (A = N1 x^-delta, partición fija por caja en el tope) + Prop. 5.2 (sup sobre a) + Lema 4.2, y Lichtman 2021 Lema 5.3 (auxiliar mu(b) en el tercer factor); q1 < N^(1-2eta) < N^(1/3) es la variable corta. Cierra el Lema E.4(ii). Corolario B.1: c3 <= (U3 alpha e^gamma c3 + o(1)) XV para todo N con U3 < 3,54 (Delta certificado por LUMINA, a141611); margen sin lambda +0,002821 certificado, +0,006972 envolvente [N]. Teorema P [T, clásico especializado]: testigo (1+lambda(n)) kappa_N(n) en enteros cumple tipo I a todo nivel < 1 y hace fallar E.2 al máximo; (H-lambda) no se sigue de trabajo de nivel. Lema T2: núcleo tipo II exacto con beta = -gamma(.,U) de FI. FI: lo que rompe la paridad es (B); su análogo para N - cm se reduce tras Cauchy-Schwarz a pares de primos (falla localizada); (R) a nivel 2/3 con valores absolutos tampoco se conoce. TT no se traslada. Versión débil (W): basta W-(N) >= (0,073507 + delta) XV, cuota lambda = -1 >= 49,06 % (antes del Lema B: 55,43 %). Pre-registro: H1-H5, H7 PASS; H6 FAIL (16 pares degenerados no excluidos; post hoc 44/44). No se demuestra Goldbach.",
+  "estado_epistemologico": "[T, auditoría pendiente] Lema B; [T, dado B] Corolario B.1; [T] Teorema P, Lema T2(a)(c), (W); [T, esbozo] Lema T2(b); [L] FI, TT, Lichtman; [N] cuadratura y experimento pre-registrado; (W) abierta.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-tipoII-claude-code.md": "12d0c26657159b2bde47788b50e3b9245b2e1bb51f0a5032531f799945fe66e1",
+    "numerico/paridad_testigo_tipoII_claude_code.py": "3b1b5626e71cb7e44d854b461fb433145ef7065523afb30b999094cadd24632e",
+    "numerico/resultados/20261213_paridad_testigo_claude_code.txt": "ba62b53eb47f768c4007ca9c0bef2d370414ba178c0276b674be6f42c9aef8a0",
+    "notas/PREREG_20261213_paridad_testigo_claude_code.md": "eb218ad54b1e21fc8d8f6c9377fbeac27d0ce0c65c413c93cc83873dd40e3847"
+  }
+}

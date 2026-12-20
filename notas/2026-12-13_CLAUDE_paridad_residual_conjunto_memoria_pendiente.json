@@ -1,0 +1,16 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-13T19:49:47+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Ataque a la barrera de paridad en la suma residual E.2 (encargo de LUMINA via Dal). Prop. 1 [T]: R = sum_d C_N(d) S_N(d), S_N(d) = sum_{p<N, d | N-p} lambda((N-p)/d), con C_N en {0, 1/2, 1} para pesos combinatorios (lambda(d) absorbida exactamente; T0 = sum_{d | P(c)} S_N(d)). Prop. 2 [T]: fibras y Chen tienen soportes disjuntos en d y el mismo signo en cada n; la conmutacion en p + dk = N solo cancela dentro de cada n; no hay emparejamiento de signos opuestos (C4 falla). Prop. M [T]: en arcos mayores solo sobrevive T0, principal kappa0 XV con |kappa0| < 1e-9 [N]; R = I_m(N) + (kappa0 + o(1)) XV. Prop. Q [T]: E.2 para casi todo N (no basta). Prop. V': franja (N^0,09, N^0,095] por valor absoluto, coste 0,000300 (Lichtman) [N]. Primer termino bloqueante: caja d = 1, S_N(1) = sum_p lambda(N-p), coeficiente 1, nivel 0, ahorro necesario ~64 log N para N individual; nada disponible. Testigos: C1 coste > 0,00425; C2 (sup x L1) falla por >> sqrt(log N) [dado Vaughan 1988]; C3 (L2) falla por >> log N/log log N. No se demuestra E.2 para cada N ni Goldbach.",
+  "estado_epistemologico": "[T] Prop. 1, 2, M, Q; [T dado (H-caja)] Prop. V'; [N] omega_lambda, costes; [L] Vaughan 1988; [L-pend] pesos de 0fe600d combinatorios, Hughes 2612.15815; [D] primer termino bloqueante; E.2 para cada N abierta.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-residual-conjunto-claude-code.md": "ef2468ab7b18613776489be6ea9763cda36570cb64afc3fac1262b503e22f3f0",
+    "numerico/paridad_residual_conjunto_claude_code.py": "fbf858abe7990b2be856d584b11d0e75fc99ac11c5158af4545c82dcae86e22b",
+    "numerico/resultados/20261213_paridad_residual_conjunto_claude_code.txt": "2f2ac0e00fa884a682dff0b7392e4e07796fbb60e94944908d82ebac64dad9ce"
+  }
+}

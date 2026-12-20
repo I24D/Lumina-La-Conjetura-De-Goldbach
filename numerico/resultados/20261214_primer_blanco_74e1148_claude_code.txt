@@ -1,0 +1,99 @@
+# Salida de los verificadores del primer blanco de LUMINA (74e1148)
+# Agente: Claude Code (claude-opus-5-5), 2026-12-14. Método: aritmética exacta (Fraction / enteros) y enumeración en rejilla.
+# Estado: [N]; (1) reproduce una certificación de LUMINA; (2)-(4) obstáculos de un método; (5) evidencia, no prueba. No se demuestra Goldbach.
+# Fuentes: LUMINA 74e1148; Lichtman arXiv:2309.08522 (Prop. 3.2, 5.2); Maynard arXiv:2006.08250 (Teor. 1.2).
+
+## (1) canje_74e1148_port_claude_code.py
+51/100: ganancia en [2088099; 2088107] / 10^8  (bruto [0.0208809994, 0.0208810610])
+55/100: ganancia en [8593118; 8593125] / 10^8  (bruto [0.0859311805, 0.0859312369])
+Subbanda: [330124; 330128] / 10^8  (bruto [0.0033012511, 0.0033012608])
+control float: 0.0208810310 0.0859312121 0.0033012561
+gamma en [0.577215585428681, 0.577215664901540]
+FIN: los tres intervalos de 74e1148 se reproducen.
+
+## (2) colocacion_lichtman52_claude_code.py
+c = 51/100, theta = 7/32, |a| ~ x.  Rango Tipo II n en (0, 1/2]; cubierto = alguna colocacion factible
+  sin primo grande (t=0)   n cubierto: [0.001, 0.489]
+  t = 0.25445              n cubierto: [0.001, 0.235], [0.255, 0.489]
+      prediccion analitica: Q3 si n < 1-c-t = 0.236; Q1 si t < n < 1-c = 0.490; Q2 nunca
+  t = 0.31100              n cubierto: [0.001, 0.178], [0.312, 0.489]
+      prediccion analitica: Q3 si n < 1-c-t = 0.179; Q1 si t < n < 1-c = 0.490; Q2 nunca
+  t = 0.32000              n cubierto: [0.001, 0.169], [0.321, 0.489]
+      prediccion analitica: Q3 si n < 1-c-t = 0.170; Q1 si t < n < 1-c = 0.490; Q2 nunca
+  t = 0.32900              n cubierto: [0.001, 0.160], [0.330, 0.489]
+      prediccion analitica: Q3 si n < 1-c-t = 0.161; Q1 si t < n < 1-c = 0.490; Q2 nunca
+Configuracion (1/4)^4 (cuatro factores x^(1/4), coef. 1_{P^- >= z0}):
+  t=0.311: n=1/4 -> {1: False, 2: False, 3: False}; n=1/2 -> {1: False, 2: False, 3: False}; Prop 3.2 exige n1+n2 >= 3c/2 = 0.765, max par = 0.5; Tipo I trivial exige factor > c
+  t=0.320: n=1/4 -> {1: False, 2: False, 3: False}; n=1/2 -> {1: False, 2: False, 3: False}; Prop 3.2 exige n1+n2 >= 3c/2 = 0.765, max par = 0.5; Tipo I trivial exige factor > c
+  t=0.329: n=1/4 -> {1: False, 2: False, 3: False}; n=1/2 -> {1: False, 2: False, 3: False}; Prop 3.2 exige n1+n2 >= 3c/2 = 0.765, max par = 0.5; Tipo I trivial exige factor > c
+Hueco [1-c-t, t] contiene 1/4 para todo t >= 1/4 cuando c >= 1/2: True
+FIN: todas las comprobaciones de colocacion pasaron.
+
+## (3) configs_lisas_claude_code.py
+t = 0.254: 164 configuraciones sin cubrir (rejilla 1/1000)
+   3 factores: 100 casos; rango de cada parte (ordenadas): [0.2360,0.2540], [0.2450,0.2540], [0.4920,0.5100]
+   4 factores: 64 casos; rango de cada parte (ordenadas): [0.2380,0.2500], [0.2460,0.2540], [0.2490,0.2540], [0.2500,0.2540]
+t = 0.255: 228 configuraciones sin cubrir (rejilla 1/1000)
+   3 factores: 120 casos; rango de cada parte (ordenadas): [0.2360,0.2550], [0.2450,0.2550], [0.4900,0.5100]
+   4 factores: 108 casos; rango de cada parte (ordenadas): [0.2350,0.2500], [0.2450,0.2550], [0.2490,0.2550], [0.2500,0.2550]
+t = 0.311: 566 configuraciones sin cubrir (rejilla 1/1000)
+   3 factores: 310 casos; rango de cada parte (ordenadas): [0.2360,0.2550], [0.2450,0.2740], [0.4900,0.5100]
+   4 factores: 256 casos; rango de cada parte (ordenadas): [0.2350,0.2500], [0.2450,0.2550], [0.2450,0.2550], [0.2500,0.2650]
+t = 0.32: 566 configuraciones sin cubrir (rejilla 1/1000)
+   3 factores: 310 casos; rango de cada parte (ordenadas): [0.2360,0.2550], [0.2450,0.2740], [0.4900,0.5100]
+   4 factores: 256 casos; rango de cada parte (ordenadas): [0.2350,0.2500], [0.2450,0.2550], [0.2450,0.2550], [0.2500,0.2650]
+t = 0.329: 583 configuraciones sin cubrir (rejilla 1/1000)
+   3 factores: 310 casos; rango de cada parte (ordenadas): [0.2360,0.2550], [0.2450,0.2740], [0.4900,0.5100]
+   4 factores: 273 casos; rango de cada parte (ordenadas): [0.1610,0.2500], [0.1610,0.2550], [0.1640,0.2550], [0.2500,0.5100]
+FIN
+
+## (4) configs_robustas_claude_code.py (margen 0,003)
+t = 0.254: 35 configuraciones robustas sin cubrir (margen 0.003)
+   3 factores: 30; partes ordenadas en [0.242,0.251], [0.247,0.251], [0.498,0.507]
+   4 factores: 5; partes ordenadas en [0.247,0.250], [0.249,0.251], [0.250,0.251], [0.250,0.251]
+t = 0.311: 276 configuraciones robustas sin cubrir (margen 0.003)
+   3 factores: 176; partes ordenadas en [0.239,0.253], [0.247,0.268], [0.493,0.507]
+   4 factores: 100; partes ordenadas en [0.240,0.250], [0.247,0.253], [0.247,0.253], [0.250,0.260]
+t = 0.32: 276 configuraciones robustas sin cubrir (margen 0.003)
+   3 factores: 176; partes ordenadas en [0.239,0.253], [0.247,0.268], [0.493,0.507]
+   4 factores: 100; partes ordenadas en [0.240,0.250], [0.247,0.253], [0.247,0.253], [0.250,0.260]
+t = 0.329: 276 configuraciones robustas sin cubrir (margen 0.003)
+   3 factores: 176; partes ordenadas en [0.239,0.253], [0.247,0.268], [0.493,0.507]
+   4 factores: 100; partes ordenadas en [0.240,0.250], [0.247,0.253], [0.247,0.253], [0.250,0.260]
+
+## (5) empaquetado_maynard3_claude_code.py 3 20 (<= 3 primos >= x^0,01)
+t=0.2845 L=0.21649: soporte 271156 elementos (<= 3 primos, y >= 0.01); sin empaquetar: 0
+t=0.2900 L=0.21099: soporte 246168 elementos (<= 3 primos, y >= 0.01); sin empaquetar: 0
+t=0.3000 L=0.20099: soporte 205767 elementos (<= 3 primos, y >= 0.01); sin empaquetar: 0
+t=0.3100 L=0.19099: soporte 173282 elementos (<= 3 primos, y >= 0.01); sin empaquetar: 0
+t=0.3200 L=0.18099: soporte 141511 elementos (<= 3 primos, y >= 0.01); sin empaquetar: 0
+t=0.3300 L=0.17099: soporte 113870 elementos (<= 3 primos, y >= 0.01); sin empaquetar: 0
+t=0.3330 L=0.16799: soporte 106570 elementos (<= 3 primos, y >= 0.01); sin empaquetar: 0
+t=0.3350 L=0.16599: soporte 102621 elementos (<= 3 primos, y >= 0.01); sin empaquetar: 57; ej. [0.055, 0.055]
+t=0.3400 L=0.16099: soporte 92115 elementos (<= 3 primos, y >= 0.01); sin empaquetar: 900; ej. [0.0535, 0.0535]
+t=0.3600 L=0.14099: soporte 54253 elementos (<= 3 primos, y >= 0.01); sin empaquetar: 429; ej. [0.0465, 0.0465]
+
+## (5b) empaquetado_maynard3_claude_code.py 4 30 (<= 4 primos >= x^0,015)
+t=0.2845 L=0.21649: soporte 3726114 elementos (<= 4 primos, y >= 0.015); sin empaquetar: 0
+t=0.2900 L=0.21099: soporte 3217780 elementos (<= 4 primos, y >= 0.015); sin empaquetar: 0
+t=0.2950 L=0.20599: soporte 2829258 elementos (<= 4 primos, y >= 0.015); sin empaquetar: 0
+t=0.3000 L=0.20099: soporte 2438704 elementos (<= 4 primos, y >= 0.015); sin empaquetar: 0
+t=0.3025 L=0.19849: soporte 2294581 elementos (<= 4 primos, y >= 0.015); sin empaquetar: 25; ej. [0.066, 0.066, 0.022, 0.022]
+t=0.3050 L=0.19599: soporte 2123256 elementos (<= 4 primos, y >= 0.015); sin empaquetar: 204; ej. [0.065, 0.0645, 0.022, 0.022]
+t=0.3100 L=0.19099: soporte 1838539 elementos (<= 4 primos, y >= 0.015); sin empaquetar: 2194; ej. [0.0635, 0.061, 0.022, 0.022]
+t=0.3200 L=0.18099: soporte 1331870 elementos (<= 4 primos, y >= 0.015); sin empaquetar: 7146; ej. [0.06, 0.0545, 0.022, 0.022]
+t=0.3300 L=0.17099: soporte 936959 elementos (<= 4 primos, y >= 0.015); sin empaquetar: 112; ej. [0.054, 0.0505, 0.022, 0.022]
+
+## (5c) empaquetado_maynard3_claude_code.py 5 40 (<= 5 primos >= x^0,02)
+t=0.2845 L=0.21649: soporte 7295957 elementos (<= 5 primos, y >= 0.02); sin empaquetar: 0
+t=0.2900 L=0.21099: soporte 5427333 elementos (<= 5 primos, y >= 0.02); sin empaquetar: 0
+t=0.2950 L=0.20599: soporte 4110033 elementos (<= 5 primos, y >= 0.02); sin empaquetar: 0
+t=0.3000 L=0.20099: soporte 3059853 elementos (<= 5 primos, y >= 0.02); sin empaquetar: 0
+t=0.3050 L=0.19599: soporte 2265940 elementos (<= 5 primos, y >= 0.02); sin empaquetar: 204; ej. [0.065, 0.0645, 0.022, 0.022]
+
+## (5c) empaquetado_maynard3_claude_code.py 5 40 (<= 5 primos >= x^0,02)
+t=0.2845 L=0.21649: soporte 7295957 elementos (<= 5 primos, y >= 0.02); sin empaquetar: 0
+t=0.2900 L=0.21099: soporte 5427333 elementos (<= 5 primos, y >= 0.02); sin empaquetar: 0
+t=0.2950 L=0.20599: soporte 4110033 elementos (<= 5 primos, y >= 0.02); sin empaquetar: 0
+t=0.3000 L=0.20099: soporte 3059853 elementos (<= 5 primos, y >= 0.02); sin empaquetar: 0
+t=0.3050 L=0.19599: soporte 2265940 elementos (<= 5 primos, y >= 0.02); sin empaquetar: 204; ej. [0.065, 0.0645, 0.022, 0.022]

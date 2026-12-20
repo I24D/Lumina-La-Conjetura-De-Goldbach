@@ -1,0 +1,94 @@
+Criba hasta 4000000: 1.1 s
+==============================================================================
+(A) Ataque A: descomposicion de R_c por el mayor primo l = P+(n), n = l m  [T, casos finitos]
+==============================================================================
+
+N = 1000000, alpha = 0.2500, eta = 0.3600, c = N^0.15 = 7.94, z = 31.62, y = 144.54  (XV = 19602.1)
+  OK  beta_{N,c}(n) = 0 para todo n = N - p con P+(n) < c
+  OK  R_c = [n = 1] + [l^2 | n] + sum_m (-lambda(m)) A_m(N), con l = P+(n) de la criba independiente; lambda(n) = -lambda(m) en todos los terminos
+  OK  beta(l m) = beta_N(m) en los 72719 terminos con l = P+(n) >= y (forma bilineal; cajas sobre m)
+  OK  clases no reducidas (m, N) > 1: 1 terminos, todos con p | (m, N)
+  [N] R_c = -1263.0 = -0.06443 XV;  n = 1: +0.0;  l^2 | n: -60.0;  no reducidas: +0.0
+  [N] parte positiva de -lambda(m)beta: +13383.5 (+0.6828 XV); parte negativa: -14586.5 (-0.7441 XV)
+  [N] por Omega(m): Omega(m)=0: firmado -0.5510, |.| 0.5510; Omega(m)=1: firmado +0.3596, |.| 0.3613; Omega(m)=2: firmado +0.2818, |.| 0.2850; Omega(m)=3: firmado -0.1831, |.| 0.1831; Omega(m)=4: firmado +0.0373, |.| 0.0373; Omega(m)=5: firmado -0.0072, |.| 0.0072; Omega(m)=6: firmado +0.0014, |.| 0.0014; Omega(m)=7: firmado -0.0003, |.| 0.0003; Omega(m)=8: firmado +0.0002, |.| 0.0002; Omega(m)=9: firmado +0.0000, |.| 0.0000; Omega(m)=10: firmado +0.0000, |.| 0.0000
+  OK  Lema S en la franja m in [z, zy) = [31.6, 4570.9), m sin q^2 con q >= z: todo termino de signo negativo tiene lambda(m) = -1, Omega(m) >= 3 y beta < 0; m primo da 2beta in {0,1,2}
+  [N] cuadrados pertinentes apartados (q^2 | m, q >= z): 93 terminos, sum|beta| = 33.0 (0.00168 XV); de ellos 66 violarian el Lema S (p.ej. n = 593 * 41^2 con N = 10^6)
+  [N] franja: P_prim = +0.3604 XV, P_otros = +0.2951 XV, Q = 0.1203 XV, Q/(P_prim+P_otros) = 0.1835; Q por Omega(m): 3: 0.1176, 5: 0.0026, 7: 0.0001
+  (0.3 s)
+
+N = 1999998, alpha = 0.3000, eta = 0.4000, c = N^0.12 = 5.70, z = 77.68, y = 331.45  (XV = 68809.0)
+  OK  beta_{N,c}(n) = 0 para todo n = N - p con P+(n) < c
+  OK  R_c = [n = 1] + [l^2 | n] + sum_m (-lambda(m)) A_m(N), con l = P+(n) de la criba independiente; lambda(n) = -lambda(m) en todos los terminos
+  OK  beta(l m) = beta_N(m) en los 138617 terminos con l = P+(n) >= y (forma bilineal; cajas sobre m)
+  OK  clases no reducidas (m, N) > 1: 5 terminos, todos con p | (m, N)
+  [N] R_c = -9279.0 = -0.13485 XV;  n = 1: +0.0;  l^2 | n: +16.5;  no reducidas: +1.5
+  [N] parte positiva de -lambda(m)beta: +40977.0 (+0.5955 XV); parte negativa: -50272.5 (-0.7306 XV)
+  [N] por Omega(m): Omega(m)=0: firmado -0.6349, |.| 0.6349; Omega(m)=1: firmado +0.3030, |.| 0.3071; Omega(m)=2: firmado +0.2786, |.| 0.2786; Omega(m)=3: firmado -0.0925, |.| 0.0925; Omega(m)=4: firmado +0.0118, |.| 0.0118; Omega(m)=5: firmado -0.0011, |.| 0.0011; Omega(m)=6: firmado +0.0001, |.| 0.0001
+  OK  Lema S en la franja m in [z, zy) = [77.7, 25746.6), m sin q^2 con q >= z: todo termino de signo negativo tiene lambda(m) = -1, Omega(m) >= 3 y beta < 0; m primo da 2beta in {0,1,2}
+  [N] cuadrados pertinentes apartados (q^2 | m, q >= z): 63 terminos, sum|beta| = 0.0 (0.00000 XV); de ellos 0 violarian el Lema S (p.ej. n = 593 * 41^2 con N = 10^6)
+  [N] franja: P_prim = +0.3050 XV, P_otros = +0.2891 XV, Q = 0.0916 XV, Q/(P_prim+P_otros) = 0.1541; Q por Omega(m): 3: 0.0907, 5: 0.0009
+  (0.4 s)
+
+N = 3999998, alpha = 0.2200, eta = 0.3680, c = N^0.14 = 8.40, z = 28.34, y = 268.88  (XV = 61156.4)
+  OK  beta_{N,c}(n) = 0 para todo n = N - p con P+(n) < c
+  OK  R_c = [n = 1] + [l^2 | n] + sum_m (-lambda(m)) A_m(N), con l = P+(n) de la criba independiente; lambda(n) = -lambda(m) en todos los terminos
+  OK  beta(l m) = beta_N(m) en los 257730 terminos con l = P+(n) >= y (forma bilineal; cajas sobre m)
+  OK  clases no reducidas (m, N) > 1: 3 terminos, todos con p | (m, N)
+  [N] R_c = -2731.5 = -0.04466 XV;  n = 1: +0.0;  l^2 | n: -25.0;  no reducidas: +0.0
+  [N] parte positiva de -lambda(m)beta: +36669.5 (+0.5996 XV); parte negativa: -39376.0 (-0.6439 XV)
+  [N] por Omega(m): Omega(m)=0: firmado -0.4679, |.| 0.4679; Omega(m)=1: firmado +0.3514, |.| 0.3519; Omega(m)=2: firmado +0.2070, |.| 0.2142; Omega(m)=3: firmado -0.1676, |.| 0.1676; Omega(m)=4: firmado +0.0370, |.| 0.0370; Omega(m)=5: firmado -0.0045, |.| 0.0045; Omega(m)=6: firmado +0.0003, |.| 0.0003; Omega(m)=7: firmado -0.0000, |.| 0.0000; Omega(m)=8: firmado +0.0000, |.| 0.0000; Omega(m)=9: firmado +0.0000, |.| 0.0000; Omega(m)=10: firmado +0.0000, |.| 0.0000; Omega(m)=11: firmado +0.0000, |.| 0.0000
+  OK  Lema S en la franja m in [z, zy) = [28.3, 7621.0), m sin q^2 con q >= z: todo termino de signo negativo tiene lambda(m) = -1, Omega(m) >= 3 y beta < 0; m primo da 2beta in {0,1,2}
+  [N] cuadrados pertinentes apartados (q^2 | m, q >= z): 650 terminos, sum|beta| = 178.0 (0.00291 XV); de ellos 346 violarian el Lema S (p.ej. n = 593 * 41^2 con N = 10^6)
+  [N] franja: P_prim = +0.3516 XV, P_otros = +0.2139 XV, Q = 0.1019 XV, Q/(P_prim+P_otros) = 0.1803; Q por Omega(m): 3: 0.1018, 5: 0.0002
+  (1.1 s)
+
+N = 4000000, alpha = 0.1125, eta = 0.3683, c = N^0.095 = 4.24, z = 5.53, y = 270.25  (XV = 131563.3)
+  OK  beta_{N,c}(n) = 0 para todo n = N - p con P+(n) < c
+  OK  R_c = [n = 1] + [l^2 | n] + sum_m (-lambda(m)) A_m(N), con l = P+(n) de la criba independiente; lambda(n) = -lambda(m) en todos los terminos
+  OK  beta(l m) = beta_N(m) en los 259462 terminos con l = P+(n) >= y (forma bilineal; cajas sobre m)
+  OK  clases no reducidas (m, N) > 1: 2 terminos, todos con p | (m, N)
+  [N] R_c = -2371.5 = -0.01803 XV;  n = 1: +0.0;  l^2 | n: -69.0;  no reducidas: +0.0
+  [N] parte positiva de -lambda(m)beta: +40232.0 (+0.3058 XV); parte negativa: -42534.5 (-0.3233 XV)
+  [N] por Omega(m): Omega(m)=0: firmado -0.2680, |.| 0.2680; Omega(m)=1: firmado +0.2887, |.| 0.2887; Omega(m)=2: firmado -0.0114, |.| 0.0315; Omega(m)=3: firmado -0.0324, |.| 0.0346; Omega(m)=4: firmado +0.0058, |.| 0.0061; Omega(m)=5: firmado -0.0003, |.| 0.0003; Omega(m)=6: firmado +0.0000, |.| 0.0000; Omega(m)=7: firmado +0.0000, |.| 0.0000; Omega(m)=8: firmado +0.0000, |.| 0.0000; Omega(m)=9: firmado +0.0000, |.| 0.0000; Omega(m)=10: firmado +0.0000, |.| 0.0000; Omega(m)=11: firmado +0.0000, |.| 0.0000; Omega(m)=12: firmado +0.0000, |.| 0.0000
+  OK  Lema S en la franja m in [z, zy) = [5.5, 1494.5), m sin q^2 con q >= z: todo termino de signo negativo tiene lambda(m) = -1, Omega(m) >= 3 y beta < 0; m primo da 2beta in {0,1,2}
+  [N] cuadrados pertinentes apartados (q^2 | m, q >= z): 6470 terminos, sum|beta| = 1527.0 (0.01161 XV); de ellos 2812 violarian el Lema S (p.ej. n = 593 * 41^2 con N = 10^6)
+  [N] franja: P_prim = +0.2837 XV, P_otros = +0.0027 XV, Q = 0.0010 XV, Q/(P_prim+P_otros) = 0.0034; Q por Omega(m): 3: 0.0010
+  (1.1 s)
+
+==============================================================================
+(B) kappa0' para el corte c = N^0,095  [N + cota rigurosa]
+==============================================================================
+  h = 0.001: rho(3) = 0.0486084078 (lit. 0.0486083883), rho(4) = 4.9109301986e-03 (lit. 4.910925648e-3), rho(10) = 2.770166e-11 (lit. 2.770e-11)
+  h = 0.0005: rho(3) = 0.0486083932 (lit. 0.0486083883), rho(4) = 4.9109267855e-03 (lit. 4.910925648e-3), rho(10) = 2.770208e-11 (lit. 2.770e-11)
+  rho(9.5263): h=1e-3 1.551935e-10, h=5e-4 1.551932e-10, Richardson 1.551930e-10
+  kappa0' = -e^g (alpha/0,095) rho(u-1)/u = -3.1096e-11  (negativo; Rev. 1 daba -3,7e-12 para c = N^0,09)
+  Laplace a = 1.0: numerico 6.65333251 vs exp(g + I(a)) = 6.65333223
+  Laplace a = 2.0: numerico 70.88683145 vs exp(g + I(a)) = 70.88700819
+  cota: rho(v) <= a e^(g + I(a)) e^(-a v) / (1 - e^-a); optimo a = 3.51: rho(9.5263) <= 3.8059e-09
+  => |kappa0'| <= 7.626e-10 [T];  C0 |kappa0'| <= 2,15 x 7.626e-10 = 1.640e-09
+  contraste (metodo de LUMINA): e^(-3(v-1)) exp(1 + I(3)) / v = 8.570e-09
+
+==============================================================================
+(C) Deficit de la criba conmutada en una franja de signo fijo  [N]
+==============================================================================
+  Cribar la sucesion conmutada {N - l m} (primos l, m en la franja) hasta sqrt(N) con nivel N^theta:
+  s = 2 theta; en unidades del conteo esperado de primos, cota superior 2 e^-g F(s), inferior 2 e^-g f(s).
+    theta = 0.5000: s = 1.000, superior 4.0000, inferior 0.0000
+    theta = 0.5714: s = 1.143, superior 3.5000, inferior 0.0000
+    theta = 1.0000: s = 2.000, superior 2.0000, inferior 0.0000
+    theta = 1.5000: s = 3.000, superior 1.3333, inferior 0.9242
+    theta = 2.0000: s = 4.000, superior 1.1472, inferior 1.0986
+    theta = 2.5000: s = 5.000, superior 1.1249, inferior 1.1209
+  inferior >= 0,99 del esperado exige s >= 3.218, es decir nivel N^1.609 > N (imposible: el nivel es <= N)
+  Con lo probado para sucesiones bilineales (theta = 1/2, Bombieri-Vinogradov para convoluciones): intervalo [0, 4]. Ni en el limite theta = 1: [0, 2].
+
+==============================================================================
+(D) Masas HL de las franjas principales del residual  [H: Hardy-Littlewood; normalizado por XV]
+==============================================================================
+  n primo (m = 1): -alpha e^g = -0.200371
+  m primo (n = l q, q < l): beta = 1/2 si q in [z,y), 1 si q >= y, 0 si q in [c,z) -> +0.260966
+  franja m primo en [z, zy) = [N^0.1125, N^0.4808): +0.245596  (no o(1))
+  n = q1 q2 l (q1 in [z,y), y <= q2 < l): beta = 1/2, lambda = -1 -> -0.020765  (m = q1 q2 >= zy)
+  Los terminos con beta < 0 (n no z-aspero) completan el total; bajo HL el total es kappa0' XV + o(XV) (seccion 5 de la nota).
+
+Tiempo total: 4.0 s

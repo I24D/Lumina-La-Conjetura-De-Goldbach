@@ -1,0 +1,60 @@
+== (R) Reconstrucción del LP de T2 (configuración 9+3 de paridad_lambda_estrella)
+  tipos 14, tests (constante + monomios) 32, clases con masa 1759; Σg = 1.000000
+  G^g = 0.200371; capas Ω = 1..7: [0.200371, 0.413857, 0.288856, 0.085661, 0.010769, 0.000482, 5e-06]
+  validación con H_λ(s) en los 32 tests:
+    ϑ = 1/2     : min G(s = 0) = 0.001350 = 0.0067·G^g;  s* = 0.00169
+    ϑ = 153/256 : min G(s = 0) = 0.001350 = 0.0067·G^g;  s* = 0.00169
+    ϑ = 3/4     : min G(s = 0) = 0.058072 = 0.2898·G^g;  s* = 0.05644
+    ϑ = 1       : min G(s = 0) = 0.069163 = 0.3452·G^g;  s* = 0.06717
+  referencia T2: ϑ = 3/4 → C₀ = 0,058025, s* = 0,0564; ϑ = 1/2 → 0,0067·G^g, s* = 0,0017.  Reconstrucción VALIDADA
+  sin hipótesis de paridad: min G = {'1/2': 0.0, '153/256': 0.0, '3/4': 0.0, '1': 0.0}
+== (H) Media semidimensional H_½(s′) en lugar de H_λ
+  modelo: Σg·2^(−Ω) = 0.245454;  Σg·W₀·2^(−Ω) = 0.163706;  puntual 4·2^(−Ω) − 1 ≤ 1_primo da -0.01818
+    ϑ = 1/2     : constante: G₀ = 0.000000, s′* = 0.00000 | 32 tests unilateral: G₀ = 0.043476, s′* = 0.04133 | 32 bilateral: G₀ = 0.043476, s′* = 0.04133 | con W₀ (constante): G₀ = 0.000000, s′* = 0.00000
+    ϑ = 153/256 : constante: G₀ = 0.000000, s′* = 0.00000 | 32 tests unilateral: G₀ = 0.050189, s′* = 0.04771 | 32 bilateral: G₀ = 0.081192, s′* = 0.06881 | con W₀ (constante): G₀ = 0.000000, s′* = 0.00000
+    ϑ = 3/4     : constante: G₀ = 0.036899, s′* = 0.02936 | 32 tests unilateral: G₀ = 0.075064, s′* = 0.05715 | 32 bilateral: G₀ = 0.124878, s′* = 0.10104 | con W₀ (constante): G₀ = 0.002657, s′* = 0.00406
+    ϑ = 1       : constante: G₀ = 0.045111, s′* = 0.03584 | 32 tests unilateral: G₀ = 0.085263, s′* = 0.06414 | 32 bilateral: G₀ = 0.131243, s′* = 0.10733 | con W₀ (constante): G₀ = 0.009999, s′* = 0.01527
+== (U) Cota superior del 4-rango U₄(s₄) con el término de Jacobi en su modelo (Ψ = 0)
+    ϑ = 1/2     : constante: G₀ = 0.000000, s₄* = 0.00000 | 32 tests: G₀ = 0.000000, s₄* = 0.00000
+    ϑ = 153/256 : constante: G₀ = 0.000000, s₄* = 0.00000 | 32 tests: G₀ = 0.000000, s₄* = 0.00000
+    ϑ = 3/4     : constante: G₀ = 0.034870, s₄* = 0.00903 | 32 tests: G₀ = 0.045279, s₄* = 0.01069
+    ϑ = 1       : constante: G₀ = 0.043111, s₄* = 0.01114 | 32 tests: G₀ = 0.082122, s₄* = 0.01737
+== (P) Paridad: ν₀ = g(1 + λ) y medidas sin primos
+  ν₀: Σν₀·2^(−Ω)/modelo = 0.8867 (déficit 0.1133);  Σν₀(2 − 2^(1−Ω))/modelo = 1.0368;  Σg·λ·2^(−Ω) = -0.027803
+    ϑ = 1/2     : mínimo de Σμ·2^(−Ω) sin primos = 0.119938 = 0.4886·modelo;  de Σμ·W₀·2^(−Ω) = 0.004250 = 0.0260·modelo
+    ϑ = 153/256 : mínimo de Σμ·2^(−Ω) sin primos = 0.139579 = 0.5687·modelo;  de Σμ·W₀·2^(−Ω) = 0.054262 = 0.3315·modelo
+    ϑ = 3/4     : mínimo de Σμ·2^(−Ω) sin primos = 0.147507 = 0.6010·modelo;  de Σμ·W₀·2^(−Ω) = 0.075905 = 0.4637·modelo
+    ϑ = 1       : mínimo de Σμ·2^(−Ω) sin primos = 0.148342 = 0.6044·modelo;  de Σμ·W₀·2^(−Ω) = 0.078297 = 0.4783·modelo
+  ν₀ en los 32 tests torcidos por 2^(−Ω): déficit máximo 0.1997
+    ϑ = 1/2     : sin la cadena de Chen, H_½ unilateral 32 tests: G₀ = 0.043476, s′* = 0.04133
+    ϑ = 153/256 : sin la cadena de Chen, H_½ unilateral 32 tests: G₀ = 0.050189, s′* = 0.04771
+    ϑ = 3/4     : sin la cadena de Chen, H_½ unilateral 32 tests: G₀ = 0.075064, s′* = 0.05715
+    ϑ = 1       : sin la cadena de Chen, H_½ unilateral 32 tests: G₀ = 0.085263, s′* = 0.06414
+== (C) Certificado dual en ϑ = 1/2 con H_½ unilateral en los 32 tests, s′ = s′*/2
+  s′ = 0.02066: min G = 0.021738; cota dual Σ z_r b_r = 0.021738; filas activas 19; máx_v [Σ z_r A_r(v) − 1_primo(v)] = 1.11e-16
+  aportes z_r·b_r a la cota (mayores en valor absoluto):
+     H_I fila 0                                                   z = -1.0000  z·b = -1.008459
+     H_½ test 1                                                   z = -4.0000  z·b = +0.961529
+     H_½ test [0.113,0.130)·[0.130,0.150)                         z = -4.0000  z·b = +0.005726
+     H_½ test [0.130,0.150)·[0.150,0.170)                         z = -4.0000  z·b = +0.005081
+     H_½ test [0.113,0.130)·[0.150,0.170)                         z = -4.0000  z·b = +0.005072
+     H_½ test [0.113,0.130)·[0.235,0.263)                         z = -4.0000  z·b = +0.004887
+     H_½ test [0.130,0.150)·[0.210,0.235)                         z = -4.0000  z·b = +0.004765
+     H_½ test [0.113,0.130)·[0.210,0.235)                         z = -4.0000  z·b = +0.004752
+  filas activas: H_½ 18 (multiplicadores [np.float64(-4.0)]), resto [(0, np.float64(-1.0))]
+  MINORANTE EXACTO (enteros, 1759 clases, holgura mínima 0): 1_primo ≥ 4·2^(−Ω)·(1 + Σ_(P∈𝒬) m_P) − 1, |𝒬| = 17:
+     𝒬 = {[0.113,0.130)·[0.113,0.130); [0.113,0.130)·[0.130,0.150); [0.113,0.130)·[0.150,0.170); [0.113,0.130)·[0.170,0.190); [0.113,0.130)·[0.190,0.210); [0.113,0.130)·[0.210,0.235); [0.113,0.130)·[0.235,0.263); [0.130,0.150)·[0.130,0.150); [0.130,0.150)·[0.150,0.170); [0.130,0.150)·[0.170,0.190); [0.130,0.150)·[0.190,0.210); [0.130,0.150)·[0.210,0.235); [0.150,0.170)·[0.150,0.170); [0.150,0.170)·[0.170,0.190); [0.150,0.170)·[0.190,0.210); [0.170,0.190)·[0.170,0.190); [0.170,0.190)·[0.190,0.210)}
+  forma cerrada: G ≥ 4(1 − s′)·Σ_(m∈{1}∪𝒬) Sh_m − F(ϑ/α)(1 + 10⁻³)·S₁ = 1.051935·(1 − s′) − 1.008459 → G₀ = 0.043476, s′* = 0.04133; F(4,444) = 1.007452
+== (C) Certificado dual en ϑ = 3/4 con H_½ unilateral en los 32 tests, s′ = s′*/2
+  s′ = 0.02857: min G = 0.037061; cota dual Σ z_r b_r = 0.037061; filas activas 54; máx_v [Σ z_r A_r(v) − 1_primo(v)] = 1.05e-15
+  aportes z_r·b_r a la cota (mayores en valor absoluto):
+     H_I fila 0                                                   z = -1.5600  z·b = -1.561582
+     H_½ test 1                                                   z = -5.1200  z·b = +1.220817
+     H_I fila 3                                                   z = -0.2800  z·b = +0.040425
+     H_I fila 5                                                   z = -0.2800  z·b = +0.040000
+     H_I fila 17                                                  z = -0.2800  z·b = +0.035762
+     H_I fila 7                                                   z = -0.2800  z·b = +0.034970
+     H_I fila 15                                                  z = -0.2800  z·b = +0.031442
+     H_I fila 13                                                  z = -0.2800  z·b = +0.031297
+  tiempo 24 s
+FIN

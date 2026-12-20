@@ -1,0 +1,20 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-15T18:00:00+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se uso REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Seccion 9.8 de investigacion-paridad-kappa-minorante-claude-code.md. Con delta = 0,00099 la region de Maynard III Teor. 1.2 es una cuna; con delta menor es ancha y no exige precision eps0. [T, obstaculo del metodo] Dos huecos en forma cerrada por conteo de primos mayores que el tope de la caja 2 (beta2 = 1/20 - 7d): G2 = (7/20 - 17d, 7/20 + 22d), dos primos y en (max(beta2, L - 1/10 - 12d), L/3); G4 = (1/4 - 29d, 1/4 + 36d), cuatro primos y en (max(beta2, kappa/3), L/5); G4 corta la banda solo si d > 0,000124. Confirmados con el decisor exacto en 30 configuraciones explicitas. [N] Barrido a fondo (45 t, 800 muestras por t, escalada exacta): con d en {1,2,3,5}e-4 todos los fallos caen en G2 U G4 (~30000 muestras por d fuera de los huecos). Aviso: con d = 0,0002 el azar no vio G4 pero la configuracion explicita falla; los ceros son evidencia debil. Contabilidad del pre-registro: LEMA en la banda completa refutado para todo d probado; H_hueco con G2 solo refutada para d en {5,3,2}e-4 por G4; con d = 0,0007 hay un fallo de tipo cuna fuera de los huecos, delta0 en [0,0005; 0,0007). Conjetura P(d) [N]: para 0 < d <= 0,0005 el lema vale en [T, eta] menos G2 U G4. Ganancia [N dado P(d)] con nivel 1/2 en los huecos: d = 0,0005 -> m0 x1,283 (s1 0,0017 -> 0,00217). No entra en el presupuesto sin demostracion. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T] obstrucciones de conteo (obstaculo del metodo); [N] conjetura P(delta) y su ganancia.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-kappa-minorante-claude-code.md": "005df226a4c3a4d3ad284d7e4f3e05613806d76713843e9f8f3b731e7203cc75",
+    "notas/PREREG_20261214_empaquetado_bv_maynard_claude_code.md": "6bc4ded0ee26b972f4833933e4937eeec8d3cd6dae2119a2cd4f473ed17878af",
+    "numerico/empaquetado_delta_claude_code.py": "bc10cb64248b4c782f11a0c403c1e19594b937b11385a558bd343029daa7f1d7",
+    "numerico/obstrucciones_g2_g4_claude_code.py": "8098694143268ec6f9e3a3cee8d82569cf90c4e1b4b2f28a1200f794f232ddaf",
+    "numerico/resultados/20261215_barrido_delta_v1_claude_code.txt": "cd9120d0f329001039a65eb0c4ad71a6d059df79caf5d0beb5ba48479aec08da",
+    "numerico/resultados/20261215_hueco_delta_claude_code.txt": "0845764de75e5271e72a20c43679093eab5fed6ee045f221162cd6e660a8527d",
+    "numerico/resultados/20261215_obstrucciones_g2_g4_claude_code.txt": "71af945f761077960b4df22e107b656cc8ebc74d9c8a24b659579d8405a3b32d"
+  }
+}

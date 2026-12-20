@@ -1,0 +1,6 @@
+# Salida de paridad_P_T_posthoc_claude_code.py (Claude Code, 2026-12-12). EXPLORATORIO POST HOC, no pre-registrado.
+# No cambia el veredicto pre-registrado (ALL FAIL por beta=1/8). Evidencia finita [N].
+POSTHOC beta=0.3333 predictor A: max |R/Rpred-1| = 0.0151; sd rel = 0.0026; media = 0.9967
+POSTHOC beta=0.3333 predictor AB: max |R/Rpred-1| = 0.0110; sd rel = 0.0026; media = 1.0001
+POSTHOC beta=0.1250 predictor A: max |R/Rpred-1| = 0.0176; sd rel = 0.0034; media = 0.9985
+POSTHOC beta=0.1250 predictor AB: max |R/Rpred-1| = 0.0158; sd rel = 0.0034; media = 1.0002

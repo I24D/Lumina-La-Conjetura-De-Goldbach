@@ -1,0 +1,44 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha_utc": "2026-11-24T11:53:36+00:00",
+  "archivo_canonico": "C:\\Users\\dal_n\\lean\\goldbach_lumina\\GoldbachLumina\\SoporteRalo.lean",
+  "copia": "lean/SoporteRalo.lean",
+  "sha256": "5e74a71a54ec6e539186b9b4ab432f257e36d87d281b13fc90eaf39bbd24b876",
+  "comando": "lake env lean GoldbachLumina/SoporteRalo.lean",
+  "exit": 0,
+  "toolchain": "leanprover/lean4:v4.37.0-rc1 (Mathlib del proyecto)",
+  "axiomas": {
+    "sparse_piece": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "moebius_mul_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sum_powerset_weighted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sum_powerset_mandatory": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mandatory_at_neg_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "H_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errores_y_advertencias": "ninguno en la ejecución final",
+  "estado": "[T-Lean] para los enunciados finitos; no demuestra Goldbach"
+}

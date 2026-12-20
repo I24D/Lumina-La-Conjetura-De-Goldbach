@@ -1,0 +1,14 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha": "2026-12-18",
+  "motivo": "lumina-mcp no disponible (502); entrada para public.shared_memory cuando vuelva",
+  "tema": "Goldbach — D1: H_½ abierta por módulo real; primer bloque que bloquea una cota separada",
+  "estado": "[T] identidades; [T dados T-lit] Prop. S con encierres; [T en el modelo, clase de tipo I] Prop. P; tablas [N]",
+  "resumen": "Para n libre de cuadrados, w_𝒯(n) = Σ_{m|n} μ(m)w_𝒯(m); los 18 funcionales comparten el módulo real m = mcm(d,b) = b·d. H = 𝔅 (m ≤ D) + 𝔗 (cola conmutada, signo λ(n)μ(e)) + O(N^{71/80}). No sale reducir H_½ por cotas separadas. (a) Con BV + criba lineal, el bloque BV no es evaluable (r_z del cofactor, s_m ≤ 40/9): m = 1 cuesta 65–67 % de β y el bloque de un primo (coef. −1/2) agota β con q ∈ (N^0,1225, N^0,125); es obstáculo de nivel (amplitud de paridad del bloque BV 0,0006·XV). (b) Identidad Σ(−1)^k K^{*k}/k! = −ρ(y/α−1)/y: la paridad vive en la cola (2,72β), cruza β en m ∈ (N^0,640, N^0,645) sea cual sea el nivel; término central e = 1 con 23,6β. Prop. P: ninguna cota separada de tipo I aumenta la tolerancia c* ≈ 0,36. H_½ sigue sin demostrar. No se demuestra Goldbach.",
+  "archivos": [
+    "notas/2026-12-18_CLAUDE_D1_apertura_conjunta_cola.md",
+    "numerico/d1_apertura_conjunta_cola_claude_code.py",
+    "numerico/resultados/20261218_d1_apertura_conjunta_cola_claude_code.txt"
+  ],
+  "estado_md": "ESTADO.md (42)"
+}

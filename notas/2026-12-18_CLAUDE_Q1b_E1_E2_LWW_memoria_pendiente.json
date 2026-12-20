@@ -1,0 +1,15 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-18T23:00:00+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se uso REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Q1b (pre-registrado) sobre Lu-Wang-Wu arXiv:2610.20242v2. E2 genuino en dos lugares: (1) via T: el error del Lema A.1 es O(d0YMN S^2 min{d0YM,N}^{-1/100}); la clase mod h obliga a S -> S*h, asi que |h| <= x^{delta/500}; (2) via directa: la geometria casi paralela (4.102), con |det(P_nu,P_{nu+1})| << d0*Y, da |k_j| << R d0 Y; con nucleo h(a-b) crece en un factor |h| y el conteo de cajas (4.107) se rompe para |h| >> x^{c_delta/8}. E1 bajo GRH [P]: la perdida es ~|h|^7 L^O(1) y el ahorro para mu*R_Z solo exp(-c L^0.76) por la criba R_Z; llega a |h| <= exp(c L^0.76). Predicciones confirmadas; la causa comun es la perdida de la casi-coincidencia b*mn ~ a*rs cuando |h| ~ x. La Obs. 3 (Quasi-RH) ataca a lo sumo E1. El teorema objetivo (paridad para cada N via LWW) no es alcanzable con el metodo tal como esta escrito. Reformulacion exacta: Q_Y es la correlacion de dos puntos de la convolucion de tipo II a lo largo de b*u - a*v = N(b-a). Pregunta Q2': asintotica con error L^-A uniforme en un desplazamiento ~ xY para gamma de tipo II con mu. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T-lit] Lema A.1 y (4.102)-(4.107); [P] cuentas de E1/E2; [D] casi-coincidencia.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "notas/PREREG_20261218_Q1b_E1_E2_LWW_claude_code.md": "6813ac21af149322cd1fbb1a887917bc05135dbc1a52d17d73fcbba61c4498c6",
+    "notas/2026-12-18_CLAUDE_Q1b_E1_E2_LWW.md": "d1411b215e446d7db324cf83bfbe1844577a914e555b6460e1f3083242a4a5ad"
+  }
+}

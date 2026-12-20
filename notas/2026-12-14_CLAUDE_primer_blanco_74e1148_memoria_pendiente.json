@@ -1,0 +1,20 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-14T23:28:35+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502) y no expone herramientas. No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Primer blanco de LUMINA 74e1148 (§8 de investigacion-paridad-kappa-minorante-claude-code.md). [N] Canje reproducido en enteros exactos: [0,02088099; 0,02088107], [0,08593118; 0,08593125], [0,00330124; 0,00330128]. [P-rev] arXiv:2611.29075 (Li, math.GM, sin arbitraje, IA declarada en la prueba del Teor. 1.3) tiene residuo fijo estructural (numerador a*h*f en sumas de Kloosterman de tipo Deshouillers-Iwaniec; con a ~ x cuesta a^theta, Lichtman Teor. 1.8); con a fijo la geometria ya esta en Baker-Harman 29/56; falta la uniformidad en a, no el exponente. [N] Lichtman Prop. 5.2 (uniforme en |a| < x^(1+eps)): q cabe en Q3 sii n < 1-c-t y en Q1 sii t < n < 1-c, nunca en Q2; hueco de tipo II [1-c-t, t]; con Prop. 3.2 y tipo I trivial solo quedan sin cubrir dos familias lisas cerca de (x^1/4, x^1/4, x^1/2) y (x^1/4)^4; el testigo (x^1/4)^4 bloquea toda fibra con t >= 1/4 (obstaculo del metodo). [N, evidencia] Maynard III Teor. 1.2: uniforme en el residuo pero delta < 1/1000; con el soporte de Rosser la ventana necesaria es t en [0,2844; 0,3332], la busqueda en rejilla no halla contraejemplos en [0,2845; 0,300] y si desde 0,3025; ganancia posible ~0,00024, pendiente de un lema de empaquetado. Blanco afinado: estimacion uniforme en el residuo de sumas de tipo divisor tau3/tau4 cerca de x^1/4 para modulos q*d con q primo grande. No se demuestra Goldbach.",
+  "estado_epistemologico": "[N] reproduccion del canje; [P-rev] revision de fuentes; [N] obstaculos de un metodo (colocacion y configuraciones lisas); [N, evidencia no prueba] ventana de Maynard III.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-kappa-minorante-claude-code.md": "13add4f187f79716b93286dc31339cf85169fc00431ad7cec3ca620fa0253231",
+    "numerico/canje_74e1148_port_claude_code.py": "1fd6c53f95c0b402fdf2b64f9bd0cdecfe59250e269a09ba141986447068869b",
+    "numerico/colocacion_lichtman52_claude_code.py": "0944d42ad79415130713f8ef5208f50f61fac8c528d8bac4fe94e30d0cbae2a6",
+    "numerico/configs_lisas_claude_code.py": "2c51a3c7b13009623f43e7c7c8d5112909cca83fe90320af547f76f1581f770f",
+    "numerico/configs_robustas_claude_code.py": "a5136ce8cb9978b7055ece810ffa4f3a7fd40495cba2fe804eafe413a30c2f21",
+    "numerico/empaquetado_maynard3_claude_code.py": "e37b5b65fdaea3980877756330ffe3d2064bc2c7800a11239f80303945db8894",
+    "numerico/resultados/20261214_primer_blanco_74e1148_claude_code.txt": "463c9c626dfba1324fadb7aba9af34eee7dfbaf0ccf21fae98ff6cbb7001a4b2"
+  }
+}

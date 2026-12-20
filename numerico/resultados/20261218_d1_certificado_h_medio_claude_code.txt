@@ -1,0 +1,82 @@
+== (E) Parte exacta: tipos, tests, 𝒬, clases, desigualdad puntual en enteros
+  tipos (semiabiertos [lo, hi) en ν = log q / log N):
+    A0  = [9/80, 13/100)
+    A1  = [13/100, 3/20)
+    A2  = [3/20, 17/100)
+    A3  = [17/100, 19/100)
+    A4  = [19/100, 21/100)
+    A5  = [21/100, 47/200)
+    A6  = [47/200, 79/300)
+    A7  = [79/300, 3/10)
+    A8  = [3/10, 67/200)
+    A9  = [67/200, 221/600)
+    B0  = [221/600, 19/50)
+    B1  = [19/50, 39/100)
+    B2  = [39/100, 2/5)
+    S   = [2/5, 1)
+  tests: 1 constante + 13 de grado 1 + 17 pares + 1 de grado 3 = 32
+  𝒬 = TODOS los tests de pares = {(s, t): s ≤ t, hi_s + hi_t ≤ 2/5}:
+    A0·A0 (hi 13/50); A0·A1 (hi 7/25); A0·A2 (hi 3/10); A0·A3 (hi 8/25); A0·A4 (hi 17/50); A0·A5 (hi 73/200); A0·A6 (hi 59/150); A1·A1 (hi 3/10); A1·A2 (hi 8/25); A1·A3 (hi 17/50); A1·A4 (hi 9/25); A1·A5 (hi 77/200); A2·A2 (hi 17/50); A2·A3 (hi 9/25); A2·A4 (hi 19/50); A3·A3 (hi 19/50); A3·A4 (hi 2/5)
+  pares con hi_s + hi_t > 2/5 que NO están (p. ej. A1·A6: 31/75 ; A2·A5: 81/200; A4·A4: 21/50)
+  vectores v con Σ v·lo ≤ 1 (exacto, incluido v = 0): 3434;  clases 𝒱 = {v ≠ 0 : Σ v·hi ≥ 1}: 1759 (= las 1759 del LP en coma flotante: conjunto idéntico)
+  desigualdad puntual 4·(1 + Σ_𝒬 m_P) ≤ 2^Ω·(1 + 1_primo) en las 1759 clases: SE CUMPLE (enteros exactos)
+    por capas Ω: [#clases, máx Σ_𝒬 m_P, cota permitida 2^(Ω−2)(1+1_primo) − 1, #igualdades]
+      Ω = 1:    1,  0, 0, 1
+      Ω = 2:   14,  0, 0, 14
+      Ω = 3:  108,  1, 1, 17
+      Ω = 4:  404,  3, 3, 34
+      Ω = 5:  633,  7, 7, 4
+      Ω = 6:  433, 15, 15, 61
+      Ω = 7:  147, 21, 31, 0
+      Ω = 8:   19, 28, 63, 0
+  fuera de las clases (Σ v·hi < 1 o v = 0): 1675 vectores; la desigualdad FALLA en 342
+  primer contraejemplo: v = 0, es decir n = 1 (p = N − 1 primo): 4·1 = 4 > 1, déficit 3
+  contraejemplo con Ω ≥ 1 de menor Σhi: A0^2 (Σhi = 13/50): n = q₁q₂ < N^13/50
+  por capas (contraejemplos): Ω=0: 1, Ω=2: 17, Ω=3: 52, Ω=4: 108, Ω=5: 164
+  déficit máximo con Ω ≥ 1: 1;  con v = 0: 3
+  ν_fail = máx Σhi de los contraejemplos = 99/100 = 0.990000 (en A3^3·A4^2)
+  δ₀ = 1 − máx{Σ v·hi < 1} = 1/600 = 0.001667; todas las Σ v·hi están en (1/1200)ℤ: True
+  cortes con numerador 1 (únicos alcanzables por q = N^c): [Fraction(1, 1)]
+== (F) F(40/9) en forma cerrada con redondeo dirigido
+  F(40/9) = (9e^γ/20)(1 + log²(31/9)/2 + Li₂(9/31) − π²/12) ∈ [1.007451524436, 1.007451524437]  (cuadratura de control 1.00745152443605)
+  Li₂(9/31) por serie hasta k = 120 con cola ≤ 9.82e-70: [0.314661052420000, 0.314661052421000]
+== (M) Términos principales del modelo: envolventes escalonadas en la malla h = 1/48000
+  M = 432043 redondeos encadenados como mucho; γ_M = 4.80e-11; margen relativo usado REL = 1e-09
+  control: K*K(1) = 2·log(71/9) ∈ [4.1309105994, 4.1309105995] ⊂ encierre [4.1307867121, 4.1312431545]
+  G^g = αe^γ ∈ [0.200370647, 0.200370648];  S₁^g = Σg = e^γ·ω(80/9) ∈ [0.999918330, 1.000144480]
+  capas Σ_{Ω=k} g (k = 1..8): [0.200370, 0.200371]; [0.413844, 0.413890]; [0.288818, 0.288920]; [0.085635, 0.085699]; [0.010762, 0.010778]; [0.000481, 0.000484]; [0.000004, 0.000005]; [0.000000, 0.000001]
+  Sh₁^g = Σ g·2^(−Ω) ∈ [0.245444812, 0.245473352]   (LP en coma flotante: 0.245454)
+    Sh^g[A0·A0] ∈ [0.0007298616, 0.0007300818]   Th^g ∈ [-0.0001142179, -0.0001139977]
+    Sh^g[A0·A1] ∈ [0.0014615511, 0.0014619936]   Th^g ∈ [-0.0002356702, -0.0002352276]
+    Sh^g[A0·A2] ∈ [0.0012946117, 0.0012950055]   Th^g ∈ [-0.0002157635, -0.0002153698]
+    Sh^g[A0·A3] ∈ [0.0011654629, 0.0011658189]   Th^g ∈ [-0.0002009946, -0.0002006385]
+    Sh^g[A0·A4] ∈ [0.0010627553, 0.0010630815]   Th^g ∈ [-0.0001898916, -0.0001895653]
+    Sh^g[A0·A5] ∈ [0.0012128426, 0.0012132169]   Th^g ∈ [-0.0002258691, -0.0002254948]
+    Sh^g[A0·A6] ∈ [0.0012508265, 0.0012512153]   Th^g ∈ [-0.0002452674, -0.0002448786]
+    Sh^g[A1·A1] ∈ [0.0007318885, 0.0007321111]   Th^g ∈ [-0.0001217153, -0.0001214927]
+    Sh^g[A1·A2] ∈ [0.0012969769, 0.0012973730]   Th^g ∈ [-0.0002231782, -0.0002227821]
+    Sh^g[A1·A3] ∈ [0.0011679647, 0.0011683231]   Th^g ∈ [-0.0002082111, -0.0002078527]
+    Sh^g[A1·A4] ∈ [0.0010653946, 0.0010657232]   Th^g ∈ [-0.0001970238, -0.0001966952]
+    Sh^g[A1·A5] ∈ [0.0012163401, 0.0012167174]   Th^g ∈ [-0.0002348089, -0.0002344317]
+    Sh^g[A2·A2] ∈ [0.0005747877, 0.0005749641]   Th^g ∈ [-0.0001024677, -0.0001022913]
+    Sh^g[A2·A3] ∈ [0.0010355969, 0.0010359163]   Th^g ∈ [-0.0001915173, -0.0001911980]
+    Sh^g[A2·A4] ∈ [0.0009450087, 0.0009453017]   Th^g ∈ [-0.0001815595, -0.0001812666]
+    Sh^g[A3·A3] ∈ [0.0004666360, 0.0004667807]   Th^g ∈ [-0.0000896532, -0.0000895085]
+    Sh^g[A3·A4] ∈ [0.0008519749, 0.0008522405]   Th^g ∈ [-0.0001703207, -0.0001700552]
+  Σ_𝒬 Sh_P^g ∈ [0.017530481, 0.017535864];  Σ_𝒬 Th_P^g ∈ [-0.003148129, -0.003142746]
+  Sh_𝒯^g = Sh₁ + Σ_𝒬 Sh_P ∈ [0.262975293, 0.263009216]   (LP: 1.051935/4 = 0.26298375)
+  Th₁^g = Σ g·λ·2^(−Ω) ∈ [-0.027816348, -0.027787807] (LP: −0.027803);  Th_𝒯^g ∈ [-0.030964477, -0.030930554]
+  anchura relativa del encierre de Sh_𝒯: 1.29e-04
+== (U) Umbral y constantes del certificado, con redondeo dirigido
+  G(N)/XV ≥ A − B·s′ − o(1) con A = 0.0444496509580824 (redondeado hacia abajo), B = 1.0519011753941332 (hacia arriba)
+  umbral certificado: toda s′ < 0.042256 basta;  umbral exacto s′* = 1 − F(40/9)/(4·Sh_𝒯^g) ∈ [0.0422564, 0.0423801]
+  G₀ = 4·Sh_𝒯^g − F(40/9) ∈ [0.0444496, 0.0445854];  LP en coma flotante (con S₁^g·(1+10⁻³)): G₀ = 0.043476, s′* = 0.04133
+== (N) Normas: qué tolera cada hipótesis en la dirección de paridad ν_c = g(1 + cλ) y en unidades XV
+  Th₁/Sh₁ ∈ [-0.11334, -0.11320] (déficit de ν₀ = g(1+λ) en la media constante);  Th_𝒯/Sh_𝒯 ∈ [-0.11775, -0.11760]
+  H_½^𝒯(s′*) excluye exactamente c > c* = s′*·Sh_𝒯/|Th_𝒯| ∈ [0.3588, 0.3604];  H_λ(s) excluye c > s (c* de T2 en ϑ = 1/2: 0,0017, coma flotante)
+  holgura absoluta permitida: H_½^𝒯 ≤ s′*·Sh_𝒯 ∈ [0.011112, 0.011147] XV en UN funcional; H_λ(0,0017): ≤ 0,0017·S_m^g XV en cada uno de 32 tests (S₁^g ≈ 1)
+== (Q) Q2.1: término central exacto, comprobación entera
+  m ≤ 200000: Σ_(d|m) λ(d) = (1+λ(m))·A(m) + 1_□(m)·λ(√m); corte estricto → 1_□(1 − λ(√m)); no estricto → 1_□(1 + λ(√m)); simétrico → 1_□.  Fallos: 0
+  ejemplos: m = 4: (1+λ)A = 2; m = 9: 2; m = 16: 0; m = 36: 0
+  tiempo 28 s
+FIN

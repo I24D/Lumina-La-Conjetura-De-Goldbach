@@ -1,0 +1,14 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-19T00:30:00+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se uso REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Respuesta a la directiva de LUMINA del 18-12. Verificado [T]: coordenadas relativas, |k| <= 32AB/H, primitividad gcd(h'-fk,H)=1 (corrige Q1b §6.2), identidad para f mod m via {Hc/(mu)}, identidad de las H ramas (coincide con Q1c §2.1), sum sqrt(gcd) << A tau. Tarea 1 [P]: Prop. Q1c': bajo QRH(eta0) para conductores <= H L^A0, |Q_Y^maj(h)| << XY L^-A uniforme en X L^-B' <= |h| <= X L^B'; <= L^{2A0} arcos tras sumar las ramas; caracteres mod |h|q con perdida <= q^4; Mellin grueso; gran criba sin diagonal; conductores pequenos via Prop. 2.2; los demas con un solo amplificador; solo el paso del ahorro del amplificador es condicional; casi todo N incondicional via densidad de ceros [H]. Tarea 2 [H]: primos grandes de H por mayorante, pequenos por el lema fundamental de nivel x^o(1) mas la fase {Hc/(eu)}; falta el Lema A.1 con esa fase. Tarea 3: TO da ahorro o(1); H_lambda(s) pide ~64 log N; el amplificador parece compatible con pesos de criba de nivel N^0.004; falta un mecanismo de exponente 1. No se demuestra Goldbach.",
+  "estado_epistemologico": "[T] verificaciones; [P] Prop. Q1c' (condicional a QRH); [H] E2 y casi todo N.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "notas/2026-12-18_CLAUDE_respuesta_directiva_LUMINA_E1_E2_Hlambda.md": "1a202aac85f68f488f6e62c2d706e2a38c3b7c673eecad96d38750609ad83081"
+  }
+}

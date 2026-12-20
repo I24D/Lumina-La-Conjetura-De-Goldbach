@@ -1,0 +1,15 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-18T21:30:00+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se uso REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Q1 (pre-registrado): mapa del desplazamiento en Lu-Wang-Wu arXiv:2610.20242v2 (sum_p mu(p+2) = o(pi(x))), texto completo leido. Mecanismo: amplificador mn+2 = a*h, Cauchy-Schwarz elimina mu(h), conteo sin mu de b*mn - a*rs = 2(a-b), metodo del circulo; la paridad entra por mu(m) con caracteres mod <= (log x)^B en arcos mayores. E1 [T-lit]: para h = 2 la divisibilidad t en 2Z es gratis; para h general hay que detectar h | bmn - ars, con denominadores |h| L^A0; Obs. 3 de los autores: con h ~ x bajo Quasi-RH, sin detalles. E2 [P-rev]: la reduccion T = (1 0; 1/2 -1/2) al nucleo de desplazamiento 1 usa coordenadas impares; con |h| ~ x hay ~x clases de P^1(Z/h) con d0*Y = exp(O(L^0.21)) posiciones cada una; no mostrado. H_unif refutada como se enuncio (obstaculo del metodo). H_refl [P] positiva: N - p da b*mn - a*rs = -N(a-b), la misma ecuacion con h = -N. Corrige el alcance de (a) y (d) de ESTADO (30). [H] Teorema objetivo: GRH + Obs. 3 + H_refl darian sum_{p<N} mu(N-p) = o(pi(N)) para todo N; no da Goldbach (ahorro o(1) frente a 64 log N y muro de escala). No se demuestra Goldbach.",
+  "estado_epistemologico": "[T-lit] arquitectura y E1; [P-rev] E2; [P] H_refl; [H] teorema objetivo.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "notas/PREREG_20261218_Q1_uso_desplazamiento_LWW_claude_code.md": "cce5cb32f15bb398128b217fe3c1c3d2b44fcf4d3ac5f4da03a9ca792668fe4d",
+    "notas/2026-12-18_CLAUDE_Q1_uso_desplazamiento_LWW.md": "c86f72ceaa067756a8bd5d25b7038d4e7c531d2f4d47db6488120acee94abd29"
+  }
+}

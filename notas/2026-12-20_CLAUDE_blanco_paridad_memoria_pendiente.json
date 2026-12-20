@@ -1,0 +1,16 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha": "2026-12-20",
+  "motivo": "lumina-mcp no disponible (502); entrada para public.shared_memory cuando vuelva",
+  "tema": "Goldbach — blanco de paridad mínimo, frontera nivel–paridad, niveles de Lichtman por test",
+  "estado": "[N] LP de clases; condicional al Lema E.4(i) de Lichtman (H-caja, L-pend); paridad [H]",
+  "resumen": "Con BV el blanco mínimo es T1 (ESTADO 18): una fila unilateral de Liouville, c ≤ 0,0066. Con todos los monomios y EH(ϑ) no probado: s* 0,0257 en 0,6, 0,125 en 3/4; con paridad exacta y ϑ ≥ 0,8 H_½ queda implicada. Con niveles probados de Lichtman (Prop. 6.6, uniformes en a = N) solo en las cotas superiores de fibras de un primo (Prop. E.5): una sola desigualdad de Liouville con c ≤ 0,070 (≈10,6× menos paridad; holgura ≈7 % de G). Ningún método actual da el insumo: los funcionales viven en N^{9/80}-ásperos (densidad logarítmica de primos log(80/9) ≈ 2,18) y las amplificaciones dependen de esa densidad; Hughes 2612.15815 Prop. 4/Cor. 10/Teor. 7 lo confirma. Corrección: ω_λ = −ρ(u−1)/u era el Lema Ω′ (ESTADO 12). No se demuestra Goldbach.",
+  "archivos": [
+    "notas/2026-12-20_CLAUDE_blanco_paridad_minimo_y_rugosos.md",
+    "notas/PREREG_20261220_blanco_paridad_minimo_claude_code.md",
+    "notas/PREREG_20261220_niveles_lichtman_por_test_claude_code.md",
+    "numerico/d1_blanco_paridad_minimo_claude_code.py",
+    "numerico/d1_niveles_lichtman_por_test_claude_code.py"
+  ],
+  "estado_md": "ESTADO.md (43)"
+}

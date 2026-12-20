@@ -1,0 +1,22 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5",
+  "fecha_utc": "2026-12-15T01:50:00+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502, CLIENT_HTTP_NOT_IMPLEMENTED) y no expone herramientas; se reintento la reconexion en esta sesion y volvio a fallar. No se uso REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Decido el lema de empaquetado que quedo pendiente en §8.4 (seccion 9 de investigacion-paridad-kappa-minorante-claude-code.md). (1) [correccion, a favor] El Teor. 1.2 de Maynard (arXiv:2006.08250) suma sobre q_i <= Q_i, no sobre rangos diadicos: las cajas son topes superiores y q_i = 1 vale. (2) [correccion, en contra de lo publicado ayer] El lema no hace falta para todo d: si q*d <= x^{1/2} el resto lo cubre BV, uniforme en el residuo; solo lo necesitan los d con eps0 = L - sum(y) <= delta. Los contraejemplos de ayer (t >= 0,3025) caian todos en el rango BV: no eran contraejemplos. (3) [N, exacto] El lema es FALSO. Decisor exacto (las tres capacidades suman exactamente L, asi que eps0 es el desperdicio admisible; LP de 2 variables en forma cerrada + DP completa por mapas de bits contrastada con DP por conjuntos). La familia extremal de Rosser (pares L/3, L/9, ...) reproduce la ventana de necesidad t en (1/5+85d, 7/20-17d) = (0,284150; 0,333168) y ademas falla dentro (t = 0,30). La busqueda en el soporte da contraejemplos en todos los t de la ventana salvo los extremos (12 % de las muestras en t ~ 0,316). Contraejemplo verificado por fuerza bruta en t = 0,29615 (q*d = x^0,50023): las 3^12 = 531441 coloraciones, 507600 pares (s2,s3) distintos, ninguno factible, por dos rutinas independientes y sin discrepancias. (4) [P-rev] Por que falla: con t en [T, eta] el primo q ocupa la caja 1, asi que d tendria que partirse en TRES trozos prescritos; solo hay dos vias y las dos fallan: por el soporte (falso) o por la factorizabilidad de los pesos, y los pesos de la criba lineal son bien factorizables de grado 2, no de grado 3 (Maynard II arXiv:2006.07088, verbatim: 'these are not triply well factorable of level D'; Lichtman igual). El intento de puentearlo falla por exactamente un factor Q_3. Ganancia realizada: 0. (5) Blanco separado en dos que antes se confundian: cajas estrechas (Maynard III) muere en la CRIBA; rangos equilibrados (Lichtman Prop. 5.2, motor del Teor. 1.7) tiene la criba resuelta (q lo pone la fibra, d se parte en dos) y obstruye el ANALISIS, el rango de tipo II [1-c-t, t] de §8.3. Confirma el blanco afinado de §8.5 (tau3/tau4 cerca de x^{1/4}, uniformes en el residuo). (6) Precio tasado del blanco de criba: con triple factorizabilidad, el Teor. 1.7 de Lichtman daria vartheta_1 = (5-theta)/8 = 153/256 uniforme en |a| < x^{1+eps}, la ultima columna de §7.4: m0 x52,8 y s1 = 0,0888. No se demuestra Goldbach.",
+  "estado_epistemologico": "[N, exacto] el lema es falso (decisor exacto + fuerza bruta independiente); [T] la ventana de necesidad en forma cerrada; [P-rev] la obstruccion estructural, con citas verbatim de Maynard II y Lichtman leidas en ar5iv; [P-rev, no verificado de primera mano] el lema de Iwaniec (Acta Arith. 1980) y Opera de Cribro §12.4/12.7, citados como los citan Maynard II y Lichtman.",
+  "correcciones_a_entradas_previas": [
+    "349e48c/§8.4: los contraejemplos en t >= 0,3025 no lo eran (rango BV). La ventana [0,2844; 0,3332] se mantiene, por otra razon.",
+    "§8.4 decia 'cada q*d debe escribirse como (q*d1)*d2*d3 dentro de las cajas' sin notar que los q*d <= x^{1/2} no lo necesitan."
+  ],
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-paridad-kappa-minorante-claude-code.md": "18bdbd6b0cffde3b9f7427d4a6e231a39b69de6bb0c5921efb162884d92c112d",
+    "notas/PREREG_20261214_empaquetado_bv_maynard_claude_code.md": "c0fb87c69345d5008e8eb71dd34c414e7733733f0c3820259d6cc942857facc2",
+    "numerico/empaquetado_bv_maynard_claude_code.py": "3ff16caed28414bc9d8ffc422bc0871b8559119bec5978c705935c2c46b82d51",
+    "numerico/control_contraejemplo_claude_code.py": "bd11957d957dd823685d02408272fd7b4a6a545ed04c3763b406a09dd6b454bb",
+    "numerico/resultados/20261214_empaquetado_bv_maynard_claude_code.txt": "2eb6b5fdd2e3d75c3ed1b1f33b0de21849af5d8ca8b6cf6f185f774e680a161c"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-18T23:59:00+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue fallando (502). No se uso REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "Q1c (pre-registrado) sobre LWW arXiv:2610.20242v2 §4.1 y §5. En LWW el metodo del circulo actua sobre t = bmn - ars (~Y), con arcos de anchura L^A0/Y; dtheta = dlambda/Y aporta el factor 1/Y. Para |h| ~ x: los arcos se reducen a 1_{h | bmn-ars} mas arcos mod q <= L^A0; la condicion arquimediana es gruesa (Mellin |t| <= L^O(1)), asi que el Lema 5.2 deja de hacer falta; la gran criba mod h sobre u = mn ~ X ~ h no pierde. Los caracteres de conductor pequeno van por la Prop. 2.2; para los demas basta un ahorro L^-A en las sumas del amplificador, que da la cuasi-RH (explica la Obs. 3); sin condiciones no alcanza. La via mu sola pierde |h|/(YN). E1 queda cerrado bajo cuasi-RH [P]. Autocorreccion: la objecion [D] 'Y^{-2eta0} frente a Y^{-1}' de ESTADO 33 es FALSA; la perdida |h|^7 de Q1b venia de la cota tosca sum|c_chi| <= k^6. TO bajo GRH depende solo de E2 (R1, R2 en [H]). No se demuestra Goldbach.",
+  "estado_epistemologico": "[T-lit] estructura de §5; [P] reconstruccion para |h| ~ x; [H] variante con region libre de ceros debil.",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "notas/PREREG_20261218_Q1c_contabilidad_E1_LWW_claude_code.md": "f82817fd4c47a5d4c6802227c18223c6e1167c6e3b61c0272d7bde7452bd7241",
+    "notas/2026-12-18_CLAUDE_Q1c_contabilidad_E1_LWW.md": "8fe74531ff5e6f77b0f92a2fb58f3f977611172128b03e0bf573c89da67af11d"
+  }
+}

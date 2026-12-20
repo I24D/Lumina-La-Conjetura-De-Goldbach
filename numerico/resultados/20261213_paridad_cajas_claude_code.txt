@@ -1,0 +1,57 @@
+==============================================================================
+(A) Orden l > P+(m) en el salto de holgura C  [T, casos finitos]
+==============================================================================
+  OK  testigo de LUMINA: N = 1011410452338, p = 1000000000039, n = 19*20011*30011; P+(n) = 30011 >= y, salto canonico 0;
+      la formula sin orden suma lambda(m) tau_20011(19*30011) = +1/2 (y 0 en la fibra 19)
+  OK  N = 1000000: C ordenado (l > P+(m)) = cubo canonico = -591/2; sin orden = 5148/2 (11739 pares no canonicos con aporte no nulo)
+  OK  N = 1999998: C ordenado (l > P+(m)) = cubo canonico = 2355/2; sin orden = 26826/2 (27490 pares no canonicos con aporte no nulo)
+
+==============================================================================
+(B) Mapa de truncamiento de los pesos por cajas de 0fe600d a exponentes reales  [T, aritmetica exacta]
+==============================================================================
+  Buchstab b = N^t, t in [19/200, 9/80): s = log C_b / log P in (3.9444, 4.7632) c (3, 5)
+      j = 1 (p1^3 >= C_b): vacio (alpha < 1/7);  j = 3 (p1 p2 p3^3 >= C_b): activo para todo t > 1/11
+      primer m con truncamiento j = 3: m = b p1 p2 p3 >= N^733/2000 = N^0.36650 (t = a_c, p_i ~ N^0.0905)
+  Chen mejorado q = N^t, t in [alpha, T): C_q = N^(L1(t) - t); j = 1 (p1^3 >= C_q, p1 < z) activo  <=>  t > t1 = 177/800 = 0.22125
+      primer m: m = p1 q con q -> N^t1, p1 -> z:  m >= N^267/800 = N^0.33375
+      j = 3 para t <= t1: primer m >= N^303/800 = N^0.37875
+  Chen BV q = N^t, t in [T, eta): C_q = N^(1/2 - t); j = 1 activo en toda la banda; primer m >= N^3363/10000 = N^0.33630
+  OK  primer prefijo superviviente (por tamano de m): Chen mejorado j=1, umbral N^267/800; soporte exacto beta_N(m) = r_z W0 - Phi_fr - Phi_aux para 1 < m < N^(267/800 - O(xi))
+      orden: Chen mejorado j=1 0.33375, Chen BV j=1 0.33630, Buchstab j=3 0.36650, Chen mejorado j=3 0.37875, Buchstab j=5 0.41821
+
+==============================================================================
+(C) Testigos enteros a exponentes reales (pesos por cajas, margen >= 5e-4 en el exponente)  [T]
+==============================================================================
+  OK  C1 (Chen mejorado, j = 1): N = 10^12, p = 3444821, n = 19*601*87573041
+      t_q = 0.23157 in (177/800, T); 19^3 >= C_q: beta(n) = -1/2, lambda(n) = -1, lambda beta = +1/2; beta_N(11419) = -1/2, a_m = +1/2; l >= y (lado alineado); margen minimo 0.0059
+      terminos de 2 beta(n): r_c +2, Buchstab 19 -2, Chen 601 -1
+  OK  C2 (Buchstab interior, j = 3): N = 10^18, p = 12189346397, n = 103*101*97*89*11134729097
+      101*97*89^3 >= C_103: beta(n) = -1, lambda(n) = -1, lambda beta = +1; beta_N(m) = -1, a_m = +1; margen minimo 0.0007
+      terminos de 2 beta(n): r_c +2, Buchstab 89 -2, Buchstab 97 +0, Buchstab 101 +0, Buchstab 103 -2
+
+==============================================================================
+(D) Masas en la medida modelo g (unidades XV)  [T formula; valores N; como prediccion para primos: H]
+==============================================================================
+  T1 = 1/2 #{N-p = p1 q l: q en (N^t1, y), p1 en [C_q^(1/3), z)}: g = 0.038743 (mejorado 0.002812 + BV 0.035931) = 18.6 x meta
+      barrera de tipo I de una cota superior aislada (Omega impar, nu-): 2 T1^g = 0.077486 = 37.3 x meta
+  T3^B = #{N-p = b p1 p2 p3 l: b en [c, z), p1 p2 p3^3 >= C_b}: g = 0.000086 (control 0.000085) = 0.04 x meta
+
+==============================================================================
+(E) Familia de prueba Lambda_c = g (1 + c lambda), c in [-1, 1]  [T dados B.2-B.4 de 0dc3e97]
+==============================================================================
+  R_c[Lambda_c] >= (kappa0' + c M - o(1)) XV con M >= 0.14983 (pesos por cajas) y |kappa0'| <= 7.63e-10
+  umbral: R_c[Lambda_c] > 0,002079 XV para todo c > c0 = 0.013876
+      c        R_c >=     T1        G         T1/G      P2 (par)
+      0.000000  -0.000000  0.038743  0.200371  0.193357  0.260966
+      0.013876  +0.002079  0.038205  0.197590  0.193357  0.264587
+      0.020000  +0.002997  0.037968  0.196363  0.193357  0.266185
+      0.100000  +0.014983  0.034869  0.180334  0.193357  0.287063
+      0.500000  +0.074915  0.019371  0.100185  0.193357  0.391449
+      1.000000  +0.149830  0.000000  0.000000  nan  0.521932
+  OK  la razon T1/G (misma paridad) no depende de c: 0.193357; R_c[Lambda_c] > meta para c > c0
+  precision minima de una entrada de paridad cruzada que excluya (c0, 1]:
+      cota superior de una franja par <= (1 + c0) x su valor en g = 1.013876 x
+      cota inferior de una franja impar >= (1 - c0) x su valor en g = 0.986124 x
+      comparacion par/impar E <= k O con k <= 1.028142 x (E^g / O^g)
+
+Tiempo total: 3.3 s

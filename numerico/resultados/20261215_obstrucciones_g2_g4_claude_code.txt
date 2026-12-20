@@ -1,0 +1,44 @@
+=== 20261215 Obstrucciones G2/G4 y ganancia en la banda buena - Claude Code ===
+(1) Configuraciones explícitas: k primos iguales de tamaño y, y compleción voraz al tope
+   d=10e-5 k=4 t=0.25445 fuera  y=0.04912 beta2=0.04929 -> EMPAQUETA
+   d=10e-5 k=2 t=0.34840 DENTRO y=0.05056 beta2=0.04929 -> NO EMPAQUETA
+   d=10e-5 k=2 t=0.35025 DENTRO y=0.04994 beta2=0.04929 -> NO EMPAQUETA
+   d=10e-5 k=2 t=0.35210 DENTRO y=0.04933 beta2=0.04929 -> NO EMPAQUETA
+   d=10e-5 k=2 t=0.34820 fuera  y=0.05063 beta2=0.04929 -> EMPAQUETA
+   d=10e-5 k=2 t=0.35230 fuera  y=0.04926 beta2=0.04929 -> EMPAQUETA
+   d=20e-5 k=4 t=0.25445 DENTRO y=0.04914 beta2=0.04859 -> NO EMPAQUETA
+   d=20e-5 k=4 t=0.25700 DENTRO y=0.04863 beta2=0.04859 -> NO EMPAQUETA
+   d=20e-5 k=4 t=0.25740 fuera  y=0.04855 beta2=0.04859 -> EMPAQUETA
+   d=20e-5 k=2 t=0.34680 DENTRO y=0.05113 beta2=0.04859 -> NO EMPAQUETA
+   d=20e-5 k=2 t=0.35050 DENTRO y=0.04989 beta2=0.04859 -> NO EMPAQUETA
+   d=20e-5 k=2 t=0.35420 DENTRO y=0.04866 beta2=0.04859 -> NO EMPAQUETA
+   d=20e-5 k=2 t=0.34640 fuera  y=0.05126 beta2=0.04859 -> EMPAQUETA
+   d=20e-5 k=2 t=0.35460 fuera  y=0.04853 beta2=0.04859 -> EMPAQUETA
+   d=30e-5 k=4 t=0.25445 DENTRO y=0.04916 beta2=0.04789 -> NO EMPAQUETA
+   d=30e-5 k=4 t=0.26050 DENTRO y=0.04795 beta2=0.04789 -> NO EMPAQUETA
+   d=30e-5 k=4 t=0.26110 fuera  y=0.04783 beta2=0.04789 -> EMPAQUETA
+   d=30e-5 k=2 t=0.34520 DENTRO y=0.05169 beta2=0.04789 -> NO EMPAQUETA
+   d=30e-5 k=2 t=0.35075 DENTRO y=0.04984 beta2=0.04789 -> NO EMPAQUETA
+   d=30e-5 k=2 t=0.35630 DENTRO y=0.04799 beta2=0.04789 -> NO EMPAQUETA
+   d=30e-5 k=2 t=0.34460 fuera  y=0.05189 beta2=0.04789 -> EMPAQUETA
+   d=30e-5 k=2 t=0.35690 fuera  y=0.04779 beta2=0.04789 -> EMPAQUETA
+   d=50e-5 k=4 t=0.25445 DENTRO y=0.04920 beta2=0.04649 -> NO EMPAQUETA
+   d=50e-5 k=4 t=0.26750 DENTRO y=0.04659 beta2=0.04649 -> NO EMPAQUETA
+   d=50e-5 k=4 t=0.26850 fuera  y=0.04639 beta2=0.04649 -> EMPAQUETA
+   d=50e-5 k=2 t=0.34200 DENTRO y=0.05283 beta2=0.04649 -> NO EMPAQUETA
+   d=50e-5 k=2 t=0.35125 DENTRO y=0.04974 beta2=0.04649 -> NO EMPAQUETA
+   d=50e-5 k=2 t=0.36050 DENTRO y=0.04666 beta2=0.04649 -> NO EMPAQUETA
+   d=50e-5 k=2 t=0.34100 fuera  y=0.05316 beta2=0.04649 -> EMPAQUETA
+   d=50e-5 k=2 t=0.36150 fuera  y=0.04633 beta2=0.04649 -> EMPAQUETA
+
+(2) Ganancia exacta en la banda buena [T, eta] menos G2 y G4
+   d=0.00005: banda [0.25445, 0.34915] U [0.35110, 0.36833]; ganancia en [0.00010783; 0.00010789]; m0 x1.040; s1 = 0.00176
+   d=0.00008: banda [0.25445, 0.34864] U [0.35176, 0.36833]; ganancia en [0.00017013; 0.00017019]; m0 x1.063; s1 = 0.00180
+   d=0.00010: banda [0.25445, 0.34830] U [0.35220, 0.36833]; ganancia en [0.00021065; 0.00021072]; m0 x1.079; s1 = 0.00183
+   d=0.00012: banda [0.25445, 0.34796] U [0.35264, 0.36833]; ganancia en [0.00025037; 0.00025043]; m0 x1.093; s1 = 0.00185
+   d=0.00015: banda [0.25540, 0.34745] U [0.35330, 0.36833]; ganancia en [0.00030656; 0.00030661]; m0 x1.114; s1 = 0.00189
+   d=0.00020: banda [0.25720, 0.34660] U [0.35440, 0.36833]; ganancia en [0.00039389; 0.00039394]; m0 x1.147; s1 = 0.00194
+   d=0.00030: banda [0.26080, 0.34490] U [0.35660, 0.36833]; ganancia en [0.00054597; 0.00054602]; m0 x1.204; s1 = 0.00204
+   d=0.00050: banda [0.26800, 0.34150] U [0.36100, 0.36833]; ganancia en [0.00075823; 0.00075828]; m0 x1.283; s1 = 0.00217
+
+FIN. No se demuestra Goldbach.

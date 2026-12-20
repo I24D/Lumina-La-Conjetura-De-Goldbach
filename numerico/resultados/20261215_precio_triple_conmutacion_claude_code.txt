@@ -1,0 +1,22 @@
+=== 20261215 Precio correcto de la triple factorizabilidad y conmutacion de fibras - Claude Code ===
+(1) Precio de la triple factorizabilidad, vía Maynard III (nivel 1/2 + delta en toda [T, eta])
+    c = 50099/100000:  ganancia en m0 en [0.00217312; 0.00217318]
+    c = 50099999/100000000:  ganancia en m0 en [0.00219492; 0.00219499]
+    m0: 0.0026817 -> 0.0048548  (x1.810);  s1: 0.001695 -> 0.003059  [N]
+    Vía Lichtman Teor. 1.7: SIN ganancia en las fibras (el mayor primo del módulo es q; nivel L1(t) < 0,509).
+    => el 'x52,8 / s1 = 0,0888' de §9.5 era INCORRECTO.
+
+(2) Conmutación de Chen en las fibras BV: cociente cota conmutada / cota sin conmutar
+    alpha = 9/80; u = (1-t)/alpha en [5.615; 6.627] >= 5,3: w(u) = e^-gamma (1 +- 1/4000)
+            t   c=c_=1/2: cociente min   c_ para empatar
+      0.25445                   2.4503            1.2252
+      0.27000                   2.2952            1.1476
+      0.30000                   1.9958            0.9979
+      0.33000                   1.6964            0.8482
+      0.35000                   1.4969            0.7484
+      0.36833                   1.3139            0.6570
+    mínimo del cociente en la banda: 1.3139 > 1  => conmutar es PEOR en toda la banda a nivel 1/2.
+    Para empatar en el borde superior haría falta c_ >= 0,657 > 153/256 = 0,598 (ni siquiera Lichtman uniforme).
+    Motivo: la cota superior de primos en {N - q m} topa con el factor 2 de Brun-Titchmarsh, que es la paridad.
+
+FIN. No se demuestra Goldbach.

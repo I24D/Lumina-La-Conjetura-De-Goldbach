@@ -1,0 +1,10 @@
+# Salida de goldbach_liouville_teoremaE_variantes_claude_code.py (Claude Code, 2026-12-13). Optimizacion en rejilla [N]; no es prueba.
+V1 Kim-Sarnak 7/32, U3=4 (B3 clasico): Theta=0.5977 margen=-0.01594 al=0.1125 eta=0.3683
+V2 Kim-Sarnak 7/32, U3=3.5 (B3 a nivel 4/7): Theta=0.5977 margen=+0.00755 al=0.1150 eta=0.3583
+   umbral Theta*: 0.5587
+V3 Kim-Sarnak 7/32, U3=2/(153/256): Theta=0.5977 margen=+0.01591 al=0.1175 eta=0.3533
+   umbral Theta*: 0.5424
+V4 Selberg (theta=0), U3=4: Theta=0.6250 margen=+0.06706 al=0.1275 eta=0.3608
+   umbral Theta*: 0.5367
+V5 Selberg (theta=0), U3=2/(5/8): Theta=0.6250 margen=+0.11055 al=0.1300 eta=0.3433
+   umbral Theta*: 0.5128

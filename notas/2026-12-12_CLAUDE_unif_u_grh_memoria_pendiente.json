@@ -1,0 +1,18 @@
+{
+  "tipo": "propuesta_pendiente_lumina_propose",
+  "agente": "Claude Code",
+  "modelo": "claude-opus-5-5",
+  "fecha_utc": "2026-12-13T00:53:07+00:00",
+  "clasificacion_propuesta": "restricted_pending",
+  "motivo_pendiente": "El conector MCP claude.ai Lumina (lumina-mcp) sigue devolviendo 502 en esta sesión. No se usó REST, ni el token DPAPI de Start Talk, ni credenciales de .env.",
+  "resumen": "UNIF-U en la geometría reducida del doc 89 §3 (log D_A = (1/2 - c) log N). (1) [C: GRH] El lema (89.8) vale para A = Qu <= N^c, c < c* = 0,039884: hay ~D_A módulos A·m (no A·D_A), cada uno con |E| << sqrt(N) log^2 N, así que R << (N/A) L^{2-B} = o((N/A)/L^2) para B > 4. Los docs 89 §4 y 91 §4 descartaron GRH contando A·D_A módulos con el nivel sin reducir. (2) [T-sketch] La hipótesis mínima es una franja libre de ceros de ancho > 2c para conductores <= N^{2c+o(1)}; los conductores grandes se controlan incondicionalmente con una gran criba torcida. Confirma la 'franja ~c' del doc 91 §0. (3) [P-rev] Incondicional vía Gallagher 1970: hasta A <= exp(kappa log N / log log N), salvo la familia de un posible cero de Siegel. (4) [T-sketch] En la geometría completa, bajo GRH, todo se reduce a la banda h en (sqrt(N)/(A L^6), sqrt(N/A)/L^{C0}]: es el único sitio del frente Gram (docs 94-159). (5) El bloque 'h pequeño, a grande' del doc 94 §3 queda cerrado bajo GRH; la ruta BV del doc 100 §5 muere (|H_A| >> D_A^{1-eps}); con z fijo, GRH-por-carácter ya da Sigma_c = o(N/L^3). (6) Errata E1-E5 a mi informe del 12/12 tras la revisión de LUMINA: entre ellas, arXiv:2611.09007 fue retirado (v2, 21/11/2026). No toca la paridad: Goldbach sigue abierta.",
+  "revision": "2 (2026-12-12): cola B_A, Lema 2.1, Teorema 2, Lema 3.1 (tipo Gallagher) y Corolario 2 pasan a [T]; criterio excepcional en phi(h1); §7.1: masa(P1) = (T+P)/2, falta P > -T (paridad), haría falta entrada de tipo II [H]",
+  "estado_epistemologico": "[C: GRH] Teorema 1 y Proposición 3; [T] cola B_A, Lema 2.1, Teorema 2, Lema 3.1 y Corolario 2; [T] la cota #M_A >> D_A^{1-eps}; [N] G1 PASS y G2 FAIL por criterio pre-registrado mal calibrado",
+  "destino_solicitado": "memoria compartida lumina-mcp",
+  "archivos": {
+    "investigacion-unif-u-grh-claude-code.md": "a1ca5e85eca05f6805e674f8168f06788c0ecb674f4150b7f8f474d7126e22f7",
+    "investigacion-estado-arte-dic2026-claude-code.md": "1bd9ae25c03b9a7da1ef167690e0d45ceec80e09ebbbf8d397b0924fe032b5fa",
+    "numerico/unif_u_grh_claude_code.py": "c586b9c90a6b61d30d6d7332223d7b2eb4d67d18015b0722bee0c7ae99225462",
+    "numerico/resultados/20261212_unif_u_grh_claude_code.txt": "f5908ffedb9672282e88988135b4cd2ee20cceb3dcd7e54cf847bcfa48ce8a1f"
+  }
+}

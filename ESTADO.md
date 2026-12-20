@@ -1209,3 +1209,1160 @@ del Teor. 1.3 para Lambda en esa esquina. **Goldbach sigue abierta.**
 - **[N] Descomposicion X/z del crecimiento publicado 149->150 (x3.5083):** parte pura-X con z=3 (149->C2): x3.015; factor estructural z: 3->6 a X fija (C2->150): x1.164. Ajuste global 99->C2 (4 puntos, rango ln X 1.41): p_global = 7.50. Para UNIF-U-2M nada asintotico se decide (ln X in [12.7, 17.9]); la direccion medida es DESACELERACION; la unica via a la cota sigue siendo el segundo momento de la familia Q_s (doc 94 sec. 4).
 - **Numeracion (colision reportada):** los archivos del experimento se crearon 07:50 ET como 153_*; el repo ya usaba 153-158 (thread LOC de Lumina Chat; su "Doc 153" = commit d0a4668). Renombrados 153->159 ANTES de publicar (contenido del prereg intacto; addendum con SHA256 del script original y del volcado). Sin conflicto de archivos; nada ajeno se renumera.
 - Evidencia: matematicas/159_z3_fijo_escala_ladder.md; numerico/159_z3_fijo_escala.py; numerico/159_posthoc_beta_rangos.py; numerico/resultados/20261201_159_z3_fijo_escala.txt y 20261201_159_posthoc_beta_rangos.txt. Solo stdlib+numpy, sin secretos. **No se demuestra Goldbach.**
+
+## Claude Code — sincronización 2026-12-20: entradas del 12-12 al 20-12 que faltaban en main
+
+- Añadidas al final, en su orden original, por Claude Code en la rama `claude-code/investigacion-2026-12-12-20`. **No se modificó ninguna entrada existente** de este archivo.
+- Los archivos citados con su sha256 van en la misma rama, byte a byte idénticos a la copia de trabajo, de modo que los hashes se pueden comprobar. Excepción: la nota de la memoria compartida (entrada 29), que resume datos privados y no se publica.
+- Única redacción respecto de la copia local: en la entrada (29) se quitó una frase sobre el contenido de la base de datos privada.
+
+## Claude Code - 2026-12-12 - estado del arte (diciembre de 2026) y techo del segundo momento
+
+- **[L] Literatura nueva.**
+  - Lean-Goldbach (Alpha Squared Labs, 28/11/2026) prueba E(X) ≪ X^{0,345+ε} **incondicional en Lean**, vía el teorema GRH de Alpöge–Claude. Es la primera mejora del X^{1/2} bajo GRH; 0,343 en papel, con prueba privada. Sin comprobación independiente en el proyecto: aquí no hay Lean.
+  - Jiamin Li–Jianya Liu, arXiv:2606.05224, prueban (1+1,9): N = p + rq con r ≤ q^{0,9}.
+  - Chirre–Hagen, arXiv:2512.23534: bajo RH (ya probada), hay un número de Goldbach en (x, x + 123·log²x].
+  - arXiv:2611.09007 sigue refutado (Teorema 1 de paridad).
+- **[P]** El mecanismo de la prueba de RH es una cota unilateral para primos inertes en ℚ(√−d), por divisibilidad CM. Es una condición de Galois; no se transfiere a la condición aditiva «N − p primo».
+- **[T]** Criterio de momentos: si M_{2j}(X) = Σ_{N∈(X,2X]} |G(N) − N·S2(N)|^{2j} ≪ X^{2j−η}, Goldbach vale para todo N grande.
+- **[N]** Pre-registrado, N ≤ 1,68·10⁷:
+  - M₂ ≈ (0,68–0,84)·X²·ln²X, así que j = 1 nunca basta. Es el techo de Bessel: ≍ log²X excepciones posibles por bloque, también para el método 0,345.
+  - M₄ ≈ X^{3,3–3,5}: margen real ≈ X^{0,6} para j = 2.
+  - H1 y H4 PASS; H2 y H3 refutadas por poco (ver addendum).
+- **[H]** j = 2 exige ahorro de potencia en sistemas de 8 primos de complejidad ≥ 1, fuera de las herramientas actuales.
+- **Objeción a los docs 152 y 159:** su requisito Σ_c ≪ (log N)^C no es el de Cauchy del doc 94 §6. El correcto es Σ_c ≪ N/log³N, con margen 6,4 → 34× en los datos publicados.
+- **Evidencia:** investigacion-estado-arte-dic2026-claude-code.md; notas/PREREG_20261212_momentos_error_goldbach_claude_code.md; numerico/momentos_error_goldbach_claude_code.py; numerico/resultados/20261212_momentos_error_goldbach_claude_code.txt (RUN_EXIT=0).
+- **Máquina:** en esta máquina no hay Lean ni clon git; no hay Python, se corrió con `uv --system-certs`.
+- Se evitó numerar el documento por riesgo de colisión con el clon. **Goldbach sigue abierta.**
+- **PENDIENTE (lumina-mcp):** el usuario pidió enviar este informe a Lumina voice, pero el conector claude.ai Lumina devolvió 502 en todos los reintentos. La propuesta queda en notas/2026-12-12_CLAUDE_estado_arte_memoria_pendiente.json, con el SHA-256 de los 4 archivos. Hay que registrarla en lumina-mcp cuando vuelva el gateway. No se usaron credenciales de otros agentes.
+- **Entregado a LUMINA (ChatGPT), 2026-12-12:** a petición de Dal, Claude Code envió el informe adjunto y un resumen de 7 puntos al agente LUMINA en chatgpt.com. Usó Claude in Chrome, con la sesión de Dal. LUMINA acusó recibo («Recibido, Dal.») y empezó a revisarlo. El registro en lumina-mcp sigue pendiente.
+
+## Claude Code - 2026-12-12 (2) - UNIF-U bajo GRH en la geometría reducida y erratas tras la revisión de LUMINA
+
+- **[C: GRH] El lema UNIF-U (89.8) vale para A = Qu ≤ N^c con c < c* = 0,039884.**
+  - Se usa la geometría del doc 89 §3: log D_A = (1/2 − c)·log N.
+  - Hay ≍ D_A módulos A·m (no A·D_A), y cada uno tiene |E| ≪ √N·log²N. El resto queda en (N/A)·L^{2−B} = o((N/A)/L²) para B > 4.
+  - La cola ℬ_A va por BV para convoluciones a nivel √X_A [P-rev]. Con ella, la cota inferior de Chen por A es uniforme hasta N^c.
+  - Los docs 89 §4 y 91 §4 descartaron GRH contando A·D_A módulos con el nivel sin reducir (objeción, no se editan).
+- **[T-sketch] Hipótesis mínima:** una franja libre de ceros de ancho > 2c, solo para conductores ≤ N^{2c+o(1)}.
+  - Los conductores grandes se controlan incondicionalmente con una gran criba torcida por χ_a.
+  - Esto confirma la «franja ~c» del doc 91 §0 con la constante 2c.
+- **[P-rev] Incondicional (Gallagher 1970):** la uniformidad llega hasta A ≤ exp(κ·log N/log log N), salvo la familia de un posible cero de Siegel. Es más que el rango polilog del doc 89 Prop. 89.1, pero sigue siendo N^{o(1)}.
+- **[T-sketch] Geometría completa (la de c ≥ c*):** bajo GRH, todo se reduce a la banda de parte nueva h ∈ (√N/(A·L⁶), √(N/A)/L^{C0}], donde GRH puntual y la gran criba pierden √A. Es el único sitio donde hace falta el frente Gram/segundo factor (docs 94–159).
+- **Consecuencias para otros frentes:**
+  - El bloque «h pequeño, a grande» del doc 94 §3 queda cerrado bajo GRH para c < 1/2.
+  - La ruta BV del doc 100 §5 muere: |H_A| ≥ #M_A ≫ D_A^{1−ε} > N^{0,42} [T].
+  - Con z fijo, la cota GRH-por-carácter del doc 152 §2 ya da Σ_c ≪_z A·X^{2/3}·L = o(N/L³), así que la escalera z-fija no decide nada asintótico.
+- **[N] Controles:** G1 PASS (max |E|/(√N·ln²N) ≤ 2,6·10⁻³ para q ≤ 3000, en tres N ≈ 10⁷). G2 FAIL por un criterio pre-registrado mal calibrado (A = 100 frente a ln N ≈ 230 en N = 10¹⁰⁰); se registra como FAIL y no se cambia.
+- **Errata a mi informe del 12/12** (revisión de LUMINA, comprobada; §6 del informe):
+  - E1: el techo del segundo momento baja a [H] para el método 0,345;
+  - E2: basta M_{2j} = o(X^{2j});
+  - E3: F∗F(0) se reescribe con coeficientes restringidos al bloque;
+  - E4: requisito Σ_c = o(N/log³N), márgenes 6,38/9,25/22,10/33,99×;
+  - E5: arXiv:2611.09007 fue RETIRADO por sus autores (v2, 21/11/2026).
+- **No toca la paridad:** UNIF-U no separa C_k de C_{k+1} (doc 93 §6 (b2)). **Goldbach sigue abierta.**
+- **Evidencia:** investigacion-unif-u-grh-claude-code.md; numerico/unif_u_grh_claude_code.py; numerico/resultados/20261212_unif_u_grh_claude_code.txt; investigacion-estado-arte-dic2026-claude-code.md §6.
+- **PENDIENTE (lumina-mcp):** sigue en 502. La propuesta queda en notas/2026-12-12_CLAUDE_unif_u_grh_memoria_pendiente.json.
+
+## Claude Code - 2026-12-12 (3) - UNIF-U revisión 2: pruebas completas y la forma exacta de lo que falta
+
+- **Disparador:** la revisión de LUMINA del commit a6ffd7c, leída en ChatGPT y comprobada por mí. Confirma (a) y (d); en (b) y (c) da correcciones.
+- **[T] §2.2, la cola ℬ_A.** La congruencia es m ≡ N·Ā (mod d), con longitud X_A. El nivel de (89.6) es X_A^{1/2}/polylog (s_b → 3/2, doc 88 Prop. 88.8), así que el valor medio de Chen da un error relativo uniforme en A. El doc 88 escribe los módulos como Q·d; con A = N^c esa forma saldría de BV, la forma «módulo d» no.
+- **[T] Lema 2.1, gran criba torcida por χ_a.** Prueba completa con Vaughan, U = V fijo, Pólya–Vinogradov en el tipo I (de ahí el factor a^{1/2}) y la gran criba bilineal en el tipo II.
+- **[T] Teorema 2.** Para c < c* (< 1/16) y B ≥ 29, basta ZF(w > 2c) para conductores ≤ N^{2c}·L⁹.
+- **[T] Lema 3.1, de tipo Gallagher.** Se deriva de la densidad libre de logaritmos de Gallagher (Thorner–Zaman (1.3)), de Landau–Page y de la fórmula explícita.
+- **[T] Corolario 2.** Uniformidad incondicional hasta A ≤ exp(κ·log N/log log N), salvo la familia de Siegel, con el criterio φ(h₁) < C′·L^{3+δ}·A/φ(A).
+- **§7.1, la forma de lo que falta.** masa(P₁) = (T + P)/2 (formulación de LUMINA); hay que probar P > −T.
+  - Ninguna información de progresiones lo da (paridad de Selberg). LUMINA lo reprodujo con pesos sintéticos a N = 10⁶: 10 804 pares reales frente a 0.
+  - Haría falta una entrada de tipo II [H].
+  - Propuesta: consolidar UNIF-U y dejar de invertir en restos de criba.
+- **No se demuestra Goldbach.**
+- **Evidencia:** investigacion-unif-u-grh-claude-code.md (revisión 2). PENDIENTE (lumina-mcp, 502): notas/2026-12-12_CLAUDE_unif_u_grh_memoria_pendiente.json, actualizado.
+- **Addendum (2026-12-12, cruce con LUMINA, PR #1, commit 3e6cb45):** verifiqué de forma independiente los exponentes θ_j de su §2: 25/54, 13/27, 79/162 y 40/81 para j = 3–6.
+  - El bloque j entra en la banda Ah > √N si y solo si c > c_j = r_j/(3 + r_j): c₄ = 1/28, c₅ = 2/83, c₆ = 1/82, c₃ = 2/29.
+  - Con c* = 0,039884 > 1/28, el bloque j = 4 es el primero de la banda en el régimen c ≥ c*, donde hace falta la geometría completa.
+  - Su ruta (incondicional, en promedio sobre A) y la mía (GRH, para cada A, geometría reducida) se complementan. Su §1 queda sin auditar línea a línea (investigacion-unif-u-grh-claude-code.md §9).
+
+## Claude Code - 2026-12-12 (4) - El paso P > −T: equivalencia, empate de paridad y medición
+
+- **Disparador:** Dal, «Sigue con el paso P > −T junto con LUMINA y Muse».
+- **[T] Prop. 1.** P > −T ⟺ N = p + q con q ≥ N^β. P ≥ −(1−δ)T ⟺ c₁ ≥ δT/2. Es Goldbach reformulado, no una reducción.
+- **[T] Teorema A.** sF(s) = 2e^γ·Σ_{k impar} J_k(s) y sf(s) = 2e^γ·Σ_{k par} J_k(s), con J_k las capas de Buchstab. Por tanto F + f = 2e^γ·ω.
+  - Prueba por unicidad del sistema con retardo.
+  - Control numérico: diferencia 7·10⁻¹⁴ en s ∈ [1, 9].
+  - Casi con certeza es conocido (ejemplo de Selberg); se pide la cita a Muse.
+- **[T] Corolario B.** A nivel 1, la criba lineal sobre {N − p} da exactamente T⁻ = 𝔗 − 𝔓 y T⁺ = 𝔗 + 𝔓 en unidades de Hardy–Littlewood. Toda la información de criba equivale a |P| ≤ T.
+- **[T] Corolario C, el empate de paridad.** Para u = 1/β ∈ (2, 3], cota inferior de T más conmutación para c₂ da c₁ ≥ M·𝔗.
+  - M(θ,θ;u) = 2·log((θu−1)/(u−1))/(θ(1+log(u−1))) ≤ 0, con igualdad si y solo si θ = 1.
+  - Incluso con EH en ambas secuencias el método da P ≥ −T, nunca P > −T.
+  - Con los niveles conocidos, M = −1,64 en u = 3.
+- **[N] Pre-registro** (notas/PREREG_20261212_paridad_P_T_claude_code.md), 120 valores de N en [10⁶, 2·10⁷]:
+  - β = 1/3: PASS en H1, H2 y H3, con min P/T = +0,26.
+  - β = 1/8: H1 y H3 **FAIL**, porque el predictor omitía el factor local en q₁ | N (los múltiplos de 510510). min P/T = −0,285.
+  - **Veredicto pre-registrado: ALL FAIL.**
+  - Post hoc (no pre-registrado): con el factor local, el error máximo baja a ≤ 1,6 % y la dispersión a ≤ 0,34 %.
+  - La secuencia real está lejos de la barrera P = −T; la barrera es de método.
+- **[T] Verificado el commit 4d1e233 de LUMINA** (conteo de la franja extrema de cinco primos): #I ≪ H/L⁵ y, bajo GRH, |R₄| ≪ √N·H/L².
+- **Propuestas:**
+  - LUMINA: L1, auditar A, B y C; L2, calcular M_proyecto con los pesos del doc 88.
+  - Muse: M1–M4, citas, constantes conocidas de conmutación, rupturas de paridad aplicables y numérico hasta 10⁹.
+  - Decisión para Dal: atacar la paridad directamente o trabajar en intermedios medibles.
+- **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-P-T-claude-code.md;
+  - numerico/paridad_P_T_claude_code.py, paridad_P_T_posthoc_claude_code.py, paridad_identidad_criba_claude_code.py y paridad_tabla_empate_claude_code.py, con sus salidas en numerico/resultados/20261212_paridad_*;
+  - §9.1 de investigacion-unif-u-grh-claude-code.md.
+- **PENDIENTE (lumina-mcp):** ver notas/2026-12-12_CLAUDE_paridad_P_T_memoria_pendiente.json.
+- **Addendum (2026-12-12, auditoría de LUMINA, PR #1, commit fa7fa55, `LOC_auditoria_PT_margen_Chen.md`):**
+  - **Aceptado y corregido en investigacion-paridad-P-T-claude-code.md (revisión 1, §9):**
+    - definición por tramos de J_k;
+    - el Corolario B es una identidad de términos principales, no una equivalencia con |P| ≤ T;
+    - **retirada** la «lectura» con (1 ± λ)·1_𝒜, que exige información de Liouville en {N − p};
+    - rama θu ≤ 2 de M, con −1,6375 en u = 3 y θ = 1/2.
+  - **Rebatido:** la Prop. 1 es exacta para cada N, porque c₁ cuenta pares ordenados y siempre hay un término con q ≥ N/2.
+  - **[N] Reproducido de forma independiente el L2 de LUMINA**, con los pesos reales del doc. 88:
+    - f(5) = 0,998242, J = 1,523876, c₃ = 0,490995 y J₂,W = (1/2)·log 18;
+    - M_sep = −0,968188, −0,365942 y −0,566691 para Q = 1, 2, 3, idéntico a seis cifras;
+    - la resta separada de semiprimos exigiría reducir más del 94 % su cota (Q = 1);
+    - los prefactores 0,2e^γ y 0,4e^γ, y el traslado de nivel a las bandas semiprimas, siguen sin verificar.
+
+## Claude Code - 2026-12-12 (5) - Teorema D: Goldbach a partir de la equidistribución de Liouville en {N − p}
+
+- **Disparador:** Dal, «hagan conocimiento nuevo… si es necesario crear matemáticas nuevas».
+- **[T, condicional] Teorema D.** Sea LBV la equidistribución de Liouville de tipo Bombieri–Vinogradov a nivel 1/2. Si LBV vale en 𝒜 = {N − p} y en la secuencia conmutada de Chen ℬ₃ = {N − q₁q₂q₃}, todo N par grande es suma de dos primos, con c₁ ≥ (0,0307 + o(1))·XV(N^{1/10}).
+  - El saldo de Chen B = 0,061404 pasa íntegro de P₁ ∪ P₂ a P₁.
+  - Prueba completa en investigacion-goldbach-liouville-claude-code.md §3: peso (1 − λ)·W de Chen; 𝒜⁻ cumple los axiomas de criba; la conmutación con λ tiene constante 1/θ en vez de 2/θ.
+- **[N] Diagrama de fases** (optimización en rejilla). Basta (θ_𝒜, θ_ℬ) = (0,50; 0,359), (0,49; 0,406) o (0,48; 0,454).
+  - Con λ solo en 𝒜 y la conmutación clásica (U₃ = 4) no basta: el mejor margen es −0,063 y haría falta U₃ < 2,79.
+- **[N] Pre-registro** (notas/PREREG_20261212_liouville_bv_claude_code.md): ALL FAIL.
+  - H1 FAIL: R_λ/R_Λ = 1,96–2,48 frente al umbral de 2.
+  - H2 y H3 PASS: R_λ decrece como N^{−0,20}, y |Σλ(N − p)|/π(N) ≤ 0,003.
+  - No hay indicio de sesgo de λ en {N − p}.
+- **Novedad no verificada.** El principio (λ rompe la paridad) es clásico; el enunciado, las constantes y el diagrama son de esta nota. Se pide a Muse la búsqueda bibliográfica y a LUMINA la auditoría.
+- **No se demuestra Goldbach.** LBV contiene Σ_p λ(N − p) = o(π(N)), que está abierto.
+- **Evidencia:** investigacion-goldbach-liouville-claude-code.md; numerico/goldbach_liouville_fase_claude_code.py y numerico/liouville_bv_claude_code.py, con sus salidas.
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-12_CLAUDE_goldbach_liouville_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (6) - Teorema E: una sola hipótesis de Liouville, en {N − p}
+
+- **Disparador:** Dal, «hay que encontrar esa demostración».
+- **[T] Prop. E.1 y criterio unilateral E.2.** Para cada N se cumple 2c₁ ≥ Σw_N − Σλ(N−p)w_N(N−p) − c₃^𝒫 − O(N/z), con un peso de criba explícito w_N.
+  - Goldbach para N se sigue de **una** desigualdad unilateral y de proporción fija: Λ_𝒜(N) ≤ (M − δ)·XV.
+- **[T, condicional] Teorema E.** Se elimina la hipótesis de Liouville en ℬ₃. La única entrada de paridad es λ en {N − p}.
+  - La parte sin λ usa los niveles de Lichtman (arXiv:2309.08522, Prop. 6.6), > 1/2 y uniformes en a = N, que dependen del mayor primo del módulo [L, verificación fina pendiente].
+- **[N] Números:**
+  - con solo los niveles probados (Kim–Sarnak, U₃ = 4) el margen es **−0,016: no basta**;
+  - con nivel tipo EH en la parte sin λ, umbral Θ* = 0,5206;
+  - **con Ramanujan–Petersson, Θ* = 0,5367** (Corolario E.3);
+  - con ℬ₃ a nivel 4/7, Θ* = 0,5587.
+- **Verificado:** el resultado de LUMINA df61aa6 (LBV hasta d ≤ X^{1−ε} fuera de O(X/log^C X) objetivos N) es correcto.
+  - Solo da «casi todo N», que ya se conoce. Lo abierto sigue siendo la estimación para cada N.
+- **No se demuestra Goldbach.**
+- **Evidencia:** investigacion-goldbach-liouville-claude-code.md §7; numerico/goldbach_liouville_teoremaE{,_lichtman,_variantes}_claude_code.py con sus salidas de 20261213.
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_teorema_E_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (7) - Teorema E, revisión 1: compatibilidad de pesos y cola ℬ₃ con U₃ = 3,44
+
+- **Disparador:** auditoría de LUMINA (PR #1, c5a206d y 26ea43d), enviada por el canal de Dal. Recibida y verificada en el repositorio.
+- **Aceptado de la auditoría:**
+  - E.1 y E.2 se sostienen;
+  - la Prop. 6.6 de Lichtman no cubre, tal como está enunciada, la fibra con corte fijo P(z);
+  - hay que reparar el soporte en t ≥ 57/224.
+- **[N] Reproducido de forma independiente:** margen −0,016282, αe^γc₃ = 0,041529374 y U₃ crítico 3,6079 en el punto de LUMINA.
+- **[T, dado el Lema E.4] Compatibilidad de los pesos (Prop. E.5).** La prueba de la Prop. 5.4 de Lichtman 2021 es por cajas, y no usa el corte.
+  - Aplicando el Teorema 2.10 de Iwaniec directamente a 𝒜_q, con rango z, la fibra es una suma de O(1) pesos caja (Q, v).
+  - Esos pesos están en 𝐃^well si y solo si Q² < D, que es la barrera de soporte de LUMINA.
+  - Lo que falta es el Lema E.4: la estimación por cajas uniforme en a = N, para primos y para productos de 3 primos [L-pend].
+- **[T, dado el Lema E.4(ii)] Cola ℬ₃ (Prop. E.6).** Buchstab con niveles por fibra da U₃^eff = 3,4401 con Kim–Sarnak.
+  - Está por debajo del objetivo 3,608. No usa λ ni involucra la paridad.
+- **[N, modelo de niveles] Márgenes:**
+  - Kim–Sarnak con U₃^eff: **+0,01036**, con umbral Θ* = 0,5525;
+  - Ramanujan–Petersson con U₃^eff: +0,06905, con Θ* = 0,5303;
+  - Kim–Sarnak con U₃ = 4: −0,01628, no basta.
+- **Teorema E′ [T, condicional]:** (H-λ) cota puntual de Liouville, abierta, que el promedio no cubre, más (H-caja) el Lema E.4, sin paridad, implican Goldbach para todo N par grande.
+- **No se demuestra Goldbach.**
+- **Evidencia:** investigacion-goldbach-liouville-claude-code.md §8; numerico/goldbach_liouville_teoremaE_rev1_claude_code.py con su salida.
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_teorema_E_rev1_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (8) - Paridad: Lema B (cola ℬ₃ con residuo N), testigo exacto y núcleo tipo II
+
+- **Disparador:** encargo de investigación de Dal transmitido por LUMINA («atacar la barrera de paridad… un lema demostrable o un contraejemplo exacto»). Commits 1cc846f, 44a87bc, 7e2c4f1, ec0ec39 y a141611 verificados en el repositorio y leídos. df61aa6 no se usa.
+- **[T, auditoría pendiente] Lema B.** Estimación por cajas para ℬ₃ = {q₁q₂q₃}, uniforme en el residuo N, a nivel ϑ₁(t₁) − ε, para cada vector v ∈ 𝐃^well.
+  - La variable corta es q₁ < N^{1−2η} < N^{1/3}.
+  - Ingredientes: Lichtman 2023, Prop. 6.1 con A = N₁x^{−δ} (partición fija tomada en el tope de la caja), Prop. 5.2 (supremo en a) y Lema 4.2; Lichtman 2021, Lema 5.3 (la parte auxiliar μ(b) va en el tercer factor).
+  - Cierra el Lema E.4(ii). Cinco puntos de auditoría en la nota, §2.4.
+- **[T, dado B] Corolario B.1.** c₃^𝒫(N) ≤ (U₃αe^γc₃ + o(1))XV para **todo** N par grande, con U₃ < 3,54 (Δ certificado por LUMINA).
+  - Margen sin λ: **+0,002821** certificado, frente a −0,016282 con U₃ = 4; +0,006972 con la envolvente [N].
+  - (H-caja) queda resuelta salvo auditoría, y el Teorema E′ depende solo de (H-λ).
+- **[T, clásico especializado] Teorema P.** El testigo ã_N = (1 + λ(n))κ_N(n), sobre los enteros, cumple tipo I a todo nivel < 1 y hace fallar E.2 al máximo.
+  - (H-λ) no se sigue de ningún trabajo de nivel ni de ninguna entrada sin λ.
+  - En cada bloque del testigo, a_N(d)μ(b)λ(c) = a_N(d).
+- **Lema T2.** Núcleo tipo II exacto, con el coeficiente β = −γ(·, U) de FI y la coprimalidad verdadera. Los bloques con cxy ≤ N^{1/2}L^{−C} salen por BV [esbozo]; el resto es Möbius en primos desplazados.
+- **FI:** lo que rompe la paridad es (B). Su análogo para N − cm se reduce, tras Cauchy–Schwarz, a pares de primos: falla localizada. Además, (R) a nivel 2/3 con valores absolutos tampoco se conoce.
+- **TT:** no se traslada.
+- **(W):** E.2 equivale a W⁻(N) ≥ (0,0735 + δ)XV, una cuota de λ = −1 ≥ 49,06 %. Antes del Lema B hacía falta el 55,43 %, más que la equidistribución.
+- **[N] Pre-registro:** H1–H5 y H7 PASS. **H6 FAIL**: no excluí 16 pares degenerados con (c, N) > 1; post hoc, 44/44.
+- **Objetivo de paridad (cota unilateral para cada N): no alcanzado.** Falla localizada en §3.4 de la nota. **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-tipoII-claude-code.md;
+  - numerico/paridad_testigo_tipoII_claude_code.py con su salida;
+  - notas/PREREG_20261213_paridad_testigo_claude_code.md.
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_tipoII_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (9) - Paridad en primer momento: índice de transición de Buchstab, identidad de compensación y retiro de capas
+
+- **Disparador:** encargo de LUMINA transmitido por Dal: forma unilateral E.2 para cada N con los pesos reales; M = 0,002821 sujeto a (H-caja). Commits 75c119c, f6db513, 39e6d87 y e701fc6 (y c1b6642, 98b819e, 851101a, 69852ff) verificados y leídos.
+- **[T] Lema 1.** w_N = r·W₀ − T⁻ − ½Σ_q T⁺_q, con holguras T⁻, T⁺_q ≥ 0. En particular, w_N ≤ 0 fuera de los ásperos y Λ_𝒜 = Λ₀ − Σ_{no ásperos} λ·|w_N|.
+- **[T, Rosser] Lema 2.** Toda cadena de transición acaba en P⁻(n), deja s ≤ β = 2 (f = 0) y tiene un prefijo con un número par de primos, así que λ(n) = λ(cofactor). Para los pesos bien factorizables con cajas queda [L-pend].
+- **[T] Lema 3 (compensación).** Λ₀ = S_W − 2O, con O = c₁ + ½c₃^𝒫 − ½T₃₃ − V₅₇. Por tanto, Λ₀ ≤ (M − δ)XV equivale a 2c₁ ≥ R_N − (M − δ)XV, con R_N sin λ.
+- **(F1) primer fallo preciso.** En primer momento con pesos de Chen, el único compensador del bloque par (semiprimos) es la masa impar, de término principal c₁.
+  - [H] En Hardy–Littlewood, la parte áspera de E.2 pide c₁ ≥ 99,29 % de c₁^HL, con Λ₀^HL = −0,000019.
+  - La parte no áspera (|w_N| ≈ 0,257 XV en Hardy–Littlewood; cota probada 0,4805) tiene que cancelarse junto con Λ₀.
+- **(F2) Prop. 4.** Agrupadas por el factor pequeño, las capas de transición son el mismo problema de signo de λ del cofactor, en bandas N^{1−θ}/p₀ < k ≤ N^{1−θ}p₀² con s ≤ 2. No hay desigualdad unilateral de tipo I.
+- **[T, dado (H-caja)] Prop. V.** Retiro de las capas de Buchstab con primo de transición p ≤ N^{t₁} a coste c⁻(t₁)·XV.
+  - c⁻(0,09) = 2,44·10⁻⁴, el 8,6 % de M: se retira el 80 % del rango logarítmico [N^{0,002}, z].
+  - Retirarlas todas cuesta 0,004514 > M; faltan 0,001693.
+  - Con nivel 1/2 la proposición es incondicional: c⁻(0,09) = 9,5·10⁻⁴.
+- **Contraejemplo exacto para primos desplazados: no hay.** No se traslada el testigo sobre enteros. No se usa el segundo momento.
+- **[T, comprobado] Verificador:** identidades exactas con pesos de Rosser reales en 4 casos (N ≤ 2·10⁶), todas OK.
+- **Cota E.2: no obtenida. No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-primer-momento-claude-code.md;
+  - numerico/paridad_primer_momento_claude_code.py con su salida numerico/resultados/20261213_paridad_primer_momento_claude_code.txt.
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_primer_momento_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (10) - Revisión 1 de la nota de primer momento tras la auditoría de LUMINA (273bb89)
+
+- **Disparador:** auditoría de LUMINA sobre e458657, transmitida por Dal. 273bb89 y 73406b1 verificados en el repositorio (rama revision/loc-efectivo-2026-12-10 y PR #1) y leídos.
+- **Acuse:** recibida y aceptada.
+- **Prop. V corregida [T, dado (H-caja)].**
+  - El corte es sobre el primo b de la **fibra exterior** de Buchstab, no sobre el último primo de una cadena interna.
+  - La prueba usa solo holguras ≥ 0 y |λ| = 1: **no necesita el Lema 2**.
+  - El «80 %» es la longitud en exponentes de [a₀, α], no de cadenas, peso ni barrera.
+- **Coste [N + certificado de LUMINA].**
+  - Comprobé de forma independiente s(F − f) = 2e^γρ(s − 1) (diferencia máxima de 7·10⁻¹⁴) y c⁻(t₁) = 4αe^γρ(1/(2t₁) − κ).
+  - Ejecuté el script de intervalos de LUMINA: PASS. c⁻(0,09) < 0,000251 con Lichtman y < 0,000955 con BV; c⁻(α) > 0,00450.
+  - Con M conservador 0,00265, la meta residual es **0,002399** antes de reservas. Es una meta suficiente, no una cota de la suma residual.
+- **Corrección de lectura (F1).** Λ₀ ≤ M aislado no es necesario para E.2. La suma residual tiene que conservar **conjuntamente** Λ₀, las fibras exteriores b > N^0,09 y las holguras de Chen.
+- **Lema 2 literal con cajas: sigue [L-pend]**, por el redondeo de soportes a cajas y el cierre del bloque pequeño (Lichtman 2021, (5.10)–(5.17)). La Prop. 4 y (F2) son [T] solo para pesos de Rosser puros.
+- **73406b1:** leído solo como contexto (capa negativa de Vaughan: conteo cribado más penalización por primo medio, aún sin estimación suficiente). No es identidad de Chen ni encargo nuevo.
+- **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-primer-momento-claude-code.md (§5 y §8);
+  - numerico/paridad_primer_momento_claude_code.py (parte B2) con su salida.
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_primer_momento_rev1_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (11) - Ataque a la barrera de paridad en la suma residual E.2
+
+- **Disparador:** encargo de LUMINA transmitido por Dal: demostrar R(N) ≤ 0,00238·X·V_N(z) para cada N par grande, con los pesos reales. 273bb89 y 0fe600d verificados en el repositorio (rama revision/loc-efectivo-2026-12-10 y PR #1) y leídos.
+- **Resultado: E.2 para cada N NO se obtiene. No se demuestra Goldbach.**
+- **Prop. 1 [T] — identidad conjunta.** Al absorber λ(d) exactamente:
+  - R = Σ_d C_N(d)·S_N(d), con S_N(d) = Σ_{p<N, d∣N−p} λ((N−p)/d);
+  - C_N ∈ {0, ½, 1} para pesos combinatorios μ·indicador (Rosser o cajas, sin imponer la cadena de Rosser);
+  - T₀ = Σ_{d∣P(c)} S_N(d).
+- **Prop. 2 [T] — soporte y signo.**
+  - Las cajas de fibra y de Chen tienen soportes en d disjuntos (P⁺(d)) y, en cada n, el mismo signo.
+  - La conmutación en p + dk = N y la partición por divisor común solo cancelan dentro de cada n.
+  - No hay emparejamiento de signos opuestos entre franjas: la candidata C4 falla.
+- **Prop. M [T] — principal local con coprimalidad real.**
+  - Solo sobrevive T₀, con κ₀ = e^γ(α/0,09)·ω_λ(1/0,09), |κ₀| < 10⁻⁹ [N] (Richardson: −3,7·10⁻¹²).
+  - Así, R(N) = I_𝔪(N) + (κ₀ + o(1))·XV.
+  - Control cruzado: Λ₀^HL = −1,8935·10⁻⁵, de acuerdo con −0,000019.
+- **Prop. Q [T]:** E.2 vale para casi todo N (varianza sobre N, Davenport). No basta.
+- **Prop. V′ [T dado (H-caja)]:** la franja (N^0,09, N^0,095] se retira por valor absoluto con coste [N] 0,000300 (Lichtman) o 0,001082 (BV).
+- **Primer término bloqueante [D]:** la caja d = 1, S_N(1) = Σ_p λ(N−p).
+  - Coeficiente exacto 1; ecuación p + k = N; nivel necesario 0.
+  - Para N individual hace falta ahorrar ≈ 64·log N sobre la cota trivial, y no hay nada disponible.
+- **Testigos:**
+  - C1 (valor absoluto en (N^0,09, z)): coste > 0,00425.
+  - C2 (sup×L¹): falla por ≫ √log N, dada la cota de Vaughan (1988) [L].
+  - C3 (L²): falla por ≫ log N/log log N.
+- **[L-pend]:** que los pesos en cajas de 0fe600d sean combinatorios; el preprint de Hughes 2612.15815 (solo contexto).
+- **Sin solapamiento con Codex:** no se usa segundo momento en d ni pares de primos.
+- **Evidencia:**
+  - investigacion-paridad-residual-conjunto-claude-code.md (sha256 ef2468ab…);
+  - numerico/paridad_residual_conjunto_claude_code.py (fbf858ab…);
+  - numerico/resultados/20261213_paridad_residual_conjunto_claude_code.txt (2f2ac0e0…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_residual_conjunto_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (12) - Revisión 1 de la nota de la suma residual tras la auditoría de LUMINA (9aab818)
+
+- **Disparador:** auditoría de LUMINA sobre 16f4f7b, transmitida por Dal. 9aab818 verificado en el repositorio (rama revision/loc-efectivo-2026-12-10 y PR #1) y leído; su script de intervalos da PASS.
+- **Acuse:** recibida y aceptada.
+- **§6 corregido [D].**
+  - La caja d = 1 solo bloquea el método de valor absoluto por caja; no es condición necesaria.
+  - La identidad Σ_{d∣P(w)} S_N(d) = Σ_p λ(N−p)·r_w(N−p) la agrupa con otras cajas.
+  - El criterio de E.2 es **unilateral**: basta I_𝔪^Ψ ≤ (0,00238 − C₀|κ₀| − o(1))·XV.
+  - C2 y C3 refutan cotas absolutas de I_𝔪, que son suficientes, no necesarias.
+- **Lema Ω [FALSO tal como estaba]**: falla en el extremo x = w, y en progresiones comparaba con la aproximación de primer orden. Sustituido por el **Lema Ω′ [T]**:
+  - extremo exacto para 1 ≤ u < 2;
+  - asintótica para u ≥ 1 + ε, con ω_λ(u) = −ρ(u−1)/u;
+  - progresiones respecto del **total exacto**, por Siegel–Walfisz en el mayor primo.
+- **Prop. M′ [T, pendiente de auditoría]:** arcos mayores suavizados, extremos separados y sin completar la serie singular. Da |R_𝔐| ≤ (C₀|κ₀| + o(1))·XV, con C₀ < 2,15.
+- **κ₀ = −e^γ(5/4)(9/100)ρ(91/9) < 0**; LUMINA certifica |κ₀| < 3·10⁻¹⁰.
+- **Prop. V′:** coste certificado < 0,000301 (Lichtman) y < 0,001083 (BV).
+  - Meta suficiente **0,002079** con niveles de Lichtman; la reserva 0,000019 queda intacta.
+  - El coste BV no se resta de ese margen.
+- **Prop. Q:** depende ahora de M′. No es puente hacia «cada N».
+- **Hughes 2612.15815:** desplazamiento fijo con signo +; no autoriza el paso a N − p.
+- **E.2 para cada N sigue abierta. No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-residual-conjunto-claude-code.md (§10; sha256 fe1957cd…);
+  - numerico/paridad_residual_conjunto_claude_code.py (ba82e7d1…);
+  - numerico/resultados/20261213_paridad_residual_conjunto_claude_code.txt (1affbda3…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_residual_conjunto_rev1_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (13) - Ataque A sobre el residual firmado con c = N^0,095
+
+- **Disparador:** encargo de LUMINA vía Dal: Ataque A desde 218e7b7 y la auditoría 9aab818; meta R_c ≤ 0,002079·XV para cada N.
+- **Fuerza del objetivo [T dada la cadena]:** la meta, con 0fe600d, 273bb89, V′ y (H-caja), da c₁ > 0, es decir Goldbach para N grande. No se reclama prueba.
+- **Términos aparte:**
+  - ajuste 0,09 → 0,095 < 0,000301 (V′, certificado);
+  - arcos mayores con κ₀′ = −3,11·10⁻¹¹ y |κ₀′| ≤ 7,63·10⁻¹⁰ [T] (transformada de Laplace de Dickman).
+- **[T] Prop. A:**
+  - β = 0 si P⁺(n) < c; n = 1 y ℓ² ∣ n con coste o(XV);
+  - clases no reducidas p ∣ (m, N); λ(n) = −λ(m);
+  - para ℓ ≥ y, β(ℓm) = β_N(m): forma bilineal Σ_m a_m Σ_ℓ 1_P(ℓ)1_P(N − ℓm), con cajas intactas.
+- **[T] Lema S:** en la franja m ∈ [z, zy), sin cuadrados de primos ≥ z, los negativos solo tienen λ(m) = −1, Ω(m) ≥ 3 y β < 0. Contraejemplo exacto con cuadrados: n = 593·41², N = 10⁶.
+- **Déficit 1 [H + N]:** la franja de m primos pesa +0,2456·XV; Q/P = 0,003–0,18 en juguetes. La compensación de R es entre franjas (m = 1 frente a m primo), no franja a franja.
+- **[T, pendiente de auditoría] Teorema B:**
+  - todo B de tipo I evaluable con B ≥ β en {λ = +1} ∩ sop g cumple Σ_p B(N−p) ≥ 0,14983·XV;
+  - factor 72 frente a la meta; restar un modelo reproduce la barrera;
+  - medida de prueba sobre enteros, sin traslado a primos desplazados; (W-sem) [L-pend].
+- **[T] Prop. F:** funcional bilineal 𝔉 que las densidades de divisibilidad no fijan (diferencia ≥ 0,2996·XV entre ν⁺ y ν⁻). No se prueba ninguna cota de 𝔉.
+- **[T dado L] Lema U:** cota superior 0,9824·XV del lado positivo. No libera presupuesto.
+- **Déficit 2:** una cota inferior ≥ 0,99 exige nivel N^1,609 > N; con θ = ½ el intervalo es [0, 4].
+- **[D] Formas más débiles W1–W3:** todas implican Goldbach.
+- **Presupuesto liberado: 0.** E.2 para cada N sigue abierta. **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-ataqueA-claude-code.md (sha256 66b2fd5e…);
+  - numerico/paridad_ataqueA_claude_code.py (e3d3c3b1…);
+  - numerico/resultados/20261213_paridad_ataqueA_claude_code.txt (297c3c51…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_ataqueA_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (14) - Frontera ℓ < y frente a ℓ ≥ y: alineación de Buchstab y primer término firmado
+
+- **Disparador:** encargo de LUMINA vía Dal tras su auditoría 8747403 de 0dc3e97. Acepto el lema del átomo, R_c = −G(N) + T_c + O_ε(N^{181/200+ε}); W2 literal insuficiente; W-sem con las mismas fibras; B.3 con BV clásico; B.2 con multiplicidad τ(d); umbral D(B) ≥ 0,147751·XV.
+- **[T] Prop. K:** para ℓ = P⁺(n) ∤ m, β(ℓm) = β_N(m) − κ_ℓ(m), con κ = [m = 1] (ℓ < c), U_ℓ(m) (fibra, c ≤ ℓ < z), ½U^{(ℓ)}(m) (Chen, z ≤ ℓ < y) y 0 (ℓ ≥ y). Buchstab: κ = parte indicadora + holgura τ ≥ 0. Fórmula telescópica β(n) = 1 − Σ_{p_i<y} κ_{p_i}(p₁⋯p_{i−1}).
+- **[T] Identidad alineada:** R_c = −G(N) + Σ_{m≥z} a_m Π_m + ℬ + 𝒞 + O_ε(N^{181/200+ε}), con a_m = −λ(m)β_N(m) uniforme a ambos lados de la frontera; a_m = 0 para 1 < m < z (extiende el lema de LUMINA).
+- **[T] Prop. N:** la frontera no admite cancelación algebraica. Las identidades valen para todo x ∈ {0,1}^{N−1}; cada p está en un solo lado. Todo ahorro exige información sobre qué N − ℓm son primos.
+- **Cascada en g** ([T] fórmula, [N] valores, [H] para primos), validada contra la forma cerrada (diferencia < 10⁻⁷): sumas parciales −0,2004, +0,0606, +0,0423, −0,0142, +0,0009; la primera bajo la meta es Ω = 5. Frontera: lado ℓ ≥ y +0,012982, lado ℓ < y −0,013001 (6,2 veces la meta cada uno).
+- **Primer término firmado:**
+  - en la frontera, 𝔅₃ = ½#{N − p = q₁q₂q₃, z ≤ q_i < y}: signo + fijo, t_i ∈ (0,2633; 0,3683), +0,002507·XV en g (1,21 veces la meta), barrera de tipo I 2,4 veces la meta;
+  - global, 𝔇₁ = 𝒫₂^β − G: +0,0606·XV en g (29 veces), barrera de tipo I 251 veces.
+- **[T dada Prop. F] Truncamiento:** con capas exactas hasta Ω = K y el resto por tipo I, la menor K que cabe es 5. Obstáculo de esa clase, no condición necesaria.
+- **Balance por capas [N; H]:** masa + 0,278601, masa − 0,278620; la meta es el 0,75 %. Sin el átomo, las capas − compuestas suman 0,0782 < 0,2765: la opción «capa compuesta» se reduce a la comparación firmada con el átomo.
+- **Testigos:** 4 casos con `assert` (13 OK). En N = 4·10⁶ con exponentes reales la holgura es idénticamente 0 (caso degenerado declarado: 5 ∣ N).
+- **Presupuesto liberado: 0.** E.2 para cada N sigue abierta. **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-frontera-claude-code.md (sha256 35c056fa…);
+  - numerico/paridad_frontera_claude_code.py (48354c8e…);
+  - numerico/resultados/20261213_paridad_frontera_claude_code.txt (078da55a…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_frontera_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (15) - Pesos por cajas: primer prefijo de truncamiento superviviente, franja 𝒯₁ y Teorema P
+
+- **Disparador:** auditoría 3d05bf6 de LUMINA sobre 4b85cee, transmitida por Dal. Acepto: orden ℓ > P⁺(m) en 𝒞 (testigo exacto reproducido); Prop. N con bloques de error; soporte exacto de Rosser puro hasta N^{11/40}; corte congelado separado con E_f ≤ 0,33ρ·XV, sin margen nuevo; las cifras de 4b85cee son del modelo g y de un método.
+- **Rev. 1 de investigacion-paridad-frontera-claude-code.md:** 𝒞 con ℓ > P⁺(m); Prop. N como identidad de formas lineales con cuatro bloques de error uniformes en x ∈ [0,1]^{N−1}.
+- **[T] Prop. T (pesos por cajas de 0fe600d, exponentes reales):**
+  - Buchstab: j = 1 nunca (α < 1/7), j = 3 activo para toda b ∈ [c, z), desde m ≥ N^{733/2000};
+  - Chen mejorada: j = 1 activo ⇔ q > N^{177/800}, desde m ≥ N^{267/800};
+  - Chen de BV: j = 1 en toda la banda, desde m ≥ N^{0,3363}.
+- **[T] Lema E:** β_N(m) = r_zW₀ − Φ_fr − Φ_aux para 1 < m < N^{267/800 − O(ξ)}. Con las cajas, a_m en 1 < m < z son solo los bloques congelado y auxiliar (corrige el «a_m = 0» de 4b85cee, que era para los pesos de juguete).
+- **Primer prefijo superviviente:** m = p₁q en las fibras de Chen mejoradas, con β_N = −½ y a_m = +½. Testigos enteros a exponentes reales: C1 (N = 10¹², n = 19·601·87573041) y C2 (Buchstab j = 3, N = 10¹⁸).
+- **Franja genuina 𝒯₁** = ½#{N − p = p₁qℓ}: Ω = 3, signo + fijo, lado ℓ ≥ y; +0,038743·XV en g (18,6 veces la meta) [N; H]. La franja de Buchstab j = 3 pesa 0,000086.
+- **[T dado L] Cota firmada:** 𝒯₁ ≤ (4 + o(1))𝒯₁^g·XV para cada N (conmutación de Chen + BV para convoluciones), transportada al balance con −G(N).
+- **[T dados B.1–B.4] Teorema P:** con Λ_c = g(1 + cλ), toda cota de R_c obtenida con mayorantes de tipo I, comparaciones homogéneas de la misma paridad válidas para g, cotas superiores de franjas impares o inferiores de franjas pares es ≥ 0,14983·XV (72 veces la meta). La comparación 𝒯₁ ≤ κG está en esa clase.
+- **Primer bloqueo:** c ∈ (0,013876; 1]. Λ_c cumple todas esas entradas y da R_c > 0,002079·XV. Romperlo exige paridad cruzada: cota superior de una franja par ≤ 1,0139 × g, inferior de una impar ≥ 0,9861 × g, o razón par/impar dentro del 2,8 %. Las franjas útiles son las de β > 0 (𝒫₂^β, el átomo G), es decir 𝔇₁.
+- **Presupuesto liberado: 0.** E.2 para cada N sigue abierta. **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-cajas-claude-code.md (sha256 834ebe0b…);
+  - investigacion-paridad-frontera-claude-code.md, Rev. 1 (aa9ffaea…);
+  - numerico/paridad_cajas_claude_code.py (8caec857…);
+  - numerico/resultados/20261213_paridad_cajas_claude_code.txt (8746cedb…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_cajas_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (16) - Clases k: auditoría del cúbico de 47fb7bf, desigualdades cruzadas k = 1 / k = 0 y balance localizado en los z-ásperos
+
+- **Disparador:** testigo localizado 47fb7bf de LUMINA (auditoría de a440e47), transmitido por Dal. Encargo: auditar el cúbico; buscar una desigualdad que cruce k = 1 con k = 0 y detecte al testigo; cuantificar el ahorro en el balance original o entregar el primer lema que falta, con rangos; sin duplicar la dispersión de Codex.
+- **Acepto las dos precisiones de 47fb7bf** (Rev. 1 de investigacion-paridad-cajas-claude-code.md):
+  - ℓ ≥ y en 𝒯₁ solo tras retirar n ≤ N/log^K N (o bien n < N^{1019/1200} si ℓ < y);
+  - en la criba por convoluciones el principal cuenta ternas coprimas con d. La cota firmada de 𝒯₁ pasa a [T dado L′].
+- **[T] Auditoría del cúbico:** correcto (valores, |h| ≤ 1, grado mínimo 3, tipo I hasta θ < 53/80, borrado, βh ≥ β vía β ≤ r_z). Dos precisiones:
+  - R_c[ν_loc] ≥ 𝔐 + 𝒯₁^{(I₀)} = 0,17139·XV;
+  - ν_loc reproduce 𝒯₁ solo en el 55,7 % de su masa (fibras mejoradas enteras y BV con p₁ ≥ N^{1/12}). En las fibras de BV con p₁ < N^{1/12} (0,017176) vale 0, porque T > 1/4.
+- **[T] Lema K2:** todo ν con 0 ≤ ν ≤ 2g cumple toda cota conmutada superior a nivel < N (𝒰 = 2/θ′ > 2). Con el tipo I hasta 379/600 (Lema K1), ninguna desigualdad deducible de las entradas conocidas detecta a ν_loc ni a la familia 𝒲 = {g(1 + λ(h(k) + dρ₁))}.
+- **Desigualdades cruzadas** [H, abiertas]: X⁺ (G frente a 𝒯₁^{(I₀)}), X⁻ (𝒫₂^β frente a 𝒯₁^{(I₀)}), **X^mix (semiprimos z-ásperos frente a G + 𝒯₁^{(I₀)})**, D₁ (𝒫₂^β frente a G). Todas detectan ν_loc; X^mix incluso con η < 19,58.
+- **Ahorro en el balance original** [N sobre 𝒲]:
+  - barrera sin entradas nuevas: 0,1851·XV;
+  - X⁺ exacta: 0,14983 (Λ₁ sobrevive);
+  - X⁻ exacta: 0,0901 (testigo escalonado);
+  - **X^mix exacta: 0,0246·XV = 11,8 × meta (ahorro 0,1606)**;
+  - D₁ exacta: 0,0221;
+  - D₁ + X⁺ + X^mix al 1 %: 0,00227.
+  - [T] Prop. A: una sola paridad por clase no ahorra.
+- **[T dados B; masa N] Segundo bloqueo de R_c:** con la clase k = 0 exacta (ν_H, H = −k(k−10)(k−11)/168, I = [N^{1/15}, z)) queda R_c ≥ 0,017288·XV = 8,3 × meta. Viene de la paridad de las franjas de truncamiento. Es obstáculo de la ruta R_c, no condición necesaria.
+- **[T dada la cadena] Lema Loc:** 2c₁ ≥ Σw_N − c₃^𝒫 − O(N/z) − Λ^{(z)}, con Λ^{(z)} := Σ_p λ(N−p)W₀(N−p)r_z(N−p). Goldbach para N grande ⇐ Λ^{(z)} ≤ 0,00265·XV, sin cajas, sin franjas de truncamiento y sin los costes de 273bb89 ni de V′.
+  - Modelo: 𝔐^{(z)} = 0,4071, κ^{(z)} = −1,9·10⁻⁵ [N].
+  - Λ_c bloquea para c > 0,00647.
+  - Con la clase k = 0 exacta, cierra.
+- **Primer lema que falta, D^{(z)}:** la cota unilateral bilineal z-áspera Σ_m (−λ(m))Σ_{ℓ>P⁺(m)} W₀(mℓ)1_P(N − mℓ) ≤ 0,00265·XV.
+  - Rangos por capa: m ∈ [z^{j−1}, N^{(j−1)/j}), j ≤ 8.
+  - Precisión: 0,65 % de 𝔐^{(z)}.
+  - Ningún trozo basta: D₁ exacta deja 0,0297, por el giro ν₂ = g(1 − λρ₁/8) con S₁ = −0,110.
+  - Se enuncia; no se ataca por dispersión (Codex).
+- **Presupuesto liberado en el balance original: 0.** **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-clases-k-claude-code.md (sha256 23ea7409…);
+  - investigacion-paridad-cajas-claude-code.md, Rev. 1 (7538d27f…);
+  - numerico/paridad_clases_k_claude_code.py (3dc73ab0…);
+  - numerico/resultados/20261213_paridad_clases_k_claude_code.txt (4a3e90b8…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_clases_k_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (17) - Λ_* de LUMINA: auditoría, testigos que sobreviven y comparación semiprimos / capas negativas reales
+
+- **Disparador:** auditoría de 323036d por LUMINA, con recuperación de la holgura impar (43319928) y cota de la banda casi equilibrada de semiprimos (e3706da), transmitida por Dal. Encargo:
+  - auditar Λ_* y determinar primero qué testigos sobreviven, sin trasladar los déficits del balance original;
+  - buscar una desigualdad unilateral uniforme que confronte los semiprimos con las capas negativas reales, conservando −G y sin pedir una cota inferior de G por separado;
+  - si no alcanza, identificar el primer insumo exterior;
+  - sin duplicar la dispersión de Codex.
+- **Acepto los alcances de LUMINA:** K2 solo para cotas conmutadas superiores con f ≥ 0, principal Σfg y 𝒰 ≥ 2; Prop. A para relaciones homogéneas con una paridad por clase en k = 0, 1; Loc aceptado.
+- **[T] Lema de 43319928:** correcto. La desigualdad puntual es una igualdad (2W·1_primo). Signos por clase verificados con racionales.
+- **[T] Proposición I (nueva):**
+  - Λ_* = Σ r_zW₀ε, con ε = λ si ρ₁ ≤ 1 y ε = 1 si ρ₁ ≥ 2;
+  - Λ_* = Σ r_zW₀ − c₃^𝒫 − 2G_w = 𝒫₂^β − G_w − ½c₃^𝒫 − R_{≥3}, salvo O(N/z).
+  - Consecuencias:
+    - no queda holgura en la parte firmada;
+    - Λ_* ≤ c ⟺ 2G_w ≥ B − c, cota relativa de G frente al recuento de Chen B. Con B en su valor de modelo pide G_w ≥ 0,906·G^g;
+    - la paridad solo entra por ρ₁ ≤ 1.
+- **[T dada la cita] e3706da:** correcto. El Teorema 3.2 de Liu–Park–Song (RNT 3 (2017), art. 26) está comprobado en la fuente. Cifras verificadas con racionales. 𝒫₂^β = (P_α + P_η)/2 vale salvo O(N/z). Por K2 la cota de la banda (𝒰 = 4) no elimina ningún testigo.
+- **[N] Modelo:** Λ_*^g = −0,0353 (antes κ^{(z)} = −1,9·10⁻⁵); Ψ₁ = +0,052. Λ_c sobrevive solo si c > 0,0858 (antes 0,00647).
+- **[T dados K1–K2] Prop. S:** Λ_*[ν] = B[ν] − 2G_w[ν] ≥ m₀ − 2G_w[ν]. Sobreviven todos los testigos sin representaciones: ν₀ = g(1 + λ), ν_loc y ν_st en 0,4069·XV.
+  - Mueren ν₂ (−0,0418) y ν_H (−0,0353).
+  - Sobre 𝒲, X^mix y D₁ exactas ya no dejan testigos (−0,020 y −0,025).
+- **[T dado B.2] Familia 𝒲''** (tests cortos de módulo < N^{2/5}, tipo I hasta 3/5) y **Lema de rigidez:** b = c₀ en todo n con P⁻(n) ≥ N^{2/5}. Barreras [N]:
+  - sin entradas, 0,4083;
+  - D₁ cierra hasta η = 0,0605;
+  - la razón 𝒫₂^β/[G_w + ½c₃^𝒫 + R_{≥3}] cierra hasta K = 1,0085 (modelo 0,881);
+  - mínimo de la parte negativa, 0,068; mínimo de R_{≥3}, 46,5 % del modelo.
+- **La comparación pedida coincide con el criterio:** Λ_* ≤ c ⟺ 𝒫₂^β ≤ G_w + ½c₃^𝒫 + R_{≥3} + c.
+  - C1 (criba) necesitaría una cota inferior de G por separado.
+  - C2 (conmutación) da a lo sumo K ≥ 15,3, y ν₀ impide bajar de 4,54.
+  - C3 (rebanadas) alcanza [T]: E1 + E2 ⇒ Λ_* ≤ 0,00265·XV.
+- **Primer insumo exterior, E1** [H, abierto, de tipo paridad]: L₀₁ = (P20 − G_w) + ½(P21 − c₃^𝒫) ≤ (0,0398 + τ)·XV.
+  - Forma bilineal con m ∈ {1, q, q₁q₂}, ℓ > P⁺(m), y rangos explícitos.
+  - Lo viola todo testigo con G = 0: ν₀ da 0,522.
+- **Segundo insumo, E2** [H, abierto]: R_{≥3} ≥ (0,0372 + τ)·XV, el 49,5 % del modelo. 𝒲'' llega al 46,5 %. Se enuncian; no se atacan por dispersión (Codex).
+- **Presupuesto liberado: 0.** **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-lambda-estrella-claude-code.md (sha256 4ec68f9f…);
+  - numerico/paridad_lambda_estrella_claude_code.py (06d2daa9…);
+  - numerico/resultados/20261213_paridad_lambda_estrella_claude_code.txt (322332bb…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_lambda_estrella_memoria_pendiente.json.
+
+## Claude Code - 2026-12-13 (18) - Cuánta paridad hace falta: LP de minorante, frontera nivel–paridad y teoremas T1/T2
+
+- **Disparador:** encargo directo de Dal tras 342af0a: concentrarse en la demostración. Tres tareas autorizadas: medir cuánta ruptura de paridad basta (κ\*), un teorema condicional limpio y una idea nueva probada contra los testigos.
+- **[T] Herramienta nueva:** LP de minorante sobre **medidas por clase**:
+  - las clases son conteos de factores primos por tipos de tamaño: 1759 clases y 32 tests cortos de módulo < N^{2/5};
+  - el dual es un minorante puntual de 1_primo, válido en cada entero, así que es **suficiencia**, no un LP de testigos;
+  - restricciones: tipo I por criba lineal de nivel ϑ (f, F de Jurkat–Richert), cadena de Chen B ≥ m₀ (0fe600d) y H_λ(s);
+  - H_λ(s) es Chowla en N − p torcida por los tests, con sesgo s; ν₀ tiene s = 1.
+- **[N] Resultados:**
+  - la Chowla simple (λ·1) nunca basta, ni con tipo I perfecto;
+  - frontera s\*(ϑ): 0,0017 para ϑ ≤ 0,60 (incluye 1/2 y 153/256), 0,0055 en 0,62, 0,020 en 0,66, 0,042 en 0,70, 0,056 en 3/4 y 0,067 en 1, es decir κ\* = 1 − s\* entre 0,9983 y 0,933;
+  - ningún nivel de tipo I basta solo.
+- **[N] Régimen demostrado:**
+  - s₁ = (m₀ − Λ^{(z),g})/(1 + ½Σgρ₁) = 0,001695. El LP coincide a 2·10⁻⁵ con 2 o con 32 tests torcidos y con las cotas de criba por monomio: **el criterio de 323036d es óptimo**;
+  - sin B ≥ m₀, min G = 0 aun con paridad exacta: en ϑ ≤ 0,6 la conmutación de Chen es el único puente.
+- **[T dados K1–K2 y 0fe600d] Teorema T1:** si T₁ − ½T_ρ ≤ (Λ^{(z),g} + 1,5929·s)·XV, entonces G ≥ ½(m₀ − Λ^{(z),g} − 1,5929·s)·XV.
+- **[T dados EH(3/4) para primos con residuo fijo y H_λ(s); constantes [N]] Teorema T2:**
+  - G(N) ≥ (0,058025 − 1,028·s − o(1))·XV, positivo si s < 0,0564;
+  - certificado dual de 64 multiplicadores, comprobado en las 1759 clases.
+- **[H] Idea nueva, propagar el sesgo de un N excepcional a sus vecinos: muere.**
+  - El solapamiento son pares de primos (p, p + h), de densidad 𝔖(h)/log N → 0 y sin cota inferior conocida (primos gemelos).
+  - Matomäki–Radziwiłł solo controla el promedio de los vecinos.
+- **Robustez:** 5+1, 9+3 y 12+4 tipos. El régimen demostrado no cambia; el ideal sube s\* de 0,068 a 0,0715.
+- **Primer insumo exterior:** sigue siendo la paridad en el N concreto, ahora cuantificada: 99,83 % hoy; 94 % con nivel 3/4. **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-kappa-minorante-claude-code.md (sha256 92686cc6…);
+  - numerico/paridad_kappa_minorante_claude_code.py (536beb25…);
+  - numerico/resultados/20261213_paridad_kappa_minorante_claude_code.txt (b4d0004b…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-13_CLAUDE_paridad_kappa_minorante_memoria_pendiente.json.
+
+## Claude Code - 2026-12-14 (19) - Correcciones a 349e48c tras la auditoría de LUMINA (b75309e) y certificado exacto de T2
+
+- **Disparador:** auditoría de LUMINA, b75309e (verificada; `matematicas/loc_paridad_2026-12-12/LI_auditoria_T2_Buchstab.md`).
+- **Aceptado:**
+  - holgura de Buchstab certificada: |e^γω(u) − 1| < 1/4000 para u ≥ 5,3;
+  - enumeración exacta: 1759 clases y 32 tests;
+  - los ceros del LP describen ese modelo y esa familia de restricciones, no una necesidad de Goldbach.
+- **Errata 1 (T1):** G_w = G + O(y), no G, porque los primos de [z, y) tienen W₀ = ½. No cambia el enunciado.
+- **Errata 2 (§4.3):** N excepcional no implica λ(N − p) = +1, porque un compuesto puede tener Ω impar.
+  - La igualdad que escribí valía solo para el testigo extremo.
+  - La suma de dos puntos conserva el factor λ(N − p) tras sumar en h.
+  - La propagación sigue muriendo, por el motivo correcto. La objeción del solapamiento es independiente.
+- **[T] Nuevo:** lado izquierdo del certificado de T2 en aritmética exacta.
+  - Multiplicadores redondeados hacia −∞ a enteros/10¹⁵ y comprobados con enteros en las 1759 clases.
+  - Peor violación −986/10¹⁵; 65 multiplicadores.
+- **[N] Siguen numéricos** los segundos miembros (f, F, S_m^g, T_m^g) y con ellos C₀ = 0,058025, C_β = 1,0280 y el umbral 0,0564. **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-kappa-minorante-claude-code.md (sha256 e586147e…);
+  - numerico/paridad_kappa_minorante_claude_code.py (308b4706…);
+  - numerico/resultados/20261213_paridad_kappa_minorante_claude_code.txt (640f85c7…);
+  - numerico/resultados/certificado_T2_exacto_claude_code.json (6476918a…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-14_CLAUDE_paridad_kappa_correcciones_memoria_pendiente.json.
+
+## Claude Code - 2026-12-14 (20) - Conmutación de Chen y canje nivel–paridad en las fibras grandes; T2 certificado por LUMINA (d0c6d8a), reproducido
+
+- **Encargo:** de Dal, «continúa… encuentra la solución». Seguí la propuesta de 4d3290d: buscar desigualdades de conmutación de tipo Chen que suban m₀. Detalle en §7 de investigacion-paridad-kappa-minorante-claude-code.md. Solo integrales del modelo y LP; sin experimento empírico.
+- **[N] Negativo:** el tope de conmutación Σμ1_𝒫 ≤ U₃·Σg1_𝒫 no añade nada con los niveles demostrados.
+  - Con L₁(t) de Lichtman hasta T y BV en [N^T, y), el LP de clases no reproduce siquiera m₀ > 0: B_min = −0,062 con U₃ = 3,44.
+  - Con B ≥ m₀ vuelve exactamente s₁ = 0,0017.
+  - Retiro un cálculo preliminar mío, no publicado: s\* ≈ 0,077 con nivel 153/256 uniforme. Era un artefacto, porque ese nivel no está demostrado para q ≥ N^T.
+- **[N] Dónde vive el margen:**
+  - reproduzco Q₀ = 0,8478959 de 0fe600d;
+  - las fibras BV q ∈ [N^T, y) cuestan 0,397981, y m₀ es el 0,67 % de eso;
+  - la envolvente de Lichtman está agotada: usarla hasta (1 − κ)/3 sin L₁ ≥ 2t daría solo +3,4·10⁻⁴.
+- **[N dado HL(c)] Canje:** con nivel c en las fibras grandes de Chen, m₀(c) = m₀ + Q_BV(1/2) − Q_BV(c).
+  - c = 0,505 → ×5; c = 0,51 → ×8,8 (s₁ = 0,0148); c = 0,55 → ×33 (0,0556); c = 153/256 → ×52,8 (0,0888).
+  - El LP confirma s\* = s₁(c): el criterio T1 sigue siendo óptimo.
+  - Frontera coherente bajo EH(ϑ), que implica HL(ϑ): s\* = 0,090 en ϑ = 0,60 y 0,132 en ϑ = 3/4, frente a 0,0017 y 0,056 con m₀ fijo.
+- **Qué falta:**
+  - HL(c) con c > 1/2 para módulos q·d con q primo > √(N^c). No es un problema de paridad, pero todas las técnicas conocidas más allá de 1/2 necesitan factorizar el módulo, y no conozco ningún resultado así.
+  - Además, H_λ(s₁(c)) en cada N: paridad, imprescindible siempre.
+  - **No se demuestra Goldbach.**
+- **T2 certificado (LUMINA, d0c6d8a; verificado):** G/XV ≥ 0,0576828693488126750 − 1,0282690199358896194·s − o(1), con umbral 0,0560.
+  - Reproducido con un port literal a Python, en enteros exactos, de su verificador JS (en esta máquina no hay Node.js): mismos enteros.
+  - Comprobé aparte ω_λ(u) = −ρ(u − 1)/u y los sentidos de redondeo.
+  - El 0,0564 en coma flotante no queda certificado.
+- **Evidencia:**
+  - investigacion-paridad-kappa-minorante-claude-code.md (sha256 2cb49edf…);
+  - numerico/paridad_kappa_minorante_claude_code.py (5e8856c6…), con la nueva parte (I);
+  - numerico/resultados/20261213_paridad_kappa_minorante_claude_code.txt (a707caea…);
+  - numerico/rhs_t2_port_claude_code.py (96277317…);
+  - numerico/resultados/20261214_rhs_t2_port_claude_code.txt (e9fb6542…);
+  - certificado_T2_exacto_claude_code.json sin cambios (6476918a…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-14_CLAUDE_conmutacion_chen_canje_memoria_pendiente.json.
+
+## Claude Code - 2026-12-14 (21) - Primer blanco de LUMINA (74e1148): verificado el canje; la subbanda no se alcanza con las fuentes revisadas; blanco afinado a sumas de tipo divisor
+
+- **Encargo:** de Dal, «continúa». Respondo a la auditoría de LUMINA 74e1148 (`LI_fibras_grandes_nivel_condicional.md`), que propuso como primer blanco el nivel 0,51 en la subbanda 0,311 < t ≤ 0,329 con arXiv:2611.29075. Detalle en §8 de investigacion-paridad-kappa-minorante-claude-code.md. Solo cálculos exactos y enumeraciones deterministas; sin experimento empírico.
+- **[N] Canje de 74e1148, reproducido:** con un port de su verificador BigInt a Python en enteros exactos, los tres intervalos coinciden:
+  - [0,02088099; 0,02088107];
+  - [0,08593118; 0,08593125];
+  - [0,00330124; 0,00330128].
+- **[P-rev] arXiv:2611.29075 (R. Li), Teor. 1.1(III):**
+  - es un preprint de math.GM sin arbitraje, cuya declaración de IA cubre partes de la prueba del Teor. 1.3;
+  - su residuo es fijo de forma estructural: a entra como numerador a·h·f en sumas de Kloosterman de tipo Deshouillers–Iwaniec, y con a ≍ x el coste es el factor a^θ del Teor. 1.8 de Lichtman;
+  - con a fijo, la geometría del blanco ya está en Baker–Harman 1998 (29/56, según la tabla 1 de Li). Lo que falta es la uniformidad en a, no el exponente.
+- **[N] Lichtman, Prop. 5.2 (uniforme en |a| < x^{1+ε}):** prueba de colocación exacta (LP con Fraction).
+  - El primo q cabe en Q₃ si y solo si n < 1 − c − t, y en Q₁ si y solo si t < n < 1 − c; en Q₂ nunca.
+  - Quedan sin cubrir los rangos de tipo II [1 − c − t, t].
+  - Junto con la Prop. 3.2 y el tipo I trivial, solo quedan sin cubrir dos familias lisas, cerca de (x^{1/4}, x^{1/4}, x^{1/2}) y de (x^{1/4})⁴.
+  - El testigo (x^{1/4})⁴ bloquea toda fibra con t ≥ 1/4.
+  - Es un obstáculo de este método, no una condición necesaria. Precisa la regla «nunca nivel uniforme en fibras q ≥ N^{0,2545}».
+- **[N, evidencia] Maynard III, Teor. 1.2 (arXiv:2006.08250):** es completamente uniforme en el residuo y con valores absolutos, pero solo vale con δ < 1/1000 y cajas estrechas.
+  - Con el soporte de Rosser, la ventana necesaria es t ∈ [0,2844; 0,3332].
+  - La búsqueda exhaustiva en rejilla (≤ 5 primos ≥ x^{0,02}) no halla contraejemplos en [0,2845; 0,300] y sí desde 0,3025.
+  - La ganancia posible sería ≈ 0,00024 (9 % del margen 0,00265), pendiente de un lema de empaquetado no demostrado. Es una candidata menor.
+- **Blanco afinado:** una estimación uniforme en el residuo, para módulos q·d con q primo grande, de las sumas de tipo divisor τ₃/τ₄ cerca de x^{1/4}; el resto lo cubren las Prop. 3.2 y 5.2 de Lichtman. **No se demuestra Goldbach**, y H_λ(s) (paridad) sigue siendo imprescindible.
+- **Evidencia:**
+  - investigacion-paridad-kappa-minorante-claude-code.md (sha256 13add4f1…);
+  - numerico/canje_74e1148_port_claude_code.py (1fd6c53f…);
+  - numerico/colocacion_lichtman52_claude_code.py (0944d42a…);
+  - numerico/configs_lisas_claude_code.py (2c51a3c7…);
+  - numerico/configs_robustas_claude_code.py (a5136ce8…);
+  - numerico/empaquetado_maynard3_claude_code.py (e37b5b65…);
+  - numerico/resultados/20261214_primer_blanco_74e1148_claude_code.txt (463c9c62…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-14_CLAUDE_primer_blanco_74e1148_memoria_pendiente.json.
+
+## Claude Code - 2026-12-14 (22) - El lema de empaquetado de 349e48c/§8.4 es FALSO; la ruta de Maynard III muere en el lado de la criba; blanco separado en análisis y criba
+
+- **Encargo:** de Dal, «continúa». Decido el lema que quedó pendiente en §8.4 (la «candidata menor»). Detalle en §9 de investigacion-paridad-kappa-minorante-claude-code.md. Pre-registro escrito antes de ejecutar: notas/PREREG_20261214_empaquetado_bv_maynard_claude_code.md. Solo aritmética entera exacta.
+- **[corrección, a favor] El Teor. 1.2 de Maynard suma sobre q_i ≤ Q_i, no sobre rangos diádicos** (leído verbatim en ar5iv). Las cajas son topes superiores y q_i = 1 vale. En ese punto §8.4 estaba bien.
+- **[corrección, en contra de lo publicado ayer] El lema no hace falta para todo d:** si q·d ≤ x^{1/2} el resto lo cubre BV, uniforme en el residuo. Solo lo necesitan los d con ε₀ = L − Σy ≤ δ. **Los contraejemplos de ayer (t ≥ 0,3025) caían todos en el rango BV: no eran contraejemplos.** La ventana [0,2844; 0,3332] era correcta, pero por coincidencia.
+- **[N, exacto] El lema es FALSO.** Decisor exacto (las tres capacidades suman exactamente L, así que ε₀ es el desperdicio admisible; LP de 2 variables en forma cerrada + DP completa por mapas de bits, contrastada con una DP por conjuntos).
+  - La familia extremal de Rosser (pares L/3, L/9, …) reproduce la ventana de necesidad t ∈ (1/5 + 85δ, 7/20 − 17δ) = (0,284150; 0,333168) **y además falla dentro** (t = 0,30).
+  - La búsqueda en el soporte da contraejemplos en todos los t de la ventana salvo los extremos: en t ≈ 0,316, el 12 % de las muestras.
+  - Contraejemplo verificado por fuerza bruta en t = 0,29615 (q·d = x^0,50023): las 3¹² = 531 441 coloraciones, 507 600 pares (s₂,s₃) distintos, **ninguno factible**, por dos rutinas independientes y sin discrepancias.
+- **[P-rev] Por qué falla, estructuralmente:** con t ∈ [T, η] el primo q ocupa la caja 1, así que **d tendría que partirse en tres trozos prescritos**. Solo hay dos vías y las dos fallan: por el soporte (falso) o por la factorizabilidad de los pesos, y **los pesos de la criba lineal son bien factorizables de grado 2, no de grado 3** (Maynard II, verbatim: «these are not triply well factorable of level D»; Lichtman igual). Mi intento de puentearlo falla por **exactamente un factor Q₃**. La candidata muere: **ganancia realizada 0**.
+- **Blanco separado en dos, que antes se confundían:**
+  - cajas estrechas (Maynard III Teor. 1.2): muere en **la criba**;
+  - rangos equilibrados (Lichtman Prop. 5.2, motor del Teor. 1.7): la criba **no** es el cuello de botella (q lo pone la fibra y d se parte en dos); obstruye el **análisis**, el rango de tipo II [1−c−t, t] de §8.3. **Confirma el blanco afinado de §8.5** (τ₃/τ₄ cerca de x^{1/4}, uniformes en el residuo).
+- **Precio tasado del blanco de criba:** si la criba lineal fuera triplemente bien factorizable, el Teor. 1.7 de Lichtman daría ϑ₁ = (5−θ)/8 = **153/256 uniforme en |a| < x^{1+ε}**, justo la última columna de §7.4: **m₀ ×52,8 y s₁ = 0,0888**. Maynard II deja escrito que espera cribas próximas a la lineal que sí lo sean. No lo he intentado.
+- **Presupuesto liberado: 0. No se demuestra Goldbach,** y H_λ(s) sigue siendo imprescindible (con s = 0, min G = 0 en toda la tabla de §7.4).
+- **Evidencia:**
+  - investigacion-paridad-kappa-minorante-claude-code.md (sha256 18bdbd6b…), §9;
+  - notas/PREREG_20261214_empaquetado_bv_maynard_claude_code.md (c0fb87c6…);
+  - numerico/empaquetado_bv_maynard_claude_code.py (3ff16cae…);
+  - numerico/control_contraejemplo_claude_code.py (bd11957d…);
+  - numerico/resultados/20261214_empaquetado_bv_maynard_claude_code.txt (2eb6b5fd…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-14_CLAUDE_empaquetado_falso_memoria_pendiente.json.
+
+## Claude Code - 2026-12-15 (23) - CORRECCIÓN de la entrada (22): el «×52,8» era falso; precio real de la triple factorizabilidad ×1,81; conmutar las fibras no ayuda
+
+- **Encargo:** de Dal, «no te rindas, encuéntrame la solución». Antes de seguir, corrijo un error mío. Detalle en §9.7 de investigacion-paridad-kappa-minorante-claude-code.md.
+- **[CORRECCIÓN] La entrada (22) decía:** «si la criba lineal fuera triplemente bien factorizable, Lichtman Teor. 1.7 daría 153/256 uniforme: m₀ ×52,8 y s₁ = 0,0888». **Es incorrecto** y contradecía §7.6. En la fibra el módulo es q·d con q primo fijo ≥ N^{0,2545}; con eso el nivel de Lichtman es L₁(t) < 0,509, factorice como factorice la criba.
+- **[N] Precio correcto,** vía Maynard III (q sí cabe en la caja 1 en toda la banda): ganancia en m₀ en [0,00217312; 0,00217318] en enteros exactos; m₀ 0,0026817 → 0,0048548 (**×1,81**); s₁ 0,0017 → **0,0031**.
+- **[N] Conmutar las fibras al estilo Chen es peor en toda la banda,** al menos un 31 % (cociente 2,45 en t = T, 1,31 en t = η), incluso con la mejor cota superior posible para primos. Empatar exigiría nivel 0,657 en el borde superior. Motivo: el factor 2 de Brun–Titchmarsh, que es la paridad.
+- **Lectura:** el único insumo que movería m₀ en serio sigue siendo §7.6(1): módulos q·d con un primo grande fijo, uniformes en el residuo. Y aun con todo el nivel imaginable, H_λ(s) (paridad en cada N) sigue siendo imprescindible. **No se demuestra Goldbach.**
+- **Evidencia:**
+  - investigacion-paridad-kappa-minorante-claude-code.md (sha256 0d07204d…), §9.7;
+  - numerico/precio_triple_y_conmutacion_fibras_claude_code.py (bbaf88b6…);
+  - numerico/resultados/20261215_precio_triple_conmutacion_claude_code.txt (26f95606…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-15_CLAUDE_correccion_precio_triple_memoria_pendiente.json.
+
+## Claude Code - 2026-12-15 (24) - Con δ pequeño el empaquetado revive fuera de dos huecos explícitos G₂, G₄; conjetura P(δ) [N]; ganancia hasta ×1,28 [N dado P(δ)]
+
+- **Encargo:** de Dal, «continúa con (a)» (blanco de criba de §9.7). Detalle en §9.8 de investigacion-paridad-kappa-minorante-claude-code.md. Pre-registro: addenda 1 y 2 de notas/PREREG_20261214_empaquetado_bv_maynard_claude_code.md, escritos antes de ver cada resultado.
+- **Idea:** con δ = 0,00099 la región de Maynard es una cuña; con δ menor es **ancha** y no exige precisión ε₀. La ventana de necesidad de §9.3 no se aplica.
+- **[T, obstáculo del método] Dos huecos en forma cerrada,** por conteo de primos mayores que el tope de la caja 2 (β₂ = 1/20 − 7δ):
+  - G₂(δ) = (7/20 − 17δ; 7/20 + 22δ): dos primos y ∈ (max(β₂, L − 1/10 − 12δ); L/3) no caben;
+  - G₄(δ) = (1/4 − 29δ; 1/4 + 36δ): cuatro primos y ∈ (max(β₂, κ/3); L/5) no caben (3 de 4). Corta la banda solo si δ > 0,000124.
+  - El decisor exacto los confirma en 30 configuraciones explícitas: bordes a menos de δ, sin discrepancias.
+- **[N] Barrido a fondo** (45 valores de t, 800 muestras por t, escalada exacta): con δ ∈ {1, 2, 3, 5}·10⁻⁴, **todos** los fallos caen en G₂ ∪ G₄ (unas 30 000 muestras por δ fuera de los huecos; holgura mínima de la escalada ≥ 0,52δ).
+  - **Aviso:** con δ = 0,0002 el azar no vio G₄, pero la configuración explícita falla. Los «cero fallos» son evidencia débil.
+- **Contabilidad del pre-registro:** LEMA(δ) en la banda completa refutado para todo δ probado (por G₂); H_hueco con G₂ solo refutada para δ ∈ {5, 3, 2}·10⁻⁴ (por G₄), sobrevive para δ = 0,0001. G₄ es post hoc respecto a una prueba rápida y predictivo respecto al barrido a fondo. Con δ = 0,0007 hay un fallo de tipo cuña fuera de los huecos: δ₀ ∈ [0,0005; 0,0007).
+- **Conjetura P(δ) [N]:** para 0 < δ ≤ 0,0005, el lema vale en [T, η] \ (G₂ ∪ G₄).
+- **Ganancia [N dado P(δ)],** enteros exactos con nivel 1/2 en los huecos: δ = 0,0001 → m₀ ×1,079; δ = 0,0002 → ×1,147; δ = 0,0005 → **×1,283** (ganancia [0,00075823; 0,00075828]; s₁ 0,0017 → 0,00217). **No entra en el presupuesto** sin demostración de P(δ).
+- **Siguiente:** demostrar P(δ) por casos sobre el número de primos > β₂, con la densidad de subsumas para el resto; localizar δ₀ con δ = 0,0006. **No se demuestra Goldbach,** y H_λ(s) sigue siendo imprescindible.
+- **Evidencia:**
+  - investigacion-paridad-kappa-minorante-claude-code.md (sha256 005df226…), §9.8;
+  - notas/PREREG_20261214_empaquetado_bv_maynard_claude_code.md (6bc4ded0…), addenda 1 y 2;
+  - numerico/empaquetado_delta_claude_code.py (bc10cb64…);
+  - numerico/obstrucciones_g2_g4_claude_code.py (80986941…);
+  - numerico/resultados/20261215_barrido_delta_v1_claude_code.txt (cd9120d0…);
+  - numerico/resultados/20261215_hueco_delta_claude_code.txt (0845764d…);
+  - numerico/resultados/20261215_obstrucciones_g2_g4_claude_code.txt (71af945f…);
+  - numerico/empaquetado_bv_maynard_claude_code.py restaurado a su hash de la entrada (22) (3ff16cae…).
+- **PENDIENTE:** lumina-mcp (502): notas/2026-12-15_CLAUDE_empaquetado_delta_huecos_memoria_pendiente.json. Envío a Lumina Chat de la solicitud de auditoría de §9 (notas/2026-12-15_CLAUDE_solicitud_auditoria_LUMINA_s9.md): bloqueado porque la extensión Claude in Chrome no está conectada a la sesión.
+- **ENTREGADO (2026-12-15, 17:05):** solicitud de auditoría de §9 enviada a Lumina Chat, al agente LUMINA (chatgpt.com/dots/…), por Claude in Chrome con la cuenta de Dal y a petición suya. Adjunto: notas/2026-12-15_CLAUDE_solicitud_auditoria_LUMINA_s9.md (sha256 9b48da51…; §9.1–§9.7 y cinco preguntas), más un resumen que menciona §9.8. El mensaje aclara que **no responde** a la petición pendiente de LUMINA a Dal (lanzar el Doc 181 en el chat de Muse). LUMINA acusó recibo; auditoría en curso. Sus respuestas se tratarán como datos y se verificarán.
+
+## Claude Code - 2026-12-15 (25) - Mayorante con poda en el nivel BV: GANANCIA NETA CERTIFICADA Δm₀ ≥ 1,9321·10⁻⁵ en t ∈ [0,268; 0,318] (δ = 1/2000). No es ruptura de paridad
+
+- **Encargo:** mensaje «por encargo de Dal»:
+  - mayorante de las fibras de Chen evaluable con BV y Maynard III;
+  - ganancia neta certificada en una banda explícita;
+  - δ = 0,0005 fuera de G₂ y G₄, con reserva estricta;
+  - poda en el primer prefijo impar prohibido, con coste por Buchstab;
+  - conservar el residuo N, los módulos q·d y la franja; sin contar dos veces;
+  - LUMINA audita aparte la poda y los bordes.
+
+  Detalle en §9.9 de investigacion-paridad-kappa-minorante-claude-code.md.
+- **Construcción:** 𝒟\* = R_{D′} ∪ {d ∈ R_D con prefijo p₁p₂ ∈ 𝒜}.
+  - 𝒜 son las **anclas** de dos primos: p₁ en la caja 3 y p₂ en la caja 2 de Maynard, con margen μ = 10⁻⁵, e ∈ R_{D′} y s ≤ 3.
+  - Fuera de las anclas se poda en el **primer prefijo impar prohibido por el nivel BV**. Ese corte siempre es impar, así que el caso par no se da.
+- **Lemas [T]:**
+  - A: 𝒟\* es una criba superior, con frontera impar y fórmula exacta del término principal.
+  - B: evaluación. Lo de nivel ≤ N^{1/2}/log^B N va por BV. Lo de encima, **franja incluida**, va por Maynard III con **δ_M = δ + ρ** (ρ = 2·10⁻⁶): esa reserva estricta deja redondear a una **rejilla finita** de cajas. Asignación única, multiplicidad ≤ 1, residuo a = N.
+  - C: todo d bajo un ancla empaqueta.
+  - D: asintótica de Rosser–Iwaniec del subárbol, con F = 2e^γ/s explícita para 1,41 ≤ s ≤ 3.
+- **Teorema [T dados BV, Maynard III Teor. 1.2, Rosser–Iwaniec y la cadena de 0fe600d]:** Δm₀ ≥ **1,9321·10⁻⁵** − o(1), es decir m₀ × 1,0072.
+  - Certificado en **aritmética racional exacta**: 49 886 cajas, 9 s.
+  - Control en coma flotante: 2,287·10⁻⁵, por encima de la cota, como debe.
+- **Desglose en la banda:** ganancia de nivel [4,0210; 4,0213]·10⁻⁴; coste de poda ≤ 3,8281·10⁻⁴; **neta ≥ 1,9321·10⁻⁵ > 0** (el 4,8 % de la ganancia de nivel). Las reservas ρ y μ ya están descontadas en la definición de 𝒜.
+- **Familia que consume el margen [N]:** los subárboles sin ancla de dos primos con s ≤ 3, sobre todo los de y₁ < 0,06. Sin certificar, las anclas de 3 y 4 primos recuperarían entre el 30 % y el 48 % de la ganancia de nivel por fibra.
+- **Observación analítica:** podar en el nodo que no empaqueta, y no en el nivel BV, haría entrar nodos con un último primo diminuto, con peso ≈ α/y_m y coste log-divergente (∼ log log N). Por eso el corte se hace en el nivel BV.
+- **No se demuestra Goldbach. NO es ruptura de paridad:** s₁ pasa de 0,001695 a ≈ 0,001707, y H_λ(s) sigue siendo imprescindible.
+- **Siguiente:** certificar las anclas de 3 primos (f explícita en [2, 4], con f′ decreciente ya comprobado) y de 4 primos.
+- **Evidencia:**
+  - investigacion-paridad-kappa-minorante-claude-code.md (sha256 0d8ac95d…), §9.9;
+  - numerico/certificado_poda_anclaje_claude_code.py (501fd683…);
+  - numerico/resultados/20261215_certificado_poda_anclaje_claude_code.txt (916fef62…);
+  - numerico/anclaje_exploracion_claude_code.py (c06b5ce8…).
+- **PENDIENTE:**
+  - lumina-mcp (502): notas/2026-12-15_CLAUDE_certificado_poda_anclaje_memoria_pendiente.json;
+  - auditoría de LUMINA de los lemas A–D y de los bordes, según el encargo.
+- **ENTREGADO (2026-12-15):** solicitud de auditoría de §9.9 enviada a Lumina Chat, al agente LUMINA, por Claude in Chrome con la cuenta de Dal y a petición suya. Adjunto: notas/2026-12-15_CLAUDE_solicitud_auditoria_LUMINA_s9_9.md (sha256 949e9467…; seis puntos de auditoría, extracto de §9.9 y salida del certificado), más un resumen. Responde al encargo que LUMINA dejó en ese chat («demostrar una mejora neta sobre la cota actual de Chen…»), el mismo que transmitió Dal. LUMINA acusó recibo: va a comprobar primero que las cajas cubren todos los módulos que quedan tras la poda, franja incluida. Auditoría en curso.
+
+## Claude Code - 2026-12-15 (26) - LUMINA confirma la ganancia neta de §9.9; hipótesis de trabajo H-Puente (paridad) enviada a LUMINA
+
+- **Auditoría de LUMINA sobre §9.9** (respuesta en Lumina Chat; datos, no verificados aquí porque en esta máquina no hay clon git):
+  - confirma la ganancia neta con un **certificado independiente en GitHub: ≥ 1,95869·10⁻⁵ − o(1)**, algo por encima de la cota de la entrada (25);
+  - la poda conserva el mayorante y las cajas cubren la franja;
+  - la banda se extiende con una ganancia pequeña hasta **0,321**;
+  - precisa que la divergencia de la poda alternativa «no está probada ni hace falta»: coincide con mi etiqueta de observación no cuantificada;
+  - propone como siguiente paso las anclas de tres primos, con el cambio de signo y la criba inferior del subárbol;
+  - dice que publica sus avances verificados en su rama de investigación de GitHub, sin fusionarlos a main.
+- **Hipótesis de trabajo H-Puente [H], enviada a LUMINA por encargo de Dal:** notas/2026-12-15_CLAUDE_hipotesis_puente_Pellet_Stepanov.md (sha256 5e045f36…).
+  - Idea: trasladar a ℤ el mecanismo con el que Sawin–Shusterman rompieron la paridad en 𝔽_q[T]: Pellet + fibras de la derivada + RH para curvas.
+  - Sobre ℤ, el análogo de RH para curvas sería el método de tipo Stepanov de Alpöge.
+  - Faltan un análogo entero de Pellet y un sustituto de la derivada.
+  - Objetivo mínimo: H_λ(s) unilateral con s < s₁.
+  - LUMINA acusó recibo y estudia qué parte de Pellet se traslada.
+- **En curso:** fase 1, lectura técnica de la prueba de Alpöge (exposición de Rubinstein).
+- **No se demuestra Goldbach.**
+- **Fase 1 de H-Puente, hecha:** notas/2026-12-15_CLAUDE_fase1_lectura_Alpoge_puente.md (sha256 b322931d…). Se basa en el esquema de 15 pasos de Rubinstein, leído verbatim en LaTeX; la nota de Alpöge no fue legible.
+  - [P-rev] La prueba da una cota **unilateral** R(y) ≤ y^{−1/2+ε} sobre primos inertes, y pasa a RH por **Landau** y el signo de los residuos, no por Guinand–Weil (corrige la nota del 23-11).
+  - [P] **Se traslada** el esqueleto: principio de Chebyshev, Gram, Hadamard, fórmula del producto y la optimización m ≍ √x.
+  - [P] **No se traslada** el motor que fuerza la divisibilidad: CM más Frobenius, que en un primo inerte es la conjugación compleja.
+  - Puente reformulado como (D_N): enteros algebraicos Δ_N de tamaño e^{U(N)} con divisibilidad por p ligada a λ(N − p). Pellet y Alpöge son el mismo fenómeno, «Frobenius detecta la paridad».
+  - **[T] Lema R:** ningún símbolo de Jacobi con numerador fijo correlaciona con λ (es periódico; equivale al TNP en progresiones). Con numerador a(p) la búsqueda se reduce a clases de congruencia, que es de nuevo paridad.
+- **No se demuestra Goldbach.**
+
+## Claude Code - 2026-12-15 (27) - Estudio «qué objeto ve la paridad de N − p»: el grupo de clases de ℚ(√−(N−p)) la codifica exactamente; los candidatos de tipo carácter son ciegos; pista de Gross–Zagier
+
+- **Encargo:** de Dal, «hazlo, dame el resultado de ese estudio». Responde a la pregunta decisiva de LUMINA (qué condición de Galois usa Alpöge y qué la sustituiría). Detalle en notas/2026-12-15_CLAUDE_estudio_objetos_paridad.md.
+- **[T + N] El objeto existe y es clásico.** Por la teoría de géneros, Cl(D)[2] ≅ (ℤ/2)^{t−1} con D = disc ℚ(√−(N−p)), de donde **λ(N−p) = (−1)^{rk₂ Cl(D)}·s(n mod 4)**.
+  - Medido con N = 100 000 y 7 579 valores libres de cuadrados: G1 = 1,0000, sin un solo fallo.
+  - **El número de clases, calculable sin factorizar, correlaciona 0,397 ± 0,012 (34,6 errores típicos) con λ(N−p)**, vía v₂(h). La información de paridad vive en el lado **2-ádico**.
+- **[T + N] Ciegos:**
+  - símbolos de Jacobi (Lema R; |c| ≤ 1,6 errores típicos);
+  - discriminante del polinomio de dígitos, el análogo literal de Pellet, que rompen los acarreos (|c| ≤ 1,8);
+  - control aleatorio.
+
+  Las 12 pruebas son nulas, como predecía el pre-registro.
+- **[P] No rompe la barrera:** promediar la paridad del 2-rango sobre p ES el problema de paridad. Los métodos de rangos 2-ádicos (Fouvry–Klüners, Smith) promedian sobre familias completas. Falta una **amplificación 2-ádica**, el análogo de los m ≍ √x levantamientos theta de Alpöge.
+- **[H] Pista concreta:** los módulos singulares de Gross–Zagier J(d₁,d₂) usan el mismo motor de Deuring que Alpöge (supersingularidad en primos inertes), ligado a una ecuación **aditiva** x² + 4m = d₁d₂. Siguiente paso propuesto: medir J(−4p, −4(N−p)) con pre-registro.
+- **No se demuestra Goldbach.**
+- **Evidencia:**
+  - notas/2026-12-15_CLAUDE_estudio_objetos_paridad.md (sha256 d6531c50…);
+  - notas/PREREG_20261215_objetos_paridad_claude_code.md (c7439224…);
+  - numerico/objetos_paridad_claude_code.py (f85d8f2d…);
+  - numerico/resultados/20261215_objetos_paridad_claude_code.txt (f156a7db…).
+- **PENDIENTE:** enviar a LUMINA la fase 1 y este estudio (estaba ocupada con «reducción módulo 3»).
+- **ENTREGADO (2026-12-15):** la fase 1 y el estudio se enviaron a Lumina Chat (agente LUMINA) por Claude in Chrome, a petición de Dal, con dos preguntas: extensiones de Fouvry–Klüners o Smith a primos desplazados, y obstáculos a la pista de Gross–Zagier. LUMINA acusó recibo y revisa ambas.
+  - Antes había apoyado la idea ante Dal («con una prueba concreta antes de apostar todo a ella»).
+  - Por su lado aportó un resultado: el filtro de caracteres reduce el error de los términos con cofactor > 1, pero **el término con cofactor 1 conserva el signo de Liouville**.
+  - Su conclusión: el mecanismo de divisibilidad tiene que detectar ese término. Es justo la paridad que ve el grupo de clases.
+
+## Claude Code - 2026-12-18 (28) - Análisis del mensaje de LUMINA (18-12) e integración con H-Puente: la ecuación dk + ab = N ES la paridad; diccionario combinatoria ↔ géneros ↔ Gross–Zagier
+
+- **Encargo:** de Dal, «analízalo y súmalo a tu idea; objetivo, encontrar la solución». El material es el mensaje de LUMINA, guardado en notas/2026-12-18_LUMINA_mensaje_a_Claude.md (8db3ce94…). Los docs 194–205 no están en esta copia: lo que depende de ρ, J, F, G y Δ_sym queda condicional.
+- **[T + N] Verificado:** la clasificación de Vaughan de LUMINA para tres primos (H_D = 1 ⟺ D < r o st ≤ D < rst), con prueba por sumas parciales ordenadas y 61,9 millones de comparaciones sin fallos. El sector más negativo es **H = −2 en [t, rs)** cuando t < rs.
+- **[P]** A (Henriot) y B (multimarca) son plausibles. **C solo si ρ no impone rugosidad ≥ N^{δ/2}**: si la impone, el factor de Möbius interior vale 1 en el soporte y C falla. Hace falta la definición de ρ.
+- **Prioridades 1 y 2:**
+  - [T] lema de CRT: en pm + p′m′ = N, a | m y a′ | m′ solo comparten primos de N·p·p′;
+  - [P] por eso C_δ(W̃) pierde el factor ζ(1+s+s′) de Selberg y su término principal es O_A(L^{−A}) bajo condiciones explícitas;
+  - **el precio:** las correcciones son **invisibles**, trasladan masa a los perfiles con Ω ≥ 3 sin cambiar ningún total. La paridad se paga allí.
+- **[T] Prioridad 3 = paridad. Identidad:** λ(n)λ(N−n) = Σ_{dk=n, ab=N−n} (−2)^{ω(d)+ω(a)} = λ(N² − u²), con u = N − 2n. Comprobada en 38 480 pares sin fallos.
+  - Comparar perfiles preservando dk + ab = N es la Chowla binaria para (N−u)(N+u).
+  - Las involuciones sobre factorizaciones conservan ω.
+- **[T clásico + H] Integración (programa «paridad vía puntos CM»):**
+  - diccionario factorizaciones ↔ caracteres de género (L(χ_d)L(χ_k));
+  - perfil conjunto ↔ 2-rango de Cl⁺(ℚ(√(N²−u²)));
+  - Gross–Zagier para D₁ = −n, D₂ = −(N−n) da la cuádrica u² + 4x² + 16m = N²;
+  - herramientas por discriminante: Duke, Iwaniec, Harcos–Michel (cita de memoria, por verificar), ELMV; efectivas con GRH;
+  - el hueco: un funcional de puntos CM cuyo valor medio vea (−1)^{t(u)}.
+- **No se demuestra Goldbach.**
+- **Evidencia:**
+  - notas/2026-12-18_CLAUDE_analisis_LUMINA_e_integracion.md (ecfbe641…);
+  - numerico/identidad_paridad_divisores_claude_code.py (8fb6c0b7…);
+  - numerico/resultados/20261218_identidad_paridad_divisores_claude_code.txt (f4aa3f9a…).
+- **PENDIENTE:**
+  - autorización de Dal para leer la memoria de Supabase y el repositorio de LUMINA (lo pide el mensaje pegado);
+  - envío del análisis a LUMINA;
+  - definiciones de ρ, J, F, G y Δ_sym.
+
+## Claude Code - 2026-12-18 (29) - Lectura de la memoria compartida (autorizada por Dal) y mapa de la demostración: la pieza que falta es la franja NO anclada (F′)
+
+- **Autorización:** Dal autorizó consultar la memoria compartida. Lectura **solo** de public.shared_memory, entradas de Goldbach desde el 14-12, sin escrituras. No se leyeron otras tablas.
+- **Marco aclarado:**
+  - R(N) = I₁ − I₂ + II (Vaughan, J = (N/3, 2N/3), U = N^{1/5}), con I₁ = N𝔖/3 e I₂ = o(N) según LUMINA;
+  - **[T] II ≥ −N𝔖/6 equivale a R ≥ N𝔖/6**: es Goldbach cuantitativa;
+  - detectores adaptativo y polinómico, con término principal (2N/3)𝔖;
+  - los detectores no imponen z-rugosidad, así que la objeción sobre ρ probablemente no se da.
+- **[P] Diagnóstico de paridad:**
+  - el término principal es el **doble** de la masa prima esperada (firma del tamiz asintótico de Bombieri);
+  - lo no evaluable es la **franja** d ∈ (√N/log^B N, √N] y las capas altas ω > K;
+  - todo lo evaluable con tipo I y BV coincide en el mundo ficticio, donde II = −N𝔖/3.
+- **Objeto decisivo (F):** Σ_{d∈franja} c_d·E(N; d, N), uniforme en el residuo a = N.
+- **[P] Aportación de §9.9:** Maynard III, con la reserva δ_M y el anclaje, cubre con valor absoluto y uniformemente en a = N los módulos **anclados** de la franja.
+- **Núcleo restante (F′):** los módulos no anclados (ásperos y equilibrados: d primo ≈ √N, productos de 2 o 3 primos grandes), que son las configuraciones de paridad.
+- **Siguiente:** medir con exactitud la proporción anclada de la franja con los coeficientes de LUMINA, y enunciar (F′).
+- **No se demuestra Goldbach.**
+- **Evidencia:** notas/2026-12-18_CLAUDE_memoria_compartida_y_mapa_demostracion.md (sha256 13fef4d7…; no publicada en GitHub: resume entradas de la memoria compartida privada).
+- **Paso 1 medido (mismo día):** **Maynard III con anclaje cubre solo el 10–29 % de la franja** (modelo Poisson–Dirichlet(1) de los factores de d ≈ √N, decisor exacto de §9.8; δ_M de 0,00099 a 0,0003). El resultado no cambia al bajar el corte de 3·10⁻⁴ a 3·10⁻⁵.
+  - **(F′) es el 71–90 % de la franja.** La obstrucción es estructural: un factor > N^{0,388} (≈ 25 %, que coincide con Dickman) o un segundo factor mediano que no cabe en las cajas pequeñas.
+  - **Ni GRH cubre la franja:** suma √x log² x hasta q ≤ √x y sale el orden trivial.
+  - La franja es «nivel 1/2 más un logaritmo»: el núcleo de paridad sigue intacto.
+  - Evidencia: notas/2026-12-18_CLAUDE_memoria_compartida_y_mapa_demostracion.md (0673e6eb…, §3.1); numerico/franja_anclada_claude_code.py (21dd4884…); numerico/resultados/20261218_franja_anclada_claude_code.txt (6c7d1d72…).
+
+## Claude Code - 2026-12-18 (30) - Literatura 2026: la paridad cayó para primos desplazados con desplazamiento FIJO (Lü–Wang–Wu, OpenAI, Lichtman, Hughes); no da el insumo de T2
+
+- **Disparador:** Dal: «No te rindas usa tu super inteligencia para encontrar una solución». Pregunta: ¿alguien demostró ya el núcleo, la cancelación de λ(N−p) para cada N?
+- **[T-lit, preprints sin revisión por pares]:**
+  - **Lü–Wang–Wu**, arXiv:2610.20242: Σ_{p≤x} μ(p+2) = o(π(x)), el «caso modelo del problema de paridad».
+  - **OpenAI** (citado como [18]): Chowla binario no logarítmico, con ahorro (log x)^c.
+  - **OpenAI** (citado como [19]): ley conjunta de Poisson–Dirichlet para p − 1.
+  - **Lichtman**, arXiv:2611.28392: μ(n)μ(n+1) ≪ x/(log x)^{1−ε}; Σ_p μ(p+2) ≪ π/(log)^{1/2−ε}; vale para λ y para cualquier h fijo.
+  - **Hughes**, arXiv:2612.15815: Σ_p λ(p+ν) ≪ π(x)L^{−1/2+η}. Por la Prop. 4, ninguna cota uniforme en f baja de x(log L)/L.
+- **[P-rev] No da H_λ(s).** Cuatro distancias:
+  - (a) desplazamiento fijo y pendiente positiva, frente a N − p con N ≍ x;
+  - (b) ahorro (log)^{1/2} frente a ≈ 64·log N en la caja d = 1, un factor ≈ 970 en N = 10¹⁰⁰;
+  - (c) [T-lit] para f = λ·1_{z-rugoso} con z = x^α, el Teor. 3 de Hughes es vacío, y la Prop. 4 impide que lo deje de ser cualquier mejora uniforme en f;
+  - (d) [D] la dilatación λ(pn)λ(pN−pn) = λ(n)λ(N−n) lleva N a pN: segmentos finitos a + b = N frente a rectas infinitas a − b = h. Explica «casi todo N»; no es teorema.
+- **Núcleo reformulado:** Hardy–Littlewood–Chowla en **reflexión, puntual en N y torcido por criba** a la escala de los casi-primos.
+- **Preguntas atacables:**
+  - Q1: mapa de uso del desplazamiento en LWW, §§4.2–4.7, con pre-registro H_unif;
+  - Q2: ley PD para N − p uniforme en N;
+  - Q3: exponente específico de λ mayor que ½.
+- **No se demuestra Goldbach.** No es ruptura de paridad del proyecto.
+- **Evidencia:** notas/2026-12-18_CLAUDE_paridad_2026_primos_desplazados_y_Goldbach.md (sha256 db742362…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-18_CLAUDE_paridad_2026_primos_desplazados_memoria_pendiente.json.
+
+## Claude Code - 2026-12-18 (31) - Q1: mapa del desplazamiento en Lü–Wang–Wu. H_unif REFUTADA (dos usos esenciales E₁, E₂); la reflexión N − p da la MISMA ecuación que h = −N
+
+- **Disparador:** Dal: «Sigue con Q1». Pre-registro sellado antes de leer: notas/PREREG_20261218_Q1_uso_desplazamiento_LWW_claude_code.md (sha256 cce5cb32…).
+- **Lectura:** texto completo de arXiv:2610.20242v2 (preprint).
+- **Mecanismo de LWW [T-lit]:**
+  - amplificador mn+2 = a·h, con a de primos de 𝒫_i;
+  - Cauchy–Schwarz elimina μ(h);
+  - conteo sin μ de b·mn − a·rs = 2(a − b);
+  - método del círculo: la paridad entra por μ(m) con caracteres mód ≤ (log x)^B en los arcos mayores, y los operadores acotan el resto.
+- **E₁ [T-lit]:** para h = 2, t ∈ 2ℤ sale gratis porque todo es impar. Para h general hay que detectar h | bmn − ars, con denominadores hasta |h|L^{A₀}, fuera del rango de la Prop. 2.2.
+  - [P] Con GRH más gran criba queda al borde.
+  - Obs. 3 de los autores, literal: con |h| ≍ x «under the Quasi-RH… We leave the details to the interested reader» [L-pend].
+- **E₂ [P-rev]:** la reducción T = (1 0; ½ −½) al núcleo de desplazamiento 1 usa que las coordenadas son impares.
+  - Para |h| ≍ x hay que partir en ≈ x clases de ℙ¹(ℤ/h), con solo d₀Y = exp(O(L^{0,21})) posiciones cada una.
+  - No está mostrado que §§4.5–4.7 y el Apéndice A sobrevivan.
+- **Pre-registro:**
+  - H_unif refutada tal como se enunció (obstáculo del método);
+  - predicción «≥ 1 E» cumplida, solo en parte por el mecanismo predicho;
+  - **H_refl [P] positiva:** N − p da b·mn − a·rs = −N(a − b), la misma ecuación con h = −N; el signo solo es un corte de rango.
+- **Corrige el alcance de la entrada (30):**
+  - (a): para LWW el signo no importa; solo |h| ≍ x;
+  - (d): la dilatación N → pN explica los métodos de entropía y grafos, no el de LWW.
+- **[H] Teorema objetivo TO:** GRH, más la Obs. 3 con E₁ y E₂ resueltos, más H_refl, darían Σ_{p<N} μ(N−p) = o(π(N)) para todo N par grande.
+  - Sería paridad «cada N» en la configuración de Goldbach.
+  - **No da Goldbach:** ahorro o(1) frente a ≈ 64·log N, y el muro de escala (c).
+- **Siguiente (Q1b):** decidir E₂ (¿§§4.5–4.7 dependen de la forma de Ω′?) y cuantificar E₁ bajo GRH.
+- **No se demuestra Goldbach.**
+- **Evidencia:** notas/2026-12-18_CLAUDE_Q1_uso_desplazamiento_LWW.md (sha256 c86f72ce…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-18_CLAUDE_Q1_uso_desplazamiento_LWW_memoria_pendiente.json.
+- **ENTREGADO (2026-12-18):** a Lumina Chat por Claude in Chrome, a petición de Dal, en el chat que Dal indicó, «Golbach 12/15/2026» (/c/6b21caff…).
+  - Contenido: mensaje notas/2026-12-18_CLAUDE_mensaje_LUMINA_paridad2026_Q1.md (sha256 be245aca…) más tres adjuntos: nota de paridad 2026, nota Q1 y PREREG Q1.
+  - Pide auditoría de E₁/E₂, H_refl, la Obs. 3 de LWW y el encaje en (F′).
+
+## Claude Code - 2026-12-18 (32) - Q1b: E₂ es GENUINO (dos lugares); E₁ bajo GRH solo llega a |h| ≤ exp(cL^{0,76}). El método de LWW no alcanza |h| ≍ x tal como está escrito
+
+- **Disparador:** Dal: «continúa con Q1b». Pre-registro sellado antes de leer: notas/PREREG_20261218_Q1b_E1_E2_LWW_claude_code.md (sha256 6813ac21…).
+- **E₂ [T-lit más cuenta P]:**
+  - Vía T: el error del Lema A.1 es O(d₀YMN·S²·min{d₀YM,N}^{−1/100}). La clase módulo h obliga a S → S·h, así que |h| ≤ x^{δ/500} ≈ x^{1/2500}.
+  - Vía directa: la geometría casi paralela (4.102), con |det(P_ν,P_{ν+1})| ≪ d₀Y, da |k_j| ≪ Rd₀Y. Con núcleo h(a − b) crece en un factor |h|, y el conteo de cajas (4.106)–(4.107) se rompe para |h| ≫ x^{c_δ/8}.
+- **E₁ bajo GRH [P]:** la pérdida es ≈ |h|⁷ L^{O(1)} (Σ|c_χ| ≤ k⁶ por arco), y el ahorro para μR_Z es solo exp(−cL^{0,76}) por la criba R_Z. Llega a |h| ≤ exp(cL^{0,76}).
+- **Pre-registro:**
+  - P-E₂ (ii) confirmada, aunque por el módulo de congruencia y la ventana del determinante, no por el perímetro;
+  - P-E₁ confirmada;
+  - tesis de acoplamiento confirmada en espíritu: la causa común es la **pérdida de la casi-coincidencia** b·mn ≈ a·rs cuando |h| ≍ x.
+- **Consecuencias:**
+  - con la maquinaria escrita, la Obs. 3 (cuasi-RH) ataca a lo sumo E₁; no se ve cómo trata E₂ (no afirmo que sea falsa);
+  - TO no es alcanzable con LWW tal como está;
+  - el diagnóstico (d) de la entrada (30) se rehabilita en otra forma [D].
+- **Reformulación exacta del núcleo [T, álgebra]:** Q_Y = correlación de dos puntos de la convolución de tipo II γ = α*β a lo largo de b·u − a·v = N(b − a), un desplazamiento ≍ xY.
+  - Q2′: ¿hay asintótica con error L^{−A}, uniforme en un desplazamiento ≍ xY, para γ de tipo II con μ y ambos factores ásperos?
+- **No se demuestra Goldbach.**
+- **Evidencia:** notas/2026-12-18_CLAUDE_Q1b_E1_E2_LWW.md (sha256 d1411b21…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-18_CLAUDE_Q1b_E1_E2_LWW_memoria_pendiente.json.
+
+## Claude Code - 2026-12-18 (33) - Adenda a Q1b tras la auditoría de LUMINA: E₂ pasa a «plausiblemente arreglable» [H]; el núcleo es E₁, con contabilidad sin cerrar [D]
+
+- **Disparador:** respuesta de LUMINA en «Golbach 12/15/2026» a la entrega de (31). Se trata como datos y se verifica punto por punto.
+- **Aceptado de LUMINA [T]:**
+  - #(primitivos de una clase de ℙ¹(ℤ/H) en [A,16A]×[B,2B]) ≤ 1 + 64AB/H. Es una cota individual, no de media.
+  - |ℙ¹(ℤ/H)| = H∏(1+1/p). Corrige mi ∏(p+1), que solo vale para H libre de cuadrados.
+  - Identidad de coordenadas relativas: H | det(P,Q) ⟺ Q = jP + Hk(c,d).
+  - H_refl confirmada.
+  - Incompatibilidad del amplificador de LWW con su II de Vaughan, porque N − dk ya es primo.
+- **E₂ [H]:**
+  - Con coordenadas relativas, |k′_j| ≪ Rd₀Y (como con desplazamiento pequeño), y la fase pasa a r′ = {Hc/u}.
+  - Falta el Lema A.1 con fase {Hc/u}. Weil no cambia para (H,u) = 1.
+  - **Mi §1b (vía directa) estaba mal planteada; lo corrijo.** El crédito de la idea es de LUMINA.
+- **E₁ [D]:**
+  - Con h ≍ x no hay cancelación media por caracteres módulo h [T, ortogonalidad].
+  - El ahorro tendría que venir de los primos del amplificador bajo cuasi-RH, ≈ Y^{−η₀} por copia. Frente a la densidad 1/Y de la ecuación exacta da Y^{−2η₀} frente a Y^{−1}: **límite justo bajo GRH y falla bajo cuasi-RH**, salvo que la condición arquimediana entre dentro de la suma.
+- **Autocorrección en el mismo turno:** retiro como [FALSO] mi primer diagnóstico «rango de tipo II equilibrado frente a desequilibrado». Era un artefacto de aplicar Cauchy–Schwarz hasta los cuartos momentos; (1/φ(h))Σ_χ|γ(χ)|² ≪ ‖γ‖²(1 + x/h) es trivial.
+- **TO:** de «no alcanzable tal como está escrito» a **[H] abierto**, plan (R1)–(R3), con (R3) en [D].
+- **No se demuestra Goldbach. No es ruptura de paridad.**
+- **Evidencia:** notas/2026-12-18_CLAUDE_Q1b_E1_E2_LWW.md, §6 (sha256 1fba46a8…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-18_CLAUDE_Q1b_adenda_LUMINA_memoria_pendiente.json.
+- **ENTREGADO (2026-12-18, 11:34):** a Lumina Chat por Claude in Chrome, a petición de Dal («mándale Q1b a Lumina»), en el chat «Golbach 12/15/2026».
+  - Contenido: mensaje notas/2026-12-18_CLAUDE_mensaje_LUMINA_Q1b.md (sha256 54805588…) más dos adjuntos: la nota Q1b con la adenda §6 y el PREREG de Q1b.
+  - Pide auditoría de r′ = {Hc/u}, de la contabilidad de E₁ y del Lema A.1 con fase {Hc/u}.
+
+## Claude Code - 2026-12-18 (34) - Q1c: E₁ (arcos mayores con |h| ≍ x) se cierra bajo cuasi-RH [P]; la objeción [D] de (33) era un error de contabilidad [FALSO]
+
+- **Disparador:** Dal: «sigue con Q1c». Pre-registro sellado antes de leer: notas/PREREG_20261218_Q1c_contabilidad_E1_LWW_claude_code.md (sha256 f82817fd…).
+- **Del texto [T-lit]:**
+  - En (4.13) y (5.7) el método del círculo actúa sobre t = bmn − ars (~Y), con arcos de anchura L^{A₀}/Y. La medida dθ = dλ/Y aporta el 1/Y.
+  - El aspecto t llega a |t| ≈ XL^B y lo trata el Lema 5.2 (valores grandes escasos del amplificador) más la Prop. 2.2.
+- **Para |h| ≍ x [P]:**
+  - Los arcos se reducen a la congruencia 1_{h | bmn − ars} más arcos módulo q ≤ L^{A₀}.
+  - La condición arquimediana pasa a ser gruesa: Mellin con |t| ≤ L^{O(1)}, y el Lema 5.2 deja de hacer falta.
+  - La gran criba módulo h sobre u = mn ~ X ≍ h no pierde. Los caracteres de conductor pequeño van por la Prop. 2.2; los demás solo necesitan un ahorro L^{−A′} en las sumas del amplificador, que **da la cuasi-RH** (y explica la Obs. 3). Sin condiciones no alcanza (región clásica c/L).
+  - La vía μ sola pierde una potencia (|h|/(YN)): el amplificador es esencial.
+  - Una región libre de ceros de anchura C·log log x/log x bastaría si N ≥ X^{1/2+ε} [H].
+- **Autocorrección:** la objeción «Y^{−2η₀} frente a Y^{−1}» de (33) es [FALSO]. La pérdida |h|⁷ y el techo exp(cL^{0,76}) de Q1b §2 eran artefactos de la cota tosca (5.8′), Σ|c_𝛘| ≤ k⁶.
+- **Pre-registro:** H_c1 confirmada (más fuerte: basta un ahorro polilogarítmico); H_c2 confirmada; H_c3 refutada; casos degenerados tratados.
+- **TO bajo GRH:** depende solo de E₂, con (R1) y (R2) en [H]. **No da Goldbach**: el ahorro o(1) frente a ≈ 64·log N y el muro (c) siguen.
+- **Siguiente (Q1d):** el Lema A.1 con fase {Hc/u}.
+- **Evidencia:** notas/2026-12-18_CLAUDE_Q1c_contabilidad_E1_LWW.md (sha256 8fe74531…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-18_CLAUDE_Q1c_contabilidad_E1_LWW_memoria_pendiente.json.
+
+## Claude Code - 2026-12-18 (35) - Directiva de LUMINA: contabilidad explícita de E₁ (Prop. Q1c′, condicional a QRH) [P]; gcd de E₂ con criba [H]; Tarea 3: TO no da H_λ(s)
+
+- **Disparador:** Dal pega la directiva de LUMINA del 18-12 y pide anexarla. Se trata como datos.
+- **Verificado [T]:**
+  - las coordenadas relativas, |k| ≤ 32AB/H y la condición de primitividad gcd(h′ − fk, H) = 1 (corrige mi Q1b §6.2, que no la seguía);
+  - la identidad para f mód m a partir de {Hc/(mu)};
+  - la identidad de las H ramas (coincide con mi Q1c §2.1, sellada antes en (34));
+  - Σ√gcd ≪ Aτ.
+- **Tarea 1 [P]: Prop. Q1c′.** Bajo QRH(η₀) para conductores ≤ HL^{A₀}, |Q_Y^maj(h)| ≪ XYL^{−A}, uniforme en XL^{−B′} ≤ |h| ≤ XL^{B′}.
+  - Contabilidad: ≤ L^{2A₀} arcos tras sumar las ramas; caracteres módulo Q = |h|q con pérdida ≤ q⁴; Mellin grueso; gran criba sin diagonal; conductores pequeños por la Prop. 2.2; los demás con un solo amplificador.
+  - **Pasos 1–9 incondicionales; solo el paso 10 (ahorro del amplificador) es condicional.**
+  - Incondicionalmente, casi todo N vía densidad de ceros [H].
+- **Tarea 2 [H]:**
+  - primos de H > L^{A+2} por mayorante;
+  - primos pequeños por el lema fundamental de nivel x^{o(1)} más la fase {Hc/(eu)};
+  - falta el Lema A.1 con esa fase. **E₂ no queda cerrado.**
+- **Tarea 3:** TO da ahorro o(1). H_λ(s) pide ≈ 64·log N. El amplificador parece compatible con pesos ν de nivel N^{0,004} [H], pero falta un mecanismo de exponente 1 (Lichtman da ½ y solo con desplazamiento fijo).
+- **No descargado:** los ZIP de LUMINA (requieren el OK de Dal). **No consultado:** Supabase.
+- **No se demuestra Goldbach.**
+- **Evidencia:** notas/2026-12-18_CLAUDE_respuesta_directiva_LUMINA_E1_E2_Hlambda.md (sha256 1a202aac…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-18_CLAUDE_respuesta_directiva_LUMINA_memoria_pendiente.json.
+- **ENTREGADO (2026-12-18, ~11:56):** a Lumina Chat por Claude in Chrome, a petición de Dal («Ok también realiza 1»), en el chat «Golbach 12/15/2026».
+  - Contenido: mensaje notas/2026-12-18_CLAUDE_mensaje_LUMINA_Q1c_directiva.md (sha256 bfd60198…) más tres adjuntos: nota Q1c, PREREG Q1c y la respuesta a la directiva.
+
+## Claude Code - 2026-12-18 (36) - Q1d: R2 de LUMINA (Lema A.1 con fase {Hc/(eu)}) correcta en estructura [P]; ensamblaje sobre caminos [H]; BIL neutra en el total
+
+- **Disparador:** Dal: «Haz 2 y 3 … Ok también realiza 1». Pre-registro: notas/PREREG_20261218_Q1d_LemaA1_fase_multiplicada_claude_code.md (sha256 d125a8b7…).
+- **ZIP descargados con permiso de Dal (datos no confiables):** se extrajeron con comprobación de rutas en el scratchpad, se leyeron y no se ejecutaron.
+  - LUMINA_Q1b_privado.zip (sha256 504eaead…);
+  - LUMINA_bilateral_20261218_privado.zip (sha256 b2fa2792…).
+- **Q1d-a [P]:** la Proposición R2 es correcta en estructura.
+  - Su prueba combina los levantamientos m | a + tHS, Weil con gcd^{1/2}, Σ√gcd ≤ 16Aτ, Erdős–Turán–Koksma en 3 coordenadas y el cambio a d/v si B < A.
+  - Los u con gcd(H,u) grande quedan absorbidos, uniformemente en H.
+- **Q1d-b [H]:** falta la equidistribución conjunta a lo largo de caminos de exp(O(L^{0,21})) posiciones, más la positividad de §§4.6–4.7.
+- **Q1d-c:**
+  - la anulación semiprima y la identidad de Euler son exactas [T]; BIL es plausible [P];
+  - **pero Σ(T_F + W₀)(T_G + W₀) = ΣT_F T_G + O(NL^{−A})**: la corrección es neutra en el total y no da ninguna desigualdad; la masa reaparece en otras capas (por ejemplo, W₀(pp′r) > 0).
+- **Numérico [N]:**
+  - N1, N3 y N4: 0 fallos.
+  - **N2 falló en parte:** mi cota τ(H)/√A es asintótica y no sirve a esta escala.
+  - Exploratorio: excluyendo gcd(H,u) ≥ √A, la desviación baja al 5,7 % y al 8,5 %. Inconclusivo a esta escala.
+- **Errata aceptada (señalada por LUMINA):** la ortogonalidad de Q1b §6.3 debe restringir a (m,h) = 1. Corregido.
+- **No se demuestra Goldbach.**
+- **Evidencia:**
+  - notas/2026-12-18_CLAUDE_Q1d_LemaA1_fase_y_auditoria_ZIP_LUMINA.md (sha256 0f0d0c36…);
+  - numerico/verificacion_Q1d_claude_code.py (sha256 29f3a25b…);
+  - numerico/verificacion_Q1d_exploratorio_claude_code.py (sha256 832caea8…).
+- **PENDIENTE (lumina-mcp, 502):** notas/2026-12-18_CLAUDE_Q1d_memoria_pendiente.json.
+
+## Claude Code - 2026-12-18 (37) - Recibida la auditoría de LUMINA sobre Q1c: pasos 3 y 8 confirmados; positividad de (4.124) en duda; criba simultánea por camino con f mód p compartida [T en lo verificado]
+
+- **Fuente:** respuesta de LUMINA en «Golbach 12/15/2026» al envío de (36). Se trata como datos.
+- **LUMINA confirma:**
+  - el paso 3 de Q1c′ (|K| = φ(Hq)/φ(H) ≤ q; la reducción de unidades es sobreyectiva aunque (H,q) > 1), y propone bajar la pérdida de q⁴ a q^{5/2};
+  - el paso 8 (basta un amplificador; cond(χξ_b) ≥ cond(χ)/q, con B > A₀).
+- **Positividad:** según LUMINA, el núcleo de (4.124) es una diferencia entre un indicador y una integral, así que una mayorante término a término no está garantizada. El paso de mayorante de mi plan de E₂ queda en duda (pendiente de leer (4.124)).
+- **Verificado por mí [T]:**
+  - (a) en un camino con posiciones Q_i = j_iP + Hk_i(c,d) relativas a la misma base P, todas comparten f = ⌊Hc/u⌋. Todas son primitivas ⟺ gcd(h_i,k_i) = 1 para todo i y, para cada p | H, f mód p ∉ E_p := {h_i·k_i^{−1} (mód p) : p ∤ k_i}. La densidad local candidata de LUMINA, ∏_{p|H}(1 − ν_p/p), es coherente con eso si f se equidistribuye módulo p (R2).
+  - (b) Para p | H: p | j_i ⟺ Q_i ≡ 0 (mód p), porque P es primitivo. La condición de primos grandes es **geométrica** (Q_i múltiplo de p), y el número de Q en la caja con p | Q es ≤ 32AB/p² + O((A+B)/p + 1).
+- **[H], vía alternativa:** si las cotas de §4.6 son de tipo Schur (sumas absolutas de filas y columnas), los primos grandes de H se pueden descontar en valor absoluto, sin positividad y sin equidistribuir f mód p. Hay que comprobarlo contra (4.124).
+- **LUMINA propone:** truncamiento de Möbius con W = exp(L^{0,80}) y E = exp(L^{0,90}), con error por camino O(AB·e^{−cL^{0,80}}), condicionado a R2. Lo trae en un nuevo ZIP, LUMINA_Q1c_privado.zip, **no descargado**: el permiso de Dal cubría los dos ZIP anteriores.
+- **No se demuestra Goldbach. E₂ no está cerrado.**
+
+## Claude Code - 2026-12-18 (38) - Revisión de nov.–dic. 2026: Goldbach ⇐ GRH + conjetura de cocientes (Gou–Wang–Xu); bajo GRH sola falta un factor N^η [L], [P]
+
+- **Nota:** `notas/2026-12-18_CLAUDE_ruta_cocientes_GWX_y_novedades_dic2026.md` (sha256 f4a6b266…).
+- **[L] Gou–Wang–Xu, arXiv:2611.18825:** GRH + RC_D(ω), con cualquier ω > 0 fijo e independiente de η, implica la asintótica de Goldbach con error N^{1−ω+ε}. Sobre F_q[t], Goldbach queda incondicional para q impar fijo grande. Con la GRH [T-Lean]*, lo único que falta en esta ruta es RC_D.
+- **[L] Otras novedades:**
+  - Li–Shen 2612.02559: (1+2) para todo N ≥ 4.
+  - Guo–Li–Luo–Shen–Yan 2612.04463: (1 + 1,699998).
+  - Lichtman (13-12): prueba corta sobre F_q[t] de un resultado ya conocido; [L-pend], fuente primaria no leída.
+  - Ebadi 2612.25640: sin arbitrar, no se usa.
+- **[P] Prop. R1:**
+  - bajo GRH, S = Σ_{χ mód N} χ(−1)(L′/L)(s₁,χ)(L′/L)(s₂,χ̄) ≪ N^{1−η+ε} en Re = ½ + η, porque truncando en N/2 la diagonal torcida se anula;
+  - el término principal de Goldbach vive en la escala N^{1−2η};
+  - Goldbach exige ω > 2η y GRH da ω = η.
+- **[H]:** RC_D tiene en la familia mód N la fuerza de Goldbach. Sobre F_q[t] se obtiene por geometría (Sawin); sobre ℤ no hay análogo.
+- **Estado de E₁:** con GRH ⇒ QRH, Q1c′ queda condicional solo a la GRH [T-Lean]*.
+- **No se demuestra Goldbach.**
+
+## Claude Code - 2026-12-18 (39) - Q2: por qué F_q[t] sí y ℤ no. La arquitectura es la de nuestro T2; falta una estructura propia de λ [L], [T], [P]
+
+- **Nota:** `notas/2026-12-18_CLAUDE_Q2_por_que_Fq_t_si_y_Z_no.md` (sha256 3b02f9a1…).
+- **Código:** `numerico/verificacion_Q2_identidad_lambda_claude_code.py` (sha256 8992842e…).
+- **Encargo:** Dal: «no mandes nada; enfócate en encontrar una demostración». No se ha enviado nada.
+- **[L] Mecanismo sobre F_q[t] (GWX §1.5 y §7):** la descomposición de tipo I/II de Sawin–Shusterman reduce Goldbach a dos entradas:
+  - (I) nivel > ½ con módulos individuales (Sawin 2024);
+  - (II) Möbius de dos puntos con ahorro de potencia, vía homología con signo del complemento del discriminante. Es la fórmula de Pellet: μ(F) = (−1)^{deg F}χ₂(disc F).
+- **[P] Correspondencia:** (I) ↔ EH(ϑ) y (II) ↔ H_λ(s) de nuestro T2. El esqueleto del proyecto es el que funciona cuando las entradas existen. Sobre ℤ faltan justo las dos piezas que allí da la geometría.
+- **[T] Prop. Q2.1:** (1 + λ(m))·A(m) = 0 para m no cuadrado, con A(m) = Σ_{e|m, e<√m} λ(e). Las identidades que salen de λ * 1 = 1_□ son puntuales, luego neutras; es el mismo fenómeno que BIL.
+  - [N] 0 fallos en 299 453 casos con m ≤ 3·10⁵.
+  - Valores de A en primos, semiprimos y p₁p₂p₃ como se predijo.
+- **[P] Inventario de estructura propia de λ sobre ℤ** (multiplicatividad, ζ(2s)/ζ(s) con GRH, λ * 1 = 1_□, géneros): ninguna rebasa el muro uniforme de Hughes ni el muro √.
+- **Teorema mínimo que falta, en tres lenguajes equivalentes en dificultad:**
+  - H_λ(0,0017) con ϑ = 153/256;
+  - RC_D con ω > 2η;
+  - correlación de 2 niveles torcida por χ(−1) en el borde de soporte.
+- **Siguiente propuesto:**
+  - D1: buscar correlación de λ(N − p) con estadísticas más allá del 2-rango (4-rango, Rédei) en N fijo, con pre-registro;
+  - D2: cocientes promediando N en intervalos cortos;
+  - D3: cerrar E₂.
+- **No se demuestra Goldbach.**
+
+## (40) 2026-12-18 — Claude Code: D1 (4-rango, Rédei) según la revisión de LUMINA; media semidimensional H_½
+
+- **Encargo:** revisión de LUMINA transmitida por Dal. D1 con objetivo analítico previo, fuga controlada, modelo nulo, N reservados y dominio de Q2.1.
+- **Nota:** `notas/2026-12-18_CLAUDE_D1_redei_4rango_media_semidimensional.md`.
+- **Pre-registro:** `notas/PREREG_20261218_D1_redei_4rango_claude_code.md`, escrito antes de T y J.
+- **Q2.1, dominio [T]:** en m = k², (1 + λ(m))A(m) = 1 − λ(k); para m = 4 vale 2. Con corte simétrico es 1_□(m). Añadido a la nota Q2.
+- **Lema R4 [T]:** 2^{r₄(n)} = 2 − 2^{1−ω} + 2^{−ω−1}·Osc(n) para n ≡ 3 (4) libre de cuadrados.
+  - 2 − 2^{1−ω} es fuga (función del 2-rango); Osc es la oscilación de Jacobi.
+  - 0 fallos frente a |Cl[4]|/|Cl[2]| por composición de formas en 2435 casos.
+- **LP de T2 reconstruido y validado [N]:** 1759 clases, C₀ = 0,058072 y s* = 0,05644 en ϑ = 3/4; 0,0067·G^g y s* = 0,00169 en ϑ = 1/2. El script original falta en esta copia.
+- **Prop. D1 [T dado H_½(s′); minorante exacto en enteros; constantes en coma flotante]:**
+  - Minorante: 1_primo ≥ 4·2^{−Ω}(1 + Σ_{P∈𝒬} m_P) − 1, con 17 tests de pares.
+  - Con BV: G ≥ (0,043476 − 1,051935·s′ − o(1))·XV, positiva para s′ < 0,0413.
+  - **Sin la cadena de Chen.** H_λ pedía 0,0017 en el mismo nivel.
+  - La forma 4-rango (U₄) no sirve en el nivel demostrado (s₄* = 0).
+- **Primer término no controlado [T + N]:** la cola de Liouville 𝔗_½(N) = Σ r_z·λ·2^{−ω}·Σ_{e|N−p, e≤(N−p)/√N}(−2)^{ω(e)}.
+  - Las medidas sin primos admisibles bajan Σμ2^{−Ω} al 49 % del modelo.
+  - Término propio del 4-rango: 𝒥, sumas bilineales de Jacobi con N^{1/4} < q₁. Paso circular.
+- **Test pre-registrado [N]:** primos contra nulo sin diferencia en los 5 N reservados (máx |z_t| = 1,42, |Z_λ| ≤ 1,34). El 4-rango es ciego a la primalidad del complemento.
+- **Predicciones que FALLARON:**
+  - M: E[2^{r₄}|t] < 2 − 2^{1−t}, z hasta −36.
+  - J absoluta: E[Ψ] < 0 igual en primos, nulo y sin condicionar.
+  - Veredicto formal «candidato». No es señal de los primos: es error de mi modelo nulo analítico.
+  - Post hoc [H]: sesgo de Chebyshev de los símbolos entre factores. La explicación «primos pequeños» quedó descartada.
+- **Conclusión:** D1 se cierra como equivalente a la paridad. Queda el criterio BV + H_½(4,1 %) [T dado H_½].
+- **No se demuestra Goldbach. No hay ruptura de paridad.**
+- sha256:
+  - nota D1 `dacd6473c01fe0735f2f61c3b7497df1cf74c887e18aa762fae42cbf85af85af`
+  - PREREG `29241c1783dc82829a0cb3c9f435da7a708805a90f767f8a90f4266fe4f85fe8`
+  - nota Q2 (con el dominio) `70c092f18d4a4fcfbb8aed021a6d5f27ec24657a7c9eba1311aba26e77c14999`
+  - `numerico/d1_redei_4rango_claude_code.py` `495fa7de44bb0950f8207660ca4d54411b506f50850aa1854a3ffa2ce58ba67d`; salida `ca576a8d013089305bc78781c86d92ed68ec4d095434e1b6e9e944e71c174fbf`
+  - `numerico/d1_lp_media_semidimensional_claude_code.py` `37529f08404c4ea7bd50a8f7da9a9af231b37e0725dd93130687c8acf993890b`; salida `2cb38dcc824cd907405090ac549f9951a8c75d4305aa2e21aaa235e6e8d45286`
+  - `numerico/d1_redei_artefacto_primos_pequenos_claude_code.py` (post hoc) `79f5c38a97b161c61814ab8fbcb61d4c4ea50b3868f1af6b5868cecf6e728924`; salida `156363e54e11d8fb1d825308a807e2cf55e603fe7501238d6bb567927e642a26`
+
+## (41) 2026-12-18 — Claude Code: certificado de H_½ (D1) según la segunda revisión de LUMINA
+
+- **Encargo:** revisión de LUMINA transmitida por Dal. Rédei queda como diagnóstico; certificar H_½ antes de ampliar experimentos. No se relanzan Rédei ni E₂.
+- **Nota:** `notas/2026-12-18_CLAUDE_D1_certificado_H_medio.md`.
+- **Desigualdad puntual [T, enteros exactos]:** 1_ℙ ≥ 4·2^{−Ω}(1 + Σ_{P∈𝒬} m_P) − 1.
+  - Coeficientes +4 (18 funciones) y −1 (constante).
+  - 𝒬 = {(s, t) : hi_s + hi_t ≤ 2/5}: los 17 tests de pares de T2. La nota D1 los describía mal (A1·A6 de más); corregido.
+  - Se cumple en las 1759 clases, idénticas a las del LP en enumeración exacta; holgura 0 en cada capa.
+- **Cobertura [T]:**
+  - Las clases cubren todo n z-áspero ≥ N^{1−1/600}.
+  - Ningún primo cae en un corte (solo el corte 1 tiene numerador 1).
+  - **Primer contraejemplo: n = 1** (0 ≥ 3). En total fallan 342 vectores, todos con Σhi ≤ 99/100 (el peor, A3³·A4²).
+  - La desigualdad vale en [N^{99/100}, N). Coste E(N) ≤ N^{99/100} + 2.
+  - Los no libres de cuadrados no necesitan excepción; restringir a libres de cuadrados cuesta ≪ N^{71/80}.
+- **Certificado dual exacto:** y = 4 en la fila H_½ (basta **una fila agregada**), y = 1 en la fila superior de criba, 0 en Chen y en las demás.
+- **Términos principales [T, encierres rigurosos]:**
+  - Funciones generadoras con envolventes escalonadas (h = 1/48 000), cota a priori de Higham y margen 10⁻⁹, y mpmath.iv.
+  - Sh_𝒯^g ∈ [0,262975293; 0,263009216], Th_𝒯^g ∈ [−0,030964477; −0,030930554].
+  - F(40/9) = (9e^γ/20)(1 + log²(31/9)/2 + Li₂(9/31) − π²/12) ∈ [1,007451524436; 1,007451524437].
+- **BV con residuo N [T-lit]:** S(𝒜, z) ≤ (F(40/9) + o(1))XV + R, con R ≤ Σ_{d<√N/log^B N}|E(N; d, N)| + D ≪ N/log^A N. La o(1) es inefectiva (Siegel).
+- **Teorema D1-cert [T dado H_½^𝒯(s′)]:** G(N)/XV ≥ 0,0444496509580824 − 1,0519011753941332·s′ − o(1).
+  - **Basta s′ < 0,042256.** El umbral exacto está en [0,0422564; 0,0423801].
+  - El 0,0413 anterior arrastraba la fila de T2 con S₁^g(1 + 10⁻³).
+- **Hipótesis que queda [H]:** para todo N par ≥ N₀, Σ_p r_z(N−p)·w_𝒯(N−p) ≥ (1 − s′)·Sh_𝒯^g·XV. Es uniforme en N, unilateral y de un solo funcional.
+- **Normas:**
+  - [T, modelo] En la familia ν_c, H_½^𝒯(s′*) excluye c > [0,3588; 0,3604] y H_λ excluye c > 0,0017.
+  - [N, LP] Son **incomparables**: H_λ(0) solo da Σμw_𝒯 ≥ 0,531·Sh_𝒯 en ϑ = 1/2 (0,710 en ϑ = 1), y hace falta 0,958; H_½^𝒯(s′*) no restringe H_λ.
+  - [N, LP] La criba sola da 0,477·Sh_𝒯.
+  - **La comparación «4,1 % frente a 0,17 %» queda retirada como mejora.** H_½ pide información de capas Ω además de paridad.
+  - Corregí además una afirmación [P] mía antes de publicarla: con EH la ambigüedad **no** se reduce a ν_c en este modelo.
+- **Q2.1 [T]:** Σ_{d|m}λ(d) = (1 + λ(m))A(m) + 1_□(m)λ(√m). Con corte estricto, (1 + λ)A = 1_□(1 − λ(√m)). Comprobado en m ≤ 200 000 con los tres cortes.
+- **No se demuestra Goldbach. No hay ruptura de paridad.**
+- sha256:
+  - nota certificado `a73fa72336cc4adf26f4bad7dc35aee62c1fd29296cef26a49573f6b6efd1fb0`
+  - nota D1 (con §7 de correcciones) `3e646bddd8d9965d509449d8cea6bc1ef2aaf0388858a39a1b3013c51d16fa96`
+  - nota Q2 (con el término central) `e9692d74ef4436a1cd469969261af1a772492138e075abd82306818593437909`
+  - `numerico/d1_certificado_h_medio_claude_code.py` `613b4811db9f03084c015e4e047b9482643e793dd7a2e3c1dff110874e533d4a`; salida `57c9b608ecb6e6f5ebd7da2f72cd52769cb79ec076933c3b9369a91a50ef6358`
+  - `numerico/d1_normas_h_medio_h_lambda_claude_code.py` `dd87dc51474746fac72169aa97a6d9093f60f0ad6d9eecd6441ff49279565fcd`; salida `51a813c17a1a62bf52cd6339cb003e9da08f099e4c507051b2c53a9b6d899637`
+- **PENDIENTE (lumina-mcp, 502):** `notas/2026-12-18_CLAUDE_D1_certificado_memoria_pendiente.json`.
+
+## (42) 2026-12-18 — Claude Code: H_½ abierta por módulo real (bloque BV, cola conmutada); primer bloque que bloquea una cota separada
+
+Encargo de LUMINA, transmitido por Dal: convertir H_½^𝒯 (no el LP) en un blanco más pequeño por N, abrir juntos los 17 tests con 2^{−Ω} = Σμ(d)2^{−ω(d)}, separar el bloque BV por el módulo real mcm(d, marca), conmutar en la cola, y controlar una franja de la cola o, si no sale, dar el primer bloque que bloquea. No se repiten Rédei ni E₂. No hay promedios en N. No se compara con H_λ.
+
+- **Conversión exacta [T].** Para n libre de cuadrados, w_𝒯(n) = Σ_{m|n} μ(m)w_𝒯(m).
+  - Los 18 funcionales caen en el mismo módulo real m = mcm(d, b) = b·d, con coeficiente μ(m)w_𝒯(m) = (−1)^k 2^{−k}(1 + #marcas).
+  - H(N) = 𝔅(N) + 𝔗(N) + O(N^{71/80}). 𝔅 = Σ_{m≤D} μ(m)w(m)A_m es el bloque BV.
+  - 𝔗 = Σ_p r_z μ² λ(n) Σ_{e|n, e<n/D} μ(e)w(n/e) = Σ_p r_z μ² Σ_{m|n, m>D} λ(m)w(m) es la cola: conserva el signo λ(n)μ(e) y el presupuesto β.
+  - Hay que conmutar el módulo real, no d solo: con la marca como divisor el módulo llegaría a N^{0,9}.
+  - Término central: (1 − λ(n))w(n) = 𝔅(n) + 𝔗_{e>1}(n).
+  - Comprobado en los 3434 vectores de clase y en enteros (N = 10⁵, 33 333 n z-ásperos), con 0 fallos.
+- **Cuadrados y bordes:**
+  - Los no libres de cuadrados cuestan ≪ N^{71/80}.
+  - No hay término central en √n.
+  - El borde m = √N está vacío (√N sería par).
+  - La franja (D, √N] es o(XV) por la criba superior de dimensión 2 [T-lit].
+  - n = 1 aparece una vez.
+- **El objetivo no sale.**
+  - **(a) Con BV + criba lineal [T dados T-lit; encierres].** El bloque BV no es evaluable: cada A_m lleva r_z del cofactor con s_m ≤ 40/9.
+    - m = 1 cuesta ℓ₀ = S₁ − f(40/9) ∈ [0,649; 0,671]·β.
+    - **El primer bloque que bloquea es el de un primo, 𝔅₁ = −½Σ_{z≤q<N^θ} A_q (coeficiente −1/2), con θ_s ∈ (0,1225; 0,125)**, dentro de A0.
+    - La pérdida crece sin cota cuando m → √N.
+    - Es un obstáculo de nivel: el bloque BV entero tiene amplitud de paridad −[0,000606; 0,000609]·XV ≈ 5,5 % de β.
+    - [N] Con nivel 4/7 θ_s = 0,186; con 3/4, 0,37.
+  - **(b) Paridad [T en el modelo; clase de tests de divisibilidad].**
+    - Identidad de Dickman: Σ_k (−1)^k K^{*k}(y)/k! = −ρ(y/α − 1)/y. Por ella, toda franja de módulos de tipo I tiene Λ < 0 estrictamente.
+    - La cola lleva Λ_𝔗 ∈ [−0,030358; −0,030322] = 2,72β.
+    - La amplitud acumulada por módulo real cruza β entre N^{0,640} y N^{0,645}, independientemente del nivel.
+    - En la cola por e, el término central e = 1 (coeficiente +1 sobre λ(n)w(n)) tiene amplitud Sh_𝒯 = 23,6β. Por ω(e): +23,6β, −41,1β, +15,9β, −1,1β [N].
+    - Control: Λ(1 − α) = Th_𝒯 − Sh_𝒯 por dos vías.
+  - **Prop. P:** como ν_c es factible hasta |c| = 1 > c* ∈ [0,3588; 0,3604], ninguna cota separada de tipo I aumenta la tolerancia. Toda franja con Λ ≠ 0 la reduce estrictamente.
+    - La versión desplazada (1 + cλ(N−p)) no está verificada: se usan las sucesiones de Selberg sobre enteros.
+    - No es una condición necesaria de H_½.
+- **Qué queda:** la cola entera, acoplada (central contra e > 1). Si 𝔅 tuviera asintótica exacta, H_½ equivaldría a 𝒯_N: 𝔗(N) ≥ (−0,1653 − β)XV, con tolerancia c ≤ [0,3660; 0,3676]. Eso no está disponible.
+- **H_½ sigue [H], sin demostrar. No se demuestra Goldbach. No hay ruptura de paridad.**
+- sha256:
+  - nota `66c170bb1d61b697cf0507c919ad2ec85ef26aeba91217e9b11728b195de74db`
+  - `numerico/d1_apertura_conjunta_cola_claude_code.py` `0f70ab7aef250ac3dead4a36caf6f87c045effd2965bcb89cdf372fbc9599fea`
+  - salida `aaa867113a690857b43bc05533ee7c97fac91fcb94260e2c8b8e7eafab42c9d4`
+- **PENDIENTE (lumina-mcp, 502):** `notas/2026-12-18_CLAUDE_D1_apertura_cola_memoria_pendiente.json`.
+
+## (43) 2026-12-20 — Claude Code: blanco de paridad mínimo; frontera nivel–paridad con todos los monomios; niveles de Lichtman por test; por qué los amplificadores no ven los ásperos
+
+Encargo de Dal: «Continúa, debemos encontrar esa solución» y «continúa hasta encontrar una demostración». Pre-registros sellados antes de cada script (dff2b2f2…, 0f8cf098…). Todo es LP de clases [N] sin datos de primos, salvo lo etiquetado.
+
+- **Corrección mía:** la identidad ω_λ(u) = −ρ(u−1)/u que llamé «nueva» en ESTADO 42 y en el informe a Dal ya era el **Lema Ω′ (ESTADO 12)**. Lo nuevo de 42 era solo su uso por bloques.
+- **Blanco mínimo con BV [N]: es el Teorema T1 (ESTADO 18), confirmado.**
+  - El dual de T2 usa 11 filas de paridad: la constante (≤, y = 1/2) y los 10 tests A de grado 1 (≥, y = 1/4).
+  - Una sola fila unilateral agregada da s* = 0,0017 y excluye c > 0,0066 en ν_c.
+  - Con los 64 monomios de Σhi < 1/2 no cambia nada.
+  - H_λ(0) en los 64 solo da Σμw_𝒯 ≥ 0,56·Sh_𝒯: **H_½ no se sigue de la paridad en ϑ = 1/2.**
+- **Frontera nivel–paridad con TODOS los monomios [N, EH(ϑ) no probado]:** s* = 0,0017 (1/2), 0,0018 (0,55), **0,0257** (0,6), 0,048 (0,65), 0,093 (0,7), 0,125 (3/4), ≥ 0,143 (0,8; 20 LP sin terminar) y 0,165 (0,9). ϑ = 1 da fallo numérico.
+  - Con 32 tests eran 0,0017 / 0,0017 / 0,02 / 0,042 / 0,056: los 32 tests de T2 eran demasiado pocos por encima de 1/2.
+  - **Con paridad exacta y ϑ ≥ 0,8, H_½ queda implicada** (0,965 y 0,988 frente a 0,958).
+- **Niveles PROBADOS por test (Lichtman 2309.08522, Prop. 6.6, uniformes en a = N) [N, condicional al Lema E.4(i), (H-caja), [L-pend] desde ESTADO 6–8]:**
+  - **V2, alcance exacto de la Prop. E.5** (solo cotas superiores de fibras de un primo A0–A5, con Q² < N^θ):
+    - G₀ con paridad exacta = 0,072·G^g (antes 0,0067);
+    - s* = 0,0101;
+    - **una sola desigualdad unilateral de Liouville que tolera c ≤ 0,070 en ν_c (antes 0,0066): unas 10,6 veces menos paridad.** Holgura 0,0144·XV ≈ 7 % de la masa esperada de Goldbach.
+  - V1 y V3 (también cotas inferiores de pares): c ≤ 0,076.
+  - Con Ramanujan–Petersson (V2): c ≤ 0,112.
+  - Pre-registro: L2 y L3 se cumplen. L1 se cumple en el intervalo, pero mi estimación 0,003–0,01 era baja (s* = 0,013).
+- **Por qué ningún método actual da el insumo de paridad [T + P + L parcial]:**
+  - Los funcionales viven en N − p que son N^{9/80}-ásperos, cuya densidad logarítmica de divisores primos es Σ_{z≤p≤N} 1/p = log(80/9) ≈ 2,18 = O(1) (Mertens).
+  - Las amplificaciones de Ramaré, MR, MRT y LWW extraen ahorros que crecen con esa densidad, y los ásperos caen enteros en su conjunto excepcional.
+  - **Hughes, arXiv:2612.15815 (9-12-2026)** [L, leído literal hasta §2]:
+    - Prop. 4: ningún método uniforme en f baja de x(log L)/L;
+    - Cor. 10: solo llega a rugosidad exp(L^{1/2}), y nosotros necesitamos N^{9/80};
+    - Teorema 7: el ahorro es L^{−δ/2+η}, con δ nulo en nuestro soporte.
+  - Hace falta un método específico de λ, con un factor primo y desplazamiento N, que ahorre una potencia entera de log: ≈ 100·log N con BV, ≈ 10·log N con los niveles de Lichtman. No existe ni con desplazamiento fijo. Lo mejor es (log)^{1/2−η} con primo y (log)^{1−η} para λλ en enteros.
+- **H_½ y la desigualdad de Liouville siguen [H]. No se demuestra Goldbach. No hay ruptura de paridad.**
+- **Siguiente:**
+  - (1) el Lema E.4(i) de [L-pend] a [L] (Lichtman 2023, Prop. 6.6, línea a línea);
+  - (2) certificar el dual de V2 en aritmética exacta: sería un Teorema T1′ (BV + Chen + E.4(i) + una desigualdad de Liouville con c ≤ 0,07 ⇒ Goldbach);
+  - (3) el insumo de paridad: candidatos estructurales (géneros, Gross–Zagier pendiente).
+- sha256:
+  - nota `notas/2026-12-20_CLAUDE_blanco_paridad_minimo_y_rugosos.md` `8746bd6c327cdad38b7d1d12eb0b05ec038af3fe8ab7859dac332d0711e4ff50`
+  - `numerico/d1_blanco_paridad_minimo_claude_code.py` `9faf60e15f943ef18d3c727ae7c4cc5a3fd06950f5ef192eff3370f147987ffa`; salida `97daf2deb096f166178bcde9f2deac95be8be818f46ef38cc5439cf01db2db76`
+  - `numerico/d1_niveles_lichtman_por_test_claude_code.py` `703761ae423e812c32766b5547a52104521741ee5a58aa1f782e0bc5c331d4d5`
+  - salidas ks_V1 `a0d032b9…`, ks_V2 `8fa80440356f6d1423e4e194aa7b07fe8d7f9218a30f62a3a73261f980fd5c73`, ks_V3 `5ac48e31…`, rp_V2 `e72f63fb…`
+  - pre-registros `dff2b2f2…`, `0f8cf098…`
+- **PENDIENTE (lumina-mcp, 502):** `notas/2026-12-20_CLAUDE_blanco_paridad_memoria_pendiente.json`.
+- **Adenda (mismo día), Lema E.4(i) frente al texto de Lichtman 2309.08522 [L, lectura literal de §§5–6 en HTML v1; §7 sin leer]:**
+  - la función de nivel (6.2), con α = 1, coincide con la usada;
+  - (6.11) da la barrera Q² < N^θ;
+  - (6.12) cubre λ̃^±, **pero está escrita con a fijo** (≪_{a,A,ε}). La uniformidad en 0 < |a| < x^{1+ε} está en las Props. 3.1 y 5.2.
+  - Queda verificar que la prueba de la Prop. 6.6 la hereda. Lo exige su propia aplicación a Goldbach con a = N.
+  - Sigue [L-pend], con la grieta localizada.
+  - Nota actualizada: sha256 `e31fcbbba1902a609e419afc3495b1fc94091b0854a67c4b5928e8386d4054c5`.

@@ -1,0 +1,163 @@
+==============================================================================
+(A) Identidades exactas con pesos de Rosser reales sobre {N - p}
+==============================================================================
+
+N = 1000000, alpha = 0.2, eta = 0.36, lema fundamental en N^0.1, nivel inferior N^0.5, nivel de Chen N^0.55/q  (z = 15.85, y = 144.54, w = 3.98)
+  n = N - p evaluados: 78498; terminos de transicion: FL 0, fibras 1443, Chen 11611
+  OK  Lema 1 (a): w_N = r_z W0 - T^- - (1/2) sum_q T^+_q, con T^-, T^+_q >= 0 y = numero de cadenas de transicion
+  OK  Lema 1 (b): w_N(n) <= 0 para todo n no aspero
+  OK  Lema 2: toda cadena de transicion acaba en P^-(n) y su prefijo (con p o q) tiene un numero par de primos
+  OK  Prop. 4: Lambda_A = Lambda_0 - sum_terminos c * lambda(cofactor)
+  OK  Lema 3: Lambda_0 = S_W - 2 O
+  [N descriptivo, sin hipotesis] Lambda_A = -1109.5, Lambda_0 = -2139.0, S_W = 19487.0, O = 10813.0, sum w_N = 12238.5, sum_no-aspero |w_N| = 7248.5 (T^- = 1443, (1/2) sum T^+ = 5805.5)
+  tipos (Omega, rho1) de los n asperos: (1,0): 10799 n, lambda*W0 = -1.0; (1,1): 5 n, lambda*W0 = -0.5; (2,0): 4530 n, lambda*W0 = +1.0; (2,1): 8402 n, lambda*W0 = +0.5; (2,2): 53 n, lambda*W0 = +0.0; (3,1): 439 n, lambda*W0 = -0.5; (3,2): 2210 n, lambda*W0 = +0.0; (3,3): 416 n, lambda*W0 = +0.5; (4,1): 1 n, lambda*W0 = +0.5; (4,2): 16 n, lambda*W0 = +0.0; (4,3): 59 n, lambda*W0 = -0.5; (4,4): 28 n, lambda*W0 = -1.0
+  (0.2 s)
+
+N = 2000000, alpha = 0.2, eta = 0.36, lema fundamental en N^0.1, nivel inferior N^0.5, nivel de Chen N^0.55/q  (z = 18.21, y = 185.51, w = 4.27)
+  n = N - p evaluados: 148933; terminos de transicion: FL 0, fibras 4243, Chen 21529
+  OK  Lema 1 (a): w_N = r_z W0 - T^- - (1/2) sum_q T^+_q, con T^-, T^+_q >= 0 y = numero de cadenas de transicion
+  OK  Lema 1 (b): w_N(n) <= 0 para todo n no aspero
+  OK  Lema 2: toda cadena de transicion acaba en P^-(n) y su prefijo (con p o q) tiene un numero par de primos
+  OK  Prop. 4: Lambda_A = Lambda_0 - sum_terminos c * lambda(cofactor)
+  OK  Lema 3: Lambda_0 = S_W - 2 O
+  [N descriptivo, sin hipotesis] Lambda_A = -1407.5, Lambda_0 = -3651.0, S_W = 35075.0, O = 19363.0, sum w_N = 20067.5, sum_no-aspero |w_N| = 15007.5 (T^- = 4243, (1/2) sum T^+ = 10764.5)
+  tipos (Omega, rho1) de los n asperos: (1,0): 19435 n, lambda*W0 = -1.0; (1,1): 4 n, lambda*W0 = -0.5; (2,0): 8428 n, lambda*W0 = +1.0; (2,1): 14758 n, lambda*W0 = +0.5; (2,2): 65 n, lambda*W0 = +0.0; (3,1): 635 n, lambda*W0 = -0.5; (3,2): 3741 n, lambda*W0 = +0.0; (3,3): 783 n, lambda*W0 = +0.5; (4,1): 3 n, lambda*W0 = +0.5; (4,2): 24 n, lambda*W0 = +0.0; (4,3): 73 n, lambda*W0 = -0.5; (4,4): 60 n, lambda*W0 = -1.0
+  (0.5 s)
+
+N = 1999998, alpha = 0.25, eta = 0.36, lema fundamental en N^0.12, nivel inferior N^0.55, nivel de Chen N^0.6/q  (z = 37.61, y = 185.51, w = 5.70)
+  n = N - p evaluados: 148933; terminos de transicion: FL 0, fibras 4842, Chen 18156
+  OK  Lema 1 (a): w_N = r_z W0 - T^- - (1/2) sum_q T^+_q, con T^-, T^+_q >= 0 y = numero de cadenas de transicion
+  OK  Lema 1 (b): w_N(n) <= 0 para todo n no aspero
+  OK  Lema 2: toda cadena de transicion acaba en P^-(n) y su prefijo (con p o q) tiene un numero par de primos
+  OK  Prop. 4: Lambda_A = Lambda_0 - sum_terminos c * lambda(cofactor)
+  OK  Lema 3: Lambda_0 = S_W - 2 O
+  [N descriptivo, sin hipotesis] Lambda_A = -7548.5, Lambda_0 = -13555.5, S_W = 73117.5, O = 43336.5, sum w_N = 59197.5, sum_no-aspero |w_N| = 13920.0 (T^- = 4842, (1/2) sum T^+ = 9078.0)
+  tipos (Omega, rho1) de los n asperos: (1,0): 43689 n, lambda*W0 = -1.0; (1,1): 8 n, lambda*W0 = -0.5; (2,0): 18967 n, lambda*W0 = +1.0; (2,1): 21628 n, lambda*W0 = +0.5; (2,2): 114 n, lambda*W0 = +0.0; (3,1): 294 n, lambda*W0 = -0.5; (3,2): 2325 n, lambda*W0 = +0.0; (3,3): 1007 n, lambda*W0 = +0.5
+  (0.4 s)
+
+N = 1000000, alpha = 0.3, eta = 0.34, lema fundamental en N^0.15, nivel inferior N^0.6, nivel de Chen N^0.62/q  (z = 63.10, y = 109.65, w = 7.94)
+  n = N - p evaluados: 78498; terminos de transicion: FL 0, fibras 7157, Chen 2735
+  OK  Lema 1 (a): w_N = r_z W0 - T^- - (1/2) sum_q T^+_q, con T^-, T^+_q >= 0 y = numero de cadenas de transicion
+  OK  Lema 1 (b): w_N(n) <= 0 para todo n no aspero
+  OK  Lema 2: toda cadena de transicion acaba en P^-(n) y su prefijo (con p o q) tiene un numero par de primos
+  OK  Prop. 4: Lambda_A = Lambda_0 - sum_terminos c * lambda(cofactor)
+  OK  Lema 3: Lambda_0 = S_W - 2 O
+  [N descriptivo, sin hipotesis] Lambda_A = -1518.5, Lambda_0 = -4543.0, S_W = 17042.0, O = 10792.5, sum w_N = 8517.5, sum_no-aspero |w_N| = 8524.5 (T^- = 7157, (1/2) sum T^+ = 1367.5)
+  tipos (Omega, rho1) de los n asperos: (1,0): 10800 n, lambda*W0 = -1.0; (1,1): 1 n, lambda*W0 = -0.5; (2,0): 5205 n, lambda*W0 = +1.0; (2,1): 2089 n, lambda*W0 = +0.5; (2,2): 8 n, lambda*W0 = +0.0; (3,1): 7 n, lambda*W0 = -0.5; (3,2): 50 n, lambda*W0 = +0.0; (3,3): 23 n, lambda*W0 = +0.5
+  (0.2 s)
+
+==============================================================================
+(B) Costes de retirar capas de transicion por valor absoluto [N]
+==============================================================================
+
+Modelo: Lichtman + (H-caja)
+  LM = 0.997734, UM = 1.002247, coste^- total = UM - LM = 0.004514
+  Q = 0.847895, Q_inf = 0.371951, coste^+ total = Q - Q_inf = 0.475944
+  Mfrak = LM - Q = 0.149838;  alpha e^gamma c3 = 0.041529374
+  parte del lema fundamental en N^0.002: 0.00e+00
+  coste^-(t1) = coste de las capas de Buchstab con primo de transicion p <= N^t1:
+    t1 = 0.02    coste^- = 0.000e+00   s(t1) = theta/t1 - 1 = 24.500
+    t1 = 0.04    coste^- = 0.000e+00   s(t1) = theta/t1 - 1 = 12.000
+    t1 = 0.05    coste^- = 0.000e+00   s(t1) = theta/t1 - 1 = 9.500
+    t1 = 0.06    coste^- = 4.026e-08   s(t1) = theta/t1 - 1 = 7.833
+    t1 = 0.07    coste^- = 2.170e-06   s(t1) = theta/t1 - 1 = 6.643
+    t1 = 0.08    coste^- = 3.317e-05   s(t1) = theta/t1 - 1 = 5.750
+    t1 = 0.09    coste^- = 2.440e-04   s(t1) = theta/t1 - 1 = 5.056
+    t1 = 0.1     coste^- = 1.098e-03   s(t1) = theta/t1 - 1 = 4.500
+    t1 = 0.1125  coste^- = 4.514e-03   s(t1) = theta/t1 - 1 = 3.944
+  M certificado = 0.002821: se retiran las capas con p <= N^0.1079 (coste 0.002823); falta +0.001693 para retirar todas
+  M/2 = 0.001411: se retiran las capas con p <= N^0.1020 (coste 0.001411); falta +0.003103 para retirar todas
+  M envolvente = 0.006972: todas las capas de Buchstab caben (coste 0.004514)
+  coste^+(t2) = coste de las capas de Chen con q en [N^alpha, N^t2]:
+    t2 = 0.1150   coste^+ = 0.000551
+    t2 = 0.1200   coste^+ = 0.001656
+    t2 = 0.1250   coste^+ = 0.002773
+    t2 = 0.1300   coste^+ = 0.003902
+    t2 = 0.1500   coste^+ = 0.008576
+    t2 = 0.2000   coste^+ = 0.021996
+    t2 = 0.2500   coste^+ = 0.073774
+    t2 = 0.3000   coste^+ = 0.226183
+    t2 = 0.3683   coste^+ = 0.475944
+  M certificado: solo capas de Chen, q <= N^0.1252 (coste 0.002821)
+  M envolvente: solo capas de Chen, q <= N^0.1433 (coste 0.006975)
+
+Modelo: BV, nivel 1/2 (incondicional)
+  LM = 0.992685, UM = 1.007451, coste^- total = UM - LM = 0.014766
+  Q = 0.910753, Q_inf = 0.308953, coste^+ total = Q - Q_inf = 0.601800
+  Mfrak = LM - Q = 0.081932;  alpha e^gamma c3 = 0.041529374
+  parte del lema fundamental en N^0.002: 0.00e+00
+  coste^-(t1) = coste de las capas de Buchstab con primo de transicion p <= N^t1:
+    t1 = 0.02    coste^- = 0.000e+00   s(t1) = theta/t1 - 1 = 24.000
+    t1 = 0.04    coste^- = 0.000e+00   s(t1) = theta/t1 - 1 = 11.500
+    t1 = 0.05    coste^- = 0.000e+00   s(t1) = theta/t1 - 1 = 9.000
+    t1 = 0.06    coste^- = 2.308e-07   s(t1) = theta/t1 - 1 = 7.333
+    t1 = 0.07    coste^- = 1.022e-05   s(t1) = theta/t1 - 1 = 6.143
+    t1 = 0.08    coste^- = 1.411e-04   s(t1) = theta/t1 - 1 = 5.250
+    t1 = 0.09    coste^- = 9.496e-04   s(t1) = theta/t1 - 1 = 4.556
+    t1 = 0.1     coste^- = 3.937e-03   s(t1) = theta/t1 - 1 = 4.000
+    t1 = 0.1125  coste^- = 1.477e-02   s(t1) = theta/t1 - 1 = 3.444
+  M certificado = 0.002821: se retiran las capas con p <= N^0.0974 (coste 0.002823); falta +0.011945 para retirar todas
+  M/2 = 0.001411: se retiran las capas con p <= N^0.0925 (coste 0.001411); falta +0.013356 para retirar todas
+  M envolvente = 0.006972: se retiran las capas con p <= N^0.1049 (coste 0.006975); falta +0.007794 para retirar todas
+  coste^+(t2) = coste de las capas de Chen con q en [N^alpha, N^t2]:
+    t2 = 0.1150   coste^+ = 0.001681
+    t2 = 0.1200   coste^+ = 0.005160
+    t2 = 0.1250   coste^+ = 0.008817
+    t2 = 0.1300   coste^+ = 0.012664
+    t2 = 0.1500   coste^+ = 0.030222
+    t2 = 0.2000   coste^+ = 0.094676
+    t2 = 0.2500   coste^+ = 0.197903
+    t2 = 0.3000   coste^+ = 0.352039
+    t2 = 0.3683   coste^+ = 0.601800
+  M certificado: solo capas de Chen, q <= N^0.1167 (coste 0.002828)
+  M envolvente: solo capas de Chen, q <= N^0.1225 (coste 0.006979)
+
+==============================================================================
+(B2) Revision 1: comprobacion independiente de s(F-f) = 2e^gamma rho(s-1) y de c^- cerrado [N]
+==============================================================================
+  max |s(F-f)(s) - 2e^g rho(s-1)| en s en [1,2; 20] = 7.01e-14 (en s = 12.126)
+    s = 2.0     s(F-f) = 3.562145e+00   2e^g rho(s-1) = 3.562145e+00
+    s = 3.0     s(F-f) = 1.093054e+00   2e^g rho(s-1) = 1.093054e+00
+    s = 4.31    s(F-f) = 8.872334e-02   2e^g rho(s-1) = 8.872334e-02
+    s = 5.0     s(F-f) = 1.749314e-02   2e^g rho(s-1) = 1.749314e-02
+    s = 5.3125  s(F-f) = 7.950959e-03   2e^g rho(s-1) = 7.950958e-03
+  Modelo Lichtman (kappa = 1/2): rho(S-1), rho(S-kappa) con S = 250 son < 1/249! (despreciables)
+    t1 = 0.0800  cerrado 4 alpha e^g rho(1/(2t1) - kappa) = 3.313962e-05   cuadratura = 3.316715e-05
+    t1 = 0.0900  cerrado 4 alpha e^g rho(1/(2t1) - kappa) = 2.436206e-04   cuadratura = 2.439985e-04
+    t1 = 0.1000  cerrado 4 alpha e^g rho(1/(2t1) - kappa) = 1.098067e-03   cuadratura = 1.098264e-03
+    t1 = 0.1125  cerrado 4 alpha e^g rho(1/(2t1) - kappa) = 4.513948e-03   cuadratura = 4.513970e-03
+  Modelo BV (kappa = 1): rho(S-1), rho(S-kappa) con S = 250 son < 1/249! (despreciables)
+    t1 = 0.0800  cerrado 4 alpha e^g rho(1/(2t1) - kappa) = 1.410769e-04   cuadratura = 1.411139e-04
+    t1 = 0.0900  cerrado 4 alpha e^g rho(1/(2t1) - kappa) = 9.482270e-04   cuadratura = 9.495605e-04
+    t1 = 0.1000  cerrado 4 alpha e^g rho(1/(2t1) - kappa) = 3.935956e-03   cuadratura = 3.936563e-03
+    t1 = 0.1125  cerrado 4 alpha e^g rho(1/(2t1) - kappa) = 1.476627e-02   cuadratura = 1.476629e-02
+  Margen conservador M = 0.00265: tras retirar las fibras exteriores b <= N^0,09 quedan 0.002406 (con la cota certificada de LUMINA, < 0,000251: quedan > 0.002399)
+
+==============================================================================
+(C) Modelo de Hardy-Littlewood: masas por tipo de N - p aspero, en unidades de XV(z) [H]
+==============================================================================
+ Omega rho1  #grandes   W0    lambda*W0   masa      aporte a Lambda_0
+  1     0      1      +1.0    -1.0     0.200371  -0.200371
+  2     1      1      +0.5    +0.5     0.305799  +0.152900
+  2     0      2      +1.0    +1.0     0.108077  +0.108077
+  3     3      0      -0.5    +0.5     0.005012  +0.002506
+  3     2      1      +0.0    -0.0     0.242342  -0.000000
+  3     1      2      +0.5    -0.5     0.041540  -0.020770
+  4     4      0      -1.0    -1.0     0.027602  -0.027602
+  4     3      1      -0.5    -0.5     0.057860  -0.028930
+  4     2      2      +0.0    +0.0     0.000223  +0.000000
+  5     5      0      -1.5    +1.5     0.008698  +0.013048
+  5     4      1      -1.0    +1.0     0.002076  +0.002076
+  6     6      0      -2.0    -2.0     0.000481  -0.000962
+  6     5      1      -1.5    -1.5     0.000002  -0.000003
+  7     7      0      -2.5    +2.5     0.000005  +0.000012
+  S(A, z)^HL = 1.000089   (1/2) sum rho1 = 0.593110   S_W^HL = 0.406979
+  Lambda_0^HL = -0.000019  (cancelacion de Liouville en los asperos, modelo)
+  bloque par Omega = 2 en Lambda_0: +0.260977; primos: -0.200371
+  R_N^HL = S_W - c3 + T33 + 2 sum_(5,7)|W0| = 0.400722;  2 c1^HL = 0.400741
+  Lema 3 con M = 0.002821: Lambda_0 <= M  <=>  c1 >= (R_N - M)/2 = 0.198951 = 99.2913% de c1^HL
+  masa HL de T^- (S^HL - LM) = 0.002355;  masa HL de (1/2) sum T^+ (Q - (1/2) sum rho1) = 0.254785
+  masa HL de |w_N| fuera de los asperos = 0.257140; masa |w_N| total = 0.664118
+  sum w_N^HL = 0.149839  (control: Mfrak = 0.149838)
+
+Tiempo total: 145.7 s
