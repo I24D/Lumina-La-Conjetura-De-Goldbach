@@ -1,0 +1,14 @@
+2C2 = 1.3203237211797  (theory 1.3203236316937392)
+Sfrak(30030) = 5.12126  (doc 218: 5.12126)
+brute vs formula T: 2000 samples, 0 discrepancies
+brute S_J(3000, z=5) = 199.302215 (doc 218: 199.302215), D=27
+  D=50 done, t=1s
+  D=100 done, t=5s
+  D=150 done, t=18s
+  D=200 done, t=60s
+sweep done, t=83s
+z=5: worst quotient -0.049367 at N=12484; negatives: 14713
+z=11: worst quotient -0.000732 at N=155224; negatives: 188
+N=12484 z=5: S/(NS)=-0.0494 (doc -0.0494), S0/(NS)=0.0467 (doc +0.0467), A_tot/(NS)=0.0502 (doc 0.0502), B/(NS)=0.0995 (doc 0.0995), D/(NS)=0.0961
+ALL VALIDATIONS PASSED
+saved series.npz

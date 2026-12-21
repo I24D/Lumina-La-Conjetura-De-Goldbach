@@ -1,0 +1,4 @@
+z=5: alineados gen=13426 chk=13426; no alineados gen=202583 chk=202583  (51.3s)
+z=11: alineados gen=7815 chk=7815; no alineados gen=160192 chk=160192  (89.1s)
+Identidad (chequeo interno, estrato generico): peor err = 5.33e-15, violaciones = 0
+Alineados: 21241 filas; no alineados: 362775 filas
