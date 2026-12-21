@@ -2735,3 +2735,31 @@ Encargo de Dal: «Continúa, debemos encontrar esa solución» y «continúa has
   - numerico/resultados/20261221_puente_IV_caja_bilineal_claude_code.txt `2e017332df23acd32aa98205d79a12578a2aaab22a643e0362c6e4696d37c1fe`
   - notas/2026-12-21_CLAUDE_puente_IV_liouville_reflejado_formas_bilineales.md `d9097b675dcdd10afbc2892946409ce9485cbe4e021739a9f2cc5192ad2eb93e`
 - **Subido a GitHub y Supabase con el OK de Dal** («Ok sube a GitHub y supabase»). JSON: notas/2026-12-21_CLAUDE_puente_IV_memoria_pendiente.json.
+
+## (60) 2026-12-21 · Claude Code · Puente IV-b: la máscara rugosa es intrínseca (las torsiones de criba no la quitan; errata de (59) §4); la variante rugosa en N = 10⁹ a la escala de la paridad (R1–R5 y T1–T4 pasan)
+
+- **Disparador:** Dal: «Hazlo», sobre el paso 2 de (59): la variante rugosa con torsiones de criba en N = 10⁸–10⁹.
+- **Estructura de la máscara [T]:**
+  - p | N: r_z da la máscara producto 1_{p∤u}·1_{p∤v}.
+  - p ∤ N: torsiones por subretículo, M = Σ_{d|P′} μ(d)·⊕_a A_{d,a}, con A_{d,a} = λ(d)·[λ((N − uv)/d)]_{u≡a, v≡Nā}. Por tanto σ₁(M) ≤ Σ_d máx_a σ₁(A_{d,a}).
+- **Prop. IVb.1 [T]:** para d ≥ 2U las clases de columnas son disjuntas y B_d no cancela para β arbitrario. Las cotas término a término exigen D ≤ mín(U, V)·L^{−2A}.
+- **Prop. IVb.2 [T + criba lineal T-lit]:** a ese nivel, el residuo del sándwich Λ^− ≤ r_z ≤ Λ^+ es la fracción fija F(s) − f(s) de la masa, con s = 80μ/9.
+  - Vale 0,391 (μ = 1/3), 0,118 (0,4), 0,043 (0,45) y 0,0148 (1/2). Nunca es L^{−A}, así que la ruta de torsiones no da B_II(A).
+  - F − f ≤ 0,0212 solo para μ ≥ 0,4836; la comparación con K* mezcla normas y es indicativa.
+  - [D] f y F son óptimas con solo información de nivel D (ejemplo de Selberg). **La máscara es intrínseca:** B_II hay que probarlo para g = λ·r_z como un todo.
+- **Errata de (59) §4:** el «e^{−s} ≈ 0,012 con D = N^{1/2}, debe caber en K*» queda sustituido por IVb.1–2.
+- **Experimento pre-registrado:** 12 corridas, N = 10⁸, 10⁸ + 2, 10⁹ y 10⁹ + 2; formas cuadrada, tercio y cuarto. La inclusión–exclusión es exacta (P′ = 21 o 35) y se verifica en código. **R1–R5 y T1–T4 PASAN.**
+  - Matriz rugosa M: s1 ver/azar entre 0,9920 y 1,0077; máx |z| = 2,22 en 48 valores.
+  - Sensibilidad en 10⁹ (falso_ε/azar): cuadrada 1,514 y 1,469 (campo medio 1,522 y 1,464); tercio 1,093 y 1,084, **por poco** (mínimos 1,091 y 1,080). El campo medio sobreestima las formas rectangulares enmascaradas (≈ 52 % del exceso; explicación post hoc).
+  - Cuarto: no resuelve la escala.
+  - Bloques torcidos: BBP acierta al centésimo (10⁹ cuadrada d = 1: 1,768 frente a 1,770; d = 3: 1,196 frente a 1,2005). Los bloques con d ≥ 5 no resuelven la escala en N ≤ 10⁹ (límite declarado).
+  - T4: σ₁(M)/cota entre 0,39 y 0,54.
+- **Prueba de humo:** antes de las corridas hubo una en N = 10⁶, fuera del registro.
+- **Lectura [N]:** en N = 10⁹ el objeto exacto de B_II para g = λ·r_z es indistinguible del azar, con sensibilidad demostrada a la escala de la paridad en las formas cuadrada y tercio. Esto cierra el «límite honesto» de (59). Es evidencia, no prueba.
+- **No se demuestra Goldbach.**
+- **Evidencia (sha256):**
+  - notas/PREREG_20261221_puente_IVb_variante_rugosa_torsiones_claude_code.md `6c7a910433ebbc79dcf474132df2e6e61946cd9b035e7f932b40ead27fbdceb0`
+  - numerico/puente_IVb_rugosa_torsiones_claude_code.py `dbc3fa029302d29ec8d8d42e47dcb817ddb06e8fd4f967b335d01700a283b2c8`
+  - numerico/resultados/20261221_puente_IVb_rugosa_torsiones_claude_code.txt `f2fd6b83e51c2122cbbc1b01dd94d5f8fd08ee50e768a0907430f8d7bfd4cebc`
+  - notas/2026-12-21_CLAUDE_puente_IVb_mascara_rugosa_intrinseca.md `640a78f12b9f1c8db7bbe10f5b11586c7bb34aa620219ec702970c27aa4d14cd`
+- **Subido a GitHub y Supabase con el OK de Dal** («Sube a todo por favor»). JSON: notas/2026-12-21_CLAUDE_puente_IVb_memoria_pendiente.json.
