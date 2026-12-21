@@ -1,0 +1,25 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha": "2026-12-21",
+  "tema": "Puente IV-c: A₀ explícito, término principal de T1′ (errata de ESTADO 59 §1.2–1.4) y variante de Harman: B_II° con ahorro o(1) basta desde N^{0,3428}",
+  "estado": "[P] Props. IV.1′ y IVc.1–IVc.4 (bordes y desacople L-pend); [T] L₂(θ) en forma cerrada; [N] constantes del modelo; pre-registro P1–P5 pasan; corrección post hoc de la fórmula de θ_max, sin cambio en la cifra principal. ESTADO (61). No se demuestra Goldbach",
+  "resumen": "Errata de (59): g = λ·r_z·Ψ(N−·) tiene término principal, T_Ψ = −1,366·10⁻³ por unidad de masa prima (Σ_{k<N} h(k) ≈ −0,00682·N/log N), así que el «no hay término principal» de (59) §1.2 es falso para g y B_II(A) de (1.3) con |α|,|β| ≤ τ₆ es falsa para A > 1 (α = β = 1). Las hipótesis se enuncian para g° = g − g♮, g♮ = r_z·⟨λΨ⟩; como la máscara no tiene asintótica (IV-b), S ≤ (T_Ψ·f(40/9) + o(1))·XV, con f(40/9) = 0,992685 y F(40/9) = 1,007452; T1′ sigue incluso sin el signo de T_Ψ (|T_Ψ|·F ≈ 0,00138 < K*). A₀ explícito [P]: Heath-Brown k = 3 con coeficientes τ₆ da (log₂N)⁶ ≈ 9,02·(log N)⁶ cajas, más un log, más el objetivo o(N/log N): basta A > 8; Vaughan (U = V = N^{1/4}) da A > 4 pero en [N^{1/4}, N^{1/2}]. Variante de Harman [P]: con Buchstab en w = N^{1−2θ}, coeficientes acotados (productos de primos e indicadores de ásperos) y O(1) piezas, basta un ahorro o(1) relativo a la masa en [N^{1/3}, N^{1/2}]; se sigue de B_II°(A > 2). Si B_II° solo vale en [N^θ, N^{1/2}], se descartan los n = pqr de R₂(θ) = {1−2θ ≤ b < a < θ, b ≤ 1−a−b < θ} (cofactor primo para θ < 2/5), de masa L₂(θ) en forma cerrada (contrastada a 5,2·10⁻¹⁰; L₂(0,35) = 0,011271). T1′ vale si T_Ψ·f + L₂·M° < K*: θ_max ≥ 0,3428 con la masa certificable M°_cr = B°·F(40/9) = 6,192972; 0,3568 con el LP de criba [N]; 0,3677 con el modelo [N]; 0,3422 en versión robusta; 0,3414 con la variante mínima. Lectura: el dato de paridad de T1′ queda, por esta ruta, en B_II°_H(0,3428): ahorro o(1), coeficientes acotados, g° centrada con máscara, rango [N^{0,3428}, N^{1/2}]. Sigue abierto (desplazamiento ≍ N). Es una reducción, no una prueba.",
+  "archivos": [
+    "notas/2026-12-21_CLAUDE_puente_IVc_A0_y_variante_Harman.md",
+    "notas/PREREG_20261221_puente_IVc_A0_y_variante_Harman_claude_code.md",
+    "numerico/puente_IVc_A0_harman_claude_code.py",
+    "numerico/resultados/20261221_puente_IVc_A0_harman_claude_code.txt",
+    "numerico/puente_IVc_correccion_posthoc_claude_code.py",
+    "numerico/resultados/20261221_puente_IVc_correccion_posthoc_claude_code.txt"
+  ],
+  "sha256": {
+    "nota": "9650e1f8f6197c9464b0cd3358a80cc99b15f9529efb6a547831633a5a61cb66",
+    "prereg": "cefaced76b527fe9553338e0b106ed155836ca257f839b4a4dc7930ca425aa54",
+    "script": "f6343283a0bb520e071ed61a3418f1cd64b82dabebd8c4cb5a74bbe4fafe331d",
+    "salida": "5b21850910f19058c243caaeaa8c7ce28f3bbc0bcf2b4e9cbc7b38d4e7339f32",
+    "script_posthoc": "ed74c0681b168d054fc0923e1069e76c09569dd1d9f82fe1625e53ec88bdac40",
+    "salida_posthoc": "f5e1da5a2fc3df6ff2dc9a0c46900435a2cd28da645a81522834c7aa67635cb0"
+  },
+  "estado_md": "ESTADO.md (61)",
+  "pendiente": "Subido a GitHub y Supabase con el OK de Dal («Sube todo por favor no necesitas preguntar»)"
+}

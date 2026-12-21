@@ -1,0 +1,19 @@
+Puente IV-c, corrección POST HOC (Claude Code, 2026-12-21): θ_max con el término principal separado (no pre-registrada)
+entradas: d1 9faf60e1…, Ψ 0becd541…, script principal f6343283…
+== (A) Criba lineal en s = 40/9
+  F(40/9) = 1.00745152443605 (interpolado 1.007452);  f(40/9) = 0.992685190099575 (interpolado 0.992685)
+  F − f = 0.014766   (Puente IV-b: 0,0148 en μ = 1/2)
+== (B) Masa de |g°| = r_z·|λΨ − T_Ψ| por unidad de masa prima
+  T_Ψ = -1.366285e-03 [N, modelo];  B° = máx_v |λ_vΨ_v − T_Ψ| = 6.147166285 (≤ B_Ψ + |T_Ψ| = 6.147166285)
+  M°_Ψ = 0.463983 [N];  M°_LP = 1.003923 [N, coma flotante];  M°_cr = B°·F(40/9) = 6.192972
+== (C) θ_max, redondeado hacia abajo
+  masa    K*        pre-registrada   (a) con T_Ψ·f   (b) robusta |T_Ψ|·F
+  M°_Ψ   T1′       0.3677           0.3677           0.3656
+  M°_Ψ   mínima    0.363           0.363           0.3605
+  M°_LP  T1′       0.3568           0.3568           0.3553
+  M°_LP  mínima    0.3535           0.3535           0.3518
+  M°_cr  T1′       0.3428           0.3428           0.3422
+  M°_cr  mínima    0.3414           0.3414           0.3407
+  expectativa (a) M°_cr/T1′ ∈ [0,3426; 0,3428]: se cumple (0.3428)
+tiempo 4 s
+FIN

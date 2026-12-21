@@ -2763,3 +2763,38 @@ Encargo de Dal: «Continúa, debemos encontrar esa solución» y «continúa has
   - numerico/resultados/20261221_puente_IVb_rugosa_torsiones_claude_code.txt `f2fd6b83e51c2122cbbc1b01dd94d5f8fd08ee50e768a0907430f8d7bfd4cebc`
   - notas/2026-12-21_CLAUDE_puente_IVb_mascara_rugosa_intrinseca.md `640a78f12b9f1c8db7bbe10f5b11586c7bb34aa620219ec702970c27aa4d14cd`
 - **Subido a GitHub y Supabase con el OK de Dal** («Sube a todo por favor»). JSON: notas/2026-12-21_CLAUDE_puente_IVb_memoria_pendiente.json.
+
+## (61) 2026-12-21 · Claude Code · Puente IV-c: A₀ = 8 explícito; el término principal de T1′ (errata de (59) §1.2–1.4); variante de Harman: B_II° con ahorro o(1) basta desde N^{0,3428} (P1–P5 pasan)
+
+- **Disparador:** Dal: «Continua con el 1», el paso 1 de (60): A₀ explícito en la Prop. IV.1 y la variante de Harman.
+- **Errata de (59) [P; constantes N]:**
+  - g = λ·r_z·Ψ(N − ·) tiene término principal, T_Ψ = −1,366·10⁻³ por unidad de masa prima. Además Σ_{k<N} h(k) ≈ −0,00682·N/log N.
+  - Por tanto:
+    - el «no hay término principal» de (59) §1.2 es falso para g (para λ·r_z sola es una constante fija ≈ −9·10⁻⁹, no cero);
+    - B_II(A) de (1.3) con |α|, |β| ≤ τ₆ es falsa para A > 1 (α = β = 1).
+  - B_II, C_avg y CNR_N se enuncian para g° = g − g♮, con g♮ = r_z·⟨λΨ⟩.
+  - La conclusión pasa a ser S ≤ (T_Ψ·f(40/9) + o(1))·XV (Prop. IV.1′). La máscara no tiene asintótica, solo f = 0,992685 y F = 1,007452.
+  - T1′ sigue, incluso sin usar el signo de T_Ψ (|T_Ψ|·F ≈ 0,00138 < K*). Los experimentos de (59) y (60) usan λ·r_z sin Ψ y no se ven afectados.
+- **A₀ [P, bordes L-pend]:**
+  - Heath-Brown con k = 3 y normalización τ₆: (log₂N)⁶ ≈ 9,02·(log N)⁶ cajas, más un log por el factor log n₁, más el objetivo o(N/log N). Resultado: **A > 8**.
+  - Vaughan con U = V = N^{1/4}: A > 4, pero en [N^{1/4}, N^{1/2}]. Ninguna de las dos domina a la otra.
+- **Variante de Harman [P; método T-lit]:**
+  - Buchstab en w = N^{1−2θ} e iteración hasta N^ε. Los primos extraídos miden menos que la ventana [θ, 1 − θ], así que no la saltan.
+  - Coeficientes acotados (productos de primos e indicadores de ásperos), O(1) piezas, desacople en cajas δ.
+  - **Basta un ahorro o(1)** relativo a la masa (B_II°_H) en [N^{1/3}, N^{1/2}]. Se sigue de B_II°(A > 2): estrictamente más débil que A₀ = 8.
+- **Rangos [T para L₂; T salvo T-lit para M°_cr; N para las demás]:**
+  - Con B_II° solo en [N^θ, N^{1/2}], se descartan los n = pqr de R₂(θ) = {1−2θ ≤ b < a < θ, b ≤ 1−a−b < θ}. El cofactor es primo para θ < 2/5.
+  - Masa L₂(θ) en forma cerrada, contrastada con la integral doble a 5,2·10⁻¹⁰. L₂(0,35) = 0,011271.
+  - T1′ vale si T_Ψ·f + L₂(θ)·M° < K*. **θ_max ≥ 0,3428** con M°_cr = B°·F(40/9) = 6,192972 (B° = 6,147166).
+  - Otras lecturas: 0,3568 con el LP de criba [N]; 0,3677 con el modelo [N]; 0,3422 en la versión robusta. Con la variante mínima K*: 0,3414.
+- **Pre-registro:** P1–P5 PASAN. La corrección de la fórmula (término principal separado) es **post hoc**, en un script aparte. Su expectativa, escrita antes de correrlo ([0,3426; 0,3428]), se cumplió. La cifra principal no cambia.
+- **Lectura:** el dato de paridad de T1′ queda reducido, por esta ruta, a B_II°_H(0,3428). Un universo con G = 0 que cumpla BV(g°) lo viola en una fracción fija de la masa. Sigue siendo un dato de paridad abierto (desplazamiento ≍ N).
+- **No se demuestra Goldbach.**
+- **Evidencia (sha256):**
+  - notas/PREREG_20261221_puente_IVc_A0_y_variante_Harman_claude_code.md `cefaced76b527fe9553338e0b106ed155836ca257f839b4a4dc7930ca425aa54`
+  - numerico/puente_IVc_A0_harman_claude_code.py `f6343283a0bb520e071ed61a3418f1cd64b82dabebd8c4cb5a74bbe4fafe331d`
+  - numerico/resultados/20261221_puente_IVc_A0_harman_claude_code.txt `5b21850910f19058c243caaeaa8c7ce28f3bbc0bcf2b4e9cbc7b38d4e7339f32`
+  - numerico/puente_IVc_correccion_posthoc_claude_code.py `ed74c0681b168d054fc0923e1069e76c09569dd1d9f82fe1625e53ec88bdac40`
+  - numerico/resultados/20261221_puente_IVc_correccion_posthoc_claude_code.txt `f5e1da5a2fc3df6ff2dc9a0c46900435a2cd28da645a81522834c7aa67635cb0`
+  - notas/2026-12-21_CLAUDE_puente_IVc_A0_y_variante_Harman.md `9650e1f8f6197c9464b0cd3358a80cc99b15f9529efb6a547831633a5a61cb66`
+- **Subido a GitHub y Supabase con el OK de Dal** («Sube todo por favor no necesitas preguntar»). JSON: notas/2026-12-21_CLAUDE_puente_IVc_memoria_pendiente.json.

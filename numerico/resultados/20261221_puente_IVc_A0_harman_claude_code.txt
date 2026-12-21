@@ -1,0 +1,44 @@
+Puente IV-c (Claude Code, 2026-12-21): A₀ y variante de Harman. Pre-registro sha256 cefaced7…
+entradas: d1 9faf60e1…, Ψ 0becd541…
+== (1) Término principal de h = λ·r_z·Ψ en el modelo de clases [N]
+  Σ g = 1.000000   (masa modelo de Σ_p r_z(N−p), en unidades XV)
+  T_Ψ = Σ g λΨ = -1.366285e-03  (por tests: -1.366285e-03);  S_Ψ = Σ g Ψ = 0.316439;  T_1 = Σ g λ = -9.374e-09
+  masa g con Ψ < 0: 0.316972;  Σ g Ψ en esas clases: -0.073506
+  Σ_(k<N) h(k) ≈ (N/log N)·T_Ψ/(e^γ α) = -0.00682·N/log N   ⇒ la forma con α = β = 1 vale ≍ N/log N, no O(N·L^(−A))
+== (2) Masa |Ψ| por unidad de masa prima
+  B_Ψ = máx |Ψ(v)| en las 1759 clases = 30729/5000 ≈ 6.145800 (fracciones exactas), en v = (8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+  rango de Ψ: [-2.386100, 6.145800];  F(40/9) = 1.00745152443605 (mpmath; interpolado 1.007452)
+  M_Ψ  = Σ g|Ψ| = 0.463452   [N, modelo]
+  M_cr = B_Ψ·F(40/9) = 6.191596   [T salvo T-lit de criba]
+  filas de criba (nivel 1/2): 64 superiores, 9 inferiores; violación máxima de g: -1.33e-03 (≤ 0: g es factible)
+  M_LP = máx Σ w|Ψ| con esas filas = 1.003110   [N, coma flotante]   (control: máx Σ w = 1.007452)
+== (3) L₂(θ): masa relativa (con multiplicidad) de las piezas n = pqr descartadas
+  θ        L₂ cerrada        L₂ doble          |dif|      coste/XV con M_Ψ  M_LP     M_cr
+  0.3333  0.000000000000  0.000000000000  0.0e+00   0.00000  0.00000  0.00000
+  0.3400  0.001800543143  0.001800543143  3.1e-14   0.00084  0.00181  0.01115
+  0.3450  0.005517619539  0.005517619540  3.1e-13   0.00256  0.00554  0.03417
+  0.3500  0.011271440987  0.011271440988  1.3e-12   0.00524  0.01132  0.06980
+  0.3550  0.019074113154  0.019074113158  3.9e-12   0.00887  0.01916  0.11813
+  0.3600  0.028942328754  0.028942328763  9.3e-12   0.01345  0.02907  0.17924
+  0.3650  0.040897606057  0.040897606077  1.9e-11   0.01901  0.04108  0.25328
+  0.3700  0.054966581707  0.054966581743  3.6e-11   0.02555  0.05521  0.34041
+  0.3750  0.071181366480  0.071181366543  6.3e-11   0.03309  0.07150  0.44082
+  0.3800  0.089579974891  0.089579974995  1.0e-10   0.04164  0.08998  0.55477
+  0.3900  0.133113447799  0.133113448046  2.5e-10   0.06187  0.13371  0.82437
+  0.3999  0.185434534004  0.185434534527  5.2e-10   0.08619  0.18626  1.14839
+  máx |cerrada − doble| = 5.23e-10;  en R₂ el cofactor es primo (u < 2) para θ < 2/5: True
+== (4) θ_max(M, K*) = sup{θ : T_Ψ + L₂(θ)(M − T_Ψ) < K*}, redondeado hacia abajo
+  M_Ψ   (M = 0.46345) con K* T1′     = 0.021153289: θ_max ≥ 0.3677   (L₂ admisible ≤ 0.048448)
+  M_Ψ   (M = 0.46345) con K* mínima  = 0.015318205: θ_max ≥ 0.3630   (L₂ admisible ≤ 0.035895)
+  M_LP  (M = 1.00311) con K* T1′     = 0.021153289: θ_max ≥ 0.3568   (L₂ admisible ≤ 0.022419)
+  M_LP  (M = 1.00311) con K* mínima  = 0.015318205: θ_max ≥ 0.3535   (L₂ admisible ≤ 0.016610)
+  M_cr  (M = 6.19160) con K* T1′     = 0.021153289: θ_max ≥ 0.3428   (L₂ admisible ≤ 0.003636)
+  M_cr  (M = 6.19160) con K* mínima  = 0.015318205: θ_max ≥ 0.3414   (L₂ admisible ≤ 0.002694)
+== Predicciones pre-registradas
+  P1: PASA  (Σg = 1.00000, T_Ψ = -1.3663e-03, S_Ψ = 0.31644)
+  P2: PASA  (T_1 = -9.37e-09, T_Ψ = -1.366e-03)
+  P3: PASA  (M_Ψ = 0.4635 ≤ M_LP = 1.0031 ≤ M_cr = 6.1916)
+  P4: PASA  (L₂(1/3) = 0.0, creciente: True, L₂(0,35) = 0.011271, |dif| ≤ 5.2e-10)
+  P5: PASA  (θ_max(M_Ψ) = 0.3677, θ_max(M_cr) = 0.3428)
+tiempo 3 s
+FIN
