@@ -2709,3 +2709,29 @@ Encargo de Dal: «Continúa, debemos encontrar esa solución» y «continúa has
   - script `79b088e74ff046d35ed5f7941502a3e7b0a99539f28b7befda86a0e32f7c4a44`
   - salida `8b49d24a2afc3d490d806756f37039a2b381aefa723227292f07c1829696aa4a`
   - nota `9ece54b981535fe4701109fcc644cb04d478bec08203390e1081d9676cf775da`
+
+## (59) 2026-12-21 · Claude Code · Puente IV: la paridad de T1′ es un dato de tipo II (el Q2′ de la vía LWW); dos rutas cerradas con prueba; experimento pre-registrado a la escala de la paridad (Q1–Q5 pasan)
+
+- **Disparador:** Dal: «concentra tus esfuerzos… crea una idea si es posible para romper la paridad… ataca donde tienes que atacar».
+- **Cadena [P]:** T1′ ⇐ BV(λ·r_z) [L] + B_II [H] (Heath-Brown con k = 3: tipo I de nivel N^{1/2}, tipo II con M ∈ [N^{1/3}, N^{1/2}]; Prop. IV.1, A₀ [L-pend]).
+  - Por Cauchy–Schwarz, B_II ⇐ C_avg: Σ_{m,m′}|Σ_n λ(N−mn)λ(N−m′n)|. Con a = N − mn y b = N − m′n se tiene m′a − mb = N(m′ − m): **es Q2′ de ESTADO (32)**. La vía LWW por reflexión y la bilineal piden el mismo dato.
+  - Forma matricial: CNR_N, σ₁(λ(N − uv)) ≤ L^{−A}‖A‖_F.
+- **Filtro de los dos universos [T]:** λ̃(k) = λ(N − k) tiene los datos de tipo I de λ, pero da A_N = λ(u)λ(v), de rango uno. B_II no se sigue del tipo I.
+- **Puertas cerradas [T]:**
+  - (IV.2) la cota por símbolo de Helson ahorra como mucho (|𝒟|/UV)^{1/2} ≈ (log N)^{−0,043} (Ford);
+  - (IV.3) existe χ completamente multiplicativo con |Σ_{y<N} λ(N−y)χ(y)| ≥ N/(3 log N): copia λ(N − p) en los primos de (N/2, N) y es de Steinhaus en el resto. La Elliott global uniforme en χ es falsa a la escala de la paridad. No repetir esa ruta; solo sobrevive la versión localizada en la caja, que es un caso de B_II.
+- **Fuerza del dato [T]:** (IV.4) CNR_N ⇒ Σ_y r(y)λ(y)λ(N−y) ≤ s1·UV, una Corrádi–Kátai ponderada. Corrádi–Kátai sigue abierta según Caolin–Yang 2611.10499 (§4 leído vía resumen). Puente IV no es un atajo: es la forma exacta del dato.
+- **Experimento pre-registrado:** 22 corridas, N = 10⁶, 10⁶+2, 10⁷, 10⁷+2 y 10⁸; formas cuadrada, tercio y cuarto; variantes pura y rugosa. **Q1–Q5 PASAN.**
+  - s1 ver/azar entre 0,957 y 1,028 (en 10⁸, entre 0,996 y 1,003).
+  - Sensibilidad en N = 10⁸, variante pura: una componente de rango uno de tamaño 1/log N da 1,763, 1,374 y 1,104; BBP predecía 1,77, 1,37 y 1,106.
+  - Máx |z| = 3,41 en 88 familias; el modelo falso (λλ) da z de +82 a +2366.
+  - **Límite:** en la variante rugosa, la escala de la paridad solo se resuelve en 10⁸ cuadrada (1,124).
+- **Prueba de humo:** antes de las corridas hubo una en N = 10⁵, fuera del registro.
+- **Lectura:** evidencia [N] de que el dato que falta es verdadero numéricamente. No es una prueba.
+- **No se demuestra Goldbach.**
+- **Evidencia (sha256):**
+  - notas/PREREG_20261221_puente_IV_caja_bilineal_claude_code.md `afa7c7663607ccc9338b3efe89ac12433b5a49bb11da0d54f12d791c2cc9274c`
+  - numerico/puente_IV_caja_bilineal_claude_code.py `126dde19d22ef165f06eb62093db15586a22ee55c6837e1ab46193f77960bb1d`
+  - numerico/resultados/20261221_puente_IV_caja_bilineal_claude_code.txt `2e017332df23acd32aa98205d79a12578a2aaab22a643e0362c6e4696d37c1fe`
+  - notas/2026-12-21_CLAUDE_puente_IV_liouville_reflejado_formas_bilineales.md `d9097b675dcdd10afbc2892946409ce9485cbe4e021739a9f2cc5192ad2eb93e`
+- **Subido a GitHub y Supabase con el OK de Dal** («Ok sube a GitHub y supabase»). JSON: notas/2026-12-21_CLAUDE_puente_IV_memoria_pendiente.json.
