@@ -1,0 +1,56 @@
+Rigidez de Goldbach: modelo de pseudoprimos con un único fallo en N0 (reasignación exacta).
+Claude Code (claude-opus-5-5), 2026-12-21. [N] evidencia numérica, no prueba.
+Modo: OFICIAL; N0 = [4000000, 4000002, 4000004]; semilla 20261221; 64 tramos
+criba hasta 8000008: 0.5 s
+
+== N0 = 4000000  (z = 45, primos < z cribados; tiempo 4.8 s)
+  pares de Goldbach 17630; quitados |Q| = 17630; compensación |E| = 35710; masa(Q)/θ = 0.06245
+  ρ por tramo: mín 0.4033, mediana 0.4841, máx 1.1501
+  S1 certificado (N0 − p sin primos < z en todo el soporte de Δ): True; |ΣΔ|/θ = 6.98e-18; 2299 módulos d ≤ 10000 con primos < z, máx |Σ_(d | N0−p) Δ| = 0.0
+  S2 G_w(N0): directo 0, convolución 0; Goldbach real verificado hasta 2N0: True
+     fallos de G_w en N par ∈ [2000, 2N0], N ≠ N0: []
+     fallos en la zona degenerada N < 2000 (descriptivo): []
+     R_w/R en [N0/2, 3N0/2] sin N0: mín 0.9604, máx 1.0264; en N0: 0.0000
+  S3 clases mod q < z: Σ_q máx_a |Δ| = 43171.9 frente a primos 40320.5; cociente 1.0707
+  S4 clases N0 mod ℓ, ℓ primo en [z, √N0] (289 de 289 ℓ, sin ℓ | N0): fracción con Δ > 0 = 1.0000; Σ|Δ| = 328245.1 frente a primos 38460.0; cociente 8.5347
+  S5 clases N mod ℓ, N = N0 ± 2k (20 valores): cociente mín 0.4994, mediana 0.5685, máx 0.6748
+  descriptivo, sumas de paridad Σ_p w(p)·λ(N0−p)·1_áspero/θ: primos -0.01862, modelo +0.09722
+  descriptivo, objetivo de la criba con primos reales Σ_p w(p)·1_P(N0−p)/θ: primos 0.12498, modelo 0.06253
+
+== N0 = 4000002  (z = 45, primos < z cribados; tiempo 4.8 s)
+  pares de Goldbach 26385; quitados |Q| = 26385; compensación |E| = 53678; masa(Q)/θ = 0.09352
+  ρ por tramo: mín 0.3797, mediana 0.4751, máx 1.0901
+  S1 certificado (N0 − p sin primos < z en todo el soporte de Δ): True; |ΣΔ|/θ = 2.51e-17; 2299 módulos d ≤ 10000 con primos < z, máx |Σ_(d | N0−p) Δ| = 0.0
+  S2 G_w(N0): directo 0, convolución 0; Goldbach real verificado hasta 2N0: True
+     fallos de G_w en N par ∈ [2000, 2N0], N ≠ N0: []
+     fallos en la zona degenerada N < 2000 (descriptivo): []
+     R_w/R en [N0/2, 3N0/2] sin N0: mín 0.9644, máx 1.0263; en N0: -0.0000
+  S3 clases mod q < z: Σ_q máx_a |Δ| = 53475.0 frente a primos 40320.5; cociente 1.3262
+  S4 clases N0 mod ℓ, ℓ primo en [z, √N0] (289 de 289 ℓ, sin ℓ | N0): fracción con Δ > 0 = 1.0000; Σ|Δ| = 491739.2 frente a primos 34663.6; cociente 14.1860
+  S5 clases N mod ℓ, N = N0 ± 2k (20 valores): cociente mín 0.5892, mediana 0.7009, máx 0.8154
+  descriptivo, sumas de paridad Σ_p w(p)·λ(N0−p)·1_áspero/θ: primos -0.02749, modelo +0.14582
+  descriptivo, objetivo de la criba con primos reales Σ_p w(p)·1_P(N0−p)/θ: primos 0.18706, modelo 0.09354
+
+== N0 = 4000004  (z = 45, primos < z cribados; tiempo 4.6 s)
+  pares de Goldbach 13201; quitados |Q| = 13201; compensación |E| = 26703; masa(Q)/θ = 0.04675
+  ρ por tramo: mín 0.3838, mediana 0.4873, máx 1.1213
+  S1 certificado (N0 − p sin primos < z en todo el soporte de Δ): True; |ΣΔ|/θ = 5.23e-18; 2299 módulos d ≤ 10000 con primos < z, máx |Σ_(d | N0−p) Δ| = 0.0
+  S2 G_w(N0): directo 0, convolución 0; Goldbach real verificado hasta 2N0: True
+     fallos de G_w en N par ∈ [2000, 2N0], N ≠ N0: []
+     fallos en la zona degenerada N < 2000 (descriptivo): []
+     R_w/R en [N0/2, 3N0/2] sin N0: mín 0.9674, máx 1.0237; en N0: -0.0000
+  S3 clases mod q < z: Σ_q máx_a |Δ| = 46148.0 frente a primos 40320.5; cociente 1.1445
+  S4 clases N0 mod ℓ, ℓ primo en [z, √N0] (288 de 289 ℓ, sin ℓ | N0): fracción con Δ > 0 = 1.0000; Σ|Δ| = 243629.9 frente a primos 35501.5; cociente 6.8625
+  S5 clases N mod ℓ, N = N0 ± 2k (20 valores): cociente mín 0.4660, mediana 0.5090, máx 0.6219
+  descriptivo, sumas de paridad Σ_p w(p)·λ(N0−p)·1_áspero/θ: primos -0.01317, modelo +0.07394
+  descriptivo, objetivo de la criba con primos reales Σ_p w(p)·1_P(N0−p)/θ: primos 0.09359, modelo 0.04684
+
+== Predicciones pre-registradas (deben valer en los tres N0)
+PASA  P0  máx_b ρ_b ≤ 1.50 (w ≤ 2.50·Λ)
+PASA  P1  control: G_w(N0) = 0, certificado de exactitud, |ΣΔ|/θ ≤ 1e−9, Σ_(d|N0−p) Δ = 0 en los d de prueba
+PASA  P2  ningún otro fallo en N ∈ [√N0, 2N0]; R_w/R ∈ [0.85, 1.15] en [N0/2, 3N0/2]
+PASA  P3  clases mod q < z: cociente Δ/primos ≤ 1.50
+PASA  P4  clases N0 mod ℓ ∈ [z, √N0]: fracción Δ > 0 ≥ 0.90 y cociente ≥ 3.00
+PASA  P5  clases N mod ℓ, N = N0 ± 2k: cociente máximo ≤ 1.00
+
+No se demuestra Goldbach. El modelo no son los primos: es un universo de pseudoprimos que cumple las estadísticas medidas.

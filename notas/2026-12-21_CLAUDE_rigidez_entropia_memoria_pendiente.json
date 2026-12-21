@@ -1,0 +1,21 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha": "2026-12-21",
+  "tema": "Rigidez y entropía con reflexión: dos intentos de mecanismo nuevo para la paridad de Goldbach; ninguno supera la barrera",
+  "estado": "[T] Props. R.1, R.2, E.1–E.3; [P] R.3 y E.4; [N] experimento pre-registrado con P0–P5 que pasan. ESTADO (62). No se demuestra Goldbach",
+  "resumen": "Dal pidió intentar dos ideas: (1) rigidez, que un fallo de Goldbach en N0 obligue a muchos otros y choque con el conjunto excepcional; (2) entropía con reflexión, adaptar el argumento de Tao a n ↦ N − n. Ninguna supera la barrera de paridad. Rigidez: R.1 [T], si G(N0) = 0, en N0 + d solo quedan prohibidas las representaciones con q − d primo (fracción ≈ 2𝔖(d)/log N). R.2 [T], reasignación exacta: se quita un miembro de cada par de Goldbach de N0 (el pequeño si es < z) y se compensa en los p con N0 − p compuesto z-áspero; queda G_w(N0) = 0 y, para todo d > 1 con primos < z (de cualquier tamaño), Σ_{d | N0−p} w = Σ_{d | N0−p} Λ. Ninguna criba por primos < z, a ningún nivel, distingue el modelo en N0, y no usa pesos λ (no es el Selberg desplazado, que sigue sin verificar). Experimento pre-registrado en N0 = 4·10⁶, 4·10⁶ + 2 y 4·10⁶ + 4 (z = 45): P0–P5 pasan. No hay ningún otro fallo en [√N0, 2N0] y R_w/R ∈ [0,960; 1,027]. Las clases N0 mod ℓ con ℓ ∈ [z, √N0] lo delatan: todas positivas, de 6,86 a 14,18 veces el error propio de los primos. Las clases de los vecinos N0 ± 2k no lo ven (cociente ≤ 0,816). Punto débil: en módulos pequeños, 1,08–1,33 veces el error de los primos. R.3 [P]: BV en las clases N0 mod ℓ y la conmutación de Chen excluyen los modelos de reasignación exacta; lo que sobrevive tiene que ser balanceado (de tipo Selberg), y su admisibilidad es BV(g°) en N0, un enunciado binario. La rigidez no añade información: lo que excluye un fallo en N0 vive en las clases de N0. Entropía: E.1 [T], identidad de órbita Σ_{n+n′=N} f(n)g(n′) = conj(f(m)g(m))·Σ_{k+k′=mN, m|k} f(k)g(k′), solo para f, g completamente multiplicativas; no hay análogo para Λ, y r_z la anula para m con primos < z. E.2 [T], con N fijo no hay promedio invariante por dilatación; promediando en N con peso logarítmico se obtiene menos de lo ya conocido. E.3 [T], la órbita {mN : m ≤ P} es rala: el método L² con Davenport exige N < (log Y)^{2A}, y Matomäki–Radziwiłł(–Tao) exige desplazamientos consecutivos (son obstáculos de estos métodos). E.4 [P], las dos juntas necesitarían rigidez a lo largo de ≥ X^{0,345} múltiplos, y la entropía solo da escalas pequeñas: falta una potencia de X. Lectura: las dos se reducen al dato individual B_II°_H(0,3428) en N0 de ESTADO (61). No se demuestra Goldbach.",
+  "archivos": [
+    "notas/2026-12-21_CLAUDE_rigidez_y_entropia_con_reflexion.md",
+    "notas/PREREG_20261221_rigidez_un_fallo_claude_code.md",
+    "numerico/rigidez_un_fallo_claude_code.py",
+    "numerico/resultados/20261221_rigidez_un_fallo_claude_code.txt"
+  ],
+  "sha256": {
+    "nota": "27502c91d0af9ac2ff8257588fa2807e5ed5802bcc5ba3b68093abaed956d564",
+    "prereg": "ef52db7274e65884c004a36aa26657110f38e00a92faca31815f16bf9c9d8ecd",
+    "script": "b19ff830540aae69a651bc219d701d6284a029dcc09437ff05511575ab4bed83",
+    "salida": "105242ef422c091ae93dab36dc4cf26f962b095695ebe6d4289b8350e02cec9f"
+  },
+  "estado_md": "ESTADO.md (62)",
+  "pendiente": "Subido a GitHub y Supabase con el permiso permanente de Dal (21-12: «no necesitas preguntar / Terminando debes hacerlo»)"
+}

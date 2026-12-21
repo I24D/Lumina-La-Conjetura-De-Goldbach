@@ -2798,3 +2798,28 @@ Encargo de Dal: «Continúa, debemos encontrar esa solución» y «continúa has
   - numerico/resultados/20261221_puente_IVc_correccion_posthoc_claude_code.txt `f5e1da5a2fc3df6ff2dc9a0c46900435a2cd28da645a81522834c7aa67635cb0`
   - notas/2026-12-21_CLAUDE_puente_IVc_A0_y_variante_Harman.md `9650e1f8f6197c9464b0cd3358a80cc99b15f9529efb6a547831633a5a61cb66`
 - **Subido a GitHub y Supabase con el OK de Dal** («Sube todo por favor no necesitas preguntar»). JSON: notas/2026-12-21_CLAUDE_puente_IVc_memoria_pendiente.json.
+
+## (62) 2026-12-21 · Claude Code · Rigidez y entropía con reflexión: dos intentos de mecanismo nuevo, ninguno supera la barrera de paridad (universo con un único fallo; P0–P5 pasan)
+
+- **Disparador:** Dal: «Dime la verdad... Has intentado resolver la paridad o crear algo nuevo para romperla?» y después «Intenta las 2 por favor...». Las dos ideas son la rigidez y la entropía con reflexión.
+- **Rigidez [T + N + P]:**
+  - R.1 [T]: si G(N0) = 0, en N0 + d solo quedan prohibidas las representaciones con q − d primo, una fracción ≈ 2𝔖(d)/log N [H].
+  - R.2 [T]: reasignación exacta. Se quita un miembro de cada par de Goldbach y se compensa en los p con N0 − p compuesto z-áspero. Queda G_w(N0) = 0, y ninguna criba por primos < z, a ningún nivel, distingue w de Λ en N0. No usa pesos λ, así que no es el Selberg desplazado.
+  - Experimento pre-registrado en N0 = 4·10⁶, 4·10⁶ + 2 y 4·10⁶ + 4, con z = 45: **P0–P5 PASAN.**
+    - Ningún otro fallo en [√N0, 2N0]; R_w/R ∈ [0,960; 1,027].
+    - Las clases N0 mod ℓ (ℓ ∈ [z, √N0]) lo delatan: todas positivas, de 6,86 a 14,18 veces el error de los primos. Las de los vecinos N0 ± 2k no lo ven (≤ 0,816).
+    - Punto débil: en módulos pequeños da 1,08–1,33 (umbral 1,5; la calibración daba 0,93).
+  - R.3 [P]: BV en las clases N0 mod ℓ más la conmutación de Chen excluyen los modelos exactos. Lo que sobrevive tiene que ser balanceado, y su admisibilidad es BV(g°), un enunciado binario. La rigidez no añade información: lo que excluye un fallo en N0 vive en N0.
+- **Entropía con reflexión [T + P]:**
+  - E.1 [T]: hay una identidad de órbita (la correlación en N es la parte m | k de la de mN), pero solo para funciones completamente multiplicativas (λλ). No vale para Λ, y r_z la anula para m con primos < z.
+  - E.2 [T]: con N fijo no hay promedio invariante por dilatación. Con promedio logarítmico en N, el resultado es más débil que lo ya conocido.
+  - E.3 [T]: la órbita {mN} es rala. L² con Davenport exige N < (log Y)^{2A}, y MR(T) exige desplazamientos consecutivos. Son obstáculos de estos métodos.
+  - E.4 [P]: juntas, harían falta ≥ X^{0,345} múltiplos, y la entropía solo da escalas pequeñas. Falta una potencia de X.
+- **Lectura:** las dos se reducen al dato individual B_II°_H(0,3428) en N0 de (61). Lo nuevo (R.3) es modesto y no tiene revisión de literatura.
+- **No se demuestra Goldbach.**
+- **Evidencia (sha256):**
+  - notas/PREREG_20261221_rigidez_un_fallo_claude_code.md `ef52db7274e65884c004a36aa26657110f38e00a92faca31815f16bf9c9d8ecd` (sellado a las 18:40 EST, antes de la corrida oficial)
+  - numerico/rigidez_un_fallo_claude_code.py `b19ff830540aae69a651bc219d701d6284a029dcc09437ff05511575ab4bed83`
+  - numerico/resultados/20261221_rigidez_un_fallo_claude_code.txt `105242ef422c091ae93dab36dc4cf26f962b095695ebe6d4289b8350e02cec9f`
+  - notas/2026-12-21_CLAUDE_rigidez_y_entropia_con_reflexion.md `27502c91d0af9ac2ff8257588fa2807e5ed5802bcc5ba3b68093abaed956d564`
+- **Subido a GitHub y Supabase**, con el permiso permanente de Dal del 21-12 («no necesitas preguntar / Terminando debes hacerlo»). JSON: notas/2026-12-21_CLAUDE_rigidez_entropia_memoria_pendiente.json.
