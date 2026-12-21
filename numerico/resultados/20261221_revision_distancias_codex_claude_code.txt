@@ -1,0 +1,13 @@
+X = 2^16: L = 11.090, R = 27, Q = 5, k = 24; G_Q = 2.7500, G_R = 4.5718; max_(p>R) |W(p) − log p| = 5.3e-15
+   E(X)/X = -3.4579 (directa -3.4579);  (P*P)(X)/X = 1.3294, 𝔖(X) = 1.3203, P*P/X − 𝔖 = +0.0091;  resto (aproximación por W) = -3.4670
+   norma M_k^(1/k)/X = 15.214;  max_s |E(s)|/X = 14.083;  (2X)^(1/k) = 1.6339;  emparedado max ≤ norma ≤ (2X)^(1/k)·max: True;  fracción de s con |E(s)| > X: 0.578
+X = 2^18: L = 12.477, R = 34, Q = 5, k = 26; G_Q = 2.7500, G_R = 4.8784; max_(p>R) |W(p) − log p| = 5.3e-15
+   E(X)/X = -3.5773 (directa -3.5773);  (P*P)(X)/X = 1.3017, 𝔖(X) = 1.3203, P*P/X − 𝔖 = -0.0186;  resto (aproximación por W) = -3.5587
+   norma M_k^(1/k)/X = 18.657;  max_s |E(s)|/X = 17.840;  (2X)^(1/k) = 1.6595;  emparedado max ≤ norma ≤ (2X)^(1/k)·max: True;  fracción de s con |E(s)| > X: 0.588
+X = 2^20: L = 13.863, R = 41, Q = 6, k = 28; G_Q = 3.2500, G_R = 5.0701; max_(p>R) |W(p) − log p| = 5.3e-15
+   E(X)/X = -2.3091 (directa -2.3091);  (P*P)(X)/X = 1.3236, 𝔖(X) = 1.3203, P*P/X − 𝔖 = +0.0032;  resto (aproximación por W) = -2.3124
+   norma M_k^(1/k)/X = 28.559;  max_s |E(s)|/X = 27.503;  (2X)^(1/k) = 1.6818;  emparedado max ≤ norma ≤ (2X)^(1/k)·max: True;  fracción de s con |E(s)| > X: 0.414
+X = 2^22: L = 15.249, R = 49, Q = 7, k = 32; G_Q = 3.4167, G_R = 5.2444; max_(p>R) |W(p) − log p| = 7.1e-15
+   E(X)/X = -2.3138 (directa -2.3138);  (P*P)(X)/X = 1.3154, 𝔖(X) = 1.3203, P*P/X − 𝔖 = -0.0049;  resto (aproximación por W) = -2.3088
+   norma M_k^(1/k)/X = 36.159;  max_s |E(s)|/X = 34.243;  (2X)^(1/k) = 1.6458;  emparedado max ≤ norma ≤ (2X)^(1/k)·max: True;  fracción de s con |E(s)| > X: 0.567
+tiempo 4 s

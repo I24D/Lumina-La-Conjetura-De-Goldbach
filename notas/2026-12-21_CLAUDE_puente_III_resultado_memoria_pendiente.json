@@ -1,0 +1,25 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha": "2026-12-21",
+  "tema": "Hipótesis Puente III (Chowla binaria de reflexión λ(n)λ(N−n) con módulos ≤ N^θ): el contramodelo pre-registrado falla; umbral 0,354 retirado; variante C sugiere 0,398",
+  "estado": "[E] pre-registrado (falla P2) + diagnóstico post hoc [E]; umbrales [P]. ESTADO (56). No se demuestra Goldbach",
+  "resumen": "Pregunta: ¿bastaría H_λλ(θ) (Σ_{d|n,e|N−n} λ(n)λ(N−n) = o(cuenta), d,e ≤ N^θ) para forzar parejas de primos? Contramodelo pre-registrado a = 1 − λλφ (φ = 1 sin primos en (N^θ,√N], −c si no), N = 10⁷, θ = 1/4: P1 (Σa = 0 en 24690 parejas) y P3 (Selberg) cumplen; P2 falla (λλ 4,1 % ≤ 4σ; unilateral 87,5 %), P4: cruce 0,348 pero error +30 % en θ = 0,20. Umbral 1/(2√2) ≈ 0,354 retirado: la prueba λλ vale −Σ_AP φ y tener un primo medio se correlaciona con d | n cuando log d/log N ~ θ (sesgo estable en N). Post hoc: variante C (a = 1 en celdas de parte N^θ-lisa con P₀ > 1/2, 1,6–2,1 % de los pares) pasa λλ al nivel del ruido en N = 10⁶, 3·10⁶, 10⁷; tipo I y unilateral desvían 0,6–5 % en módulos pequeños, bajando despacio (~1/log²N [H]). Si vale: H_λλ no basta para θ < θ_C = 1/(1+e^{√2−1}) ≈ 0,3979 [P] (P₀ celda áspera → (uω(u))^{−2}, u = 1/θ). Módulos fijos (extensión de OpenAI 007): no basta [P]. Abierto [0,398; 1/2): programa lineal; por Farkas, pesos g ≥ 0 no certifican (paridad), haría falta un peso con signo.",
+  "archivos": [
+    "notas/PREREG_20261221_puente_III_contramodelo_claude_code.md",
+    "notas/2026-12-21_CLAUDE_puente_III_resultado.md",
+    "numerico/puente_III_contramodelo_claude_code.py",
+    "numerico/puente_III_diagnostico_posthoc_claude_code.py",
+    "numerico/resultados/20261221_puente_III_contramodelo_claude_code.txt",
+    "numerico/resultados/20261221_puente_III_diagnostico_posthoc_claude_code.txt"
+  ],
+  "sha256": {
+    "PREREG": "679577b7f6b133b9f0b85c1e0845e9914ec6ed4c51b6afd76f998481b22ea3de",
+    "nota": "be82c8f7074726b49640557e00757778871c442deaae20dbc31c22709584d7f6",
+    "script_prereg": "583dab76aad3c27d99cd8c5e8ac9f3146e3ca3d0d8234817735169a4f8c68520",
+    "script_posthoc": "34e5739daa3defaf836a2ed07ace1c596aed733d0318861d752a0a1a9d027ee2",
+    "salida_prereg": "1eb293b08d5eb620775acabbdccbb9a95a0132af73dc97ba2987c3cf13ccaa6d",
+    "salida_posthoc": "26a6b33cfcc67cf22be73f21aa29e9004a45209408faae6e1846a4dbd7fba591"
+  },
+  "pendiente": "Subir a Supabase y GitHub solo con el OK de Dal",
+  "estado_md": "ESTADO.md (56)"
+}

@@ -1,0 +1,4 @@
+S7: Σ_m a_ℓ(m) = −ℓ(2/ℓ) para los 44 primos 5 ≤ ℓ < 200: True
+S7: fórmula de a_ℓ = conteo directo (ℓ ≤ 31, todos los m): True
+S8 N=100000: complementos 3605, excepciones A=1/35/385: 424/185/150, buenos para 35 y 385: 3349   (LUMINA: (3605, 357, 113, 77, 3349))
+S8 N=100000: solo t no libre, A=1/35/385: 357/113/77; n no libres: 75

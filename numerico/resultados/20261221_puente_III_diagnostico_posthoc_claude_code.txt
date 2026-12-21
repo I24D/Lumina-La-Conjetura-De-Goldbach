@@ -1,0 +1,152 @@
+# Salida de numerico/puente_III_diagnostico_posthoc_claude_code.py (POST HOC, no pre-registrado), 2026-12-21
+
+## argumentos N, cubetas = 1e6 12
+N = 1000000, θ = 0.25, N^θ = 31.62: P₀ = 0.3029, c = 0.4345
+A. Sesgo de φ en d | n (e = 1). media(φ) = −Δ/cuenta de la prueba λλ; P(sin medio | d|n) frente a P₀ global
+    d      τ=log d/log N   cuenta     P(sin medio)   media φ    |Δ|/√cuenta
+      2     0.050          499999    0.2998       -0.0044       3.13
+      3     0.080          333333    0.3006       -0.0033       1.90
+      4     0.100          249999    0.2888       -0.0201      10.07
+      6     0.130          166666    0.2946       -0.0118       4.82
+      8     0.151          124999    0.2696       -0.0477      16.88
+     12     0.180           83333    0.2807       -0.0318       9.18
+     16     0.201           62499    0.2440       -0.0845      21.12
+     24     0.230           41666    0.2590       -0.0629      12.85
+B. Reparación por celdas (tamaño de la parte 32-lisa de n y de N − n, 12 cubetas + s = 1):
+   celdas no vacías 165; P₀ máximo por celda 1.0000; celdas con P₀ > 1/2: 39, con fracción de pares 0.02094
+   P₀ en la celda (s(n) = 1, s(N−n) = 1): 0.2603
+   P1: parejas de primos del tercio central 3386, Σa reparado = 0.000000, Σa variante C = 0.000000; min a = 0.0000, 0.0000
+   λλ módulos ≤ N^θ, original: 230 pruebas; |Δ|/√cuenta mediana 6.93, máximo 18.74, fracción ≤ 4: 0.165; |Δ|/cuenta mediana 0.0748, máximo 0.1450
+   λλ módulos ≤ N^θ, reparado: 230 pruebas; |Δ|/√cuenta mediana 3.08, máximo 6.40, fracción ≤ 4: 0.652; |Δ|/cuenta mediana 0.0251, máximo 0.0700
+   λλ módulos ≤ N^θ, variante C: 230 pruebas; |Δ|/√cuenta mediana 0.43, máximo 2.04, fracción ≤ 4: 1.000; |Δ|/cuenta mediana 0.0041, máximo 0.0230
+   tipo I, reparado: 73 pruebas; |Δ|/√cuenta mediana 0.42, máximo 7.16, fracción ≤ 4: 0.951
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(3, 1, 333333, np.float64(7.16), np.float64(0.0124)), (3, 5, 66666, np.float64(6.75), np.float64(0.0261)), (3, 11, 30303, np.float64(-5.09), np.float64(-0.0293))]
+   unilateral, reparado: 73 pruebas; |Δ|/√cuenta mediana 0.53, máximo 13.39, fracción ≤ 4: 0.885
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(1, 1, 999999, np.float64(11.75), np.float64(0.0118)), (1, 5, 199999, np.float64(-5.07), np.float64(-0.0113)), (1, 11, 90909, np.float64(-4.31), np.float64(-0.0143)), (3, 1, 333333, np.float64(13.39), np.float64(0.0232)), (3, 5, 66666, np.float64(-7.43), np.float64(-0.0288)), (3, 11, 30303, np.float64(-6.46), np.float64(-0.0371)), (7, 1, 142857, np.float64(6.29), np.float64(0.0166))]
+   tipo I, variante C: 73 pruebas; |Δ|/√cuenta mediana 0.45, máximo 7.03, fracción ≤ 4: 0.951
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(3, 1, 333333, np.float64(7.03), np.float64(0.0122)), (3, 5, 66666, np.float64(6.49), np.float64(0.0252)), (3, 11, 30303, np.float64(-5.15), np.float64(-0.0296))]
+   unilateral, variante C: 73 pruebas; |Δ|/√cuenta mediana 0.40, máximo 13.16, fracción ≤ 4: 0.885
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(1, 1, 999999, np.float64(11.57), np.float64(0.0116)), (1, 5, 199999, np.float64(-4.84), np.float64(-0.0108)), (1, 11, 90909, np.float64(-4.51), np.float64(-0.0149)), (3, 1, 333333, np.float64(13.16), np.float64(0.0228)), (3, 5, 66666, np.float64(-6.99), np.float64(-0.0271)), (3, 11, 30303, np.float64(-6.44), np.float64(-0.037)), (7, 1, 142857, np.float64(6.35), np.float64(0.0168))]
+tiempo 4 s
+
+## argumentos N, cubetas = 3e6 12
+N = 3000000, θ = 0.25, N^θ = 41.62: P₀ = 0.2927, c = 0.4139
+A. Sesgo de φ en d | n (e = 1). media(φ) = −Δ/cuenta de la prueba λλ; P(sin medio | d|n) frente a P₀ global
+    d      τ=log d/log N   cuenta     P(sin medio)   media φ    |Δ|/√cuenta
+      2     0.046         1499999    0.2913       -0.0020       2.46
+      3     0.074          999999    0.2871       -0.0080       8.05
+      4     0.093          749999    0.2826       -0.0143      12.41
+      6     0.120          499999    0.2740       -0.0265      18.71
+      8     0.139          374999    0.2668       -0.0366      22.44
+     12     0.167          249999    0.2539       -0.0550      27.49
+     16     0.186          187499    0.2447       -0.0680      29.43
+     24     0.213          124999    0.2274       -0.0923      32.65
+     32     0.232           93749    0.2163       -0.1081      33.09
+     36     0.240           83333    0.2425       -0.0711      20.51
+B. Reparación por celdas (tamaño de la parte 42-lisa de n y de N − n, 12 cubetas + s = 1):
+   celdas no vacías 163; P₀ máximo por celda 1.0000; celdas con P₀ > 1/2: 39, con fracción de pares 0.01692
+   P₀ en la celda (s(n) = 1, s(N−n) = 1): 0.2456
+   P1: parejas de primos del tercio central 17544, Σa reparado = 0.000000, Σa variante C = 0.000000; min a = 0.0000, 0.0000
+   λλ módulos ≤ N^θ, original: 307 pruebas; |Δ|/√cuenta mediana 15.80, máximo 33.49, fracción ≤ 4: 0.013; |Δ|/cuenta mediana 0.0839, máximo 0.1564
+   λλ módulos ≤ N^θ, reparado: 307 pruebas; |Δ|/√cuenta mediana 5.15, máximo 14.01, fracción ≤ 4: 0.352; |Δ|/cuenta mediana 0.0256, máximo 0.0717
+   λλ módulos ≤ N^θ, variante C: 307 pruebas; |Δ|/√cuenta mediana 0.38, máximo 3.43, fracción ≤ 4: 1.000; |Δ|/cuenta mediana 0.0022, máximo 0.0191
+   tipo I, reparado: 73 pruebas; |Δ|/√cuenta mediana 0.39, máximo 17.59, fracción ≤ 4: 0.912
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(1, 1, 2999999, np.float64(-17.59), np.float64(-0.0102)), (1, 5, 599999, np.float64(-9.95), np.float64(-0.0129)), (1, 11, 272727, np.float64(10.95), np.float64(0.021)), (7, 1, 428571, np.float64(15.03), np.float64(0.023)), (7, 5, 85714, np.float64(14.78), np.float64(0.0505)), (7, 11, 38961, np.float64(-10.08), np.float64(-0.051))]
+   unilateral, reparado: 73 pruebas; |Δ|/√cuenta mediana 0.37, máximo 16.86, fracción ≤ 4: 0.882
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(1, 1, 2999999, np.float64(16.86), np.float64(0.0097)), (1, 5, 599999, np.float64(-8.45), np.float64(-0.0109)), (1, 11, 272727, np.float64(-6.21), np.float64(-0.0119)), (3, 1, 999999, np.float64(-9.06), np.float64(-0.0091)), (3, 5, 199999, np.float64(6.12), np.float64(0.0137)), (3, 11, 90909, np.float64(4.82), np.float64(0.016)), (7, 1, 428571, np.float64(9.03), np.float64(0.0138)), (7, 5, 85714, np.float64(-4.7), np.float64(-0.0161))]
+   tipo I, variante C: 73 pruebas; |Δ|/√cuenta mediana 0.47, máximo 17.75, fracción ≤ 4: 0.912
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(1, 1, 2999999, np.float64(-17.75), np.float64(-0.0102)), (1, 5, 599999, np.float64(-10.3), np.float64(-0.0133)), (1, 11, 272727, np.float64(10.97), np.float64(0.021)), (7, 1, 428571, np.float64(14.97), np.float64(0.0229)), (7, 5, 85714, np.float64(14.09), np.float64(0.0481)), (7, 11, 38961, np.float64(-9.93), np.float64(-0.0503))]
+   unilateral, variante C: 73 pruebas; |Δ|/√cuenta mediana 0.35, máximo 17.08, fracción ≤ 4: 0.882
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(1, 1, 2999999, np.float64(17.08), np.float64(0.0099)), (1, 5, 599999, np.float64(-8.19), np.float64(-0.0106)), (1, 11, 272727, np.float64(-5.94), np.float64(-0.0114)), (3, 1, 999999, np.float64(-8.67), np.float64(-0.0087)), (3, 5, 199999, np.float64(5.97), np.float64(0.0134)), (3, 11, 90909, np.float64(4.83), np.float64(0.016)), (7, 1, 428571, np.float64(9.1), np.float64(0.0139)), (7, 5, 85714, np.float64(-4.64), np.float64(-0.0159))]
+tiempo 14 s
+
+## argumentos N, cubetas = 1e7 12
+N = 10000000, θ = 0.25, N^θ = 56.23: P₀ = 0.2888, c = 0.4060
+A. Sesgo de φ en d | n (e = 1). media(φ) = −Δ/cuenta de la prueba λλ; P(sin medio | d|n) frente a P₀ global
+    d      τ=log d/log N   cuenta     P(sin medio)   media φ    |Δ|/√cuenta
+      2     0.043         4999999    0.2882       -0.0008       1.86
+      3     0.068         3333333    0.2879       -0.0012       2.27
+      4     0.086         2499999    0.2814       -0.0103      16.29
+      6     0.111         1666666    0.2848       -0.0056       7.27
+      8     0.129         1249999    0.2680       -0.0292      32.61
+     12     0.154          833333    0.2752       -0.0191      17.39
+     16     0.172          624999    0.2484       -0.0568      44.89
+     24     0.197          416666    0.2591       -0.0417      26.90
+     32     0.215          312499    0.2227       -0.0928      51.88
+     36     0.222          277777    0.2538       -0.0492      25.94
+B. Reparación por celdas (tamaño de la parte 56-lisa de n y de N − n, 12 cubetas + s = 1):
+   celdas no vacías 165; P₀ máximo por celda 1.0000; celdas con P₀ > 1/2: 35, con fracción de pares 0.01411
+   P₀ en la celda (s(n) = 1, s(N−n) = 1): 0.2369
+   P1: parejas de primos del tercio central 24690, Σa reparado = 0.000000, Σa variante C = 0.000000; min a = 0.0000, 0.0000
+   λλ módulos ≤ N^θ, original: 292 pruebas; |Δ|/√cuenta mediana 13.76, máximo 36.26, fracción ≤ 4: 0.041; |Δ|/cuenta mediana 0.0511, máximo 0.1342
+   λλ módulos ≤ N^θ, reparado: 292 pruebas; |Δ|/√cuenta mediana 5.08, máximo 18.32, fracción ≤ 4: 0.397; |Δ|/cuenta mediana 0.0173, máximo 0.0448
+   λλ módulos ≤ N^θ, variante C: 292 pruebas; |Δ|/√cuenta mediana 0.68, máximo 3.98, fracción ≤ 4: 1.000; |Δ|/cuenta mediana 0.0023, máximo 0.0085
+   tipo I, reparado: 73 pruebas; |Δ|/√cuenta mediana 0.41, máximo 10.44, fracción ≤ 4: 0.958
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(3, 1, 3333333, np.float64(10.44), np.float64(0.0057)), (3, 5, 666666, np.float64(6.73), np.float64(0.0082)), (3, 11, 303030, np.float64(-5.64), np.float64(-0.0102))]
+   unilateral, reparado: 73 pruebas; |Δ|/√cuenta mediana 0.41, máximo 33.73, fracción ≤ 4: 0.875
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(1, 1, 9999999, np.float64(29.07), np.float64(0.0092)), (1, 5, 1999999, np.float64(-11.83), np.float64(-0.0084)), (1, 11, 909090, np.float64(-8.84), np.float64(-0.0093)), (3, 1, 3333333, np.float64(33.73), np.float64(0.0185)), (3, 5, 666666, np.float64(-14.85), np.float64(-0.0182)), (3, 11, 303030, np.float64(-9.47), np.float64(-0.0172)), (7, 1, 1428571, np.float64(14.42), np.float64(0.0121)), (7, 5, 285714, np.float64(-6.02), np.float64(-0.0113)), (7, 11, 129870, np.float64(-4.92), np.float64(-0.0136))]
+   tipo I, variante C: 73 pruebas; |Δ|/√cuenta mediana 0.41, máximo 10.67, fracción ≤ 4: 0.958
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(3, 1, 3333333, np.float64(10.67), np.float64(0.0058)), (3, 5, 666666, np.float64(7.02), np.float64(0.0086)), (3, 11, 303030, np.float64(-5.43), np.float64(-0.0099))]
+   unilateral, variante C: 73 pruebas; |Δ|/√cuenta mediana 0.37, máximo 35.03, fracción ≤ 4: 0.875
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(1, 1, 9999999, np.float64(29.95), np.float64(0.0095)), (1, 5, 1999999, np.float64(-11.54), np.float64(-0.0082)), (1, 11, 909090, np.float64(-8.83), np.float64(-0.0093)), (3, 1, 3333333, np.float64(35.03), np.float64(0.0192)), (3, 5, 666666, np.float64(-14.34), np.float64(-0.0176)), (3, 11, 303030, np.float64(-9.41), np.float64(-0.0171)), (7, 1, 1428571, np.float64(15.46), np.float64(0.0129)), (7, 5, 285714, np.float64(-5.57), np.float64(-0.0104)), (7, 11, 129870, np.float64(-4.98), np.float64(-0.0138))]
+tiempo 37 s
+
+## argumentos N, cubetas = 1e6 24
+N = 1000000, θ = 0.25, N^θ = 31.62: P₀ = 0.3029, c = 0.4345
+A. Sesgo de φ en d | n (e = 1). media(φ) = −Δ/cuenta de la prueba λλ; P(sin medio | d|n) frente a P₀ global
+    d      τ=log d/log N   cuenta     P(sin medio)   media φ    |Δ|/√cuenta
+      2     0.050          499999    0.2998       -0.0044       3.13
+      3     0.080          333333    0.3006       -0.0033       1.90
+      4     0.100          249999    0.2888       -0.0201      10.07
+      6     0.130          166666    0.2946       -0.0118       4.82
+      8     0.151          124999    0.2696       -0.0477      16.88
+     12     0.180           83333    0.2807       -0.0318       9.18
+     16     0.201           62499    0.2440       -0.0845      21.12
+     24     0.230           41666    0.2590       -0.0629      12.85
+B. Reparación por celdas (tamaño de la parte 32-lisa de n y de N − n, 24 cubetas + s = 1):
+   celdas no vacías 545; P₀ máximo por celda 1.0000; celdas con P₀ > 1/2: 129, con fracción de pares 0.01934
+   P₀ en la celda (s(n) = 1, s(N−n) = 1): 0.2603
+   P1: parejas de primos del tercio central 3386, Σa reparado = 0.000000, Σa variante C = 0.000000; min a = 0.0000, 0.0000
+   λλ módulos ≤ N^θ, original: 230 pruebas; |Δ|/√cuenta mediana 6.93, máximo 18.74, fracción ≤ 4: 0.165; |Δ|/cuenta mediana 0.0748, máximo 0.1450
+   λλ módulos ≤ N^θ, reparado: 230 pruebas; |Δ|/√cuenta mediana 3.31, máximo 8.52, fracción ≤ 4: 0.530; |Δ|/cuenta mediana 0.0263, máximo 0.0759
+   λλ módulos ≤ N^θ, variante C: 230 pruebas; |Δ|/√cuenta mediana 0.30, máximo 1.91, fracción ≤ 4: 1.000; |Δ|/cuenta mediana 0.0027, máximo 0.0219
+   tipo I, reparado: 73 pruebas; |Δ|/√cuenta mediana 0.49, máximo 6.99, fracción ≤ 4: 0.951
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(3, 1, 333333, np.float64(6.99), np.float64(0.0121)), (3, 5, 66666, np.float64(6.53), np.float64(0.0253)), (3, 11, 30303, np.float64(-4.91), np.float64(-0.0282))]
+   unilateral, reparado: 73 pruebas; |Δ|/√cuenta mediana 0.52, máximo 13.13, fracción ≤ 4: 0.885
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(1, 1, 999999, np.float64(11.22), np.float64(0.0112)), (1, 5, 199999, np.float64(-5.34), np.float64(-0.0119)), (1, 11, 90909, np.float64(-4.58), np.float64(-0.0152)), (3, 1, 333333, np.float64(13.13), np.float64(0.0227)), (3, 5, 66666, np.float64(-7.55), np.float64(-0.0292)), (3, 11, 30303, np.float64(-6.42), np.float64(-0.0369)), (7, 1, 142857, np.float64(6.19), np.float64(0.0164))]
+   tipo I, variante C: 73 pruebas; |Δ|/√cuenta mediana 0.53, máximo 6.85, fracción ≤ 4: 0.951
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(3, 1, 333333, np.float64(6.85), np.float64(0.0119)), (3, 5, 66666, np.float64(6.22), np.float64(0.0241)), (3, 11, 30303, np.float64(-4.98), np.float64(-0.0286))]
+   unilateral, variante C: 73 pruebas; |Δ|/√cuenta mediana 0.38, máximo 12.84, fracción ≤ 4: 0.885
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(1, 1, 999999, np.float64(10.96), np.float64(0.011)), (1, 5, 199999, np.float64(-5.51), np.float64(-0.0123)), (1, 11, 90909, np.float64(-4.85), np.float64(-0.0161)), (3, 1, 333333, np.float64(12.84), np.float64(0.0222)), (3, 5, 66666, np.float64(-7.69), np.float64(-0.0298)), (3, 11, 30303, np.float64(-6.4), np.float64(-0.0368)), (7, 1, 142857, np.float64(6.12), np.float64(0.0162))]
+tiempo 3 s
+
+## argumentos N, cubetas = 3e6 24
+N = 3000000, θ = 0.25, N^θ = 41.62: P₀ = 0.2927, c = 0.4139
+A. Sesgo de φ en d | n (e = 1). media(φ) = −Δ/cuenta de la prueba λλ; P(sin medio | d|n) frente a P₀ global
+    d      τ=log d/log N   cuenta     P(sin medio)   media φ    |Δ|/√cuenta
+      2     0.046         1499999    0.2913       -0.0020       2.46
+      3     0.074          999999    0.2871       -0.0080       8.05
+      4     0.093          749999    0.2826       -0.0143      12.41
+      6     0.120          499999    0.2740       -0.0265      18.71
+      8     0.139          374999    0.2668       -0.0366      22.44
+     12     0.167          249999    0.2539       -0.0550      27.49
+     16     0.186          187499    0.2447       -0.0680      29.43
+     24     0.213          124999    0.2274       -0.0923      32.65
+     32     0.232           93749    0.2163       -0.1081      33.09
+     36     0.240           83333    0.2425       -0.0711      20.51
+B. Reparación por celdas (tamaño de la parte 42-lisa de n y de N − n, 24 cubetas + s = 1):
+   celdas no vacías 543; P₀ máximo por celda 1.0000; celdas con P₀ > 1/2: 133, con fracción de pares 0.01641
+   P₀ en la celda (s(n) = 1, s(N−n) = 1): 0.2456
+   P1: parejas de primos del tercio central 17544, Σa reparado = 0.000000, Σa variante C = 0.000000; min a = 0.0000, 0.0000
+   λλ módulos ≤ N^θ, original: 307 pruebas; |Δ|/√cuenta mediana 15.80, máximo 33.49, fracción ≤ 4: 0.013; |Δ|/cuenta mediana 0.0839, máximo 0.1564
+   λλ módulos ≤ N^θ, reparado: 307 pruebas; |Δ|/√cuenta mediana 5.73, máximo 13.38, fracción ≤ 4: 0.339; |Δ|/cuenta mediana 0.0286, máximo 0.0798
+   λλ módulos ≤ N^θ, variante C: 307 pruebas; |Δ|/√cuenta mediana 0.31, máximo 3.32, fracción ≤ 4: 1.000; |Δ|/cuenta mediana 0.0016, máximo 0.0136
+   tipo I, reparado: 73 pruebas; |Δ|/√cuenta mediana 0.42, máximo 18.07, fracción ≤ 4: 0.912
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(1, 1, 2999999, np.float64(-18.07), np.float64(-0.0104)), (1, 5, 599999, np.float64(-9.84), np.float64(-0.0127)), (1, 11, 272727, np.float64(10.84), np.float64(0.0208)), (7, 1, 428571, np.float64(14.82), np.float64(0.0226)), (7, 5, 85714, np.float64(14.65), np.float64(0.05)), (7, 11, 38961, np.float64(-9.86), np.float64(-0.0499))]
+   unilateral, reparado: 73 pruebas; |Δ|/√cuenta mediana 0.38, máximo 15.92, fracción ≤ 4: 0.882
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(1, 1, 2999999, np.float64(15.92), np.float64(0.0092)), (1, 5, 599999, np.float64(-8.35), np.float64(-0.0108)), (1, 11, 272727, np.float64(-6.13), np.float64(-0.0117)), (3, 1, 999999, np.float64(-9.67), np.float64(-0.0097)), (3, 5, 199999, np.float64(5.09), np.float64(0.0114)), (3, 11, 90909, np.float64(5.21), np.float64(0.0173)), (7, 1, 428571, np.float64(8.72), np.float64(0.0133)), (7, 5, 85714, np.float64(-4.86), np.float64(-0.0166))]
+   tipo I, variante C: 73 pruebas; |Δ|/√cuenta mediana 0.47, máximo 18.30, fracción ≤ 4: 0.912
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(1, 1, 2999999, np.float64(-18.3), np.float64(-0.0106)), (1, 5, 599999, np.float64(-10.07), np.float64(-0.013)), (1, 11, 272727, np.float64(10.79), np.float64(0.0207)), (7, 1, 428571, np.float64(14.69), np.float64(0.0224)), (7, 5, 85714, np.float64(14.08), np.float64(0.0481)), (7, 11, 38961, np.float64(-9.74), np.float64(-0.0493))]
+   unilateral, variante C: 73 pruebas; |Δ|/√cuenta mediana 0.35, máximo 15.82, fracción ≤ 4: 0.882
+      por encima de 4 (d, e, cuenta, Δ/√cuenta, Δ/cuenta): [(1, 1, 2999999, np.float64(15.82), np.float64(0.0091)), (1, 5, 599999, np.float64(-8.18), np.float64(-0.0106)), (1, 11, 272727, np.float64(-5.84), np.float64(-0.0112)), (3, 1, 999999, np.float64(-9.72), np.float64(-0.0097)), (3, 5, 199999, np.float64(4.87), np.float64(0.0109)), (3, 11, 90909, np.float64(5.23), np.float64(0.0174)), (7, 1, 428571, np.float64(8.38), np.float64(0.0128)), (7, 5, 85714, np.float64(-4.9), np.float64(-0.0168))]
+tiempo 9 s

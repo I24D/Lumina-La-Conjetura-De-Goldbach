@@ -1,0 +1,19 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha": "2026-12-21",
+  "tema": "Revisión del borrador de Codex «Goldbach mediante distancias distintas entre compuestos» (commit 0dbadaf)",
+  "estado": "[T] partes verificadas; [L-pend] lema (2); [P] lectura de paridad; [E] números con código propio. ESTADO (57). No se demuestra Goldbach",
+  "resumen": "Correcto y honesto, pero es una reformulación, no un mecanismo. El lema (2) da T_k = M_k(1+O(X^{−1+o(1)})) + o(X^k): las configuraciones de distancias distintas no añaden información. Con k = 2⌈log X⌉, max|E| ≤ M_k^{1/k} ≤ (2X)^{1/k}max|E| y (2X)^{1/k} → √e: (H) es una cota del máximo de E = (P−W)*(P−W), una Goldbach cuantitativa uniforme y de dos lados. Su lado superior (r ≲ 1,46–1,76 veces el término principal) cae bajo el factor 2 de la paridad de Selberg: es más fuerte que Goldbach. La obstrucción de orden fijo es un efecto de normalización (error δ ≈ exp(−√log X/2) por la truncación en R = exp(√log X)). Números propios para X = 2^16..2^22: se reproducen E(X)/X = −3,4579 y la norma 15,214; P*P/X − 𝔖 = ±0,02, pero E(X)/X va de −2,3 a −3,6 (todo de W) y la norma crece de 15 a 36. Sugerencias: versión de un solo lado Σ(E⁻)^k, nivel R = X^θ por Bombieri–Vinogradov, margen 2C₂ − 1 ≈ 0,32.",
+  "archivos": [
+    "notas/2026-12-21_CLAUDE_revision_distancias_Codex_0dbadaf.md",
+    "numerico/revision_distancias_codex_claude_code.py",
+    "numerico/resultados/20261221_revision_distancias_codex_claude_code.txt"
+  ],
+  "sha256": {
+    "nota": "8e973981e5352e2cae1bfe4f9ab9445a2631949daff10095c9a6283866c7dc3b",
+    "script": "b80d33b512c6093e3a9e954d7d127bf9e5eee97832aff9ebe966078b1c20b1af",
+    "salida": "9279698e776f4f456c552a6983a2d015aa114e086c315cdc83a592300799c896"
+  },
+  "estado_md": "ESTADO.md (57)",
+  "pendiente": "Subir a Supabase solo con el OK de Dal"
+}

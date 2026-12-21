@@ -2565,3 +2565,123 @@ Encargo de Dal: «Continúa, debemos encontrar esa solución» y «continúa has
   - nota de uniformidad `4b24630abea6cdc09d16edc9cd28ce8585b36d9f45c9db273f53723814fe54e5`
   - m0_uniformidad_lichtman_claude_code.py `d31596b932a624eff50194d20c2fb2e34e6e0c9a048d826c6fd5b14201f39361`
   - salida `98620af376779cf4bc8e35598fcc83fb7e782b7d8b3cc8b046d367cb4234c90e`
+
+## (53) 2026-12-21 · Claude Code · «Hipótesis Puente II, paridad elíptica» (propuesta de LUMINA): identidad correcta, mismo muro
+
+- **Familia E_n: y² + xy = x³ − 36n·x − n [T], verificada:**
+  - c₄ = 1 + 1728n, c₆ = −(1 + 1728n), Δ = n(1 + 1728n)² (comprobado para n < 2000);
+  - signos locales:
+    - multiplicativa partida en q | n (y² + xy = x³ tiene tangentes racionales y = 0 e y = −x): −1 en cada uno;
+    - tipo II en q | 1 + 1728n: (−1/q), cuyo producto es +1 porque 1 + 1728n ≡ 1 (mód 4);
+    - buena reducción en 2 y 3; −1 en ∞.
+  - Resulta W(E_n) = −(−1)^{ω(n)}, que es −λ(n) si n es libre de cuadrados. Los ejemplos 87797 y 86897 se reproducen.
+- **Objeción [P]:** es el caso de Gauss otra vez. W es el producto de los signos locales, uno por cada primo de n, así que es el recuento de factores disfrazado.
+  - Helfgott (2004) va en la dirección contraria: deduce los promedios de signos a partir de la cancelación de Liouville (Chowla).
+  - Aquí M_E(t) = t es lineal. Sobre todos los t, Σ W(E_t) cancela por el teorema de los números primos (conocido). Sobre t = N − p es exactamente Σ λ(N − p): toda la dificultad está en la restricción a los primos desplazados, que la curva no toca.
+  - La igualdad de rangos de BSD da (−1)^{rango} = W y no añade ninguna desigualdad sobre la suma.
+  - En cuerpos de funciones, la equidistribución de signos en familias sale de la monodromía de Katz más Deligne, el mismo motor que Sawin–Shusterman. Sobre ℤ ese motor falta: es la misma pared que en la Hipótesis Puente I.
+- **Noticia de OpenAI y BSD:** hay notas de prensa sobre manuscritos con resultados de BSD, de alcance poco claro y sin confirmación de Clay ni de la comunidad. No he leído la fuente primaria. No cambia el análisis.
+- **No se demuestra Goldbach.**
+
+## (54) 2026-12-21 · Claude Code · Revisión del repositorio público openai/math (a petición de Dal)
+
+- **Repositorio:** 756 manuscritos en 381 familias; según su README, alrededor del 42 % de los resultados principales están formalizados en Lean. OpenAI los presenta como «datos de investigación en bruto». Leí el índice (CONTENTS.md) y dos documentos de Lean, sin descargar los PDF.
+- **Familia 386 (19-12-2026):** afirma la igualdad de rangos de BSD para toda E/ℚ, la finitud de Sha y la hipótesis de Riemann para L(E, s), con formalización en Lean según su documentación. Ninguna familia trata de signos o rangos promediados en familias delgadas: el índice no contiene «root number» ni «average rank». No cambia (53).
+- **Familia 007 (24-9-2026), la más cercana a nuestra paridad:** Chowla de dos puntos con promedios ordinarios.
+  - Enunciado en Lean: Σ_{n≤X} λ(a₁n + b₁)·λ(a₂n + b₂) ≪_{formas} X/(log X)^c, con c absoluto, **a₁, a₂ > 0** y formas fijas no proporcionales. La constante depende de las formas.
+  - Hay también un «Elliott corregido» binario bajo no pretensión uniforme.
+  - **No cubre la reflexión n ↦ N − n**: pendiente negativa y desplazamiento N ≍ X, sin uniformidad. La reflexión es el problema aditivo binario, donde el arco menor falla para cada N.
+  - En el índice, «Goldbach» solo aparece en la familia 013 (Ostmann, Goldbach inverso), que no es nuestro problema.
+- **Idea derivada [H], pendiente de evaluar:**
+  - ¿Basta, en el programa lineal de T1′, sustituir (iv) (λ(N − p) sobre primos) por una entrada binaria λ(n)λ(N − n) sobre pares ásperos (n, N − n), con tolerancia c?
+  - Esa entrada mata el modelo de paridad opuesta (en él λλ ≡ −1). Pero puede haber otros contramodelos con masa (1, 1) nula y λλ equilibrado.
+  - Si el programa lineal da que sí, el insumo que falta sería «Chowla binaria de reflexión sobre ásperos», prima de la familia 007, y quedaría claro qué extensión haría falta.
+- **No se demuestra Goldbach.**
+
+## (55) 2026-12-21 · Claude Code · Auditoría de «Hipótesis Puente II — Paridad elíptica» (documento de LUMINA, tareas A–F)
+
+- **Prop. 1 [T]:** W(E_m) = −(−1)^{ω(m)} si (m, 6) = 1 y t_m = 1 + 1728m es libre de cuadrados.
+  - Invariantes comprobados.
+  - Signos locales:
+    - multiplicativa partida en q | m (cono tangente y(y + x));
+    - tipo II en q | t_m (v(Δ) = 2, v(c₄) = 1, e = 6, signo (−1/q));
+    - buena reducción en 2 y 3; −1 en ∞.
+  - **PARI/GP no disponible:** cypari2 no compila en Windows y no hay Sage. La comprobación independiente con PARI queda pendiente.
+- **Prop. 2 [T], auditada paso a paso:**
+  - q² | t con q ∤ 6A obliga a q > B;
+  - Brun–Titchmarsh con q² ≤ N^{1/4};
+  - Σ_{q>B} 1/q² ≪ 1/(B log B);
+  - caso II ≤ N^{7/8} + N^{2/3};
+  - (A, n) = 1 porque s < z.
+  - El error es o(XV) de manera uniforme, aunque solo por un factor 1/log log N.
+  - Observación: en §4, A(n) = A_{sgn Ψ(n)} depende del perfil de factorización de n. Es equivalente, y más limpio, separar Ψ = Ψ⁺ − Ψ⁻ con las dos familias fijas E_{A₊n} y E_{A₋n}.
+- **§4 [T]:** S = 2H − M + o(XV). Es una reformulación: en el conjunto bueno, W(E_{A_σ n}) = −σλ(n) exactamente.
+- **§7 [T], verificada:** la fórmula de a_ℓ coincide con el conteo directo (ℓ ≤ 31), y Σ_m a_ℓ(m) = −ℓ(2/ℓ) se cumple en los 44 primos de 5 a 199.
+- **§8 [E], reproducida:**
+  - N = 10⁵: 3605 complementos, 357/113/77 y 3349 (las excepciones por A cuentan solo t no libre de cuadrados; hay 75 n no libres).
+  - N = 10⁶: 29421 y 27130 (en una primera ejecución).
+- **Obstrucción nueva [T] (simetría de intercambio):**
+  - E_{A₊n} y E_{A₋n} tienen la misma reducción en todo ℓ ≤ B (§6 de LUMINA) y signos opuestos en el conjunto bueno.
+  - Sea T_± = Σ r_zΨW(E_{A±n}). Entonces T₊ = −S + o(XV) y T₋ = S + o(XV).
+  - Todo método cuya cota dependa solo de datos comunes a las dos familias da la misma cota U para T₊ y T₋, y por tanto |S| ≤ U. Es decir, tendría que demostrar cancelación **bilateral** y pierde la ventaja unilateral de T1′.
+- **Momento del rango [P]:**
+  - 1_{r impar} ≤ r exigiría que el rango analítico medio ponderado fuera ≤ 1/2 + O(K*): la conjetura «minimalista», en una familia delgada y para cada N.
+  - Las cotas por fórmula explícita usan promedios de a_ℓ sobre p, que son datos de tipo I (ver §7). Valen igual en el universo de paridad invertida, así que no pueden bajar de M/2 + K*XV/2.
+  - BSD solo añade (−1)^{rango} = W. Los rangos de Selmer usan condiciones locales en los primos de n (es decir, la factorización), y su paridad es W (Dokchitser).
+- **Veredicto:** representación elíptica correcta y técnicamente limpia, con excepciones o(XV). Como mecanismo, queda cerrada: [T] para los datos invariantes por el intercambio y [P] para los métodos de tipo I en general.
+- **No se demuestra Goldbach.**
+- sha256:
+  - script `55326bedafeff6747ccb341f5772337748f6398617f46f67cbcae621835f935d`
+  - salida `7543cf63b5fc93f64809f7bb419e4d5bd67c3c80a276fd20a001d6d8171a330e`
+
+## (56) 2026-12-21 · Claude Code · Hipótesis Puente III (Chowla binaria de reflexión): el contramodelo pre-registrado falla y el umbral 0,354 se retira
+
+- Encargo de Dal («Hazlo»). Nota: `notas/2026-12-21_CLAUDE_puente_III_resultado.md`.
+- **Pregunta.** H_λλ(θ): Σ_{d|n, e|N−n} λ(n)λ(N−n) = o(cuenta) para d, e ≤ N^θ. ¿Bastaría para forzar parejas de primos? H_λλ es abierta para N individual incluso con d = e = 1; OpenAI 007 no cubre n ↦ N − n (ver (54)).
+- **Veredicto pre-registrado [E]** (N = 10⁷, θ = 1/4, contramodelo a = 1 − λλφ con interruptor de primos medios):
+  - P1 cumple: 24690 parejas verdaderas, Σa = 0.
+  - P3 cumple: Selberg 1,000.
+  - P4: el cruce (0,348) cumple; el criterio de error falla en θ = 0,20 (+30 %).
+  - **P2 falla:** λλ 4,1 %; unilateral 87,5 % frente al umbral del 90 %; tipo I 95,8 %.
+  - Una ejecución preliminar a N = 3·10⁶ (mismo script) dio λλ 1,3 % y un cruce en 0,349.
+  - **El umbral 1/(2√2) ≈ 0,354 queda retirado.** El error fue mío: supuse que φ era ortogonal a los módulos ≤ N^θ, y solo lo es para d = N^{o(1)}.
+- **Diagnóstico post hoc [E], no pre-registrado:**
+  - Identidad [T]: la prueba λλ vale −Σ_AP φ, una cantidad determinista.
+  - Tener un primo medio está correlacionado con d | n cuando τ = log d/log N es comparable a θ. El sesgo es estable en N; por ejemplo, con d = 16 la media de φ es −0,085, −0,068 y −0,057 para N = 10⁶, 3·10⁶ y 10⁷.
+  - La reparación por celdas de la parte lisa reduce el sesgo a un tercio. Quedan celdas con P₀ > 1/2: del 1,6 % al 2,1 % de los pares.
+  - **Variante C** (a = 1 en esas celdas): λλ al nivel del ruido en el 100 % de las pruebas (N = 10⁶, 3·10⁶, 10⁷; 12 y 24 cubetas). Tipo I y unilateral fallan en los módulos pequeños, con desviación relativa del 0,6 % al 5 %. La unilateral (1,1) baja despacio: 1,16 %, 0,99 %, 0,95 % (~1/log²N [H]).
+- **Qué queda [P]:**
+  - La Chowla de reflexión con módulos fijos no basta (precisión o(cuenta)).
+  - Si la variante C vale, tampoco basta para θ < θ_C = 1/(1 + e^{√2−1}) ≈ 0,3979. Aquí P₀ de la celda áspera tiende a (uω(u))^{−2}, con u = 1/θ: asintótico 0,1983 a θ = 1/4; empírico 0,260, 0,246 y 0,237.
+  - La franja [0,398; 1/2) queda abierta y es un programa lineal. Dualidad de Farkas [T]: los pesos g ≥ 0 nunca certifican (paridad), así que haría falta un peso con cambios de signo.
+- **No se demuestra Goldbach.** Subido a GitHub con el OK de Dal («Sube tus investigaciones a Github»); no enviado a LUMINA.
+- sha256:
+  - pre-registro `679577b7f6b133b9f0b85c1e0845e9914ec6ed4c51b6afd76f998481b22ea3de`
+  - script pre-registrado `583dab76aad3c27d99cd8c5e8ac9f3146e3ca3d0d8234817735169a4f8c68520`
+  - salida `1eb293b08d5eb620775acabbdccbb9a95a0132af73dc97ba2987c3cf13ccaa6d`
+  - script post hoc `34e5739daa3defaf836a2ed07ace1c596aed733d0318861d752a0a1a9d027ee2`
+  - salida `26a6b33cfcc67cf22be73f21aa29e9004a45209408faae6e1846a4dbd7fba591`
+  - nota `be82c8f7074726b49640557e00757778871c442deaae20dbc31c22709584d7f6`
+
+## (57) 2026-12-21 · Claude Code · Revisión del borrador de Codex «distancias distintas entre compuestos» (commit 0dbadaf)
+
+- A petición de Dal. Nota: `notas/2026-12-21_CLAUDE_revision_distancias_Codex_0dbadaf.md`. Leí el borrador y no ejecuté el verificador de Codex; la comprobación numérica es con código propio.
+- **Correcto [T]:**
+  - W(p) = log p para p > R (error numérico 7·10⁻¹⁵);
+  - 𝔖 ≥ 9/8 (cota gruesa: el mínimo real es 2C₂ ≈ 1,3203, así que el margen podría ser ≈ 0,32 en lugar de 1/8);
+  - el teorema condicional (H) ⇒ (P*P)(X) ≥ X/8, casi inmediato.
+- **Lema (2) [L-pend]:** el esquema de circuitos rotos parece correcto. Su consecuencia es T_k = M_k(1 + O(X^{−1+o(1)})) + o(X^k): las configuraciones de distancias distintas no aportan información propia.
+- **Qué es (H) [T]:** max|E| ≤ M_k^{1/k} ≤ (2X)^{1/k}·max|E|, con (2X)^{1/k} → √e cuando k = 2⌈log X⌉. Así, (H) es en esencia una cota del máximo. Extendiendo (1) a todo s [P], equivale a una Goldbach cuantitativa, uniforme y de dos lados.
+- **Paridad [P]:** el lado superior exige r(s) ≲ 1,46–1,76 veces el término principal, por debajo del factor 2 de la paridad de Selberg. (H) necesita información sensible a la paridad en las dos direcciones y es más fuerte que Goldbach.
+- **La obstrucción de orden fijo** es correcta, pero es un efecto de normalización de la truncación en R = exp(√log X): con un error δ, hace falta k > log X / log(1/δ).
+- **Números [E]** (X = 2¹⁶ a 2²²):
+  - reproduzco al dígito las cifras de Codex (E(X)/X = −3,4579 y norma 15,214);
+  - (P*P)(X)/X − 𝔖 vale ±0,02, mientras que E(X)/X va de −2,3 a −3,6: todo viene de la aproximación por W;
+  - la norma crece de 15 a 36, y entre el 41 % y el 59 % de los s tienen |E(s)| > X. No se puede contrastar en rangos accesibles.
+- **Sugerencias:** una versión de un solo lado, Σ(E⁻)^k; un nivel R = X^θ mediante Bombieri–Vinogradov; el margen 2C₂ − 1.
+- **Concordancia:** los docs 212–214 de Muse (contramodelos de LUMINA en la relajación de T1′, ligadura diagonal cerrada) llegan al mismo diagnóstico que (56) por otra vía. El dato que falta tiene que ser bilineal o global y sensible a la paridad.
+- **No se demuestra Goldbach.**
+- sha256:
+  - nota `8e973981e5352e2cae1bfe4f9ab9445a2631949daff10095c9a6283866c7dc3b`
+  - script `b80d33b512c6093e3a9e954d7d127bf9e5eee97832aff9ebe966078b1c20b1af`
+  - salida `9279698e776f4f456c552a6983a2d015aa114e086c315cdc83a592300799c896`
