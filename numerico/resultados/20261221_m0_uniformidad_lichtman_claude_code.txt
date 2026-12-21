@@ -22,20 +22,20 @@
   Δ ∈ [0.473431494852; 0.473611804996]  (Δ > 0,46: True)
 
 == (M) m₀: ensamblado, variantes y sensibilidad de T1′
-  [T] parte sin λ: LM₀ − Q₀ − 3,04·10⁻⁶ ≥ 0.1498294771  (0fe600d: 0,14983325)
-  [T] m₀ ≥ 0.0026787017 con U₃ < 3,543294 (Δ > 0,46)   — 0fe600d: 0,0026817; diferencia por anchura de encierres
-  [T] con el Δ real (Δ ≥ 0.47343149): U₃ < 3.5298619 y m₀ ≥ 0.003236528515  (misma cadena; 0fe600d usó el extremo 0,46)
-  [T] Lichtman solo en la parte de primos (0fe600d), cola triple clásica U₃ = 4 (sin ccf349c): m₀ ≥ -0.01628801176
+  [T] parte sin λ: LM₀ − Q₀ − 3,04·10⁻⁶ ≥ 0.1498294770  (0fe600d: 0,14983325)
+  [T] m₀ ≥ 0.0026787016 con U₃ < 3,543294 (Δ > 0,46)   — 0fe600d: 0,0026817; diferencia por anchura de encierres
+  [T] con el Δ real (Δ ≥ 0.47343149): U₃ < 3.52986190 y m₀ ≥ 0.0032365285  (misma cadena; 0fe600d usó el extremo 0,46)
+  [T] Lichtman solo en la parte de primos (0fe600d), cola triple clásica U₃ = 4 (sin ccf349c): m₀ ≥ -0.016288011764
   [T] sin Lichtman en Chen (BV + Chen clásico, U₃ = 4): f(40/9) ∈ [0.992684938983; 0.992685441233], Q^BV ∈ [0.910752848521; 0.910753817733], m₀^BV ∈ [-0.0841863675821; -0.0841848961187]  ([N] -0.08418563184)
   T1′: C(m₀) = C₀ + y_Chen·m₀ con y_Chen = 7809961/39062500 ≈ 0.199935, C₀ = 0.0132131284; y_par = 0.649984
      m₀ usado                               C(m₀)          K*(m₀)       tolerancia c en ν_c [N]
-     0,0026817 (0fe600d, certificado T1′)     +0.0137492941   +0.02115329   +0.0712
-     cota rigurosa propia                     +0.0137486947   +0.02115237   +0.0712
-     0,00265 (margen conservador LUMINA)      +0.0137429562   +0.02114354   +0.0711
-     con el Δ real                            +0.0138602238   +0.02132395   +0.0717
-     0                                        +0.0132131284   +0.02032840   +0.0686
-     sin la cola triple de Lichtman (U₃ = 4)  +0.0099565848   +0.01531821   +0.0527
-     m₀^BV (sin Lichtman en Chen), cota inf.  -0.0036186731   -0.00556733   -0.0133   (C < 0: el certificado no da nada)
+     0,0026817 (0fe600d, certificado T1′)     +0.0137492941   +0.021153289   +0.0712
+     cota rigurosa propia                     +0.0137486946   +0.021152366   +0.0712
+     0,00265 (margen conservador LUMINA)      +0.0137429561   +0.021143538   +0.0711
+     con el Δ real                            +0.0138602237   +0.021323954   +0.0717
+     0                                        +0.0132131284   +0.020328398   +0.0686
+     sin la cola triple de Lichtman (U₃ = 4)  +0.0099565847   +0.015318205   +0.0527
+     m₀^BV (sin Lichtman en Chen), cota inf.  -0.0036186732   -0.005567329   -0.0133   (C < 0: el certificado no da nada)
      umbral: C(m₀) > 0  ⇔  m₀ > −C₀/y_Chen = -0.066087
 
   tiempo 5 s

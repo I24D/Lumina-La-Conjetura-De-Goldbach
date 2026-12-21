@@ -1,0 +1,13 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha": "2026-12-21",
+  "tema": "Revisión del commit fe68848 de Lumina/Codex (fórmula exacta de conteo, matriz de momentos y cotas de retención)",
+  "estado": "[T] la fórmula exacta y la matriz de momentos son correctas; [E] verificación propia; las pruebas analíticas de Codex no se auditaron. No se demuestra Goldbach",
+  "resumen": "La fórmula exacta de r(N) es una sustitución de Kronecker en (Σx^p)²: correcta (coincide con el recuento directo para todo N par ≤ 3000), pero su positividad universal es Goldbach misma. La matriz de momentos es correcta (N = 20 reproducido); la información de primalidad queda en los módulos grandes. Ruta analítica: las cotas probadas (G+C ≥ 3,660M; D₆−G ≥ 7,768M; D₂₃,₇−G ≥ 12,347M) valen también en el modelo de paridad opuesta (C = 4M; D₆ ≤ 10,96M; D₂₃,₇ ≤ 13,83M), y los umbrales suficientes (C ≤ 3,66M; 11,294M; 14,167M) lo excluyen: cada hipótesis es una desigualdad de paridad, como la (iv) de T1′. Normalización: G/M ≈ 1 (pre-registrado). Veredicto: no acerca la demostración; aporta una segunda reducción independiente con la misma firma.",
+  "archivos": [
+    "notas/2026-12-21_CLAUDE_revision_commit_fe68848_Codex.md",
+    "numerico/revision_fe68848_claude_code.py",
+    "numerico/resultados/20261221_revision_fe68848_claude_code.txt"
+  ],
+  "estado_md": "ESTADO.md (49)"
+}

@@ -23,7 +23,7 @@ Aquí m_k(n) cuenta los subconjuntos de factores primos de n con los tipos del t
 - **(i) [T-lit]** BV con residuo N y la criba lineal: f a nivel 1/2, y F a nivel 1/2 salvo en (ii).
 - **(ii) [L, Lichtman 2309.08522]** Las cotas superiores F de las fibras de un primo de tipo A0–A5, a los niveles exactos 0,556249 / 0,564999 / 0,574999 / 0,584999 / 0,575624 / 0,538124. Son ϑ(t) − 10⁻⁶, con θ = 7/32 y la barrera 2·hi < ϑ (§2).
 - **(iii) [T del proyecto, 0fe600d / d0c6d8a]** Chen: Σ_p r_z(N−p)(W₀ − P_c)(N−p) ≥ (m₀ − o(1))·XV, con m₀ = 26817/10⁷.
-- **(iv) [H]** Σ_p r_z(N−p)·λ(N−p)·Ψ(N−p) ≤ K·XV, con **K < K* = 0,02115329**.
+- **(iv) [H]** Σ_p r_z(N−p)·λ(N−p)·Ψ(N−p) ≤ K·XV, con **K < K***, K* ≥ 0,021153289 (corregido el 21-12; antes 0,02115329, redondeado hacia arriba).
 
 Entonces **G(N) ≥ (0,0137492941 − 0,649984·K − o(1))·XV > 0**. Las constantes van con redondeo dirigido.
 

@@ -72,9 +72,9 @@ Hence K < 0.02115 suffices for every large even N. In a model family this tolera
 - **(iii) [T] Desigualdad de Chen.** Σ_{p<N} r_z(N−p)·(W₀ − P_c)(N−p) ≥ (m₀ − o(1))·XV, con m₀ = 0,0026817.
 - **(iv) [H] Liouville, unilateral y para cada N.** Σ_{p<N} r_z(N−p)·λ(N−p)·Ψ(N−p) ≤ K·XV.
 
-**Entonces** G(N) ≥ (0,0137492941 − 0,649984·K − o(1))·XV. En particular, si K < K* = 0,02115329, todo N par a partir de cierto N₀ es suma de dos primos. N₀ es inefectivo, por Siegel–Walfisz.
+**Entonces** G(N) ≥ (0,0137492941 − 0,649984·K − o(1))·XV. En particular, si K < K* = C/y_par, con K* ≥ 0,021153289 (corregido el 21-12: antes decía 0,02115329, redondeado hacia arriba en la octava cifra; lo detectó LUMINA), todo N par a partir de cierto N₀ es suma de dos primos. N₀ es inefectivo, por Siegel–Walfisz.
 
-**Variante mínima.** Si en (iii) se toma m₀ = −0,016288, la versión con la conmutación clásica de Chen (U₃ = 4, §4), la misma prueba da G(N) ≥ (0,0099565848 − 0,649984·K − o(1))·XV. Basta K < 0,01531821.
+**Variante mínima.** Si en (iii) se toma m₀ = −0,016288012 (cota inferior redondeada hacia abajo; corregido el 21-12, antes −0,016288, demasiado favorable; lo detectó LUMINA), la versión con la conmutación clásica de Chen (U₃ = 4, §4), la misma prueba da G(N) ≥ (0,0099565847 − 0,6499837504·K − o(1))·XV (antes 0,0099565848 y 0,649984). Basta K < 0,015318205 (corregido el 21-12; antes 0,01531821, redondeado hacia arriba).
 
 ## 3. Prueba
 
@@ -142,7 +142,7 @@ Es una dualidad de programación lineal sobre medidas por clases.
   - [N] a 30 dígitos: LM₀ = 0,997733488, Q₀ = 0,847895905, αe^γc₃ = 0,0415293722 y Δ = 0,4735 (para U₃ = 4 − Δ + pérdidas). Con la receta de 0fe600d sale m₀ = 0,0026825 ≥ 0,0026817.
   - [T] encierres propios: m₀ ≥ 0,0026787.
   - c₃ admite forma cerrada con Li₂.
-- **La variante mínima prescinde de ccf349c.** Con U₃ = 4 (Chen clásico con BV), m₀ ≥ −0,016288. Sin ningún nivel de Lichtman en la cadena de Chen, m₀ = −0,0842 y el certificado no da nada: el umbral es m₀ > −0,0661.
+- **La variante mínima prescinde de ccf349c.** Con U₃ = 4 (Chen clásico con BV), m₀ ≥ −0,016288012. Sin ningún nivel de Lichtman en la cadena de Chen, m₀ = −0,0842 y el certificado no da nada: el umbral es m₀ > −0,0661.
 
 ### (iv) Liouville [H]
 

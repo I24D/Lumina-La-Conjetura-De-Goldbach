@@ -1,0 +1,14 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha": "2026-12-21",
+  "tema": "Cierre de la Hipótesis Puente: derivadas de Buium, Spec(Z/n), geometría conjunta de los complementos e interpolación Liouville–divisores (propuestas de LUMINA)",
+  "estado": "[T] lemas de Buium e identidad de interpolación verificados con código propio; [P] objeciones; la Hipótesis Puente queda cerrada en su forma original. No se demuestra Goldbach",
+  "resumen": "Buium: las derivadas iteradas hasta orden r equivalen a n mód ℓ^{r+1} (lemas de LUMINA, verificados). Son datos de congruencia y no aportan un mecanismo de paridad. Spec(Z/n) es el análogo correcto de las raíces, pero sus puntos viven en características distintas y no hay un Frobenius común. La familia de complementos N−p, con su estructura natural de incidencias (q | N−p ⇔ p ≡ N mód q), son los datos de la criba; la otra estructura conjunta natural es el método del círculo. Blanco preciso que queda: un análogo, para λ en los N−p, de la teoría espectral que resuelve Σd(n)d(N−n) para cada N. Interpolación λ = Σ_{k=0}^{8}(−1)^k C(9,k+1)F_k (Ω ≤ 8): correcta (67 patrones, 0 fallos), pero en n áspero libre de cuadrados F_k = k^Ω, así que es un cambio de base de Vandermonde de los recuentos por número de factores. La combinación es la desigualdad (iv) de T1′ escrita de otra forma; amplificación del error relativo hasta 1,7·10⁸. arXiv 2611.12756 (Hu–Lü–Wang–Wu): desplazamiento fijo, no se transfiere.",
+  "archivos": [
+    "numerico/verificacion_buium_lumina_claude_code.py",
+    "numerico/resultados/20261221_verificacion_buium_lumina_claude_code.txt",
+    "numerico/verificacion_interpolacion_lumina_claude_code.py",
+    "numerico/resultados/20261221_verificacion_interpolacion_lumina_claude_code.txt"
+  ],
+  "estado_md": "ESTADO.md (50), (51)"
+}

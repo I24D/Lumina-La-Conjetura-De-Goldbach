@@ -1,0 +1,15 @@
+Lema 1 (δ(n+kℓ) ≡ δ(n)+k mod ℓ): True
+Lema 2  ℓ=2 r=1: depende solo de n mod ℓ^2: True; biyección con 𝔽_ℓ^2: True
+Lema 2  ℓ=2 r=2: depende solo de n mod ℓ^3: True; biyección con 𝔽_ℓ^3: True
+Lema 2  ℓ=2 r=3: depende solo de n mod ℓ^4: True; biyección con 𝔽_ℓ^4: True
+Lema 2  ℓ=2 r=4: depende solo de n mod ℓ^5: True; biyección con 𝔽_ℓ^5: True
+Lema 2  ℓ=3 r=1: depende solo de n mod ℓ^2: True; biyección con 𝔽_ℓ^2: True
+Lema 2  ℓ=3 r=2: depende solo de n mod ℓ^3: True; biyección con 𝔽_ℓ^3: True
+Lema 2  ℓ=3 r=3: depende solo de n mod ℓ^4: True; biyección con 𝔽_ℓ^4: True
+Lema 2  ℓ=5 r=1: depende solo de n mod ℓ^2: True; biyección con 𝔽_ℓ^2: True
+Lema 2  ℓ=5 r=2: depende solo de n mod ℓ^3: True; biyección con 𝔽_ℓ^3: True
+Lema 2  ℓ=7 r=1: depende solo de n mod ℓ^2: True; biyección con 𝔽_ℓ^2: True
+Lema 2  ℓ=7 r=2: depende solo de n mod ℓ^3: True; biyección con 𝔽_ℓ^3: True
+p=12203 primo=True  N−p=87797 = [87797]  mod 4,9,25 = 1,2,22
+p=13103 primo=True  N−p=86897 = [113, 769]  mod 4,9,25 = 1,2,22
+diferencia: 900 ; z = N^(9/80) ≈ 3.652

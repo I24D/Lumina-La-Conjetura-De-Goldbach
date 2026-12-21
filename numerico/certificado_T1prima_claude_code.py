@@ -228,7 +228,7 @@ assert ypar and ypar > 0
 Clow = Ciu.a
 Kstar = iv.mpf(Clow) / ivq(ypar)
 say(f"  G(N)/XV ≥ C − y_par·K − o(1), con C ≥ {float(Clow):.10f} (redondeo hacia abajo), y_par = {ypar} ≈ {float(ypar):.6f}")
-say(f"  ⇒ G(N) > 0 para N ≥ N₀ si Σ_p r_z(N−p)λ(N−p)Ψ(N−p) ≤ K·XV con K < K* = C/y_par, K* ≥ {float(Kstar.a):.8f}")
+say(f"  ⇒ G(N) > 0 para N ≥ N₀ si Σ_p r_z(N−p)λ(N−p)Ψ(N−p) ≤ K·XV con K < K* = C/y_par, K* ≥ {math.floor(float(Kstar.a) * 10**9) / 10**9:.9f} (redondeo hacia abajo; corregido el 21-12, antes .8f redondeaba al más cercano)")
 import json
 cert = {"agente": "Claude Code (claude-opus-5-5)", "fecha": "2026-12-20",
         "descripcion": "Certificado exacto de T1′: multiplicadores racionales y,  coeficientes racionales de Ψ, filas (tipo, test)",

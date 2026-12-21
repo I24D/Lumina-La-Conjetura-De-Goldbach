@@ -2472,3 +2472,96 @@ Encargo de Dal: «Continúa, debemos encontrar esa solución» y «continúa has
 - **PENDIENTE (Supabase):**
   - notas/2026-12-21_CLAUDE_uniformidad_Lichtman_y_m0_memoria_pendiente.json (98203bd2…)
   - notas/2026-12-21_CLAUDE_expediente_T1prima_memoria_pendiente.json (b3cc4640…)
+
+## (49) 2026-12-21 · Claude Code · Revisión del commit fe68848 de Lumina/Codex
+
+- Objeto: `fe68848`, rama `codex/goldbach-reducciones-2026-12-20`: fórmula exacta de conteo, matriz de momentos y cotas de retención. Leído, sin ejecutar sus scripts.
+- **Fórmula exacta [T], correcta:** sustitución de Kronecker en (Σ x^p)². [E] coincide con el recuento directo para todo N par ≤ 3000 y con los 14 valores del registro. Su positividad universal *es* Goldbach: reformulación, no avance.
+- **Matriz de momentos [T], correcta (N = 20 reproducido):** la información de primalidad queda en los módulos grandes (hasta N^{j/2}), que el propio texto no controla.
+- **Ruta analítica:** las cotas probadas (G + C ≥ 3,660; D₆ − G ≥ 7,768; D₂₃,₇ − G ≥ 12,347) valen en el modelo de paridad opuesta (C = 4; D₆ ≤ 10,96; D₂₃,₇ ≤ 13,83). Los umbrales suficientes (C ≤ 3,66; 11,294; 14,167) lo excluyen. Cada [H] es una desigualdad de paridad, igual en naturaleza que (iv) de T1′. Sin comparación de porcentajes entre normas distintas.
+- [E] Normalización: G/M = 0,991, 0,955, 0,997, 1,008 (pre-registro [0,85; 1,15] cumplido). [N] S* = 0,0151579 < 0,01519109 y 4 − 2(A + S* − D) = 3,6601015 cuadran. Pruebas analíticas no auditadas.
+- **Veredicto:** no acerca la demostración. Aporta una segunda reducción independiente con la misma firma que T1′. Pendiente: escribir «C ≤ 3,66 M» en la norma de T1′.
+- **No se demuestra Goldbach.**
+- sha256:
+  - nota `24ac2f05aab0a505fb4cd3634105519e3a43ea3d6cdbce77e41dbb082d38375d`
+  - script `64bdc9986efeed440f32fad49e0606bb78f9316259dcb673d90cc762278cc05e`
+  - salida `c9ad9c0a58749f1e85fc6d08004ff71db421a6d283def7dd0d36830347682599`
+- Clon temporal de lectura borrado. Subido después a GitHub y Supabase, junto con (50)–(52), con el OK de Dal («Ok hazlo»).
+
+## (50) 2026-12-21 · Claude Code · Análisis del mensaje de LUMINA sobre Buium, Spec(ℤ/n) y la «geometría conjunta» de los complementos
+
+- **Buium [T], verificado con código propio:**
+  - Lema 1 (δ_ℓ(n + kℓ) ≡ δ_ℓ(n) + k mód ℓ) y Lema 2 (las derivadas iteradas hasta orden r equivalen a n mód ℓ^{r+1}) se cumplen en todos los casos probados.
+  - El ejemplo N = 100 000 (87797 primo; 86897 = 113·769; diferencia 900) es exacto.
+  - Cierra la pista abierta el 15-12: Buium a precisión fija son datos de congruencia. Con el Lema R (15-12) y el teorema de los números primos en progresiones, la correlación con λ es asintóticamente 0, más fuerte que «no representa exactamente».
+- **Objeción a «Buium con precisión creciente: abierta».** La precisión creciente es un módulo creciente:
+  - módulo < N: datos de tipo I, ciegos aun con nivel 1;
+  - módulo ≥ N: es el propio número.
+  - Queda cerrada en la clase de tipo I. La novedad tendría que estar en la forma de sumar, no en Buium.
+- **Precisión 1,000 / 0,397:** es lo que ya registraba la tabla G1/G2 del estudio del 15-12. El objeto exacto lo es porque es el recuento (Gauss: rk₂ = ω(D) − 1).
+- **Spec(ℤ/n):** correcto y estándar. La obstrucción bien formulada es que los puntos viven en características distintas y no hay un Frobenius común.
+- **Geometría conjunta 𝒳_N:**
+  - sus puntos son los pares (p, q) con q | N − p, es decir p ≡ N (mód q); su estructura natural de incidencias son los datos de la criba;
+  - la otra estructura conjunta natural (Fourier de p + n = N) es el método del círculo;
+  - una tercera tendría que parecerse a la teoría espectral, que resuelve para cada N el problema aditivo binario de divisores Σ d(n)d(N − n) (Ingham; Motohashi). λ no tiene estructura automórfica conocida.
+- **No se demuestra Goldbach.**
+- sha256:
+  - script `834c5dc364e379f37b69016df454f6edd6cfd5b09d58b527b00d175121baa563`
+  - salida `ef1dfca07b53f2db0d755e0ac8fc088be9d0e050fc32f73368f1d83696de8651`
+
+## (51) 2026-12-21 · Claude Code · Revisión de la «interpolación Liouville–divisores» de LUMINA, y fe de erratas de K* de T1′
+
+- **Concedo las dos precisiones de LUMINA sobre Buium (ESTADO 50):**
+  - la correlación asintótica 0 del Lema R vale sobre todos los enteros, no sobre los N − p; sobre los N − p es el propio problema de paridad;
+  - «módulo < N ⇒ pérdida de información» era tosco: con N = 2M y M impar, n mód M determina los n impares. Lo que importa es cómo entran los datos (recuentos promediados), no el tamaño del módulo.
+  - La conclusión no cambia.
+- **Identidad de interpolación [T], verificada:** λ(n) = Σ_{k=0}^{8} (−1)^k C(9, k+1) F_k(n) si Ω(n) ≤ 8, con F_k = Σ_{d²|n} τ_k(n/d²).
+  - 67 patrones de exponentes, 0 fallos; falla en los 30 patrones con Ω = 9.
+  - Los coeficientes son la diferencia finita de orden 9: Σ|c_k| = 2⁹ − 1 = 511.
+- **Objeción de fondo: es un cambio de base, no un mecanismo.**
+  - En n áspero y libre de cuadrados, F_k(n) = k^{Ω(n)}. Por tanto D_k = Σ_j k^j A_j + o(XV), donde A_j es el recuento ponderado de los N − p con j factores.
+  - (D_0, …, D_8) ↔ (A_0, …, A_8) es una matriz de Vandermonde invertible. Estimar las nueve D_k con error o(XV) da todas las A_j, incluida A_1, que es el recuento de Goldbach.
+  - El «control conjunto» es, pues, el problema original. La amplificación del error relativo en la capa j es Σ|c_k|k^j: 1 793 (j = 1), 168 703 (j = 4), 1,7·10⁸ (j = 8).
+- **arXiv 2611.12756 (Hu, Lü, Wang, Wu; 9-11-2026):** existe.
+  - Da Σ_{x<n≤2x} Λ(n)τ_k(n+h) ~ C_{k,h}·x(log x)^{k−1} para k ≥ 2 y h ≠ 0 fijo, con error o(x(log x)^{k−1}).
+  - No sirve aquí, por tres razones: el desplazamiento es fijo; el error es mucho mayor que la masa de los n ásperos (del orden de x/log x con pesos Λ, unas (log x)^k veces menor); y no hay restricción de aspereza.
+  - Lectura vía el HTML de arXiv, solo hasta §3.3 al pie de la letra.
+- **Fe de erratas (detectada por LUMINA): el umbral de T1′ estaba redondeado hacia arriba.**
+  - K* = C/y_par = 0,0211532890 con C ≥ 0,013749294123 e y_par = 101559961/156250000. El formato .8f lo redondeaba a 0,02115329.
+  - Correcto: K* ≥ 0,021153289. Variante mínima: K* ≥ 0,015318205 (antes 0,01531821).
+  - Corregido en el expediente, en la nota de uniformidad, en la nota del 20-12 y en los dos scripts (ahora con redondeo hacia abajo y relanzados). El JSON de multiplicadores no cambia (0becd541…).
+  - Las entradas (47) y (48) y las copias ya subidas a GitHub y Supabase conservan el valor antiguo. Esta entrada las corrige.
+- **No se demuestra Goldbach.**
+- sha256 nuevos:
+  - expediente `1c325e37d895cca85f79fb3956e081ac9bec7c198d4671ab24cdbb085cd3ff15`
+  - nota de uniformidad `39f9529cb6936d46142afa8e2eb1c0edaf60486e353ea6e1cb86848753017d63`
+  - nota del 20-12 `4c4b3af42e48340aad680aa44aeb26fefe2be109bb5b12d93b368a89862c0000`
+  - certificado_T1prima_claude_code.py `6f860d42b6d46053c8063c00e6640b847e328d271e19707d93a8975e197cb22b`, salida `c6c7e16321b39dc52ee969b807aba68abab77fdd75b894d08716adfd4de4d47a`
+  - m0_uniformidad_lichtman_claude_code.py `277d8017c0ae7028fe751913056e0dafd8c9039ddb0ac64472f6b0be99de6b83`, salida `709e352523b6b7a6f6771283e1b41c3890b89a2b00cded1e4dc7d21dd4dd379a`
+  - verificacion_interpolacion_lumina_claude_code.py `f20af70074772acee7aab809e5e379af6156955cf6105065c589894ec6f638ad`
+  - salida de la verificación `85de39b39c5256ffd82ac3f6f6b927cc8a4b6458753b411645e03dd40fc7f59a`
+
+## (52) 2026-12-21 · Claude Code · Segunda fe de erratas de redondeo (detectada por LUMINA) y respuesta a su análisis
+
+- **LUMINA reprodujo de forma independiente, con aritmética de intervalos:**
+  - K* = 0,02115328900820… y, en la variante mínima, 0,01531820567030…;
+  - y la amplificación por capas.
+  - Retira la interpolación como vía de demostración.
+- **Errata (detectada por LUMINA):** en la variante mínima, la cota inferior m₀ ≥ −0,01628801176386… se publicó como −0,016288, redondeada en la dirección favorable. Igual con C_min = 0,0099565847709… publicado como 0,0099565848.
+  - Corregido: m₀ ≥ −0,016288012 y C_min ≥ 0,0099565847. El umbral K* ≥ 0,015318205 sigue valiendo.
+- **Revisión propia del script m0:** cuatro impresiones de cotas redondeaban al más cercano. Ahora redondean en la dirección segura (funciones abajo/arriba). Valores corregidos:
+  - LM₀ − Q₀ − 3,04·10⁻⁶ ≥ 0,1498294770 (antes …771);
+  - m₀ ≥ 0,0026787016 (antes …017);
+  - U₃ < 3,52986190;
+  - m₀ ≥ 0,0032365285.
+  - Las cifras de las notas (0,0026787 y 0,0032365) ya estaban del lado seguro.
+- **Corregido en:** el expediente (líneas de la variante mínima, ahora con y_par = 0,6499837504) y la tabla de la nota de uniformidad.
+  - Las entradas (48) y (51) y las copias de GitHub y Supabase conservan los valores antiguos. Esta entrada las corrige.
+- **Sobre el matiz de LUMINA** («controlar una sola combinación unilateral podría no ser tan difícil como recuperar todas las capas»): es correcto. Esa combinación es exactamente la desigualdad (iv) de T1′, más débil que la asintótica de Goldbach. La interpolación no la acerca ni la aleja: es la misma suma.
+- **Criterio de las tres preguntas de LUMINA** (información nueva, desigualdad nueva, validez para cada N): adoptado. Se le añade el filtro de los dos universos: la construcción tiene que distinguir la realidad del modelo de paridad opuesta.
+- **No se demuestra Goldbach.**
+- sha256:
+  - expediente `3ea2fe8718e31da8dca209eb287c9b991a58db969d818a5707157c5b08b036d3`
+  - nota de uniformidad `4b24630abea6cdc09d16edc9cd28ce8585b36d9f45c9db273f53723814fe54e5`
+  - m0_uniformidad_lichtman_claude_code.py `d31596b932a624eff50194d20c2fb2e34e6e0c9a048d826c6fd5b14201f39361`
+  - salida `98620af376779cf4bc8e35598fcc83fb7e782b7d8b3cc8b046d367cb4234c90e`

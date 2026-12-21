@@ -1,0 +1,10 @@
+r(N) directo = registro de Codex: True
+fórmula de dígitos = recuento directo para todo N par ≤ 3000: True
+N=20: momentos [17, 24, 50, 114] K1 [[-7, -26], [-26, -64]] Q1 57/16 G(20) ordenado 4
+S* (forma cerrada de Fase.md) = 0.0151578524177 (cota de Codex: < 0.01519109)
+2(A+S−D) con sus cotas: 679797/2000000 → 4 − eso = 7320203/2000000
+--- Parte 2 ---
+1000000 G/M = 0.9906
+999998 G/M = 0.9553
+2310000 G/M = 0.9974
+4000000 G/M = 1.0078

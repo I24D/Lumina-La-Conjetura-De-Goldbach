@@ -1,0 +1,13 @@
+coeficientes: [9, -36, 84, -126, 126, -84, 36, -9, 1]  Σ|c_k| = 511
+identidad para Ω ≤ 8: 67 patrones de exponentes, fallos 0
+Ω = 9: patrones donde falla: 30 de 30
+libre de cuadrados: F_k = k^Ω para k ≤ 8, Ω ≤ 8: True
+amplificación Σ_k |c_k|·k^j (error relativo en cada D_k → error en S), por número de factores j:
+   j=1: 1,793
+   j=2: 7,423
+   j=3: 34,049
+   j=4: 168,703
+   j=5: 888,833
+   j=6: 4,926,463
+   j=7: 28,499,969
+   j=8: 171,044,863

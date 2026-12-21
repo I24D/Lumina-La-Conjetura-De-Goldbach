@@ -15,7 +15,7 @@ Partes:
      sensibilidad de T1′ (C es lineal en m₀ con pendiente y_Chen).
 Uso: uv run --system-certs --no-project --with mpmath python -I -u m0_uniformidad_lichtman_claude_code.py [salida] [n]
 """
-import sys, os, time, json
+import sys, os, time, json, math
 from fractions import Fraction as Fr
 import mpmath
 from mpmath import mp, iv
@@ -224,12 +224,18 @@ assert DL.a > 0.46
 LMQ_lo = A_(LM0 - Q0 - LOSS)
 m0_rig = A_(iv.mpf(LMQ_lo) - U3c * hi(AEC3))
 m0_U4 = A_(iv.mpf(LMQ_lo) - 4 * hi(AEC3))
-say(f"  [T] parte sin λ: LM₀ − Q₀ − 3,04·10⁻⁶ ≥ {mpmath.nstr(LMQ_lo, 10)}  (0fe600d: 0,14983325)")
-say(f"  [T] m₀ ≥ {mpmath.nstr(m0_rig, 10)} con U₃ < 3,543294 (Δ > 0,46)   — 0fe600d: 0,0026817; diferencia por anchura de encierres")
+def _q(x): return Fr(mpmath.nstr(x, 25, min_fixed=-40, max_fixed=40))
+def abajo(x, d):    # redondeo hacia abajo a d decimales (cotas inferiores); corregido el 21-12
+    return f"{float(Fr(math.floor(_q(x) * 10 ** d), 10 ** d)):.{d}f}"
+def arriba(x, d):   # redondeo hacia arriba a d decimales (cotas superiores)
+    return f"{float(Fr(math.ceil(_q(x) * 10 ** d), 10 ** d)):.{d}f}"
+
+say(f"  [T] parte sin λ: LM₀ − Q₀ − 3,04·10⁻⁶ ≥ {abajo(LMQ_lo, 10)}  (0fe600d: 0,14983325)")
+say(f"  [T] m₀ ≥ {abajo(m0_rig, 10)} con U₃ < 3,543294 (Δ > 0,46)   — 0fe600d: 0,0026817; diferencia por anchura de encierres")
 XIB = iv.mpf("1e-4")
 U3_real = (4 - lo(DL) + 31 * XIB + 31 / (9 * EG) * XIB)
 m0_real = A_(iv.mpf(LMQ_lo) - hi(U3_real) * hi(AEC3))
-say(f"  [T] con el Δ real (Δ ≥ {mpmath.nstr(A_(DL), 8)}): U₃ < {mpmath.nstr(B_(U3_real), 8)} y m₀ ≥ {mpmath.nstr(m0_real, 10)}  "
+say(f"  [T] con el Δ real (Δ ≥ {abajo(A_(DL), 8)}): U₃ < {arriba(B_(U3_real), 8)} y m₀ ≥ {abajo(m0_real, 10)}  "
     f"(misma cadena; 0fe600d usó el extremo 0,46)")
 # Variante sin Lichtman en la cadena de Chen: BV en todo (Buchstab da f(40/9); fibras de Chen a nivel 1/2; U₃ = 4)
 sBV = Fr(1, 2) / AL
@@ -237,7 +243,7 @@ fBV = sf_iv(sBV, NPAN) / q(sBV)
 QBV = Qpiece_iv(AL, ETA, Fr(1, 2), Fr(1), NPAN)
 m0_BV = fBV - QBV - 4 * AEC3
 fBVn = f_m(mp.mpf(40) / 9); QBVn = Q_m([(AL, ETA, Fr(1, 2), Fr(1))]); m0_BVn = fBVn - QBVn - 4 * aec3n
-say(f"  [T] Lichtman solo en la parte de primos (0fe600d), cola triple clásica U₃ = 4 (sin ccf349c): m₀ ≥ {mpmath.nstr(m0_U4, 10)}")
+say(f"  [T] Lichtman solo en la parte de primos (0fe600d), cola triple clásica U₃ = 4 (sin ccf349c): m₀ ≥ {abajo(m0_U4, 12)}")
 say(f"  [T] sin Lichtman en Chen (BV + Chen clásico, U₃ = 4): f(40/9) ∈ {fmt(fBV)}, Q^BV ∈ {fmt(QBV)}, "
     f"m₀^BV ∈ {fmt(m0_BV)}  ([N] {mp.nstr(m0_BVn, 10)})")
 # Sensibilidad de T1′
@@ -256,7 +262,7 @@ casos = [("0,0026817 (0fe600d, certificado T1′)", M0cert), ("cota rigurosa pro
          ("m₀^BV (sin Lichtman en Chen), cota inf.", frl(A_(m0_BV)))]
 for nm, m in casos:
     C = C0 + yChen * m; Ks = C / ypar
-    say(f"     {nm:<40} {float(C):+.10f}   {float(Ks):+.8f}   {((float(Ks) - TPSI) / SPSI):+.4f}" + ("   (C < 0: el certificado no da nada)" if C <= 0 else ""))
+    say(f"     {nm:<40} {math.floor(float(C) * 10**10) / 10**10:+.10f}   {math.floor(float(Ks) * 10**9) / 10**9:+.9f}   {((float(Ks) - TPSI) / SPSI):+.4f}" + ("   (C < 0: el certificado no da nada)" if C <= 0 else ""))
 say(f"     umbral: C(m₀) > 0  ⇔  m₀ > −C₀/y_Chen = {float(-C0 / yChen):.6f}")
 say(f"\n  tiempo {time.time() - T0:.0f} s")
 say("FIN")

@@ -17,7 +17,7 @@
   desigualdad puntual 1_primo(v) + Σ y_r a_r(v) ≥ 0 en las 1759 clases: SE CUMPLE (fracciones exactas); mínimo 0, igualdades 1
   vectores fuera de las clases (Σhi < 1 o v = 0): 1675; con déficit: 79; déficit máximo 1.311667 ⇒ coste ≤ 1.3117·#{p : N − p < N^(599/600)} = o(XV)
   G(N)/XV ≥ C − y_par·K − o(1), con C ≥ 0.0137492941 (redondeo hacia abajo), y_par = 101559961/156250000 ≈ 0.649984
-  ⇒ G(N) > 0 para N ≥ N₀ si Σ_p r_z(N−p)λ(N−p)Ψ(N−p) ≤ K·XV con K < K* = C/y_par, K* ≥ 0.02115329
+  ⇒ G(N) > 0 para N ≥ N₀ si Σ_p r_z(N−p)λ(N−p)Ψ(N−p) ≤ K·XV con K < K* = C/y_par, K* ≥ 0.021153289 (redondeo hacia abajo; corregido el 21-12, antes .8f redondeaba al más cercano)
   multiplicadores y Ψ guardados en resultados/20261220_certificado_T1prima_multiplicadores.json
 == (M) Lectura en el modelo [N]
   modelo: T_Ψ = Σ c_k T_k ≈ -1.366e-03; margen K* − T_Ψ ≈ 0.022520 XV; S_Ψ ≈ 0.31644; tolerancia en ν_c: c ≤ 0.0712

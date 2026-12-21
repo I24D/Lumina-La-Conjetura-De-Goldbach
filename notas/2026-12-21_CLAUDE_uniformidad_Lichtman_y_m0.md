@@ -107,20 +107,20 @@
 ### 2.4 Sensibilidad de T1′ a m₀ [T]
 
 - El certificado es lineal en m₀: **C(m₀) = 0,0132131284 + y_Chen·m₀**, con y_Chen = 7809961/39062500 ≈ 0,19994.
-- Además K*(m₀) = C(m₀)/0,649984. La tolerancia c se lee en el modelo ν_c [N].
+- Además K*(m₀) = C(m₀)/y_par, con y_par = 101559961/156250000 ≈ 0,64998375. Los K* van redondeados hacia abajo (corregido el 21-12: antes se redondeaban al más cercano, y varios quedaban hasta 10⁻⁸ por encima; lo detectó LUMINA). La tolerancia c se lee en el modelo ν_c [N].
 
 | m₀ | C(m₀) | K* | c tolerado [N] |
 |---|---|---|---|
-| 0,0026817 (certificado de T1′) | 0,0137492941 | 0,02115329 | 0,0712 |
-| ≥ 0,0026787 (cota propia) | 0,0137486947 | 0,02115237 | 0,0712 |
-| 0,00265 (margen conservador de LUMINA) | 0,0137429562 | 0,02114354 | 0,0711 |
-| ≥ 0,0032365 (Δ real) | 0,0138602238 | 0,02132395 | 0,0717 |
-| 0 | 0,0132131284 | 0,02032840 | 0,0686 |
-| **≥ −0,0162880 (sin la cola triple de Lichtman, U₃ = 4)** | **0,0099565848** | **0,01531821** | **0,0527** |
+| 0,0026817 (certificado de T1′) | 0,0137492941 | 0,021153289 | 0,0712 |
+| ≥ 0,0026787 (cota propia) | 0,0137486947 | 0,021152366 | 0,0712 |
+| 0,00265 (margen conservador de LUMINA) | 0,0137429562 | 0,021143538 | 0,0711 |
+| ≥ 0,0032365 (Δ real) | 0,0138602238 | 0,021323954 | 0,0717 |
+| 0 | 0,0132131284 | 0,020328398 | 0,0686 |
+| **≥ −0,016288012 (sin la cola triple de Lichtman, U₃ = 4)** | **0,0099565847** | **0,015318205** | **0,0527** |
 | −0,08419 (sin Lichtman en Chen; solo BV) | −0,0036 | — | **no da nada** |
 
 - **Umbral:** C(m₀) > 0 ⇔ m₀ > −0,066087.
-- **Variante mínima de T1′ [T, nueva].** Sin la transferencia de la cola triple (ccf349c, Lema E.4(ii)), Chen clásico con U₃ = 4 basta. El certificado sigue dando G(N) > 0 si K < 0,01531821, con tolerancia c ≤ 0,053. **Lichtman solo entra entonces por la sucesión de primos {N − p}:**
+- **Variante mínima de T1′ [T, nueva].** Sin la transferencia de la cola triple (ccf349c, Lema E.4(ii)), Chen clásico con U₃ = 4 basta. El certificado sigue dando G(N) > 0 si K < 0,015318205, con tolerancia c ≤ 0,053. **Lichtman solo entra entonces por la sucesión de primos {N − p}:**
   - en las fibras de las filas (ii);
   - en la parte de primos de 0fe600d, con las fibras de Buchstab y de switching.
 - Sin ningún nivel de Lichtman en la cadena de Chen, m₀^BV = −0,0842 < −0,0661 y el certificado no sirve.

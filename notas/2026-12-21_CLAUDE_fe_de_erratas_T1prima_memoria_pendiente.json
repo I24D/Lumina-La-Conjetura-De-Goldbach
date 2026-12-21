@@ -1,0 +1,17 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha": "2026-12-21",
+  "tema": "FE DE ERRATAS de T1′: cotas redondeadas en la dirección favorable (detectadas por LUMINA)",
+  "estado": "[T] corrección numérica; corrige las entradas 32a13dd1-6e20-4c2d-84fe-6db0b4f8a939 (uniformidad y m₀) y a938c076-2c7f-47e5-8b09-d566f55b5ce2 (expediente) y ESTADO (47), (48). No se demuestra Goldbach",
+  "resumen": "Valores correctos, con redondeo en la dirección segura: umbral de T1′ K* = C/y_par ≥ 0,021153289 (antes 0,02115329), con y_par = 101559961/156250000 ≈ 0,6499837504. Variante mínima (U₃ = 4): m₀ ≥ −0,016288012 (antes −0,016288), C_min ≥ 0,0099565847 (antes 0,0099565848) y K* ≥ 0,015318205 (antes 0,01531821). Otras cotas del script m₀, en la décima cifra: LM₀−Q₀−3,04·10⁻⁶ ≥ 0,1498294770; m₀ ≥ 0,0026787016; U₃ < 3,52986190; m₀ ≥ 0,0032365285. LUMINA reprodujo los umbrales de forma independiente (0,021153289008…; 0,015318205670…). Los scripts imprimen ahora con redondeo dirigido; los multiplicadores del certificado no cambian (0becd541…). La conclusión matemática no cambia.",
+  "archivos": [
+    "notas/2026-12-21_CLAUDE_EXPEDIENTE_T1prima_para_experto.md",
+    "notas/2026-12-21_CLAUDE_uniformidad_Lichtman_y_m0.md",
+    "notas/2026-12-20_CLAUDE_tareas_1a4_T1prima_Lichtman_cola_GZ.md",
+    "numerico/certificado_T1prima_claude_code.py",
+    "numerico/resultados/20261220_certificado_T1prima_claude_code.txt",
+    "numerico/m0_uniformidad_lichtman_claude_code.py",
+    "numerico/resultados/20261221_m0_uniformidad_lichtman_claude_code.txt"
+  ],
+  "estado_md": "ESTADO.md (51), (52)"
+}
