@@ -1,0 +1,21 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha": "2026-12-21",
+  "tema": "Puente IV: Liouville reflejado contra formas bilineales; la paridad de T1′ es un dato de tipo II (= Q2′)",
+  "estado": "[P] cadena T1′ ⇐ BV + B_II; [T] Props. IV.2–IV.4; [N] experimento pre-registrado (Q1–Q5 pasan). ESTADO (59). No se demuestra Goldbach",
+  "resumen": "T1′ ⇐ BV(λ·r_z) [L] + B_II [H] (Heath-Brown k = 3). Por Cauchy–Schwarz B_II ⇐ C_avg = Σ_{m,m′}|Σ_n λ(N−mn)λ(N−m′n)|, que es Q2′ de ESTADO (32) (m′a − mb = N(m′−m)): la vía LWW por reflexión y la bilineal piden el mismo dato. Forma matricial CNR_N: σ₁([λ(N−uv)]) pequeño. Filtro de dos universos: λ̃(k) = λ(N−k) tiene los datos de tipo I de λ y da matriz de rango uno [T]. Cerradas con prueba: IV.2, el símbolo de Helson ahorra ≤ (log N)^{−0,043}; IV.3, existe χ completamente multiplicativo con |Σλ(N−y)χ(y)| ≥ N/(3 log N) (copia λ(N−p) en primos de (N/2,N)), así que la Elliott global uniforme es falsa a la escala de la paridad. IV.4: CNR_N ⇒ Corrádi–Kátai ponderada (abierta según 2611.10499); no es un atajo. Experimento pre-registrado, 22 corridas hasta N = 10⁸: Q1–Q5 pasan; con sensibilidad 1/log N en la variante pura (1,763/1,374/1,104 frente a BBP 1,77/1,37/1,106) λ(N−uv) es indistinguible del azar; en la rugosa la escala de la paridad solo se resuelve en 10⁸ cuadrada (1,124).",
+  "archivos": [
+    "notas/2026-12-21_CLAUDE_puente_IV_liouville_reflejado_formas_bilineales.md",
+    "notas/PREREG_20261221_puente_IV_caja_bilineal_claude_code.md",
+    "numerico/puente_IV_caja_bilineal_claude_code.py",
+    "numerico/resultados/20261221_puente_IV_caja_bilineal_claude_code.txt"
+  ],
+  "sha256": {
+    "nota": "d9097b675dcdd10afbc2892946409ce9485cbe4e021739a9f2cc5192ad2eb93e",
+    "prereg": "afa7c7663607ccc9338b3efe89ac12433b5a49bb11da0d54f12d791c2cc9274c",
+    "script": "126dde19d22ef165f06eb62093db15586a22ee55c6837e1ab46193f77960bb1d",
+    "salida": "2e017332df23acd32aa98205d79a12578a2aaab22a643e0362c6e4696d37c1fe"
+  },
+  "estado_md": "ESTADO.md (59)",
+  "pendiente": "Subido a GitHub y Supabase con el OK de Dal («Ok sube a GitHub y supabase»)"
+}
