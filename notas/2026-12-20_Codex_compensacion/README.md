@@ -1,4 +1,32 @@
-# Goldbach fuerte · segunda etapa del 20 de diciembre de 2026
+# Goldbach fuerte · fórmula de conteo y cotas del 21 de diciembre de 2026
+
+**La conjetura sigue abierta.** La [fórmula exacta](FORMULA.md) cuenta las parejas de primos sin repetir el orden. Su positividad para todo par sigue pendiente. El [programa](formula_goldbach.py) comprobó los 499 999 pares de 4 a 1 000 000. El [registro](formula_1000000.txt) incluye 5 099 contrastes con recuentos directos.
+
+La [nota de retención](Retencion.md) desarrolla las cotas de trabajo más recientes. Los valores del cuadro se refieren a límites sobre todos los enteros pares, con las definiciones de cada manuscrito. Cada hipótesis de la última columna sería suficiente para los pares grandes. Ninguna se ha probado.
+
+| Suma | Cota propuesta | Hipótesis pendiente |
+|---|---|---|
+| [Seis factores](Seis.md) | $\liminf(D_6-G)/M\ge7.76836$ | $\liminf D_6/M\ge11.294$ |
+| [Siete factores](Compuestos_25.md) | $\liminf(D_{23,7}-G)/M\ge12.34721$ | $\liminf D_{23,7}/M\ge14.167$ |
+
+Las pruebas dependen de [Fase](Fase.md), [la cota bilateral](Formula_bilateral.md), [el mayorante de raíz](Mayorante_raiz.md) y [las energías](Energia34.md). Se puede consultar también la [fórmula por momentos](Formula_auxiliar.md). Los certificados verifican las constantes. La revisión independiente de todas las estimaciones analíticas sigue pendiente.
+
+## Reproducción local
+
+Con Python 3.10 o posterior, desde este directorio y sin paquetes externos, ejecutar
+
+~~~shell
+python -I -B formula_goldbach.py 1000000
+python -I -B certificado_fase.py
+python -I -B certificado_34.py
+python -I -B certificado_retencion.py
+~~~
+
+El [registro de retención](registro_retencion.txt) incluye las estimaciones anteriores como control. Las cifras de la sección histórica reflejan la etapa del 20 de diciembre.
+
+---
+
+## Antecedentes de la segunda etapa del 20 de diciembre de 2026
 
 **Resultado parcial.** La prueba para todos los pares sigue pendiente. Se ha pasado de una cola cualitativa de capas a criterios suficientes con recuentos especificados. La ruta más corta para revisar es [H-A] de Compuestos_25.md. La de menor número de factores entre las que sólo cuentan compuestos es [H-B].
 

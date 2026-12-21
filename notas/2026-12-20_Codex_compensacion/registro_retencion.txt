@@ -1,0 +1,15 @@
+D23,7-G lower for tau .15076 floor*10^6 11544528
+D23,7-G lower for tau .08557 floor*10^6 12115506
+D23,7-G lower for tau .08546 floor*10^6 12116501
+Seis upper before discount ceil*10^6 14953209
+Seis independent lower floor*10^6 11373909
+Seis pointwise lower floor*10^6 7143752
+OK
+sector 2 energía superior [469909004/10^8, 469909005/10^8] coste superior [28302020/10^8, 28302021/10^8] masa retenida inferior [978362632/10^8, 978362633/10^8]
+sector 3 energía superior [571501020/10^8, 571501021/10^8] coste superior [205119649/10^8, 205119650/10^8] masa retenida inferior [283528298/10^8, 283528299/10^8]
+sector 7 energía superior [636679686/10^8, 636679687/10^8] coste superior [62443989/10^8, 62443990/10^8] masa retenida inferior [1719775088/10^8, 1719775089/10^8]
+D6-G inferior [776836930/10^8, 776836931/10^8] D23,7-G inferior [1234721088/10^8, 1234721089/10^8]
+C+D6 superior [1495316604/10^8, 1495316605/10^8] C+D23,7 superior [1782695153/10^8, 1782695154/10^8]
+Si liminf D/M alcanza 5647/500 margen inferior para G/M [93495/10^8, 93496/10^8]
+Si liminf D/M alcanza 14167/1000 margen inferior para G/M [14946/10^8, 14947/10^8]
+OK

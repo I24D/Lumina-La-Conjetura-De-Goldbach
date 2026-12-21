@@ -1,0 +1,19 @@
+N 4 ordenadas 1 sin orden 1
+N 6 ordenadas 1 sin orden 1
+N 8 ordenadas 2 sin orden 1
+N 10 ordenadas 3 sin orden 2
+N 12 ordenadas 2 sin orden 1
+N 20 ordenadas 4 sin orden 2
+N 26 ordenadas 5 sin orden 3
+N 42 ordenadas 8 sin orden 4
+N 100 ordenadas 12 sin orden 6
+N 1000 ordenadas 56 sin orden 28
+N 10000 ordenadas 254 sin orden 127
+N 68072 ordenadas 920 sin orden 460
+N 100000 ordenadas 1620 sin orden 810
+N 1000000 ordenadas 10804 sin orden 5402
+X 1000000 bits por bloque 24 pares verificados 499999
+contrastes directos 5099 total de representaciones sin orden 1671879783
+mínimo en [10000,X] (cantidad,N) (92, 10006)
+ceros 0 primeros [] indicador global True
+SHA256 de los dígitos binarios 884b4fb07be558154d12911d6c9e04324b749cfd7d12550b6b58ee34a7800f43

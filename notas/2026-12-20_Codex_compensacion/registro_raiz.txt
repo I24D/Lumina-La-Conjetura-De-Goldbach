@@ -1,0 +1,7 @@
+D23,7-G lower for tau .15076 floor*10^6 11544528
+D23,7-G lower for tau .08557 floor*10^6 12115506
+D23,7-G lower for tau .08546 floor*10^6 12116501
+Seis upper before discount ceil*10^6 14953209
+Seis independent lower floor*10^6 11373909
+Seis pointwise lower floor*10^6 7143752
+OK
