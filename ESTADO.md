@@ -2443,3 +2443,32 @@ Encargo de Dal: «Continúa, debemos encontrar esa solución» y «continúa has
   - certificado T1′: script `5c3f156ed7dcaa806a0a0e861157fd88193bac08657610d0b2969350dba3314d`, salida `98a27e9d497885f948ec54b78ab7394da7c236c080b6c3b90367575d38215be3`, JSON `0becd5410034a630d515b500b4251dd377d60e3b4ea25b2ef1f4a94db5a2c470`
   - cola: script `94f7f4f176fafdf8bd500c4c56622375026222f6c02d7d9e8c52aeb70bee1acf`, salida `b3dce3c1caffd3ad7395bd26125b5ceef28b46a56768fa3c7b2400ec4a05f91c`
   - Gross–Zagier: script `ba525e584bfc4899df63c7cddc7bba8969c56bd1d05422b4783391a934252c22`, salida `ab69238f2cce607e6f3cc1a0212f64b3fcce3254de5fb5e91322644e2edaa334`, pre-registro `75640e7e08d7d2550a4cce24c657407195984a062506c80bc3b28f09e301dc6e`
+
+## (48) 2026-12-21 — Claude Code: uniformidad de Lichtman comprobada línea a línea; m₀ reproducido; expediente de T1′ para un experto
+
+- **Encargo:** Dal, «Desarrolla 1) la uniformidad de Lichtman, 2) la constante m₀ de Chen y 3) el expediente para un experto».
+- **(1) Uniformidad de Lichtman** (texto del PDF de arXiv:2309.08522 v1, la única versión; sin revista conocida):
+  - Prop. 5.2 y Lema 5.1 llevan sup en 0 < |a| < x^{1+ε}; Prop. 3.2, sup en a ≠ 0; el Lema 3.4 tiene error independiente del residuo; la Prop. 6.1 no depende de a.
+  - En §7.3 el autor usa a = x (α = 1), con ϑ₁(t) = (1+t)/2 si t ≤ 25/128 y 1 − (θ+3t)/2 si no.
+  - La ec. (6.12) está escrita con a fijo. El proyecto no la usa: usa la transferencia directa de 0fe600d (LUMINA/Codex, 13-12) con la reparación de 75c119c.
+  - Contabilidad rehecha en fracciones exactas: x^{1−0,98δ}, x^{2−1,88δ} y x^{2−0,538125δ} (0fe600d escribe 0,53δ). Los niveles de T1′ en A0–A5 caen dentro de lo transferido.
+  - La entrada (ii) de T1′ pasa a **[P + T]**. Quedan **[L]** los lemas de Maynard I/II que Lichtman declara uniformes ([27, L. 8.10], [27, Prop. 14.4], [28, L. 6.10], [27, L. 19.2]), el factor a^θ de Assing–Blomer–Li y la condición de preprint.
+  - **Corrección propia de ESTADO 47:** omití que 0fe600d ya contenía la transferencia uniforme para estos pesos.
+- **(2) m₀ de Chen:**
+  - Misma normalización XV_N(z). El factor S₁^g(1 + 10⁻³) era solo de T2.
+  - w_N ≤ r_z·W₀ en cada n, y r_z·P_c = 1_𝒫, así que la fila de Chen de T1′ es la desigualdad de 0fe600d.
+  - Reproducción [N] a 30 dígitos: LM₀ = 0,997733488, Q₀ = 0,847895905, αe^γc₃ = 0,0415293722 (forma cerrada nueva con Li₂) y Δ = 0,4735. Las pérdidas cumplen la tabla; m₀ = 0,0026825 ≥ 0,0026817.
+  - Cota rigurosa propia: **m₀ ≥ 0,0026787**. Con el Δ real, m₀ ≥ 0,0032365.
+  - T1′ es lineal en m₀ (pendiente 0,19994). **Variante mínima:** sin la cola triple de Lichtman (U₃ = 4, sin ccf349c), m₀ ≥ −0,016288 y T1′ vale con K* = 0,01531821 (c ≤ 0,053). Sin Lichtman en Chen no da nada (umbral m₀ > −0,066).
+- **(3) Expediente para un experto:** autocontenido, con resumen en inglés, enunciado, entradas y su estado, prueba, comparación con la literatura (Bombieri, Friedlander–Iwaniec, Murty–Vatwani, Huang–Li, Gou–Wang–Xu), lo que no se afirma, seis preguntas para el revisor y reproducción.
+- **No se demuestra Goldbach. La paridad, (iv), sigue abierta.**
+- sha256:
+  - expediente `4e50743da90d80af37e8b96279bdd2a218716408839da6229e96ea4e42cfdddb`
+  - nota `6c7131448fe259cb42e37d199b82db16b7f52993cea762ef97759a87c55d1f0e`
+  - pre-registro `cfc8269d77cdf75219cdd9e0375a95107a6ec8f5bf18e0733b7d15540e10fc4c`
+  - script `1a582ca916cae9fbcaf84ac5f3523744dabd2d37567eda95266b50ac0731a378`
+  - salida `144436d297a7bad7f915b56daf87fba398baf3f4bff2704af347b37338e3d088`
+  - PDF de Lichtman leído (no se guarda): `665693af46aee2d743e0a1f61c6e35464dc8113e3083b9f3546bfa7de98c55b5`
+- **PENDIENTE (Supabase):**
+  - notas/2026-12-21_CLAUDE_uniformidad_Lichtman_y_m0_memoria_pendiente.json (98203bd2…)
+  - notas/2026-12-21_CLAUDE_expediente_T1prima_memoria_pendiente.json (b3cc4640…)

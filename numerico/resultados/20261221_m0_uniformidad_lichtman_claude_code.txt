@@ -1,0 +1,42 @@
+== (U) Uniformidad en a = N: contabilidad exacta
+  U1  μ₁ = 25/128, ϑ₁(μ₁) = 153/256 ≈ 0.597656; t* = 57/224; T = 5089/20000 = t* − 1/70000; L₁(T) − 2T = 1/20000 = 5·10⁻⁵   [OK]
+  U2  la rama media (1 − (3/2 − 2θ)t)/(1 + θ) no es activa en [α, 1/2]: ϑ₁ = L₁ (envolvente de 0fe600d)   [OK]
+  U3  Prop. 5.2 desde (6.3) [α = 1]: N²Q₂Q₃² ≤ x^(1-0.980000δ) < x^(1−0,08δ); a^θNQ₁Q₂⁵Q₃² ≤ x^(2-1.880000δ) < x^(2−0,15δ); (NQ₃/Q₂)^2θ·NQ₁Q₂⁵Q₃² ≤ x^(2-0.538125δ) < x^(2−0,15δ)   [OK]
+      (0fe600d escribe 0,98δ, 1,88δ y 0,53δ; el tercero exacto es 0,538125δ)
+  U4  T1′: niveles A0–A5 = mín(ϑ₁(lo), ϑ₁(hi)) − 10⁻⁶ ≤ mín L₁ − ξ (ξ = 10⁻⁷ de 0fe600d), 2·hi < nivel y hi ≤ 0,235 < T; A6 = [47/200, 79/300] no cumple 2·hi < ϑ₁ y queda en BV   [OK]
+  U5  Prop. 3.1 / Teor. 1.7 (1.7) con |a| < x^(1+ε): nivel mín(66/107, 153/256) = 153/256 ≈ 0.597656   [OK]
+
+== (N) Alta precisión [N] (mpmath, 30 dígitos)
+  LM₀ = 0.997733488347924    (0fe600d: (0,99773305; 0,99773393))  [dentro]
+  Q₀  = 0.847895905455508    (0fe600d: (0,84789507; 0,84789674))  [dentro]
+  αe^γc₃ = 0.0415293722078371  (0fe600d: < 0,04152958; [N] previo 0,041529374)  [OK]   c₃ = 0.207262754423726 (forma cerrada con Li₂ = cuadratura a 10⁻²⁰)
+  Δ   = 0.473521649932    (LOC_Eprima_banda_cola: (0,46; 0,49))  [dentro]
+  pérdidas: Buchstab LM(1/2) − LM(1/2 − ξ) = 5.36683e-9 (≤ 4·10⁻⁷: True); switching ξ·log(T/α)/(2α) = 3.62734e-7 (≤ 3,7·10⁻⁷: True); BV en [T, t*] 0,04(t*−T)/T = 2.24574e-6 (≤ 2,25·10⁻⁶: True)
+  LM₀ − Q₀ = 0.149837582892;  − 3,04·10⁻⁶ = 0.149834542892  (0fe600d usa 0,14983325)
+  m₀ (receta de 0fe600d) = 0,14983325 − 3,543294·αe^γc₃ = 0.0026824746322  (≥ 0,0026817: True)
+
+== (T) Encierres rigurosos (mpmath.iv; sumas de extremos con 16384 paneles; formas cerradas con Li₂)
+  LM₀ ∈ [0.997731750088; 0.997735226702]  (anchura 3.48e-06; contiene el valor [N]: True)
+  Q₀  ∈ [0.84789257787; 0.847899233021]  (anchura 6.66e-06; contiene el valor [N]: True)
+  αe^γc₃ ∈ [0.0415293722078; 0.0415293722078]  (anchura 6.71e-25; forma cerrada)
+  Δ ∈ [0.473431494852; 0.473611804996]  (Δ > 0,46: True)
+
+== (M) m₀: ensamblado, variantes y sensibilidad de T1′
+  [T] parte sin λ: LM₀ − Q₀ − 3,04·10⁻⁶ ≥ 0.1498294771  (0fe600d: 0,14983325)
+  [T] m₀ ≥ 0.0026787017 con U₃ < 3,543294 (Δ > 0,46)   — 0fe600d: 0,0026817; diferencia por anchura de encierres
+  [T] con el Δ real (Δ ≥ 0.47343149): U₃ < 3.5298619 y m₀ ≥ 0.003236528515  (misma cadena; 0fe600d usó el extremo 0,46)
+  [T] Lichtman solo en la parte de primos (0fe600d), cola triple clásica U₃ = 4 (sin ccf349c): m₀ ≥ -0.01628801176
+  [T] sin Lichtman en Chen (BV + Chen clásico, U₃ = 4): f(40/9) ∈ [0.992684938983; 0.992685441233], Q^BV ∈ [0.910752848521; 0.910753817733], m₀^BV ∈ [-0.0841863675821; -0.0841848961187]  ([N] -0.08418563184)
+  T1′: C(m₀) = C₀ + y_Chen·m₀ con y_Chen = 7809961/39062500 ≈ 0.199935, C₀ = 0.0132131284; y_par = 0.649984
+     m₀ usado                               C(m₀)          K*(m₀)       tolerancia c en ν_c [N]
+     0,0026817 (0fe600d, certificado T1′)     +0.0137492941   +0.02115329   +0.0712
+     cota rigurosa propia                     +0.0137486947   +0.02115237   +0.0712
+     0,00265 (margen conservador LUMINA)      +0.0137429562   +0.02114354   +0.0711
+     con el Δ real                            +0.0138602238   +0.02132395   +0.0717
+     0                                        +0.0132131284   +0.02032840   +0.0686
+     sin la cola triple de Lichtman (U₃ = 4)  +0.0099565848   +0.01531821   +0.0527
+     m₀^BV (sin Lichtman en Chen), cota inf.  -0.0036186731   -0.00556733   -0.0133   (C < 0: el certificado no da nada)
+     umbral: C(m₀) > 0  ⇔  m₀ > −C₀/y_Chen = -0.066087
+
+  tiempo 5 s
+FIN

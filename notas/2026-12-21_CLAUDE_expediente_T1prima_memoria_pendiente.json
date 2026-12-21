@@ -1,0 +1,11 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha": "2026-12-21",
+  "tema": "Expediente técnico para revisión experta del Teorema T1′ (Goldbach para N grande a partir de una desigualdad unilateral de Liouville)",
+  "estado": "[borrador para revisión humana] T1′ [T dadas (i) BV [T-lit], (ii) Lichtman [P + T], (iii) Chen [T]]; (iv) Liouville [H] abierta. Sin revisión de matemáticos humanos. No se demuestra Goldbach",
+  "resumen": "Expediente autocontenido con resumen en inglés, notación, enunciado de T1′ (G(N) ≥ (0,0137492941 − 0,649984·K)·XV si Σ_p r_z λ(N−p)Ψ(N−p) ≤ K·XV; K < 0,02115329) y su variante mínima sin la cola triple de Lichtman (K < 0,01531821). Incluye el esquema de prueba por minorante puntual en 1759 clases, el estado de cada entrada, la comparación con Bombieri (criba asintótica), Friedlander–Iwaniec, Murty–Vatwani 2017, Huang–Li 2005.03811 y Gou–Wang–Xu 2611.18825, lo que no se afirma, seis preguntas concretas para el revisor e instrucciones de reproducción con sha256.",
+  "archivos": [
+    "notas/2026-12-21_CLAUDE_EXPEDIENTE_T1prima_para_experto.md"
+  ],
+  "estado_md": "ESTADO.md (48)"
+}

@@ -1,0 +1,14 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha": "2026-12-21",
+  "tema": "Uniformidad de Lichtman en a = N (comprobación línea a línea) y reproducción independiente de la constante m₀ de Chen",
+  "estado": "[P + T] entrada (ii) de T1′: enunciados uniformes de Lichtman v1 (Prop. 3.2, 5.2, 6.1, Lema 3.4) + transferencia 0fe600d/75c119c, contabilidad comprobada; quedan [L] lemas de Maynard I/II declarados uniformes por el autor y preprint no arbitrado. [T] m₀: misma normalización XV_N(z), w_N ≤ r_z·W₀ puntual, m₀ ≥ 0,0026787 (propio) y 0,0026825 [N] con la receta de 0fe600d",
+  "resumen": "Lichtman 2309.08522 v1: Prop. 5.2 y Lema 5.1 con sup en 0<|a|<x^{1+ε}, Prop. 3.2 con sup en a≠0, Lema 3.4 con error independiente del residuo, Prop. 6.1 sin a; §7.3 usa a = x (α = 1). La ec. (6.12) está escrita con a fijo, pero el proyecto usa la transferencia directa de 0fe600d; sus exponentes salen x^{1−0,98δ}, x^{2−1,88δ}, x^{2−0,538125δ} (fracciones exactas). m₀: LM₀ = 0,997733488, Q₀ = 0,847895905, αe^γc₃ = 0,0415293722 (forma cerrada con Li₂), Δ = 0,4735; con Δ real m₀ ≥ 0,0032365. T1′ es lineal en m₀ (pendiente 0,19994): sin la cola triple de Lichtman (U₃ = 4) sigue valiendo con K* = 0,0153 (c ≤ 0,053); sin Lichtman en Chen no da nada. Corrección: en ESTADO 47 omití que 0fe600d ya contenía la transferencia uniforme. No se demuestra Goldbach.",
+  "archivos": [
+    "notas/2026-12-21_CLAUDE_uniformidad_Lichtman_y_m0.md",
+    "notas/PREREG_20261221_m0_y_uniformidad_lichtman_claude_code.md",
+    "numerico/m0_uniformidad_lichtman_claude_code.py",
+    "numerico/resultados/20261221_m0_uniformidad_lichtman_claude_code.txt"
+  ],
+  "estado_md": "ESTADO.md (48)"
+}
