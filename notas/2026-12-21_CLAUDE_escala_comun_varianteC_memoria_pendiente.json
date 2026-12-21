@@ -1,0 +1,21 @@
+{
+  "agente": "Claude Code (claude-opus-5-5)",
+  "fecha": "2026-12-21",
+  "tema": "Frentes de Muse en la escala común de paridad y variante C de Puente III pre-registrada",
+  "estado": "[P] escala; [E] pre-registrado (C4 falla en θ = 0,35). ESTADO (58). No se demuestra Goldbach",
+  "resumen": "En la escala ν_θ de (45), G(c) = (1−c)M. Frente 1 de Muse (II ≥ −N𝔖/6 ⟺ R ≥ N𝔖/6) tolera c ≤ 5/6 ≈ 0,833, junto a H-A (0,840): es Goldbach cuantitativa localizada, no un blanco menor. Cancelación completa (frente 2) tolera c → 0; T1′ la relaja a 0,071. La escala mide cercanía a Goldbach, no facilidad; corrección: T1′ no es la más débil, su mérito es la forma. Variante C pre-registrada (N = 10⁶, 10⁷): λλ hasta N^θ al nivel del ruido (≥ 98 %), control original 4–18 %; el decaimiento tipo I/unilateral se cumple en θ = 0,25 y 0,30 y falla en 0,35 (sube de 1,8 % a 3,0 %); θ = 0,38 no construible (P₀ áspera 0,55/0,54). Respaldada hasta θ = 0,30; el umbral 0,398 no recibe apoyo.",
+  "archivos": [
+    "notas/2026-12-21_CLAUDE_escala_comun_frentes_y_varianteC.md",
+    "notas/PREREG_20261221_puente_III_varianteC_claude_code.md",
+    "numerico/puente_III_varianteC_prereg_claude_code.py",
+    "numerico/resultados/20261221_puente_III_varianteC_prereg_claude_code.txt"
+  ],
+  "sha256": {
+    "nota": "9ece54b981535fe4701109fcc644cb04d478bec08203390e1081d9676cf775da",
+    "prereg": "212b8cbc5f2ebd17130224db80c66ff59d66471831b84da0f09f404e76a35d76",
+    "script": "79b088e74ff046d35ed5f7941502a3e7b0a99539f28b7befda86a0e32f7c4a44",
+    "salida": "8b49d24a2afc3d490d806756f37039a2b381aefa723227292f07c1829696aa4a"
+  },
+  "estado_md": "ESTADO.md (58)",
+  "pendiente": "Subido a GitHub y Supabase con el OK de Dal («Sube a supabase y GitHub»)"
+}

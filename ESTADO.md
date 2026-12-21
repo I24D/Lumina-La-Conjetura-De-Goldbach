@@ -2685,3 +2685,27 @@ Encargo de Dal: «Continúa, debemos encontrar esa solución» y «continúa has
   - nota `8e973981e5352e2cae1bfe4f9ab9445a2631949daff10095c9a6283866c7dc3b`
   - script `b80d33b512c6093e3a9e954d7d127bf9e5eee97832aff9ebe966078b1c20b1af`
   - salida `9279698e776f4f456c552a6983a2d015aa114e086c315cdc83a592300799c896`
+
+## (58) 2026-12-21 · Claude Code · Frentes de Muse en la escala común; variante C pre-registrada (respaldada hasta θ = 0,30); Supabase (56)–(57)
+
+- Encargo de Dal: «Haz todo». Nota: `notas/2026-12-21_CLAUDE_escala_comun_frentes_y_varianteC.md`.
+- **(a) Escala común** ν_θ de (45), donde G(c) = (1 − c)M:
+  - **Frente 1 de Muse** (II ≥ −N𝔖/6 ⟺ R ≥ N𝔖/6, por (29)): tolera **c ≤ 5/6 ≈ 0,833** [P]. Queda junto a H-A (0,840): pide exactamente su conclusión. Es Goldbach cuantitativa localizada, no un blanco más pequeño. El soporte h ≤ ⌊42 log log log N⌋ está [L-pend], porque no tengo los docs 194–205.
+  - El **frente 2** tal como lo enuncia Muse (cancelación completa) tolera c → 0. T1′ lo relaja a c ≤ 0,071.
+  - Límite de la escala [P]: tol(H) ≤ 1 − κ si H implica G ≥ κM; la escala mide cercanía a Goldbach, no facilidad de prueba.
+  - **Corrección mía:** había sugerido a Dal que T1′ sería la más débil. En esta escala es de las más exigentes. Su mérito es la forma (una suma de Liouville sobre N − p, acotada por un solo lado), no el tamaño.
+- **(b) Variante C, pre-registrada [E]** (N = 10⁶ y 10⁷; θ = 0,25 · 0,30 · 0,35 · 0,38):
+  - C1 se cumple. P₀ de la celda áspera: 0,260→0,237; 0,351→0,333; 0,463→0,453.
+  - C2 se cumple: Σa = 0.
+  - C3 se cumple: λλ hasta N^θ al nivel del ruido en al menos el 98 % de las pruebas; el control original queda entre el 4 % y el 18 %.
+  - C4 se cumple en 0,25 y 0,30. **Falla en 0,35:** la desviación de los módulos pequeños sube de 1,8 % a 3,0 % (tipo I) y de 1,4 % a 2,3 % (unilateral).
+  - **θ = 0,38 no es construible** a esta escala (P₀ = 0,555 y 0,539 > 1/2).
+  - Veredicto: **respaldada hasta θ = 0,30; el umbral asintótico 0,398 no recibe apoyo.** Mi predicción global (hasta 0,35) falló.
+  - Las celdas con a = 1 pasan del 2 % al 30 % y al 60 % de los pares según crece θ.
+- **(c) Supabase:** subidos los registros de (56) y (57). El recibo tiene 45 entradas, las 45 verificadas por GET con sha256 coincidente.
+- **No se demuestra Goldbach.** Sin subir a GitHub (pendiente del OK de Dal); no enviado a LUMINA.
+- sha256:
+  - pre-registro `212b8cbc5f2ebd17130224db80c66ff59d66471831b84da0f09f404e76a35d76`
+  - script `79b088e74ff046d35ed5f7941502a3e7b0a99539f28b7befda86a0e32f7c4a44`
+  - salida `8b49d24a2afc3d490d806756f37039a2b381aefa723227292f07c1829696aa4a`
+  - nota `9ece54b981535fe4701109fcc644cb04d478bec08203390e1081d9676cf775da`
