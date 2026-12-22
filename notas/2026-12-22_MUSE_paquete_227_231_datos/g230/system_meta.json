@@ -1,0 +1,17 @@
+{
+ "n_types": 1759,
+ "n_tests": 134,
+ "n_rows": 74,
+ "shared_half": 64,
+ "shared_335": 16,
+ "psi_used": 125,
+ "tau0_max": 0.0,
+ "tau0_mismatch": 0,
+ "tau_check": [
+  24312,
+  0
+ ],
+ "n_A": 13,
+ "n_B": 31,
+ "n_B04": 51
+}

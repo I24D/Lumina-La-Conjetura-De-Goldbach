@@ -1,0 +1,123 @@
+{
+ "tau_mid_fino": {
+  "u_range": [
+   -1.1079138781755795,
+   0.14555596879164545
+  ],
+  "w_range": [
+   -0.8155735450897298,
+   0.11494512556666861
+  ],
+  "mccormick_lower": -0.12595292575991562,
+  "sweep_min": -0.07416104664970068
+ },
+ "tau_wc": {
+  "u_range": [
+   -1.0869810595042788,
+   0.33529238286019447
+  ],
+  "w_range": [
+   -0.8155735450897305,
+   0.1149451255666686
+  ],
+  "mccormick_lower": -0.22683762704567523,
+  "sweep_min": -0.07089700735405619
+ },
+ "tauC": {
+  "u_range": [
+   -0.7377524308935687,
+   0.23299073906394488
+  ],
+  "w_range": [
+   -0.5979663411394909,
+   0.13328739257341948
+  ],
+  "mccormick_lower": -0.1280817888247645,
+  "sweep_min": -0.06542748085723127
+ },
+ "tau_lo": {
+  "u_range": [
+   -0.28459963588566695,
+   0.6573927785197722
+  ],
+  "w_range": [
+   -0.3694927472004857,
+   0.24680123795215966
+  ],
+  "mccormick_lower": -0.21864455116886425,
+  "sweep_min": -0.14853799416814814
+ },
+ "tau_hi": {
+  "u_range": [
+   -1.3483447440286336,
+   0.19135309028178818
+  ],
+  "w_range": [
+   -0.8115266806432682,
+   0.2158259448863689
+  ],
+  "mccormick_lower": -0.25600196859947544,
+  "sweep_min": -0.11091348847972393
+ },
+ "tau_mid04": {
+  "u_range": [
+   -0.894549346280931,
+   0.17250180520405958
+  ],
+  "w_range": [
+   -0.4932793552876145,
+   0.3567801377404328
+  ],
+  "mccormick_lower": -0.2442184443877951,
+  "sweep_min": -0.09222446671012306
+ },
+ "Mb_en_puntos": {
+  "punto_ampliado_beta0.0001.npy": {
+   "Mb_gamma05": 0.0,
+   "Mb_gamma04": 0.0
+  },
+  "punto_ampliado_beta0.001.npy": {
+   "Mb_gamma05": 0.0,
+   "Mb_gamma04": 0.0
+  },
+  "punto_ampliado_beta0.01.npy": {
+   "Mb_gamma05": 0.0,
+   "Mb_gamma04": 0.0
+  },
+  "punto_ampliado_beta0.npy": {
+   "Mb_gamma05": 0.0,
+   "Mb_gamma04": 0.0
+  },
+  "punto_base_maxhx.npy": {
+   "Mb_gamma05": 0.0,
+   "Mb_gamma04": 0.0
+  },
+  "punto_base_maxprime.npy": {
+   "Mb_gamma05": 0.0,
+   "Mb_gamma04": 0.0
+  },
+  "punto_taumin_C.npy": {
+   "Mb_gamma05": 0.0,
+   "Mb_gamma04": 0.0
+  },
+  "punto_taumin_mid.npy": {
+   "Mb_gamma05": 0.0,
+   "Mb_gamma04": 0.0
+  },
+  "punto_taumin_mid_fino.npy": {
+   "Mb_gamma05": 0.0,
+   "Mb_gamma04": 0.0
+  },
+  "punto_taumin_wc.npy": {
+   "Mb_gamma05": 0.0,
+   "Mb_gamma04": 0.0
+  }
+ },
+ "rama_beta0_gamma04": {
+  "status": 0,
+  "max_hx": 0.8377091288547176
+ },
+ "soporte": {
+  "nota": "42s >= 16 <=> s >= 8/21 <=> N >= 76 (log log N >= e^{8/21}); la enumeraci\u00f3n tiene Omega <= 8 por lado y <= 16 por par: la capa (b) del doc 205 es vacua en este modelo para todo N >= 76."
+ }
+}

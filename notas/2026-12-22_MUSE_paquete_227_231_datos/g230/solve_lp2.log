@@ -1,0 +1,28 @@
+tau_mid fino: u=(-1.1079138781755795, 0.14555596879164545) w=(-0.8155735450897298, 0.11494512556666861) McCormick>=-0.12595292575991562 barrido_min=-0.07416104664970068
+tau_wc: u=(-1.0869810595042788, 0.33529238286019447) w=(-0.8155735450897305, 0.1149451255666686) McCormick>=-0.22683762704567523 barrido_min=-0.07089700735405619
+tauC: u=(-0.7377524308935687, 0.23299073906394488) w=(-0.5979663411394909, 0.13328739257341948) McCormick>=-0.1280817888247645 barrido_min=-0.06542748085723127
+tau_lo (exp. inferiores): u=(-0.28459963588566695, 0.6573927785197722) w=(-0.3694927472004857, 0.24680123795215966) McCormick>=-0.21864455116886425 barrido_min=-0.14853799416814814
+tau_hi (exp. superiores): u=(-1.3483447440286336, 0.19135309028178818) w=(-0.8115266806432682, 0.2158259448863689) McCormick>=-0.25600196859947544 barrido_min=-0.11091348847972393
+tau_mid gamma=0.4: u=(-0.894549346280931, 0.17250180520405958) w=(-0.4932793552876145, 0.3567801377404328) McCormick>=-0.2442184443877951 barrido_min=-0.09222446671012306
+punto_ampliado_beta0.0001.npy {'Mb_gamma05': 0.0, 'Mb_gamma04': 0.0}
+punto_ampliado_beta0.001.npy {'Mb_gamma05': 0.0, 'Mb_gamma04': 0.0}
+punto_ampliado_beta0.01.npy {'Mb_gamma05': 0.0, 'Mb_gamma04': 0.0}
+punto_ampliado_beta0.npy {'Mb_gamma05': 0.0, 'Mb_gamma04': 0.0}
+punto_base_maxhx.npy {'Mb_gamma05': 0.0, 'Mb_gamma04': 0.0}
+punto_base_maxprime.npy {'Mb_gamma05': 0.0, 'Mb_gamma04': 0.0}
+punto_taumin_C.npy {'Mb_gamma05': 0.0, 'Mb_gamma04': 0.0}
+punto_taumin_mid.npy {'Mb_gamma05': 0.0, 'Mb_gamma04': 0.0}
+punto_taumin_mid_fino.npy {'Mb_gamma05': 0.0, 'Mb_gamma04': 0.0}
+punto_taumin_wc.npy {'Mb_gamma05': 0.0, 'Mb_gamma04': 0.0}
+rama beta=0 (gamma 0.4): {'status': 0, 'max_hx': 0.8377091288547176}
+N=29: 42s=8.148 (máx Omega del par en la enumeración: 16; máx por lado: 8)
+N=76: 42s=16.059 (máx Omega del par en la enumeración: 16; máx por lado: 8)
+N=1000000: 42s=40.546 (máx Omega del par en la enumeración: 16; máx por lado: 8)
+N=10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000: 42s=71.133 (máx Omega del par en la enumeración: 16; máx por lado: 8)
+exportado contraejemplo_230.csv
+exportado contraejemplo_230_tau.csv
+OK -> resultados2.json
+
+real	3m9.631s
+user	1m31.630s
+sys	0m0.801s

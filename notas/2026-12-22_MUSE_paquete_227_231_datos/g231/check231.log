@@ -1,0 +1,12 @@
+[ch1] T semiprimo: generados=6000 chequeados=6000 fallos=0 regimenes(D<r / r<=D<s / D>=s)={0: 2098, 1: 1977, 2: 1925}
+[ch2] parametrizacion: familias generadas=526 chequeadas=526 fallos=0 puntos (b,d) totales en conjuntos brutos=310
+[ch4] identidad ab0+cd0=N y nu_p: familias generadas=134 chequeadas=134 fallos=0
+[ch3] contraejemplo: familias generadas=6102 chequeadas=6102 familias con A=B>0: 229
+   ejemplo: N=8192 a=23 c=29 b0=17 d0=269 t en [4,7] t admisibles=1 A=B=69.136117
+   ejemplo: N=8192 a=23 c=71 b0=66 d0=94 t en [1,1] t admisibles=1 A=B=68.675824
+   ejemplo: N=8192 a=29 c=23 b0=16 d0=336 t en [4,7] t admisibles=1 A=B=69.136117
+   ejemplo: N=8192 a=31 c=43 b0=34 d0=166 t en [2,3] t admisibles=1 A=B=68.662438
+   ejemplo: N=8192 a=43 c=31 b0=11 d0=249 t en [2,3] t admisibles=1 A=B=68.662438
+   ejemplo: N=8192 a=43 c=47 b0=20 d0=156 t en [1,2] t admisibles=1 A=B=68.327727
+[ch5] trampa de pesos: puntos generados=242 chequeados=242 fallos=0
+TOTAL: ch1 fallos=0, ch2 fallos=0, ch3 (A=B>0 halladas)=229, ch4 fallos=0, ch5 fallos=0

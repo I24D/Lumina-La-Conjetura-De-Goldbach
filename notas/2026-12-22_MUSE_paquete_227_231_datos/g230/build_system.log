@@ -1,0 +1,75 @@
+tipos enumerados: 1759 (esperado 1759)
+tests: 134 (esperado 134); compartidos hi<=1/2: 64 (esp. 64); hi<=67/200: 16 (esp. 16)
+filas de momentos: 73 (esperado 73; +Chen = 74)
+coeficientes psi usados: 125 (esperado 125)
+tau0: max = 0.000e+00 (debe ser <= 0); discrepancias tau0 vs tau en régimen m<=D: 0
+chequeo [N] tau cerrado vs divisores: 24312 generados = chequeados, 0 fallos
+{
+ "n_types": 1759,
+ "n_tests": 134,
+ "n_rows": 74,
+ "shared_half": 64,
+ "shared_335": 16,
+ "psi_used": 125,
+ "tau0_max": 0.0,
+ "tau0_mismatch": 0,
+ "tau_check": [
+  24312,
+  0
+ ],
+ "n_A": 13,
+ "n_B": 31,
+ "n_B04": 51
+}
+reforzado {
+ "mass_x": 1.0,
+ "mass_y": 1.0,
+ "Lx": 2.927345865710862e-17,
+ "Ly": -6.482851365105513e-17,
+ "Px": 0.0,
+ "Py": 0.400741338842,
+ "hx": 0.2484191781600703,
+ "hy": 4.9168568522217626e-17,
+ "min_margin_x": 9.899997386809967e-05,
+ "min_margin_y": 9.899997386812742e-05,
+ "shared_max_dev": 4.440892098500626e-16,
+ "supp_x": 50,
+ "supp_y": 37,
+ "Mb": 0.0,
+ "tauCx": -0.08943002133582163,
+ "tauCy": -0.11846748010935418,
+ "tauUx": -0.09516625812832902,
+ "tauUy": -0.023046940977305055,
+ "tau0x": -0.214533789604968,
+ "tau0y": -0.20649712886334495,
+ "M5x": 0.06409887392942518,
+ "M5y": 0.0243653944255
+}
+testigo {
+ "mass_x": 1.0,
+ "mass_y": 1.0,
+ "Lx": -1.4045214126878865e-16,
+ "Ly": 1.5553789566670002e-16,
+ "Px": 0.0,
+ "Py": 0.400741338842,
+ "hx": 0.34132987593415465,
+ "hy": -0.34406244421393534,
+ "min_margin_x": 0.001476639742719125,
+ "min_margin_y": 0.0011841007277191248,
+ "shared_max_dev": 2.4424906541753444e-15,
+ "supp_x": 405,
+ "supp_y": 1199,
+ "Mb": 0.026608848900691165,
+ "tauCx": -0.19469708497218505,
+ "tauCy": -0.06754878480606252,
+ "tauUx": 0.0010900027207716668,
+ "tauUy": -0.031853775060334134,
+ "tau0x": -0.32130237642058906,
+ "tau0y": -0.06737941913617375,
+ "M5x": 0.004411877089,
+ "M5y": 0.018100191572
+}
+
+real	0m12.178s
+user	0m5.689s
+sys	0m0.090s
