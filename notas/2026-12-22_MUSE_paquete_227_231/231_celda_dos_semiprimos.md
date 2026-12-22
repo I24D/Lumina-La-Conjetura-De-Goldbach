@@ -462,3 +462,74 @@ verificaciones de identidades algebraicas, no evidencia asintótica.
 *Documento local y privado. No publicado, no subido a GitHub ni a
 Supabase, no enviado a ningún chat (orden de Dal, 2026-12-21 y
 2026-12-22). El doc 206 y sus shards no fueron tocados.*
+
+---
+
+## Erratas (auditoría de Dal, 2026-12-22)
+
+Dal confirmó los §§1–4 y las raíces locales del §6, salvo los dos
+puntos siguientes. Se registran sin reescribir el cuerpo; los chequeos
+mecánicos están en `g232/check232.py` (rc = 0).
+
+**E1 — El intervalo exacto del soporte libre de cuadrados usa
+desigualdades estrictas.** En §1.1 la celda exige $a \ne b$, $c \ne d$,
+pero los extremos de §2 están escritos con $b \ge a$ y $d \ge c$ (los
+términos $\lceil (a - b_0)/c \rceil$ y $\lfloor (d_0 - c)/a \rfloor$):
+el intervalo $[t_{\min}, t_{\max}]$ de §2 es el de la retícula
+**con** diagonales, no el del soporte libre de cuadrados. La
+afirmación corregida es: el intervalo exacto del soporte libre de
+cuadrados se obtiene con $b > a$, $d > c$ estrictos — i.e.
+$\lceil (a + 1 - b_0)/c \rceil$ y $\lfloor (d_0 - c - 1)/a \rfloor$
+en esos dos términos — o, equivalentemente, eliminando
+explícitamente los puntos diagonales del intervalo de §2. Los puntos
+eliminados son a lo sumo uno por condición y familia (el $t$ con
+$b_t = a$, resp. $d_t = c$, si es entero y cae en el intervalo), en
+consonancia con §3.3; ninguna conclusión del doc cambia (la trampa
+§3.1, la comparación §4 y (E231) son insensibles a $O(1)$ puntos por
+familia, y §3.3 ya los controlaba por separado). Chequeo [N]
+(`g232/check232.py`, chequeo C): intervalo estricto = intervalo de §2
+menos exactamente los puntos diagonales, y a lo sumo un $t$ por
+diagonal y familia, verificado contra fuerza bruta en
+**5.038 familias generadas = 5.038 chequeadas, 0 fallos** ($N = 2^k$,
+$k = 11..16$, $D_t \in \{0, \lfloor\sqrt N/4\rfloor\}$); 192 familias
+presentaron exactamente un punto diagonal.
+
+**E2 — En §6, el tope de longitud en la subbanda $\Sigma_s$ es
+$Y^4$, no $Y^{4-2s}$.** Para $a, c \in (D, DY^s]$ se tiene
+$ac > D^2 = N/Y^4$, luego de $T(a,c) \le \frac{N}{3ac} + 1$ [T, §2]
+solo se sigue $T(a,c) \le Y^4/3 + 1 \le Y^4 + O(1)$: la afirmación de
+§6 «$\log T(a,c) \le (4-2s)\frac{\log\ell}{\ell}L + O(1)$» es
+incorrecta para esa subbanda. El tope $Y^{4-2s}$ corresponde a la
+banda complementaria $a, c \ge DY^s$ (donde $ac \ge D^2Y^{2s}$). La
+corrección se propaga a la mención de $T(a,c) \le Y^{4-2s+o(1)}$ en
+(E231) §8, que debe leerse $Y^{4+o(1)}$ sobre $\Sigma_s$. **La
+conclusión cualitativa no cambia:** con el tope correcto, el nivel de
+criba por familia cumple $\log Q \le \frac12 \log T(a,c) \le
+2\,\frac{\log\ell}{\ell}L(1+o(1))$ en toda $\Sigma_s$, y el factor de
+pérdida frente a Hardy–Littlewood es
+$\big(\frac{\ell}{4\log\ell}\big)^2(1+o(1)) \to \infty$: sigue sin
+existir subbanda donde la criba por familia dé el orden correcto.
+Chequeo [N] (`g232/check232.py`, chequeo D; régimen finito
+$D_t = \lfloor\sqrt N/4\rfloor$, $Y_t = (N/D_t^2)^{1/4} \approx 2$,
+$s = 1$): **392 familias generadas = 392 chequeadas, 0 fallos** —
+$T(a,c) \le N/(3ac)+1$ y $T(a,c) \le Y_t^4 + 1$ en toda la subbanda
+(máximo observado $T = 5$), con **4 familias con $T > Y_t^{4-2s} =
+Y_t^2$**, lo que refuta mecánicamente el tope $Y^{4-2s}$ en
+$\Sigma_s$; y en la banda $a, c \ge D_tY_t$: 1.292 familias, **0
+violaciones** del tope $Y_t^{4-2s} + 1$, como corresponde.
+
+**Precisión (i) — alcance de los testigos finitos del §5.** Los
+testigos con $D_t$ refutan la comparación por familia $A(a,c) \le
+\kappa B(a,c)$ en las familias finitas exhibidas; por sí solos **no**
+excluyen una desigualdad asintótica en el régimen verdadero. La
+conclusión de §5 debe leerse así: ningún ahorro por familia existe en
+las 229 familias exhibidas, y la forma sumada de la comparación se
+reduce a (E231) — que es una identidad de conteos y no depende de los
+testigos.
+
+**Precisión (ii) — SS×SS es positivo.** El producto de la celda es
+$\ge 0$ punto a punto (§0): para un *minorante* de $\Delta_{\mathrm{sym}}$
+la celda $\mathcal{SS}$ no necesita cota superior alguna. La
+obstrucción (E231) concierne a *preciar* su suma conjunta — necesario
+para controlar términos cruzados y errores, no para minorizar
+$\Delta_{\mathrm{sym}}$ vía esta celda.
