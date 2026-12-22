@@ -1,0 +1,11 @@
+A: generados=1252 chequeados=1252 fallos=0 | fallos(ii) en [30,35): 166/200; fallos(iii) en [45,55): 183/200; fallos(iv) en [55,90): 190/200
+  B X=10: pares=27 (tope 33), triples=53 (tope 109)
+  B X=50: pares=207 (tope 246), triples=564 (tope 1206)
+  B X=100: pares=482 (tope 561), triples=1471 (tope 3142)
+  B X=500: pares=3190 (tope 3607), triples=12178 (tope 26025)
+  B X=1000: pares=7069 (tope 7908), triples=29425 (tope 62533)
+  B X=2000: pares=15518 (tope 17202), triples=69924 (tope 147951)
+B: generados=12 chequeados=12 fallos=0
+C: generados=18 chequeados=18 fallos=0
+D: generados=9 chequeados=9 fallos=0
+TOTAL fallos: 0

@@ -1,0 +1,4 @@
+A parametrizacion doc232 (intervalo ampliado, identidad, pares primos): generados=480 chequeados=480 fallos=0
+B raices locales nu_p: generados=225 chequeados=225 fallos=0
+C errata E1 (intervalo estricto = no-estricto - diagonales): generados=5038 chequeados=5038 fallos=0 familias_con_diagonal=192 puntos_diagonales=192
+D errata E2 (longitud en subbanda s=1): generados=392 chequeados=392 fallos=0 familias_con_T>Yt^2=4 maxT_subbanda=5 banda_a,c>=DtYt: n=1292 violaciones_tope_Yt^2+1=0
