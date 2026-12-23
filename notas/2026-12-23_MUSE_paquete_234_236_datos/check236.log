@@ -1,0 +1,29 @@
+[A conmutacion (familias)] generados=1324 chequeados=1324 fallos=0 
+[A conmutacion (instancias t)] generados=36882 chequeados=36882 fallos=0 
+[B unicidad (c) e<f<=Dt] generados=1378 chequeados=1378 fallos=0 (h distintos=1378)
+[B unicidad (d) e<=Dt<f] generados=117077 chequeados=117077 fallos=0 (h distintos=117077)
+[C raices locales nu_p] generados=20966 chequeados=20966 fallos=0 
+[D algebra h(p), 1+h(p)] generados=9591 chequeados=9591 fallos=0 
+[D expansion g0(d)=g*h] generados=5469 chequeados=5469 fallos=0 
+    C2(trunc 200000) = 0.6601620668; Pi(1+1/(p-1)^2) <= 1.413217
+[E producto Pi(1+1/(p-1)^2) <= 2] generados=1 chequeados=1 fallos=0 (valor 1.4132)
+[E S(N) Euler vs forma cerrada] generados=4 chequeados=4 fallos=0 
+    R=10000 malos=[3, 5, 7, 11]... G0/G=3.1463 <= Pi=5.4940
+    R=10000 malos=[3, 5, 7, 11]... G0/G=3.3715 <= Pi=6.1363
+    R=10000 malos=[3, 5]... G0/G=2.3796 <= Pi=3.5417
+    R=100000 malos=[3, 5, 7, 11]... G0/G=3.2621 <= Pi=5.4940
+    R=100000 malos=[3, 5, 7, 11]... G0/G=3.5127 <= Pi=6.1363
+    R=100000 malos=[3, 5]... G0/G=2.4248 <= Pi=3.5417
+[E G0 <= G * Pi(1+h)] generados=6 chequeados=6 fallos=0 
+[F configuraciones (c)/(d) y tabla 228] generados=47 chequeados=47 fallos=0 (celda c=7, celda d=40, otras celdas=0)
+    N=2^16 suma_r: A=0.2352 B=0.2504 cociente=0.939
+    N=2^16 suma_c: A=0.5324 B=0.6201 cociente=0.858
+    N=2^16 suma_d: A=0.4656 B=0.5326 cociente=0.874
+    N=2^20 suma_r: A=0.1893 B=0.1935 cociente=0.979
+    N=2^20 suma_c: A=0.6051 B=0.8051 cociente=0.752
+    N=2^20 suma_d: A=0.4855 B=0.6794 cociente=0.715
+    N=2^24 suma_r: A=0.1549 B=0.1576 cociente=0.983
+    N=2^24 suma_c: A=0.7821 B=0.9442 cociente=0.828
+    N=2^24 suma_d: A=0.6462 B=0.7926 cociente=0.815
+[G mecanismo sumas armonicas] generados=9 chequeados=9 fallos=0 
+TOTAL: 192754 generados = 192754 chequeados, 0 fallos

@@ -1,0 +1,12 @@
+check235 — resultados [N]
+  A familias (conmutación, extremos, = fuerza bruta): 906 generados = 906 chequeados, 0 fallos
+  A instancias t (r*s(t)+c*h(t)=N exacto): 30416 generados = 30416 chequeados, 0 fallos
+  B raíces locales nu_p (familia, p): 2730 generados = 2730 chequeados, 0 fallos
+  C h representables como e*f (unicidad): 70660 generados = 70660 chequeados, 0 fallos
+  D franja de Mertens (casos x subchequeos): 18 generados = 18 chequeados, 0 fallos
+  E triples de esquina (implicaciones paso 1): 178 generados = 178 chequeados, 0 fallos
+  F exclusión {r,c} en G0, R=10^6 (parejas): 3 generados = 3 chequeados, 0 fallos
+  G configuraciones juguete celda (b): 444 generados = 444 chequeados, 0 fallos
+  F extra: rho0(R=10^6) = G0*4*C2/(log R)^2 = 1.4418 (hacia 1)
+TOTAL: 105355 generados = 105355 chequeados, 0 fallos
+rc=0
