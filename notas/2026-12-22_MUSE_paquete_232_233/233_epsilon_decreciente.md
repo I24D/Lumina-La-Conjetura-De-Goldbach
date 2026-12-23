@@ -484,3 +484,162 @@ del doc es §§1–6 [T]/[T-imp].
 *Documento local y privado. No publicado, no subido a GitHub ni
 a Supabase, no enviado a ningún chat. El doc 206 y sus shards no
 fueron tocados.*
+
+---
+
+## Reparaciones (auditoría de Dal, 2026-12-23)
+
+Añadidas tras la revisión de Dal del doc 233 publicado
+(commit e3d75b2), sin reescribir el cuerpo. Dal confirma que el
+descarte asintótico se sostiene con dos reparaciones (R1, R2),
+fija $C_s = 3$ (R3) y precisa el alcance de la frontera de §6
+(R4). Verificación de Muse con chequeos [N] propios:
+`g234/check234.py` (rc = 0; log en `g234/check234.log`;
+totales compartidos con el doc 234: 1.279.837 generados =
+1.279.837 chequeados, 0 fallos).
+
+**Reparación 1 — el peso del resto es $\tau_3(d)\nu(d) \le
+\tau_6(d)$, no $2^{\omega(d)}$. CONFIRMADA [T].** En la criba de
+Selberg general el resto por familia no es
+$\sum_{d \le R^2} 2^{\omega(d)}$ sino
+$\sum_{d \le R^2} \tau_3(d)\,\nu(d)$, donde $\nu$ es la función
+multiplicativa del setup de los docs 232/233 con
+$\nu(p) = \nu_p \in \{1, 2\}$ (las raíces locales de la familia)
+y soporte en $d$ cuadrado libre (el soporte de los pesos
+$\Lambda^2$). **Desigualdad puntual [T]:** para $d$ cuadrado
+libre, $\tau_3(d) = 3^{\omega(d)}$ (factor local
+$\frac{(1+1)(1+2)}{2} = 3$), $\nu(d) = \prod_{p \mid d} \nu_p
+\le 2^{\omega(d)}$, y $\tau_6(d) = 6^{\omega(d)}$ (factor local
+$\binom{6}{5} = 6$); luego
+$$\tau_3(d)\,\nu(d) \;\le\; 3^{\omega(d)} \cdot 2^{\omega(d)}
+\;=\; 6^{\omega(d)} \;=\; \tau_6(d),$$
+con **igualdad en el peor caso** $\nu_p = 2$ para todo $p$. Es
+la desigualdad **puntual** la que sostiene el resto (no hace
+falta apoyarse en la sumada); la versión sumada es corolario:
+$\sum_{d \le x} \tau_3(d)\nu(d) \le \sum_{d \le x} \tau_6(d)
+= \frac{x(\log x)^5}{120}(1 + o(1)) \ll x(\log x)^5$
+[T-imp: serie de Dirichlet $\zeta(s)^6$]. Chequeos [N]:
+puntual en los 1.215.876 $d$ cuadrados libres $\le 2\cdot10^6$
+— igualdad $\tau_3 \cdot 2^{\omega} = \tau_6$ en **todos**, y
+$\tau_3 \nu \le \tau_6$ también para una asignación mixta
+$\nu_p \in \{1,2\}$; sanidad de la criba de $\tau_3, \tau_6$ en
+18.120 potencias de primo; cocientes
+$\sum_{d \le x}\tau_6(d)/(x(\log x)^5) = 0{,}02681$,
+$0{,}02174$, $0{,}01879$, $0{,}01813$ en
+$x = 10^4, 10^5, 10^6, 2\cdot10^6$, decrecientes hacia
+$1/120 \approx 0{,}00833$ y todos $< 1$: la forma
+$\sum_{d \le R^2}\tau_3\nu \le R^2(\log R^2)^5$ vale con
+constante $1$ a estas escalas. **Consecuencia para el cuerpo:**
+el resto por familia es $O\big(R^2(\log R)^5\big)$ (con
+$(\log R^2)^5 = 32(\log R)^5$ absorbido en el $O(\cdot)$), y:
+- en **§3**, el factor $(1 + \log R^2) \le \varepsilon_N L$ se
+  sustituye por $(\log R^2)^5 \le L^5$: el resto total pasa de
+  $O\big(N^{1-\frac12\ell^{-1/4}} L^4\big)$ a
+  $O\big(N^{1-\frac12\ell^{-1/4}} L^8\big)$ — **L⁴ → L⁸**;
+- en **§6**, el resto total pasa de
+  $O\big(N^{1-\frac78\delta_0} L^5\big)$ a
+  $O\big(N^{1-\frac78\delta_0} L^9\big)$ — **L⁵ → L⁹**;
+- la frase de §5 «el resto por familia es
+  $\sum_{d \le R^2} 2^{\omega(d)} \le R^2(1 + \log R^2)$» se lee
+  con el mismo peso reparado.
+**El ahorro de exponente sobrevive en ambos casos** [T]:
+$N^{\frac12\ell^{-1/4}}$ y $N^{\frac78\ell^{-1/3}}$ dominan a
+$L^8$ y $L^9$ respectivamente (pues
+$L/\ell^{1/4} \gg \log L$ y $L/\ell^{1/3} \gg \log L$), así que
+ambos restos siguen siendo $o(N)$ y ningún veredicto del doc
+cambia.
+
+**Reparación 2 — el suelo de $D$ y el significado de $T$.
+CONFIRMADA [T].** (i) $D = \lfloor \sqrt N/Y^2 \rfloor \ge
+\sqrt N/Y^2 - 1$; con $u := Y^2/\sqrt N = o(1)$,
+$$\frac{2N}{3D} \;\le\; \tfrac23 \sqrt N\, Y^2 \cdot
+\frac{1}{1-u} \;\le\; \tfrac23 \sqrt N\, Y^2 (1 + 3u)
+\qquad (u \le \tfrac12),$$
+de modo que el factor $(1 + 3u) = 1 + o(1)$ se absorbe en los
+$o(1)$ ya presentes: toda aparición de la cota
+$rce \le \frac23 N^{1-\varepsilon}Y^2$ (docs 232 §1 y 233 §1)
+se lee con factor $\frac23(1 + o(1))$, y ningún uso posterior
+(que es a precisión $N^{o(1)}$ o con la holgura explícita del
+$\frac32$ recíproco) cambia. Chequeo [N]: la absorción
+$-\log(1-u) \le \log(1+3u)$ con $u \le 1/2$ en la rejilla
+$\ell \in \{9.5, 10, 12, 15, 20, 30, 50\}$: 7 = 7, 0 fallos.
+(ii) $T(r,c,e)$ es la longitud del **intervalo ampliado** de
+todas las soluciones enteras positivas de $rs + cef = N$ para
+la familia, no necesariamente el subintervalo «real» recortado
+por $rs \in J$ y $f > D$: exactamente,
+$\#\{t\} = \lfloor (f_0 - 1)/r \rfloor + 1 \in
+\big[\frac{N}{rce} - 2,\ \frac{N}{rce} + 1\big]$ [T], y los
+puntos de la celda son un subconjunto de ese intervalo, que es
+donde la criba se aplica. Chequeo [N]: 45.350 familias
+($N = 2^{12}, 2^{14}$), generadas = chequeadas, 0 fallos.
+
+**Reparación 3 — $C_s = 3$ basta, asintótica y uniformemente.
+CONFIRMADA [T sobre T-imp], sin umbral finito.** Sea $G_0(R)$
+la suma de Selberg con $\nu_2 = 1$, $\nu_p = 2$ ($p$ impar):
+$h_0(2) = 1$, $h_0(p) = \frac{2}{p-2}$, soporte cuadrado libre.
+Su producto de Euler da
+$\prod_p (1 - \frac1p)^2 (1 + h_0(p)) = \frac12 \cdot
+\frac{1}{C_2}$ (el factor $\frac12$ es $p = 2$; el resto es
+$\prod_{p \ge 3} \frac{(p-1)^2}{p(p-2)} = 1/C_2$), luego por el
+valor medio estándar de funciones multiplicativas [T-imp]
+$$G_0(R) \;=\; \frac{(\log R)^2}{2} \cdot \frac{1}{2C_2}\,
+\big(1 + o(1)\big) \;=\; \frac{(\log R)^2}{4C_2}\big(1 + o(1)\big).$$
+Chequeo [N]: $\rho(R) := G_0(R) \cdot 4C_2/(\log R)^2 =
+1{,}8955$, $1{,}6675$, $1{,}5316$, $1{,}4418$ en
+$R = 10^3, 10^4, 10^5, 10^6$, estrictamente decreciente con
+$(\rho - 1)\log R \approx 6{,}19, 6{,}15, 6{,}12, 6{,}10$ —
+consistente con $\rho \to 1$ a tasa $O(1/\log R)$. Para la
+familia: $G(r,c,e) \ge G_0^{\mathrm{excl}}(R)$ [T] (los
+términos con $\gcd(d, rce) = 1$ coinciden con los de $G_0$ y
+los demás son $\ge 0$), y excluir $r, c, e$ de $G_0$ cuesta
+$$G_0 - G_0^{\mathrm{excl}} \;\le\; \sum_{p \in \{r,c,e\}}
+h_0(p)\, G_0(R) \;=\; \sum_{p \in \{r,c,e\}} \frac{2}{p-2}
+G_0(R) \;\le\; \frac{6}{z-2} G_0(R) \qquad [T],$$
+pues cada $d$ divisible por $p$ aporta
+$h_0(p) \sum_{d' \le R/p,\, p \nmid d'} h_0(d') \le h_0(p)
+G_0(R)$. Chequeo [N] a $R = 10^6$: costes medidos $0{,}57866
+\le 1{,}28889$ (tripleta $\{5,7,11\}$, cota vacua $> 1$ pero
+desigualdad cierta), $0{,}02976 \le 0{,}05905$
+($\{101,103,107\}$), $0{,}00195 \le 0{,}00593$
+($\{1009,1013,1019\}$); y
+$(\log R)^2/(G_{\mathrm{fam}} \mathfrak S_2) = 1{,}2620$,
+$1{,}3676$, $1{,}3844$ en las tres tripletas. Como
+$\mathfrak S_2(r,c,e) \ge 2C_2$ y
+$G \ge G_0\big(1 - \frac{6}{z-2}\big)$, el término principal
+cumple
+$$\frac{T}{G} \;\le\; \frac{4C_2}{2C_2} \cdot
+\frac{\mathfrak S_2\, T}{(\log R)^2}\, \big(1 + o(1)\big)
+\;=\; 2\,\frac{\mathfrak S_2 T}{(\log R)^2}\big(1 + o(1)\big)
+\;\le\; 3\,\frac{\mathfrak S_2 T}{(\log R)^2}
+\quad (R \text{ grande}),$$
+uniformemente en la familia. **Estado de $C_s$ tras esta
+reparación:** $C_s = 3$ es válido asintóticamente y con
+uniformidad en $(r,c,e)$; lo que sigue **pendiente** es un
+umbral finito explícito $R_0$ a partir del cual $C_s = 3$
+vale — la asintótica de $G_0$ prueba el principal uniforme,
+no un umbral finito. La línea de §5 y de §9 «valor numérico a
+nivel finito: PENDIENTE» se lee ahora así: pendiente el
+$R_0$ explícito, no el valor asintótico uniforme, que es
+$C_s = 3$ (y el límite $C_s \to 2$ de §5 es el mismo hecho con
+el $(1 + o(1))$ desplegado).
+
+**Reparación 4 — la frontera $\delta \gg \frac{\log\ell}
+{\sqrt\ell}$ es del mayorante global de §6, no de toda criba.
+CONFIRMADA como precisión de alcance [T, por inspección de
+§6].** En §6 el débito de $\mathcal D$ se acotó con las sumas
+**globales** $\sum_r \frac{\log r}{r} \le \frac L2$ y
+$\sum_{c,e} \frac{1}{ce} \le 40\frac{(\log\ell)^2}{\ell}$ sobre
+todo $\mathcal D$ a un único nivel $R_{\delta_0}$, dando
+$\mathrm{Deb}(\mathcal D) \lesssim C_s N
+\frac{(\log\ell)^2}{\ell\delta_0^2}$, que es $o(N)$ si y solo
+si $\delta_0 \gg \frac{\log\ell}{\sqrt\ell}$. Esa frontera es
+un artefacto de ese mayorante: cargando a cada banda diádica
+de $\delta$ su propia suma de Mertens ($\delta_0 L$ en vez de
+$L/2$), la frontera se mueve a $\delta \gg
+\frac{(\log\ell)^2}{\ell}$ — es el doc 234. Ninguna afirmación
+de §6 sobre $\mathcal E^{**}$ cambia: $\mathcal E^{**}$ sigue
+siendo el primer término exacto no acotado **por el método de
+§6**; el doc 234 lo estrecha a la esquina
+$\delta < (\log\ell)^3/\ell$ (con la salvedad de umbral
+registrada allí: el estrechamiento es efectivo para
+$\ell > \ell_0 \approx 4{,}183 \cdot 10^4$).
